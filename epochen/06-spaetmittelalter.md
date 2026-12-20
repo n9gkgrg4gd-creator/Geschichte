@@ -1,0 +1,63 @@
+# Spätmittelalter
+
+**Zeitraum:** ca. 1250 – 1500
+
+Eine Zeit der Krisen und des Aufbruchs: Die Pest tötet einen großen Teil der Bevölkerung, Kriege und Kirchenspaltung erschüttern Europa. Zugleich wachsen Handel und Städte, in Italien beginnt die Renaissance, und der Buchdruck verändert die Welt.
+
+## Merkmale
+
+- Der Schwarze Tod löst gesellschaftliche Umbrüche und Judenverfolgungen aus.
+- Fürsten und Städte gewinnen gegenüber dem Kaiser an Macht.
+- Die Hanse beherrscht den Handel in Nord- und Ostsee.
+- Kritik an der Kirche wächst (Hus, Konzilien).
+- Humanismus und Buchdruck bereiten die Neuzeit vor.
+
+## Blick auf die Welt
+
+In China folgt 1368 die Ming-Dynastie; die Azteken gründen 1325 Tenochtitlan; das Inkareich wächst; Mansa Musa von Mali gilt als einer der reichsten Herrscher seiner Zeit.
+
+## Ereignisse
+
+| Datum | Ereignis |
+| --- | --- |
+| 1273 | Rudolf von Habsburg wird König – Ende des Interregnums. |
+| 1291 | Fall von Akkon beendet die Kreuzfahrerherrschaft; Bund der Eidgenossen. |
+| 1337–1453 | Hundertjähriger Krieg zwischen England und Frankreich. |
+| 1347–1351 | Der Schwarze Tod tötet etwa ein Drittel der europäischen Bevölkerung. |
+| 1356 | Goldene Bulle regelt die Wahl des Königs durch sieben Kurfürsten. |
+| 1378–1417 | Abendländisches Schisma: zwei, zeitweise drei Päpste. |
+| 1415 | Jan Hus wird auf dem Konstanzer Konzil verbrannt. |
+| um 1450 | Johannes Gutenberg entwickelt in Mainz den Buchdruck mit beweglichen Lettern. |
+| 1453 | Die Osmanen erobern Konstantinopel – Ende des Byzantinischen Reiches. |
+| 1492 | Fall Granadas beendet die Reconquista; Kolumbus erreicht Amerika. |
+| 1495 | Ewiger Landfriede: Verbot der Fehde im Reich. |
+
+## Köpfe & Funde
+
+- **Marco Polo** (1254–1324): Venezianischer Kaufmann; sein Reisebericht über China prägte das europäische Weltbild.
+- **Dante Alighieri** (1265–1321): Dichter der „Göttlichen Komödie“, begründete die italienische Literatursprache.
+- **Jan Hus** (ca. 1370–1415): Prager Reformator, kritisierte Reichtum und Ablasspraxis der Kirche.
+- **Jeanne d’Arc** (ca. 1412–1431): Führte französische Truppen zum Sieg bei Orléans; als Ketzerin verbrannt.
+- **Johannes Gutenberg** (ca. 1400–1468): Erfinder des Buchdrucks mit beweglichen Metalllettern; Gutenberg-Bibel.
+- **Mehmed II.** (1432–1481): Osmanischer Sultan, eroberte 1453 Konstantinopel.
+
+## Begriffe
+
+- **Schwarzer Tod**: Pestpandemie der Jahre 1347–1351 mit Millionen Toten.
+- **Hanse**: Bund norddeutscher Kaufleute und Städte wie Lübeck, Hamburg und Danzig.
+- **Kurfürsten**: Die sieben Fürsten, die den römisch-deutschen König wählten.
+- **Zunft**: Zusammenschluss der Handwerker eines Gewerbes in einer Stadt.
+- **Konziliarismus**: Lehre, dass ein allgemeines Konzil über dem Papst steht.
+- **Humanismus**: Bildungsbewegung, die sich an antiken Texten und am Menschen als Maß orientiert.
+
+## Forschung
+
+- [A draft genome of Yersinia pestis from victims of the Black Death](https://consensus.app/papers/details/w:0bbfcc6e-acf8-4094-90e6-cecefb083040/) – Bos u. a., 2011, *Nature*. Das Erbgut des Pesterregers aus Londoner Pestgräbern (1348–1350) zeigt: Der Schwarze Tod verbreitete den Vorfahren aller heutigen menschenpathogenen Stämme.
+- [Historical Y. pestis Genomes Reveal the European Black Death as the Source of Ancient and Modern Plague Pandemics](https://consensus.app/papers/details/w:fbcb7e0c-cda2-4615-9daf-5013e392eb72/) – Spyrou u. a., 2016, *Cell Host & Microbe*. Die Pest gelangte einmal nach Europa; eine Welle zog später zurück nach Asien und wurde Quelle späterer Pandemien.
+- [Climate-driven changes in Mediterranean grain trade … introduced the Black Death to medieval Europe](https://consensus.app/papers/details/w:42d5416c-d619-4722-b050-f13edd79f1af/) – Bauch u. a., 2025, *Communications Earth & Environment*. Nach einer vulkanisch bedingten Kälte importierten Venedig und Genua 1347 Getreide vom Schwarzen Meer – und mit ihm die Pest.
+
+*Studien gefunden über [Consensus](https://consensus.app).*
+
+---
+
+← [Hochmittelalter](05-hochmittelalter.md) · [Frühe Neuzeit](07-fruehe-neuzeit.md) →

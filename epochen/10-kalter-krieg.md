@@ -1,0 +1,67 @@
+# Kalter Krieg
+
+**Zeitraum:** 1945 – 1991
+
+Die USA und die Sowjetunion stehen sich als atomar gerüstete Supermächte gegenüber; Deutschland und Europa sind geteilt. Kolonien in Asien und Afrika werden unabhängig. Westeuropa erlebt Wirtschaftswunder und Einigung – bis 1989 der Ostblock friedlich zusammenbricht.
+
+## Merkmale
+
+- Systemkonflikt zwischen Demokratie und Marktwirtschaft einerseits, Kommunismus andererseits.
+- Wettrüsten, Stellvertreterkriege und atomare Abschreckung.
+- Dekolonisation: Dutzende neue Staaten entstehen.
+- Europäische Integration und Wohlstand im Westen.
+- Bürgerrechtsbewegungen und gesellschaftlicher Wandel (1968).
+
+## Blick auf die Welt
+
+Indien wird 1947 unabhängig; 1949 wird die Volksrepublik China gegründet; 1960 gilt als „Afrikanisches Jahr“ der Unabhängigkeit; Koreakrieg und Vietnamkrieg werden zu Schauplätzen des Ost-West-Konflikts.
+
+## Ereignisse
+
+| Datum | Ereignis |
+| --- | --- |
+| 1945 | Gründung der Vereinten Nationen; Potsdamer Konferenz. |
+| 1947 | Truman-Doktrin und Marshallplan; Unabhängigkeit Indiens und Pakistans. |
+| 1948–1949 | Berlin-Blockade und Luftbrücke. |
+| 1949 | Gründung der NATO, der Bundesrepublik, der DDR und der Volksrepublik China. |
+| 1950–1953 | Koreakrieg. |
+| 17. Juni 1953 | Volksaufstand in der DDR; 1956 Ungarnaufstand. |
+| 1957 | Römische Verträge gründen die EWG; Sputnik eröffnet den Wettlauf ins All. |
+| 13. August 1961 | Bau der Berliner Mauer. |
+| Oktober 1962 | Kubakrise bringt die Welt an den Rand eines Atomkriegs. |
+| 1969 | Erste Mondlandung (Apollo 11). |
+| 1975 | KSZE-Schlussakte von Helsinki; Ende des Vietnamkriegs. |
+| 1985 | Gorbatschow leitet Glasnost und Perestroika ein. |
+| 9. November 1989 | Fall der Berliner Mauer. |
+| 3. Oktober 1990 | Deutsche Wiedervereinigung. |
+| 26. Dezember 1991 | Auflösung der Sowjetunion. |
+
+## Köpfe & Funde
+
+- **Mahatma Gandhi** (1869–1948): Führte Indien mit gewaltlosem Widerstand in die Unabhängigkeit.
+- **Konrad Adenauer** (1876–1967): Erster Bundeskanzler; Westbindung und Aussöhnung mit Frankreich.
+- **Mao Zedong** (1893–1976): Gründer der Volksrepublik China; Kampagnen mit Millionen Toten.
+- **John F. Kennedy** (1917–1963): US-Präsident in Mauerbau und Kubakrise; ermordet in Dallas.
+- **Martin Luther King** (1929–1968): Führer der US-Bürgerrechtsbewegung; „I have a dream“.
+- **Willy Brandt** (1913–1992): Bundeskanzler; Neue Ostpolitik, Kniefall von Warschau, Friedensnobelpreis 1971.
+- **Michail Gorbatschow** (1931–2022): Letzter Führer der Sowjetunion; ermöglichte das friedliche Ende des Kalten Krieges.
+
+## Begriffe
+
+- **Eiserner Vorhang**: Bild Churchills für die Grenze zwischen Ost- und Westeuropa.
+- **Containment**: US-Politik der Eindämmung des Kommunismus.
+- **Dekolonisation**: Auflösung der Kolonialreiche und Unabhängigkeit der Kolonien.
+- **Wirtschaftswunder**: Rascher Wiederaufbau und Wohlstand in der Bundesrepublik der 1950er-Jahre.
+- **Entspannungspolitik**: Phase der Annäherung zwischen Ost und West in den 1970er-Jahren.
+- **Friedliche Revolution**: Gewaltloser Sturz der SED-Herrschaft in der DDR im Herbst 1989.
+
+## Forschung
+
+- [The Separation and Reunification of Germany: Rethinking a Natural Experiment Interpretation](https://consensus.app/papers/details/w:ac273ca0-5078-4e4f-b0cc-ae37b08e9d36/) – Becker u. a., 2020, *The Journal of Economic Perspectives*. Ost- und Westdeutschland unterschieden sich schon vor 1945; zudem floh ein ausgewähltes Fünftel der Bevölkerung vor 1961 in den Westen.
+- [The Economic Consequences of Geopolitical Fragmentation: Evidence from the Cold War](https://consensus.app/papers/details/w:a9fbbea0-f321-46fb-9f9e-2612a035b105/) – Campos u. a., 2024, *SSRN*. Der Eiserne Vorhang wirkte 1951 wie ein Zoll von 48 % und halbierte den Ost-West-Handel ungefähr (Arbeitspapier).
+
+*Studien gefunden über [Consensus](https://consensus.app).*
+
+---
+
+← [Zeitalter der Weltkriege](09-weltkriege.md) · [Zeitgeschichte seit 1991](11-gegenwart.md) →

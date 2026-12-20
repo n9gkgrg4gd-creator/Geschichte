@@ -1,0 +1,63 @@
+# Zeitalter der Revolutionen
+
+**Zeitraum:** 1789 – 1914
+
+Die Französische Revolution verkündet Freiheit und Gleichheit, die Industrielle Revolution verändert Arbeit und Alltag. Nationalstaaten entstehen, das Bürgertum steigt auf, die Arbeiterbewegung fordert soziale Rechte. Europas Mächte teilen die Welt im Imperialismus unter sich auf.
+
+## Merkmale
+
+- Revolutionen und Verfassungskämpfe; Ideen von Menschenrechten und Volkssouveränität.
+- Industrialisierung: Dampfmaschine, Eisenbahn, Fabriken, Verstädterung.
+- Nationalismus führt zur Einigung Italiens und Deutschlands.
+- Soziale Frage und Arbeiterbewegung; erste Sozialversicherungen.
+- Imperialismus: Wettlauf um Kolonien, besonders in Afrika.
+
+## Blick auf die Welt
+
+Lateinamerika wird bis 1825 weitgehend unabhängig; Japan modernisiert sich ab 1868 in der Meiji-Restauration; China verliert in den Opiumkriegen an Macht.
+
+## Ereignisse
+
+| Datum | Ereignis |
+| --- | --- |
+| 1789 | Französische Revolution: Sturm auf die Bastille, Erklärung der Menschen- und Bürgerrechte. |
+| 1804 | Napoleon krönt sich zum Kaiser; Code civil. |
+| 1806 | Ende des Heiligen Römischen Reiches Deutscher Nation. |
+| 1814–1815 | Wiener Kongress ordnet Europa nach Napoleons Niederlage neu. |
+| 1835 | Erste deutsche Eisenbahn zwischen Nürnberg und Fürth. |
+| 1848 | Revolutionen in Europa; Nationalversammlung in der Frankfurter Paulskirche; Kommunistisches Manifest. |
+| 1861–1865 | Amerikanischer Bürgerkrieg; danach Abschaffung der Sklaverei in den USA. |
+| 1871 | Gründung des Deutschen Kaiserreiches in Versailles. |
+| 1883–1889 | Bismarcks Sozialgesetze: Kranken-, Unfall-, Alters- und Invaliditätsversicherung. |
+| 1884–1885 | Berliner Konferenz regelt die koloniale Aufteilung Afrikas. |
+
+## Köpfe & Funde
+
+- **Napoleon Bonaparte** (1769–1821): General und Kaiser der Franzosen; veränderte Europas Landkarte.
+- **Klemens von Metternich** (1773–1859): Österreichischer Staatsmann, Architekt der Restauration.
+- **Abraham Lincoln** (1809–1865): US-Präsident während des Bürgerkriegs; verkündete die Befreiung der Sklaven.
+- **Charles Darwin** (1809–1882): Naturforscher; Evolutionstheorie „Über die Entstehung der Arten“ (1859).
+- **Otto von Bismarck** (1815–1898): Preußischer Ministerpräsident und erster Reichskanzler; „Eisen und Blut“.
+- **Karl Marx** (1818–1883): Philosoph und Ökonom; „Das Kapital“, Grundlage des Marxismus.
+- **Queen Victoria** (1819–1901): Königin des Britischen Weltreichs auf dem Höhepunkt seiner Macht.
+
+## Begriffe
+
+- **Liberalismus**: Politische Lehre, die Freiheit des Einzelnen, Verfassung und Marktwirtschaft fordert.
+- **Nationalismus**: Idee, dass jedes Volk einen eigenen Staat bilden soll; oft verbunden mit Abwertung anderer.
+- **Restauration**: Wiederherstellung der vorrevolutionären Ordnung nach 1815.
+- **Industrielle Revolution**: Übergang zur maschinellen Massenproduktion, ausgehend von England.
+- **Soziale Frage**: Elend der Arbeiterschaft in der Industrialisierung und die Suche nach Lösungen.
+- **Imperialismus**: Streben der Großmächte nach Ausdehnung ihrer Herrschaft über andere Länder.
+
+## Forschung
+
+- [The Mechanics of the Industrial Revolution](https://consensus.app/papers/details/w:13140da0-480e-42d8-8a41-56965b5cbd18/) – Kelly, Mokyr & Ó Gráda, 2022, *Journal of Political Economy*. Industrialisierung entstand in englischen Grafschaften mit niedrigen Löhnen, aber hohem mechanischem Können; die Reallöhne im Norden stiegen deutlich.
+- [Dating the Great Divergence](https://consensus.app/papers/details/w:2838cf74-17a5-473e-842e-0de2f96bda89/) – Goldstone, 2021, *Journal of Global History*. Ein dauerhafter Wohlstandsvorsprung Nordwesteuropas gegenüber China und Italien entstand erst um 1800.
+- [The Industrial Revolution and the Great Divergence: recent findings from historical national accounting](https://consensus.app/papers/details/w:0dbe95d2-3aea-4b64-b765-0982409d1686/) – Broadberry, 2021, *Elsevier*. Großbritannien gelang im 18. Jahrhundert als erstem Land der Übergang zu modernem Wirtschaftswachstum, aufbauend auf früheren Wachstumsphasen.
+
+*Studien gefunden über [Consensus](https://consensus.app).*
+
+---
+
+← [Frühe Neuzeit](07-fruehe-neuzeit.md) · [Zeitalter der Weltkriege](09-weltkriege.md) →
