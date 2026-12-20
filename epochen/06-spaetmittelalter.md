@@ -50,6 +50,14 @@ In China folgt 1368 die Ming-Dynastie; die Azteken gründen 1325 Tenochtitlan; d
 - **Konziliarismus**: Lehre, dass ein allgemeines Konzil über dem Papst steht.
 - **Humanismus**: Bildungsbewegung, die sich an antiken Texten und am Menschen als Maß orientiert.
 
+## Länder in dieser Epoche
+
+[Deutschland](../laender/deutschland.md) · [Frankreich](../laender/frankreich.md) · [Italien](../laender/italien.md) · [Spanien](../laender/spanien.md) · [Polen](../laender/polen.md) · [Österreich](../laender/oesterreich.md) · [China](../laender/china.md) · [Türkei](../laender/tuerkei.md)
+
+## Biografien
+
+[Jeanne d’Arc](../biografien/jeanne-darc.md) · [Johannes Gutenberg](../biografien/gutenberg.md) · [Christoph Kolumbus](../biografien/kolumbus.md)
+
 ## Forschung
 
 - [A draft genome of Yersinia pestis from victims of the Black Death](https://consensus.app/papers/details/w:0bbfcc6e-acf8-4094-90e6-cecefb083040/) – Bos u. a., 2011, *Nature*. Das Erbgut des Pesterregers aus Londoner Pestgräbern (1348–1350) zeigt: Der Schwarze Tod verbreitete den Vorfahren aller heutigen menschenpathogenen Stämme.
@@ -58,8 +66,6 @@ In China folgt 1368 die Ming-Dynastie; die Azteken gründen 1325 Tenochtitlan; d
 - [Die Pest und die Juden – Mythen, Fakten, Topoi](https://consensus.app/papers/details/w:ac935db0-f4b5-4264-a5e9-d596ce9f65da/) – Bergdolt, 2019, *Aschkenas*. Die Judenpogrome von 1348/49 fanden meist vor dem Eintreffen der Pest statt; Brunnenvergiftungsvorwürfe, Angst und finanzielle Interessen trieben die Verfolgungen an.
 - [Plague, Politics, and Pogroms: The Black Death, the Rule of Law, and the Persecution of Jews in the Holy Roman Empire](https://consensus.app/papers/details/w:f01b44f2-c45c-4d76-adad-e8eb4abeeb8d/) – Finley u. a., 2018, *The Journal of Law and Economics*. In Bischofsstädten und Reichsstädten waren die Pestpogrome heftiger als unter direkter kaiserlicher Herrschaft – politische Zersplitterung machte Juden verwundbarer.
 - [Ein erster „hansischer“ Moment: Lübeck, die „Seestädte“ und die Frühformen der hansischen Konsensbildung im späten 13. Jahrhundert](https://consensus.app/papers/details/w:22d1f76f-44a2-499d-b3ef-79bfefeedf14/) – Boestad, 2024, *Hansische Geschichtsblätter*. Schon im späten 13. Jh. traten Lübeck und verbündete ‚Seestädte‘ gemeinsam auf (z. B. Handelsblockaden) – ein früher, vorhansischer Raum politischer Abstimmung.
-
-*Studien gefunden über [Consensus](https://consensus.app).*
 
 ---
 

@@ -54,6 +54,14 @@ Das Osmanische Reich erreicht unter Süleyman (reg. 1520–1566) seinen Höhepun
 - **Aufklärung**: Geistige Bewegung, die Vernunft, Freiheit und Menschenrechte in den Mittelpunkt stellt.
 - **Kolonialismus**: Inbesitznahme und Ausbeutung fremder Gebiete durch europäische Mächte.
 
+## Länder in dieser Epoche
+
+[Deutschland](../laender/deutschland.md) · [Frankreich](../laender/frankreich.md) · [Großbritannien](../laender/grossbritannien.md) · [Spanien](../laender/spanien.md) · [Russland](../laender/russland.md) · [Polen](../laender/polen.md) · [Österreich](../laender/oesterreich.md) · [Vereinigte Staaten](../laender/usa.md) · [Japan](../laender/japan.md) · [Indien](../laender/indien.md) · [Ägypten](../laender/aegypten.md) · [Türkei](../laender/tuerkei.md)
+
+## Biografien
+
+[Martin Luther](../biografien/luther.md) · [Elisabeth I.](../biografien/elisabeth-i.md) · [Ludwig XIV.](../biografien/ludwig-xiv.md) · [Friedrich II. von Preußen](../biografien/friedrich-ii.md) · [Katharina die Große](../biografien/katharina-ii.md)
+
 ## Forschung
 
 - [Printing and Protestants: An Empirical Test of the Role of Printing in the Reformation](https://consensus.app/papers/details/w:c0d207bf-056c-4c55-bac2-d45fe313c28e/) – Rubin, 2014, *The Review of Economics and Statistics*. Städte mit einer Druckerpresse bis 1500 wurden um mindestens 29 Prozentpunkte wahrscheinlicher bis 1600 protestantisch.
@@ -61,8 +69,6 @@ Das Osmanische Reich erreicht unter Süleyman (reg. 1520–1566) seinen Höhepun
 - [Der Westfälische Frieden 1648](https://consensus.app/papers/details/w:b8f2c258-5c87-4d74-b946-9663caf66d65/) – Westphal, 2020, *De Gruyter*. Der in Münster und Osnabrück ausgehandelte Frieden beendete den Dreißigjährigen Krieg, sicherte den Reichsfrieden bis 1806 und wurde Vorbild für spätere europäische Friedenskongresse.
 - [Sovereignty, International Relations, and the Westphalian Myth](https://consensus.app/papers/details/w:4f187922-cddf-4b0d-9411-5f345086c4f2/) – Osiander, 2001, *International Organization*. Das Bild von 1648 als Geburtsstunde des souveränen Staatensystems ist ein Mythos des 19./20. Jh.; der Frieden bestätigte vielmehr die Ordnung des Heiligen Römischen Reiches.
 - [A Meta-Analysis Of Critiques Of Jonathan Israel's Radical Enlightenment](https://consensus.app/papers/details/w:afea66b2-265c-4b54-a216-d466800e6c9d/) – Eigenauer, 2019, *The Historian*. Wertet die zahlreichen Kritiken an Israels These aus, moderne Werte wie Demokratie und Gleichheit gingen vor allem auf Spinozas radikale Aufklärung zurück.
-
-*Studien gefunden über [Consensus](https://consensus.app).*
 
 ---
 

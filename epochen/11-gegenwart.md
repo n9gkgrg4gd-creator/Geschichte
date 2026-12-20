@@ -52,6 +52,14 @@ Das Ende der Apartheid in Südafrika, der Aufstieg Chinas und Indiens zu Wirtsch
 - **Multipolarität**: Weltordnung mit mehreren Machtzentren statt einer oder zweier Supermächte.
 - **Populismus**: Politikstil, der „das Volk“ gegen „die Eliten“ stellt.
 
+## Länder in dieser Epoche
+
+[Großbritannien](../laender/grossbritannien.md) · [Russland](../laender/russland.md) · [Polen](../laender/polen.md) · [Österreich](../laender/oesterreich.md) · [Vereinigte Staaten](../laender/usa.md) · [Japan](../laender/japan.md) · [Ägypten](../laender/aegypten.md)
+
+## Biografien
+
+[Nelson Mandela](../biografien/mandela.md) · [Angela Merkel](../biografien/merkel.md)
+
 ## Forschung
 
 - [The China Shock: Learning from Labor-Market Adjustment to Large Changes in Trade](https://consensus.app/papers/details/w:259a8962-e8ba-40db-99b7-ac9349c7567b/) – Autor, Dorn & Hanson, 2016, *Annual Review of Economics*. Chinas Aufstieg zum Exportweltmeister kostete in betroffenen US-Regionen dauerhaft Arbeitsplätze und Einkommen.
@@ -59,8 +67,6 @@ Das Ende der Apartheid in Südafrika, der Aufstieg Chinas und Indiens zu Wirtsch
 - [Zeitenwende: German Foreign Policy Change in the Wake of Russia's War Against Ukraine](https://consensus.app/papers/details/w:a037ffc4-2f70-4d3c-a8c6-ca6ead82e710/) – Mello, 2024, *Politics and Governance*. Die nach dem russischen Angriff 2022 ausgerufene ‚Zeitenwende‘ ist ein echter Kurswechsel deutscher Sicherheitspolitik, bleibt aber umstritten und in der Umsetzung lückenhaft.
 - [How the war in Ukraine has transformed the EU’s Common Foreign and Security Policy](https://consensus.app/papers/details/w:e098e49e-cf08-43d6-b93f-48e637ace528/) – Genini, 2025, *Yearbook of European Law*. Der Ukrainekrieg zwang die EU zu neuen Strategien, Missionen und Rüstungsprogrammen, offenbarte aber Schwächen bei Entscheidungsstrukturen, Einsatzfähigkeit und Finanzen.
 - [A systematic review of worldwide causal and correlational evidence on digital media and democracy](https://consensus.app/papers/details/w:f5e627f3-a238-4b91-ae85-86463186803b/) – Lorenz-Spreen u. a., 2022, *Nature Human Behaviour*. Auswertung von 496 Studien: Digitale Medien fördern Beteiligung und Information, gehen in etablierten Demokratien aber mit sinkendem Vertrauen, Populismus und Polarisierung einher.
-
-*Studien gefunden über [Consensus](https://consensus.app).*
 
 ---
 

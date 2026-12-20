@@ -54,6 +54,14 @@ Achsenzeit: Konfuzius und Buddha lehren um 500 v. Chr.; Kaiser Qin Shihuangdi ei
 - **Pax Romana**: Rund 200 Jahre relativen Friedens im Römischen Reich ab Augustus.
 - **Limes**: Befestigte Grenze des Römischen Reiches, in Deutschland zwischen Rhein und Donau.
 
+## Länder in dieser Epoche
+
+[Deutschland](../laender/deutschland.md) · [Frankreich](../laender/frankreich.md) · [Großbritannien](../laender/grossbritannien.md) · [Italien](../laender/italien.md) · [Spanien](../laender/spanien.md) · [China](../laender/china.md) · [Indien](../laender/indien.md) · [Ägypten](../laender/aegypten.md) · [Türkei](../laender/tuerkei.md)
+
+## Biografien
+
+[Perikles](../biografien/perikles.md) · [Alexander der Große](../biografien/alexander.md) · [Gaius Julius Caesar](../biografien/caesar.md) · [Augustus](../biografien/augustus.md) · [Konstantin der Große](../biografien/konstantin.md)
+
 ## Forschung
 
 - [Climate Change during and after the Roman Empire](https://consensus.app/papers/details/w:2a0f093d-224e-4885-8f3f-07978fd06180/) – McCormick u. a., 2012, *The Journal of Interdisciplinary History*. Das Römische Reich wuchs in einer Phase stabilen, günstigen Klimas; die Verschlechterung fiel mit der Krise des 3. Jahrhunderts zusammen.
@@ -62,8 +70,6 @@ Achsenzeit: Konfuzius und Buddha lehren um 500 v. Chr.; Kaiser Qin Shihuangdi ei
 - [Reconstructing the Roman Republic: An Ancient Political Culture and Modern Research](https://consensus.app/papers/details/w:6d4ae62c-50bf-4de2-b543-78ac865a1dfc/) – Hölkeskamp, 2010, *Princeton University Press*. Gegen die These einer ‚römischen Demokratie‘ verteidigt Hölkeskamp die Republik als eigentümlich aristokratisch-oligarchische politische Kultur, geprägt von Wettbewerb, Werten und Ritualen der Nobilität.
 - [Politics in the Roman Republic](https://consensus.app/papers/details/w:34a46f9b-e437-43a7-8723-5b03f65f3ad6/) – Mouritsen, 2017, *Cambridge University Press*. Synthese zu Institutionen und Praxis der Republik: Rolle des Volkes und der Volksversammlungen, ‚Parteien‘ und Ideologie sowie der Übergang zur Monarchie.
 - [Cleisthenes’ Choice: The Emergence of Direct Democracy in Ancient Athens](https://consensus.app/papers/details/w:109c5247-f449-4089-9ece-d0bd99e2d90f/) – Tridimas, 2011, *The Journal of Economic Asymmetries*. Polit-ökonomische Deutung: Kleisthenes wählte um 508 v. Chr. die direkte Beteiligung der Bürger mit Mehrheitsregel, weil sie ihm und den Bürgern den besten Schutz bot.
-
-*Studien gefunden über [Consensus](https://consensus.app).*
 
 ---
 

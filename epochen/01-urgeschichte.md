@@ -45,6 +45,10 @@ Die Menschheit entsteht in Afrika und besiedelt nach und nach alle Kontinente; A
 - **Neolithische Revolution**: Übergang zur sesshaften, produzierenden Lebensweise durch Ackerbau und Viehzucht.
 - **Archäologie**: Wissenschaft, die aus materiellen Hinterlassenschaften Erkenntnisse über die Vergangenheit gewinnt.
 
+## Länder in dieser Epoche
+
+[Türkei](../laender/tuerkei.md)
+
 ## Forschung
 
 - [Genomic insights into the origin of farming in the ancient Near East](https://consensus.app/papers/details/w:b7cddea1-d482-447d-87de-02203c43964a/) – Lazaridis u. a., 2016, *Nature*. Alte DNA von 44 Menschen zeigt: Die ersten Bauern der Levante und des Zagros stammten von lokalen Jägern und Sammlern ab; anatolische Bauern wanderten später nach Europa.
@@ -53,8 +57,6 @@ Die Menschheit entsteht in Afrika und besiedelt nach und nach alle Kontinente; A
 - [Massive migration from the steppe was a source for Indo-European languages in Europe](https://consensus.app/papers/details/w:ba46dfac-02a8-4699-8dca-755e54e68315/) – Haak u. a., 2015, *Nature*. Genomdaten von 69 Europäern (8000–3000 v. heute) zeigen eine massive Einwanderung von Jamnaja-Steppenhirten nach Mitteleuropa um 2500 v. Chr. – gestützt wird so ein Steppenursprung indoeuropäischer Sprachen.
 - [New flutes document the earliest musical tradition in southwestern Germany](https://consensus.app/papers/details/w:64f817df-8c03-411f-88cc-92909f64f769/) – Conard u. a., 2009, *Nature*. Flöten aus Knochen und Mammutelfenbein aus Höhlen der Schwäbischen Alb belegen eine etablierte Musiktradition schon vor über 35 000 Jahren, als moderne Menschen Europa besiedelten.
 - [Blasinstrumente aus dem europäischen Jungpaläolithikum. Fundmaterial, Interpretation und musikwissenschaftliche Aspekte](https://consensus.app/papers/details/w:24060edf-3f4f-4742-984c-cc274ff2edbd/) – Praxmarer, 2019, *Archaeologia Austriaca*. Ordnet jungpaläolithische ‚Flöten‘ typologisch (Pfeifen, Panflöten, echte Aerophone) und zeigt mit Nachbauten, dass Musik schon damals eine wichtige soziokulturelle Kraft war.
-
-*Studien gefunden über [Consensus](https://consensus.app).*
 
 ---
 

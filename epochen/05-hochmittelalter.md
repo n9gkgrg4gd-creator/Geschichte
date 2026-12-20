@@ -51,6 +51,14 @@ Dschingis Khan begründet das Mongolische Reich, das größte zusammenhängende 
 - **Gotik**: Baustil mit Spitzbögen, Strebewerk und großen Glasfenstern.
 - **Stadtluft macht frei**: Rechtsgrundsatz: Wer Jahr und Tag in einer Stadt lebte, wurde frei von seinem Grundherrn.
 
+## Länder in dieser Epoche
+
+[Großbritannien](../laender/grossbritannien.md) · [Italien](../laender/italien.md) · [Russland](../laender/russland.md) · [China](../laender/china.md) · [Japan](../laender/japan.md) · [Türkei](../laender/tuerkei.md)
+
+## Biografien
+
+[Hildegard von Bingen](../biografien/hildegard.md) · [Dschingis Khan](../biografien/dschingis-khan.md)
+
 ## Forschung
 
 - [Climate and society in European history](https://consensus.app/papers/details/w:6527973c-9cc3-4cd9-b08d-b511676aaae5/) – Ljungqvist u. a., 2020, *WIREs Climate Change*. Auswertung von 165 Studien zu Klima und Gesellschaft in Europa 700–1815; warnt vor zu einfachen Ursache-Wirkungs-Schlüssen.
@@ -58,8 +66,6 @@ Dschingis Khan begründet das Mongolische Reich, das größte zusammenhängende 
 - [The Crisis in the Investiture Crisis Narrative](https://consensus.app/papers/details/w:8b8a93c0-7441-4441-97fd-d766167e486f/) – Miller, 2009, *History Compass*. Neuere Forschung löst Canossa von der Frage der Laieninvestitur; die Autorin fordert eine neue Deutung des Investiturstreits jenseits konfessioneller Sichtweisen.
 - [Conquests, family traditions and the First Crusade](https://consensus.app/papers/details/w:72522d59-4646-4263-a603-943aa46828bd/) – Kjær, 2019, *Journal of Medieval History*. Viele Teilnehmer des Ersten Kreuzzugs folgten Vorbildern ihrer Väter (Sizilien 1061, England 1066, Iberien); Eroberungsträume waren wohl so wichtig wie religiöse Motive.
 - [The Rule of Law in Cities of the Medieval Low Countries: Community-Building in Context](https://consensus.app/papers/details/w:540583c5-4dcd-4acc-9222-efbdb522d5a2/) – De ruysscher, 2023, *Hague Journal on the Rule of Law*. Städte des 12./13. Jh. verstanden sich als ‚Kommunen‘; frühe Rechtsstaatsideen, Gilden, Räte und Bürgermeister prägten die städtische Gemeinschaftsbildung.
-
-*Studien gefunden über [Consensus](https://consensus.app).*
 
 ---
 

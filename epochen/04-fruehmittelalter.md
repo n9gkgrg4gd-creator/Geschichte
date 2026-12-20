@@ -50,6 +50,14 @@ China erlebt unter der Tang-Dynastie (618–907) eine Blüte; Bagdad wird unter 
 - **Karolingische Renaissance**: Bildungsreform am Hof Karls des Großen; Kopieren antiker Texte, neue Schrift (karolingische Minuskel).
 - **Byzanz**: Das Oströmische Reich mit der Hauptstadt Konstantinopel, bestand bis 1453.
 
+## Länder in dieser Epoche
+
+[Deutschland](../laender/deutschland.md) · [Frankreich](../laender/frankreich.md) · [Italien](../laender/italien.md) · [Spanien](../laender/spanien.md) · [Russland](../laender/russland.md) · [Polen](../laender/polen.md) · [Österreich](../laender/oesterreich.md) · [China](../laender/china.md) · [Japan](../laender/japan.md) · [Ägypten](../laender/aegypten.md)
+
+## Biografien
+
+[Mohammed](../biografien/mohammed.md) · [Karl der Große](../biografien/karl-der-grosse.md)
+
 ## Forschung
 
 - [Cooling and societal change during the Late Antique Little Ice Age from 536 to around 660 AD](https://consensus.app/papers/details/w:cc2c6b59-91cf-4924-81c6-000cb35e09f9/) – Büntgen u. a., 2016, *Nature Geoscience*. Baumringe zeigen nach Vulkanausbrüchen 536, 540 und 547 eine lange Kältephase, die mit Seuchen, Wanderungen und politischen Umbrüchen zusammenfiel.
@@ -58,8 +66,6 @@ China erlebt unter der Tang-Dynastie (618–907) eine Blüte; Bagdad wird unter 
 - [Charlemagne: The Formation of a European Identity](https://consensus.app/papers/details/w:220e78b0-0ad6-407b-9418-b3428f929754/) – McKitterick, 2008, *Cambridge University Press*. Quellenkritische Neubewertung Karls des Großen: Dynastiebildung, Hof, Kommunikation und religiös-kulturelle Strategien formten eine karolingische politische Identität.
 - [Charlemagne's Practice of Empire](https://consensus.app/papers/details/w:b84217ad-4dd8-4a9f-8ad1-12f5427bb83e/) – Davis, 2015, *Cambridge University Press*. Karl der Große regierte sein Reich nicht nach festem Modell, sondern lernte aus den eroberten Regionen; das Reich war flexibler und vielfältiger als lange angenommen.
 - [The Prophet and the Age of the Caliphates: The Islamic Near East from the Sixth to the Eleventh Century](https://consensus.app/papers/details/w:b3da39de-f240-4756-99d0-1f04bc1f2ca2/) – Kennedy, 2022, *Routledge*. Überblick von Mohammed über die arabischen Eroberungen und die Kalifate der Umayyaden und Abbasiden bis zu den Seldschuken, mit Blick auf langfristige soziale und wirtschaftliche Prozesse.
-
-*Studien gefunden über [Consensus](https://consensus.app).*
 
 ---
 

@@ -49,6 +49,14 @@ In Mitteleuropa herrscht die schriftlose Bronzezeit (Himmelsscheibe von Nebra, c
 - **Bronzezeit**: Epoche, in der Bronze (Kupfer und Zinn) der wichtigste Werkstoff für Waffen und Werkzeuge war.
 - **Stadtstaat**: Unabhängiger Staat, der aus einer Stadt und ihrem Umland besteht – etwa Ur oder Uruk.
 
+## Länder in dieser Epoche
+
+[China](../laender/china.md) · [Indien](../laender/indien.md) · [Ägypten](../laender/aegypten.md) · [Türkei](../laender/tuerkei.md)
+
+## Biografien
+
+[Ramses II.](../biografien/ramses-ii.md)
+
 ## Forschung
 
 - [Crisis in Context: The End of the Late Bronze Age in the Eastern Mediterranean](https://consensus.app/papers/details/w:67b8d0eb-cef0-46cd-a523-872149e6706b/) – Knapp & Manning, 2015, *American Journal of Archaeology*. Überblick über die Erklärungen für den Zusammenbruch um 1200 v. Chr.: Es gibt keine einzelne Ursache, sondern viele, regional verschiedene Entwicklungen.
@@ -57,8 +65,6 @@ In Mitteleuropa herrscht die schriftlose Bronzezeit (Himmelsscheibe von Nebra, c
 - [Seals and signs: tracing the origins of writing in ancient South-west Asia](https://consensus.app/papers/details/w:a5ae54d6-19f5-4b00-a7ff-32c0ba3ae4ba/) – Kelley u. a., 2024, *Antiquity*. Motive auf vorschriftlichen Rollsiegeln des 4. Jahrtausends v. Chr. (Transport von Gefäßen und Textilien) sind Vorläufer grundlegender Zeichen der proto-keilschriftlichen Schrift.
 - [Cultic resilience and inter-city engagement at the dawn of urban history: protohistoric Mesopotamia and the ‘city seals’, 3200–2750 BC](https://consensus.app/papers/details/w:f0609c3a-930c-4383-8ce7-eebfe054f4d3/) – Matthews u. a., 2018, *World Archaeology*. ‚Städtesiegel‘ mit Namen mesopotamischer Städte auf frühen Tontafeln gelten als ältester Beleg für Zusammenarbeit zwischen Städten in der Frühzeit des Urbanismus.
 - [Pharaonic Egypt: a Singular Pathway to Statehood in the Early Bronze Age](https://consensus.app/papers/details/w:d23a16b3-1350-471c-95b5-71d3e0d58bb4/) – Moreno García, 2023, *Old World: Journal of Ancient Africa and Eurasia*. Ägyptens Staatlichkeit schwankte über Jahrtausende zwischen Zentralstaat, Städtebünden und Regionalreichen; Kontrolle über Handel und Güterströme war dabei ein entscheidender Faktor.
-
-*Studien gefunden über [Consensus](https://consensus.app).*
 
 ---
 

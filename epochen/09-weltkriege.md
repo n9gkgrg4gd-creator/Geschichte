@@ -55,6 +55,14 @@ Im Ersten Weltkrieg sterben rund 17 Millionen Menschen, im Zweiten über 60 Mill
 - **Appeasement**: Beschwichtigungspolitik Großbritanniens und Frankreichs gegenüber Hitler bis 1939.
 - **Totaler Krieg**: Krieg, der alle Kräfte einer Gesellschaft mobilisiert und kaum zwischen Front und Heimat unterscheidet.
 
+## Länder in dieser Epoche
+
+[Deutschland](../laender/deutschland.md) · [Frankreich](../laender/frankreich.md) · [Großbritannien](../laender/grossbritannien.md) · [Italien](../laender/italien.md) · [Spanien](../laender/spanien.md) · [Russland](../laender/russland.md) · [Polen](../laender/polen.md) · [Österreich](../laender/oesterreich.md) · [Vereinigte Staaten](../laender/usa.md) · [China](../laender/china.md) · [Japan](../laender/japan.md) · [Indien](../laender/indien.md) · [Türkei](../laender/tuerkei.md)
+
+## Biografien
+
+[Mahatma Gandhi](../biografien/gandhi.md) · [Wladimir Lenin](../biografien/lenin.md) · [Adolf Hitler](../biografien/hitler.md) · [Winston Churchill](../biografien/churchill.md)
+
 ## Forschung
 
 - [Austerity and the Rise of the Nazi Party](https://consensus.app/papers/details/w:a37c800c-5976-4082-ab3e-b0b93facc825/) – Galofré-Vilà u. a., 2021, *The Journal of Economic History*. Wo die Sparpolitik 1930–1933 stärker kürzte, erzielte die NSDAP höhere Stimmenanteile.
@@ -62,8 +70,6 @@ Im Ersten Weltkrieg sterben rund 17 Millionen Menschen, im Zweiten über 60 Mill
 - [1914: The German War?](https://consensus.app/papers/details/w:43bb7701-9061-4179-adb6-6fa1b786212b/) – Neilson, 2014, *European History Quarterly*. Bilanz der hundertjährigen Debatte über die Ursachen des Ersten Weltkriegs: Rüstungswettläufe, Bündnisse und neue Deutungen der Julikrise im Vergleich.
 - [The Wannsee Conference, the Fate of German Jews, and Hitler's Decision in Principle to Exterminate All European Jews](https://consensus.app/papers/details/w:bc43a767-ce73-4992-b62e-c737ff29d93e/) – Gerlach, 1998, *The Journal of Modern History*. Gerlach deutet die Wannsee-Konferenz im Licht einer Grundsatzentscheidung Hitlers vom Dezember 1941, alle europäischen Juden zu ermorden.
 - [The Wannsee Conference in 1942 and the National Socialist living space dystopia](https://consensus.app/papers/details/w:5c178f8f-2b9e-4082-8d90-2a71061e6758/) – Wolf, 2015, *Journal of Genocide Research*. Ordnet die Wannsee-Konferenz in die NS-Germanisierungs- und Siedlungspolitik im Osten ein; das Protokoll sei wörtlich als Plan der ‚Vernichtung durch Arbeit‘ zu lesen.
-
-*Studien gefunden über [Consensus](https://consensus.app).*
 
 ---
 

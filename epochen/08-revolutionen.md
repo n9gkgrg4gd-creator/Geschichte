@@ -50,6 +50,14 @@ Lateinamerika wird bis 1825 weitgehend unabhängig; Japan modernisiert sich ab 1
 - **Soziale Frage**: Elend der Arbeiterschaft in der Industrialisierung und die Suche nach Lösungen.
 - **Imperialismus**: Streben der Großmächte nach Ausdehnung ihrer Herrschaft über andere Länder.
 
+## Länder in dieser Epoche
+
+[Deutschland](../laender/deutschland.md) · [Frankreich](../laender/frankreich.md) · [Großbritannien](../laender/grossbritannien.md) · [Italien](../laender/italien.md) · [Spanien](../laender/spanien.md) · [Russland](../laender/russland.md) · [Polen](../laender/polen.md) · [Österreich](../laender/oesterreich.md) · [Vereinigte Staaten](../laender/usa.md) · [China](../laender/china.md) · [Japan](../laender/japan.md) · [Indien](../laender/indien.md) · [Ägypten](../laender/aegypten.md) · [Türkei](../laender/tuerkei.md)
+
+## Biografien
+
+[Napoleon Bonaparte](../biografien/napoleon.md) · [Otto von Bismarck](../biografien/bismarck.md) · [Karl Marx](../biografien/marx.md) · [Abraham Lincoln](../biografien/lincoln.md)
+
 ## Forschung
 
 - [The Mechanics of the Industrial Revolution](https://consensus.app/papers/details/w:13140da0-480e-42d8-8a41-56965b5cbd18/) – Kelly, Mokyr & Ó Gráda, 2022, *Journal of Political Economy*. Industrialisierung entstand in englischen Grafschaften mit niedrigen Löhnen, aber hohem mechanischem Können; die Reallöhne im Norden stiegen deutlich.
@@ -58,8 +66,6 @@ Lateinamerika wird bis 1825 weitgehend unabhängig; Japan modernisiert sich ab 1
 - [Origins of the French Revolution](https://consensus.app/papers/details/w:d78833d5-98c0-4a33-b9cf-4c70e54b38c7/) – Bossenga, 2007, *History Compass*. Forschungsüberblick: Der Zusammenbruch des Ancien Régime hatte viele zusammenwirkende Ursachen – Widersprüche im Staat, Privilegien, Finanzkrise und neue öffentliche Meinung.
 - [Politische Rhetorik des März und Vormärz](https://consensus.app/papers/details/w:43fc1eed-ce55-43f0-99a4-6279d4ffbb88/) – Burkhardt, 2019, *De Gruyter*. Untersucht die politische Sprache von Vormärz und Revolution 1848, vor allem die Debatten der Frankfurter Nationalversammlung: Schlagwörter, Metaphern, Zwischenrufe und Pathos.
 - [The Herero Genocide](https://consensus.app/papers/details/w:ccfbc45a-2d83-46b2-b7c6-fc151f5793e6/) – Häußler, 2021, *Berghahn Books*. Auf Basis neuer Archivquellen zeigt die Studie, dass der Völkermord an den Herero aus Schwäche und militärischem Scheitern des deutschen Kolonialstaats erwuchs.
-
-*Studien gefunden über [Consensus](https://consensus.app).*
 
 ---
 
