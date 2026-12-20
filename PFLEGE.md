@@ -57,6 +57,19 @@ Querverweise:
    `index.html` im Browser öffnen; es darf keine Skriptfehler geben.
 6. **Festhalten:** im Protokoll unten eine Zeile ergänzen, dann committen und auf `main` pushen.
 
+## Automatische, tägliche Erweiterung
+
+Diese Anweisung lässt sich als geplante Aufgabe in Claude Code einrichten (täglich, jeweils in einer neuen Sitzung):
+
+```text
+Erweitere die deutschsprachige Geschichts-Wissensdatenbank im GitHub-Repository n9gkgrg4gd-creator/geschichte um einen Durchgang.
+1. Hänge das Repository mit add_repo (access push) an und klone es nach /home/user/geschichte.
+2. Lies PFLEGE.md und befolge das Verfahren für genau einen Erweiterungsdurchgang: Literatur für die 6–8 Einträge mit der wenigsten Literatur (node abdeckung.js 8), ein neuer Eintrag aus der Warteschlange, Markdown und Wiki neu erzeugen und prüfen, index.html mit Playwright auf Skriptfehler testen, Protokollzeile ergänzen.
+3. Nichts erfinden: Titel, Autor, Jahr und Verlag müssen in einem Suchergebnis gesehen worden sein; keine Rezensionen statt Büchern, keine selbst gebildeten DOIs. Ist keine Quelle erreichbar, keine Literatur hinzufügen und das sagen.
+4. Auf main committen und pushen.
+5. Am Ende auf Deutsch in 3–5 Zeilen zusammenfassen, was hinzugekommen ist und welche Probleme es gab.
+```
+
 ## Warteschlange neuer Einträge
 
 **Länder:**
