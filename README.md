@@ -4,7 +4,8 @@ Eine Wissensdatenbank über die Weltgeschichte, geordnet nach Epochen – von de
 
 - **Webseite:** `index.html` im Browser öffnen – mit Suche, Filtern und Zeitschichten.
 - **Markdown:** eine Datei je Epoche im Ordner [`epochen/`](epochen/).
-- **Forschung:** zu jeder Epoche 2–3 begutachtete Fachstudien, gefunden über [Consensus](https://consensus.app).
+- **Wiki:** verlinkte Seiten zu allen Epochen, Personen, Begriffen und Studien unter [`wiki/`](wiki/index.md).
+- **Forschung:** zu jeder Epoche 5–6 begutachtete Fachstudien, auch deutschsprachige, gefunden über [Consensus](https://consensus.app).
 
 ## Epochen
 
@@ -28,6 +29,8 @@ Alle Inhalte stehen in `daten.js`. Nach Änderungen die Markdown-Dateien neu erz
 
 ```bash
 node generiere-markdown.js
+node generiere-wiki.js daten.js wiki 2026-12-20
+node pruefe-wiki.js wiki
 ```
 
 Epochengrenzen sind Hilfskonstruktionen; die Gliederung folgt der in Deutschland üblichen, europäisch geprägten Periodisierung. Frühe Daten sind Näherungswerte.

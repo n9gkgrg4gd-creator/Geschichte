@@ -1,0 +1,49 @@
+---
+title: "Die Pest und die Juden – Mythen, Fakten, Topoi"
+slug: "bergdolt-2019-die-pest-und-die-juden"
+type: "source"
+date_ingested: "2026-12-20"
+original_file: "daten.js (FORSCHUNG.spaetmittelalter)"
+authors: ["Bergdolt"]
+year: 2019
+journal: "Aschkenas"
+url: "https://consensus.app/papers/details/w:ac935db0-f4b5-4264-a5e9-d596ce9f65da/"
+epoche: "epochen/spaetmittelalter"
+tags: ["spaetmittelalter", "forschung", "consensus"]
+related_concepts: ["begriffe/schwarzer-tod"]
+related_entities: []
+---
+
+# Die Pest und die Juden – Mythen, Fakten, Topoi
+
+**Studie** · Bergdolt (2019) · *Aschkenas* · Epoche: [Spätmittelalter](../epochen/spaetmittelalter.md)
+
+## Zusammenfassung
+
+Fachstudie von Bergdolt aus dem Jahr 2019, erschienen in *Aschkenas*. Sie ist in der Wissensdatenbank der Epoche [Spätmittelalter](../epochen/spaetmittelalter.md) zugeordnet und wurde über Consensus gefunden. Die Wissensdatenbank fasst ihre Kernaussage so zusammen: Die Judenpogrome von 1348/49 fanden meist vor dem Eintreffen der Pest statt; Brunnenvergiftungsvorwürfe, Angst und finanzielle Interessen trieben die Verfolgungen an.
+
+## Kernaussagen
+
+- Die Judenpogrome von 1348/49 fanden meist vor dem Eintreffen der Pest statt; Brunnenvergiftungsvorwürfe, Angst und finanzielle Interessen trieben die Verfolgungen an.
+
+## Verbindungen zum Wiki
+
+- Epoche: [Spätmittelalter](../epochen/spaetmittelalter.md)
+- Begriff: [Schwarzer Tod](../begriffe/schwarzer-tod.md)
+- Weitere Studie zur Epoche: [A draft genome of Yersinia pestis from victims of the Black Death](./bos-2011-a-draft-genome-of-yersinia-pestis.md)
+- Weitere Studie zur Epoche: [Historical Y. pestis Genomes Reveal the European Black Death as the Source of Ancient and Modern Plague Pandemics](./spyrou-2016-historical-y-pestis-genomes-reveal-the.md)
+- Weitere Studie zur Epoche: [Climate-driven changes in Mediterranean grain trade … introduced the Black Death to medieval Europe](./bauch-2025-climate-driven-changes-in-mediterranean-grain-trade.md)
+- Weitere Studie zur Epoche: [Plague, Politics, and Pogroms: The Black Death, the Rule of Law, and the Persecution of Jews in the Holy Roman Empire](./finley-2018-plague-politics-and-pogroms-the-black.md)
+- Weitere Studie zur Epoche: [Ein erster „hansischer“ Moment: Lübeck, die „Seestädte“ und die Frühformen der hansischen Konsensbildung im späten 13. Jahrhundert](./boestad-2024-ein-erster-hansischer-moment-luebeck-die.md)
+
+## Offene Fragen
+
+- Die Wissensdatenbank enthält nur die Kernaussage. Methode, Datengrundlage und Einschränkungen der Studie sind im Original nachzulesen.
+
+## Original
+
+- [Die Pest und die Juden – Mythen, Fakten, Topoi](https://consensus.app/papers/details/w:ac935db0-f4b5-4264-a5e9-d596ce9f65da/) (Consensus)
+
+---
+
+[Startseite](../index.md) · [Spätmittelalter](../epochen/spaetmittelalter.md)

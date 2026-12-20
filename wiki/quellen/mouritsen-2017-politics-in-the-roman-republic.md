@@ -1,0 +1,49 @@
+---
+title: "Politics in the Roman Republic"
+slug: "mouritsen-2017-politics-in-the-roman-republic"
+type: "source"
+date_ingested: "2026-12-20"
+original_file: "daten.js (FORSCHUNG.antike)"
+authors: ["Mouritsen"]
+year: 2017
+journal: "Cambridge University Press"
+url: "https://consensus.app/papers/details/w:34a46f9b-e437-43a7-8723-5b03f65f3ad6/"
+epoche: "epochen/antike"
+tags: ["antike", "forschung", "consensus"]
+related_concepts: ["begriffe/res-publica"]
+related_entities: []
+---
+
+# Politics in the Roman Republic
+
+**Studie** · Mouritsen (2017) · *Cambridge University Press* · Epoche: [Antike](../epochen/antike.md)
+
+## Zusammenfassung
+
+Fachstudie von Mouritsen aus dem Jahr 2017, erschienen in *Cambridge University Press*. Sie ist in der Wissensdatenbank der Epoche [Antike](../epochen/antike.md) zugeordnet und wurde über Consensus gefunden. Die Wissensdatenbank fasst ihre Kernaussage so zusammen: Synthese zu Institutionen und Praxis der Republik: Rolle des Volkes und der Volksversammlungen, ‚Parteien‘ und Ideologie sowie der Übergang zur Monarchie.
+
+## Kernaussagen
+
+- Synthese zu Institutionen und Praxis der Republik: Rolle des Volkes und der Volksversammlungen, ‚Parteien‘ und Ideologie sowie der Übergang zur Monarchie.
+
+## Verbindungen zum Wiki
+
+- Epoche: [Antike](../epochen/antike.md)
+- Begriff: [Res publica](../begriffe/res-publica.md)
+- Weitere Studie zur Epoche: [Climate Change during and after the Roman Empire](./mccormick-2012-climate-change-during-and-after-the.md)
+- Weitere Studie zur Epoche: [Climate change, society, and pandemic disease in Roman Italy between 200 BCE and 600 CE](./zonneveld-2024-climate-change-society-and-pandemic-disease.md)
+- Weitere Studie zur Epoche: [Plagues, climate change, and the end of an empire: A response to Kyle Harper’s The Fate of Rome](./haldon-2018-plagues-climate-change-and-the-end.md)
+- Weitere Studie zur Epoche: [Reconstructing the Roman Republic: An Ancient Political Culture and Modern Research](./hoelkeskamp-2010-reconstructing-the-roman-republic-an-ancient.md)
+- Weitere Studie zur Epoche: [Cleisthenes’ Choice: The Emergence of Direct Democracy in Ancient Athens](./tridimas-2011-cleisthenes-choice-the-emergence-of-direct.md)
+
+## Offene Fragen
+
+- Die Wissensdatenbank enthält nur die Kernaussage. Methode, Datengrundlage und Einschränkungen der Studie sind im Original nachzulesen.
+
+## Original
+
+- [Politics in the Roman Republic](https://consensus.app/papers/details/w:34a46f9b-e437-43a7-8723-5b03f65f3ad6/) (Consensus)
+
+---
+
+[Startseite](../index.md) · [Antike](../epochen/antike.md)

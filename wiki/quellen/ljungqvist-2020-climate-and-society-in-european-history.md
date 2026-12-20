@@ -1,0 +1,47 @@
+---
+title: "Climate and society in European history"
+slug: "ljungqvist-2020-climate-and-society-in-european-history"
+type: "source"
+date_ingested: "2026-12-20"
+original_file: "daten.js (FORSCHUNG.hochmittelalter)"
+authors: ["Ljungqvist u. a."]
+year: 2020
+journal: "WIREs Climate Change"
+url: "https://consensus.app/papers/details/w:6527973c-9cc3-4cd9-b08d-b511676aaae5/"
+epoche: "epochen/hochmittelalter"
+tags: ["hochmittelalter", "forschung", "consensus"]
+related_concepts: []
+related_entities: []
+---
+
+# Climate and society in European history
+
+**Studie** · Ljungqvist u. a. (2020) · *WIREs Climate Change* · Epoche: [Hochmittelalter](../epochen/hochmittelalter.md)
+
+## Zusammenfassung
+
+Fachstudie von Ljungqvist u. a. aus dem Jahr 2020, erschienen in *WIREs Climate Change*. Sie ist in der Wissensdatenbank der Epoche [Hochmittelalter](../epochen/hochmittelalter.md) zugeordnet und wurde über Consensus gefunden. Die Wissensdatenbank fasst ihre Kernaussage so zusammen: Auswertung von 165 Studien zu Klima und Gesellschaft in Europa 700–1815; warnt vor zu einfachen Ursache-Wirkungs-Schlüssen.
+
+## Kernaussagen
+
+- Auswertung von 165 Studien zu Klima und Gesellschaft in Europa 700–1815; warnt vor zu einfachen Ursache-Wirkungs-Schlüssen.
+
+## Verbindungen zum Wiki
+
+- Epoche: [Hochmittelalter](../epochen/hochmittelalter.md)
+- Weitere Studie zur Epoche: [The Population of European Cities from 700 to 2000](./buringh-2021-the-population-of-european-cities-from.md)
+- Weitere Studie zur Epoche: [The Crisis in the Investiture Crisis Narrative](./miller-2009-the-crisis-in-the-investiture-crisis.md)
+- Weitere Studie zur Epoche: [Conquests, family traditions and the First Crusade](./kj-r-2019-conquests-family-traditions-and-the-first.md)
+- Weitere Studie zur Epoche: [The Rule of Law in Cities of the Medieval Low Countries: Community-Building in Context](./de-2023-the-rule-of-law-in-cities.md)
+
+## Offene Fragen
+
+- Die Wissensdatenbank enthält nur die Kernaussage. Methode, Datengrundlage und Einschränkungen der Studie sind im Original nachzulesen.
+
+## Original
+
+- [Climate and society in European history](https://consensus.app/papers/details/w:6527973c-9cc3-4cd9-b08d-b511676aaae5/) (Consensus)
+
+---
+
+[Startseite](../index.md) · [Hochmittelalter](../epochen/hochmittelalter.md)

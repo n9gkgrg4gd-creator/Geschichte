@@ -1,0 +1,49 @@
+---
+title: "Cleisthenes’ Choice: The Emergence of Direct Democracy in Ancient Athens"
+slug: "tridimas-2011-cleisthenes-choice-the-emergence-of-direct"
+type: "source"
+date_ingested: "2026-12-20"
+original_file: "daten.js (FORSCHUNG.antike)"
+authors: ["Tridimas"]
+year: 2011
+journal: "The Journal of Economic Asymmetries"
+url: "https://consensus.app/papers/details/w:109c5247-f449-4089-9ece-d0bd99e2d90f/"
+epoche: "epochen/antike"
+tags: ["antike", "forschung", "consensus"]
+related_concepts: ["begriffe/demokratie"]
+related_entities: []
+---
+
+# Cleisthenes’ Choice: The Emergence of Direct Democracy in Ancient Athens
+
+**Studie** · Tridimas (2011) · *The Journal of Economic Asymmetries* · Epoche: [Antike](../epochen/antike.md)
+
+## Zusammenfassung
+
+Fachstudie von Tridimas aus dem Jahr 2011, erschienen in *The Journal of Economic Asymmetries*. Sie ist in der Wissensdatenbank der Epoche [Antike](../epochen/antike.md) zugeordnet und wurde über Consensus gefunden. Die Wissensdatenbank fasst ihre Kernaussage so zusammen: Polit-ökonomische Deutung: Kleisthenes wählte um 508 v. Chr. die direkte Beteiligung der Bürger mit Mehrheitsregel, weil sie ihm und den Bürgern den besten Schutz bot.
+
+## Kernaussagen
+
+- Polit-ökonomische Deutung: Kleisthenes wählte um 508 v. Chr. die direkte Beteiligung der Bürger mit Mehrheitsregel, weil sie ihm und den Bürgern den besten Schutz bot.
+
+## Verbindungen zum Wiki
+
+- Epoche: [Antike](../epochen/antike.md)
+- Begriff: [Demokratie](../begriffe/demokratie.md)
+- Weitere Studie zur Epoche: [Climate Change during and after the Roman Empire](./mccormick-2012-climate-change-during-and-after-the.md)
+- Weitere Studie zur Epoche: [Climate change, society, and pandemic disease in Roman Italy between 200 BCE and 600 CE](./zonneveld-2024-climate-change-society-and-pandemic-disease.md)
+- Weitere Studie zur Epoche: [Plagues, climate change, and the end of an empire: A response to Kyle Harper’s The Fate of Rome](./haldon-2018-plagues-climate-change-and-the-end.md)
+- Weitere Studie zur Epoche: [Reconstructing the Roman Republic: An Ancient Political Culture and Modern Research](./hoelkeskamp-2010-reconstructing-the-roman-republic-an-ancient.md)
+- Weitere Studie zur Epoche: [Politics in the Roman Republic](./mouritsen-2017-politics-in-the-roman-republic.md)
+
+## Offene Fragen
+
+- Die Wissensdatenbank enthält nur die Kernaussage. Methode, Datengrundlage und Einschränkungen der Studie sind im Original nachzulesen.
+
+## Original
+
+- [Cleisthenes’ Choice: The Emergence of Direct Democracy in Ancient Athens](https://consensus.app/papers/details/w:109c5247-f449-4089-9ece-d0bd99e2d90f/) (Consensus)
+
+---
+
+[Startseite](../index.md) · [Antike](../epochen/antike.md)

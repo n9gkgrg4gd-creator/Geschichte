@@ -1,0 +1,48 @@
+---
+title: "Cooling and societal change during the Late Antique Little Ice Age from 536 to around 660 AD"
+slug: "buentgen-2016-cooling-and-societal-change-during-the"
+type: "source"
+date_ingested: "2026-12-20"
+original_file: "daten.js (FORSCHUNG.fruehmittelalter)"
+authors: ["Büntgen u. a."]
+year: 2016
+journal: "Nature Geoscience"
+url: "https://consensus.app/papers/details/w:cc2c6b59-91cf-4924-81c6-000cb35e09f9/"
+epoche: "epochen/fruehmittelalter"
+tags: ["fruehmittelalter", "forschung", "consensus"]
+related_concepts: []
+related_entities: []
+---
+
+# Cooling and societal change during the Late Antique Little Ice Age from 536 to around 660 AD
+
+**Studie** · Büntgen u. a. (2016) · *Nature Geoscience* · Epoche: [Frühmittelalter](../epochen/fruehmittelalter.md)
+
+## Zusammenfassung
+
+Fachstudie von Büntgen u. a. aus dem Jahr 2016, erschienen in *Nature Geoscience*. Sie ist in der Wissensdatenbank der Epoche [Frühmittelalter](../epochen/fruehmittelalter.md) zugeordnet und wurde über Consensus gefunden. Die Wissensdatenbank fasst ihre Kernaussage so zusammen: Baumringe zeigen nach Vulkanausbrüchen 536, 540 und 547 eine lange Kältephase, die mit Seuchen, Wanderungen und politischen Umbrüchen zusammenfiel.
+
+## Kernaussagen
+
+- Baumringe zeigen nach Vulkanausbrüchen 536, 540 und 547 eine lange Kältephase, die mit Seuchen, Wanderungen und politischen Umbrüchen zusammenfiel.
+
+## Verbindungen zum Wiki
+
+- Epoche: [Frühmittelalter](../epochen/fruehmittelalter.md)
+- Weitere Studie zur Epoche: [The Justinianic Plague: An inconsequential pandemic?](./mordechai-2019-the-justinianic-plague-an-inconsequential-pandemic.md)
+- Weitere Studie zur Epoche: [New Approaches to the ‘Plague of Justinian’](./sarris-2021-new-approaches-to-the-plague-of.md)
+- Weitere Studie zur Epoche: [Charlemagne: The Formation of a European Identity](./mckitterick-2008-charlemagne-the-formation-of-a-european.md)
+- Weitere Studie zur Epoche: [Charlemagne's Practice of Empire](./davis-2015-charlemagnes-practice-of-empire.md)
+- Weitere Studie zur Epoche: [The Prophet and the Age of the Caliphates: The Islamic Near East from the Sixth to the Eleventh Century](./kennedy-2022-the-prophet-and-the-age-of.md)
+
+## Offene Fragen
+
+- Die Wissensdatenbank enthält nur die Kernaussage. Methode, Datengrundlage und Einschränkungen der Studie sind im Original nachzulesen.
+
+## Original
+
+- [Cooling and societal change during the Late Antique Little Ice Age from 536 to around 660 AD](https://consensus.app/papers/details/w:cc2c6b59-91cf-4924-81c6-000cb35e09f9/) (Consensus)
+
+---
+
+[Startseite](../index.md) · [Frühmittelalter](../epochen/fruehmittelalter.md)

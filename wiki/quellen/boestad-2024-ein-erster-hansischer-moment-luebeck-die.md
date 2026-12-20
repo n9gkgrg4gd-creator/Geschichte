@@ -1,0 +1,49 @@
+---
+title: "Ein erster „hansischer“ Moment: Lübeck, die „Seestädte“ und die Frühformen der hansischen Konsensbildung im späten 13. Jahrhundert"
+slug: "boestad-2024-ein-erster-hansischer-moment-luebeck-die"
+type: "source"
+date_ingested: "2026-12-20"
+original_file: "daten.js (FORSCHUNG.spaetmittelalter)"
+authors: ["Boestad"]
+year: 2024
+journal: "Hansische Geschichtsblätter"
+url: "https://consensus.app/papers/details/w:22d1f76f-44a2-499d-b3ef-79bfefeedf14/"
+epoche: "epochen/spaetmittelalter"
+tags: ["spaetmittelalter", "forschung", "consensus"]
+related_concepts: ["begriffe/hanse"]
+related_entities: []
+---
+
+# Ein erster „hansischer“ Moment: Lübeck, die „Seestädte“ und die Frühformen der hansischen Konsensbildung im späten 13. Jahrhundert
+
+**Studie** · Boestad (2024) · *Hansische Geschichtsblätter* · Epoche: [Spätmittelalter](../epochen/spaetmittelalter.md)
+
+## Zusammenfassung
+
+Fachstudie von Boestad aus dem Jahr 2024, erschienen in *Hansische Geschichtsblätter*. Sie ist in der Wissensdatenbank der Epoche [Spätmittelalter](../epochen/spaetmittelalter.md) zugeordnet und wurde über Consensus gefunden. Die Wissensdatenbank fasst ihre Kernaussage so zusammen: Schon im späten 13. Jh. traten Lübeck und verbündete ‚Seestädte‘ gemeinsam auf (z. B. Handelsblockaden) – ein früher, vorhansischer Raum politischer Abstimmung.
+
+## Kernaussagen
+
+- Schon im späten 13. Jh. traten Lübeck und verbündete ‚Seestädte‘ gemeinsam auf (z. B. Handelsblockaden) – ein früher, vorhansischer Raum politischer Abstimmung.
+
+## Verbindungen zum Wiki
+
+- Epoche: [Spätmittelalter](../epochen/spaetmittelalter.md)
+- Begriff: [Hanse](../begriffe/hanse.md)
+- Weitere Studie zur Epoche: [A draft genome of Yersinia pestis from victims of the Black Death](./bos-2011-a-draft-genome-of-yersinia-pestis.md)
+- Weitere Studie zur Epoche: [Historical Y. pestis Genomes Reveal the European Black Death as the Source of Ancient and Modern Plague Pandemics](./spyrou-2016-historical-y-pestis-genomes-reveal-the.md)
+- Weitere Studie zur Epoche: [Climate-driven changes in Mediterranean grain trade … introduced the Black Death to medieval Europe](./bauch-2025-climate-driven-changes-in-mediterranean-grain-trade.md)
+- Weitere Studie zur Epoche: [Die Pest und die Juden – Mythen, Fakten, Topoi](./bergdolt-2019-die-pest-und-die-juden.md)
+- Weitere Studie zur Epoche: [Plague, Politics, and Pogroms: The Black Death, the Rule of Law, and the Persecution of Jews in the Holy Roman Empire](./finley-2018-plague-politics-and-pogroms-the-black.md)
+
+## Offene Fragen
+
+- Die Wissensdatenbank enthält nur die Kernaussage. Methode, Datengrundlage und Einschränkungen der Studie sind im Original nachzulesen.
+
+## Original
+
+- [Ein erster „hansischer“ Moment: Lübeck, die „Seestädte“ und die Frühformen der hansischen Konsensbildung im späten 13. Jahrhundert](https://consensus.app/papers/details/w:22d1f76f-44a2-499d-b3ef-79bfefeedf14/) (Consensus)
+
+---
+
+[Startseite](../index.md) · [Spätmittelalter](../epochen/spaetmittelalter.md)

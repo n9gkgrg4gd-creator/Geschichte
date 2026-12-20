@@ -1,0 +1,49 @@
+---
+title: "The Trade Origins of Economic Nationalism: Import Competition and Voting Behavior in Western Europe"
+slug: "colantone-2018-the-trade-origins-of-economic-nationalism"
+type: "source"
+date_ingested: "2026-12-20"
+original_file: "daten.js (FORSCHUNG.gegenwart)"
+authors: ["Colantone & Stanig"]
+year: 2018
+journal: "American Journal of Political Science"
+url: "https://consensus.app/papers/details/w:65b97586-9a66-4920-9c00-a994ade8d547/"
+epoche: "epochen/gegenwart"
+tags: ["gegenwart", "forschung", "consensus"]
+related_concepts: ["begriffe/globalisierung", "begriffe/nationalismus"]
+related_entities: []
+---
+
+# The Trade Origins of Economic Nationalism: Import Competition and Voting Behavior in Western Europe
+
+**Studie** · Colantone & Stanig (2018) · *American Journal of Political Science* · Epoche: [Zeitgeschichte seit 1991](../epochen/gegenwart.md)
+
+## Zusammenfassung
+
+Fachstudie von Colantone & Stanig aus dem Jahr 2018, erschienen in *American Journal of Political Science*. Sie ist in der Wissensdatenbank der Epoche [Zeitgeschichte seit 1991](../epochen/gegenwart.md) zugeordnet und wurde über Consensus gefunden. Die Wissensdatenbank fasst ihre Kernaussage so zusammen: In 15 westeuropäischen Ländern stärkte die Importkonkurrenz aus China nationalistische und rechtsradikale Parteien.
+
+## Kernaussagen
+
+- In 15 westeuropäischen Ländern stärkte die Importkonkurrenz aus China nationalistische und rechtsradikale Parteien.
+
+## Verbindungen zum Wiki
+
+- Epoche: [Zeitgeschichte seit 1991](../epochen/gegenwart.md)
+- Begriff: [Globalisierung](../begriffe/globalisierung.md)
+- Begriff: [Nationalismus](../begriffe/nationalismus.md)
+- Weitere Studie zur Epoche: [The China Shock: Learning from Labor-Market Adjustment to Large Changes in Trade](./autor-2016-the-china-shock-learning-from-labor-market.md)
+- Weitere Studie zur Epoche: [Zeitenwende: German Foreign Policy Change in the Wake of Russia's War Against Ukraine](./mello-2024-zeitenwende-german-foreign-policy-change-in.md)
+- Weitere Studie zur Epoche: [How the war in Ukraine has transformed the EU’s Common Foreign and Security Policy](./genini-2025-how-the-war-in-ukraine-has.md)
+- Weitere Studie zur Epoche: [A systematic review of worldwide causal and correlational evidence on digital media and democracy](./lorenz-spreen-2022-a-systematic-review-of-worldwide-causal.md)
+
+## Offene Fragen
+
+- Die Wissensdatenbank enthält nur die Kernaussage. Methode, Datengrundlage und Einschränkungen der Studie sind im Original nachzulesen.
+
+## Original
+
+- [The Trade Origins of Economic Nationalism: Import Competition and Voting Behavior in Western Europe](https://consensus.app/papers/details/w:65b97586-9a66-4920-9c00-a994ade8d547/) (Consensus)
+
+---
+
+[Startseite](../index.md) · [Zeitgeschichte seit 1991](../epochen/gegenwart.md)

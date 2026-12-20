@@ -59,6 +59,9 @@ Indien wird 1947 unabhängig; 1949 wird die Volksrepublik China gegründet; 1960
 
 - [The Separation and Reunification of Germany: Rethinking a Natural Experiment Interpretation](https://consensus.app/papers/details/w:ac273ca0-5078-4e4f-b0cc-ae37b08e9d36/) – Becker u. a., 2020, *The Journal of Economic Perspectives*. Ost- und Westdeutschland unterschieden sich schon vor 1945; zudem floh ein ausgewähltes Fünftel der Bevölkerung vor 1961 in den Westen.
 - [The Economic Consequences of Geopolitical Fragmentation: Evidence from the Cold War](https://consensus.app/papers/details/w:a9fbbea0-f321-46fb-9f9e-2612a035b105/) – Campos u. a., 2024, *SSRN*. Der Eiserne Vorhang wirkte 1951 wie ein Zoll von 48 % und halbierte den Ost-West-Handel ungefähr (Arbeitspapier).
+- [Cold War II: The Eisenhower Administration, the Bandung Conference, and the Reperiodization of the Postwar Era](https://consensus.app/papers/details/w:c461bffc-baf8-49bc-aded-375d2ffe3ae2/) – Parker, 2006, *Diplomatic History*. Die Dekolonisation der ‚Dritten Welt‘ und die Bandung-Konferenz 1955 veränderten den Kalten Krieg; der Ost-West-Konflikt verflocht sich mit dem Nord-Süd-Gegensatz.
+- [The Dynamics of Informational Cascades: The Monday Demonstrations in Leipzig, East Germany, 1989–91](https://consensus.app/papers/details/w:379bfbd0-5acb-4a79-88df-82e9143570ba/) – Lohmann, 1994, *World Politics*. Die Leipziger Montagsdemonstrationen wirkten als Informationskaskade: Sie machten die verborgene Unzufriedenheit öffentlich und untergruben so die Legitimität des SED-Regimes.
+- [End Game: The 1989 Revolution in East Germany](https://consensus.app/papers/details/w:82854b29-b32f-43f4-b972-4ea739df9069/) – Kowalczuk, 2022, *Berghahn Books*. Darstellung des Herbstes 1989 ‚von unten‘: Alltagsfrust, wirtschaftlicher Niedergang und Massenproteste in der DDR bis zur ersten freien Volkskammerwahl im März 1990.
 
 *Studien gefunden über [Consensus](https://consensus.app).*
 

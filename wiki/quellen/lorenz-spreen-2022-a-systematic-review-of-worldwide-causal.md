@@ -1,0 +1,49 @@
+---
+title: "A systematic review of worldwide causal and correlational evidence on digital media and democracy"
+slug: "lorenz-spreen-2022-a-systematic-review-of-worldwide-causal"
+type: "source"
+date_ingested: "2026-12-20"
+original_file: "daten.js (FORSCHUNG.gegenwart)"
+authors: ["Lorenz-Spreen u. a."]
+year: 2022
+journal: "Nature Human Behaviour"
+url: "https://consensus.app/papers/details/w:f5e627f3-a238-4b91-ae85-86463186803b/"
+epoche: "epochen/gegenwart"
+tags: ["gegenwart", "forschung", "consensus"]
+related_concepts: ["begriffe/digitalisierung", "begriffe/populismus"]
+related_entities: []
+---
+
+# A systematic review of worldwide causal and correlational evidence on digital media and democracy
+
+**Studie** · Lorenz-Spreen u. a. (2022) · *Nature Human Behaviour* · Epoche: [Zeitgeschichte seit 1991](../epochen/gegenwart.md)
+
+## Zusammenfassung
+
+Fachstudie von Lorenz-Spreen u. a. aus dem Jahr 2022, erschienen in *Nature Human Behaviour*. Sie ist in der Wissensdatenbank der Epoche [Zeitgeschichte seit 1991](../epochen/gegenwart.md) zugeordnet und wurde über Consensus gefunden. Die Wissensdatenbank fasst ihre Kernaussage so zusammen: Auswertung von 496 Studien: Digitale Medien fördern Beteiligung und Information, gehen in etablierten Demokratien aber mit sinkendem Vertrauen, Populismus und Polarisierung einher.
+
+## Kernaussagen
+
+- Auswertung von 496 Studien: Digitale Medien fördern Beteiligung und Information, gehen in etablierten Demokratien aber mit sinkendem Vertrauen, Populismus und Polarisierung einher.
+
+## Verbindungen zum Wiki
+
+- Epoche: [Zeitgeschichte seit 1991](../epochen/gegenwart.md)
+- Begriff: [Digitalisierung](../begriffe/digitalisierung.md)
+- Begriff: [Populismus](../begriffe/populismus.md)
+- Weitere Studie zur Epoche: [The China Shock: Learning from Labor-Market Adjustment to Large Changes in Trade](./autor-2016-the-china-shock-learning-from-labor-market.md)
+- Weitere Studie zur Epoche: [The Trade Origins of Economic Nationalism: Import Competition and Voting Behavior in Western Europe](./colantone-2018-the-trade-origins-of-economic-nationalism.md)
+- Weitere Studie zur Epoche: [Zeitenwende: German Foreign Policy Change in the Wake of Russia's War Against Ukraine](./mello-2024-zeitenwende-german-foreign-policy-change-in.md)
+- Weitere Studie zur Epoche: [How the war in Ukraine has transformed the EU’s Common Foreign and Security Policy](./genini-2025-how-the-war-in-ukraine-has.md)
+
+## Offene Fragen
+
+- Die Wissensdatenbank enthält nur die Kernaussage. Methode, Datengrundlage und Einschränkungen der Studie sind im Original nachzulesen.
+
+## Original
+
+- [A systematic review of worldwide causal and correlational evidence on digital media and democracy](https://consensus.app/papers/details/w:f5e627f3-a238-4b91-ae85-86463186803b/) (Consensus)
+
+---
+
+[Startseite](../index.md) · [Zeitgeschichte seit 1991](../epochen/gegenwart.md)

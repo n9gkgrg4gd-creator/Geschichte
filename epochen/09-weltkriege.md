@@ -59,6 +59,9 @@ Im Ersten Weltkrieg sterben rund 17 Millionen Menschen, im Zweiten über 60 Mill
 
 - [Austerity and the Rise of the Nazi Party](https://consensus.app/papers/details/w:a37c800c-5976-4082-ab3e-b0b93facc825/) – Galofré-Vilà u. a., 2021, *The Journal of Economic History*. Wo die Sparpolitik 1930–1933 stärker kürzte, erzielte die NSDAP höhere Stimmenanteile.
 - [Ordinary Economic Voting Behavior in the Extraordinary Election of Adolf Hitler](https://consensus.app/papers/details/w:57da5143-e6b0-42dd-96b9-6086575e17f2/) – King u. a., 2008, *The Journal of Economic History*. Nicht Arbeitslose wählten vor allem NSDAP, sondern von der Krise getroffene Selbstständige und Bauern; Arbeitslose wandten sich eher der KPD zu.
+- [1914: The German War?](https://consensus.app/papers/details/w:43bb7701-9061-4179-adb6-6fa1b786212b/) – Neilson, 2014, *European History Quarterly*. Bilanz der hundertjährigen Debatte über die Ursachen des Ersten Weltkriegs: Rüstungswettläufe, Bündnisse und neue Deutungen der Julikrise im Vergleich.
+- [The Wannsee Conference, the Fate of German Jews, and Hitler's Decision in Principle to Exterminate All European Jews](https://consensus.app/papers/details/w:bc43a767-ce73-4992-b62e-c737ff29d93e/) – Gerlach, 1998, *The Journal of Modern History*. Gerlach deutet die Wannsee-Konferenz im Licht einer Grundsatzentscheidung Hitlers vom Dezember 1941, alle europäischen Juden zu ermorden.
+- [The Wannsee Conference in 1942 and the National Socialist living space dystopia](https://consensus.app/papers/details/w:5c178f8f-2b9e-4082-8d90-2a71061e6758/) – Wolf, 2015, *Journal of Genocide Research*. Ordnet die Wannsee-Konferenz in die NS-Germanisierungs- und Siedlungspolitik im Osten ein; das Protokoll sei wörtlich als Plan der ‚Vernichtung durch Arbeit‘ zu lesen.
 
 *Studien gefunden über [Consensus](https://consensus.app).*
 

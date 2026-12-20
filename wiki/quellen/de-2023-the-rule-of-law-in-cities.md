@@ -1,0 +1,47 @@
+---
+title: "The Rule of Law in Cities of the Medieval Low Countries: Community-Building in Context"
+slug: "de-2023-the-rule-of-law-in-cities"
+type: "source"
+date_ingested: "2026-12-20"
+original_file: "daten.js (FORSCHUNG.hochmittelalter)"
+authors: ["De ruysscher"]
+year: 2023
+journal: "Hague Journal on the Rule of Law"
+url: "https://consensus.app/papers/details/w:540583c5-4dcd-4acc-9222-efbdb522d5a2/"
+epoche: "epochen/hochmittelalter"
+tags: ["hochmittelalter", "forschung", "consensus"]
+related_concepts: []
+related_entities: []
+---
+
+# The Rule of Law in Cities of the Medieval Low Countries: Community-Building in Context
+
+**Studie** · De ruysscher (2023) · *Hague Journal on the Rule of Law* · Epoche: [Hochmittelalter](../epochen/hochmittelalter.md)
+
+## Zusammenfassung
+
+Fachstudie von De ruysscher aus dem Jahr 2023, erschienen in *Hague Journal on the Rule of Law*. Sie ist in der Wissensdatenbank der Epoche [Hochmittelalter](../epochen/hochmittelalter.md) zugeordnet und wurde über Consensus gefunden. Die Wissensdatenbank fasst ihre Kernaussage so zusammen: Städte des 12./13. Jh. verstanden sich als ‚Kommunen‘; frühe Rechtsstaatsideen, Gilden, Räte und Bürgermeister prägten die städtische Gemeinschaftsbildung.
+
+## Kernaussagen
+
+- Städte des 12./13. Jh. verstanden sich als ‚Kommunen‘; frühe Rechtsstaatsideen, Gilden, Räte und Bürgermeister prägten die städtische Gemeinschaftsbildung.
+
+## Verbindungen zum Wiki
+
+- Epoche: [Hochmittelalter](../epochen/hochmittelalter.md)
+- Weitere Studie zur Epoche: [Climate and society in European history](./ljungqvist-2020-climate-and-society-in-european-history.md)
+- Weitere Studie zur Epoche: [The Population of European Cities from 700 to 2000](./buringh-2021-the-population-of-european-cities-from.md)
+- Weitere Studie zur Epoche: [The Crisis in the Investiture Crisis Narrative](./miller-2009-the-crisis-in-the-investiture-crisis.md)
+- Weitere Studie zur Epoche: [Conquests, family traditions and the First Crusade](./kj-r-2019-conquests-family-traditions-and-the-first.md)
+
+## Offene Fragen
+
+- Die Wissensdatenbank enthält nur die Kernaussage. Methode, Datengrundlage und Einschränkungen der Studie sind im Original nachzulesen.
+
+## Original
+
+- [The Rule of Law in Cities of the Medieval Low Countries: Community-Building in Context](https://consensus.app/papers/details/w:540583c5-4dcd-4acc-9222-efbdb522d5a2/) (Consensus)
+
+---
+
+[Startseite](../index.md) · [Hochmittelalter](../epochen/hochmittelalter.md)

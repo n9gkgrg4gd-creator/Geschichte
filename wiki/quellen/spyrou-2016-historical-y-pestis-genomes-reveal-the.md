@@ -1,0 +1,49 @@
+---
+title: "Historical Y. pestis Genomes Reveal the European Black Death as the Source of Ancient and Modern Plague Pandemics"
+slug: "spyrou-2016-historical-y-pestis-genomes-reveal-the"
+type: "source"
+date_ingested: "2026-12-20"
+original_file: "daten.js (FORSCHUNG.spaetmittelalter)"
+authors: ["Spyrou u. a."]
+year: 2016
+journal: "Cell Host & Microbe"
+url: "https://consensus.app/papers/details/w:fbcb7e0c-cda2-4615-9daf-5013e392eb72/"
+epoche: "epochen/spaetmittelalter"
+tags: ["spaetmittelalter", "forschung", "consensus"]
+related_concepts: ["begriffe/schwarzer-tod"]
+related_entities: []
+---
+
+# Historical Y. pestis Genomes Reveal the European Black Death as the Source of Ancient and Modern Plague Pandemics
+
+**Studie** · Spyrou u. a. (2016) · *Cell Host & Microbe* · Epoche: [Spätmittelalter](../epochen/spaetmittelalter.md)
+
+## Zusammenfassung
+
+Fachstudie von Spyrou u. a. aus dem Jahr 2016, erschienen in *Cell Host & Microbe*. Sie ist in der Wissensdatenbank der Epoche [Spätmittelalter](../epochen/spaetmittelalter.md) zugeordnet und wurde über Consensus gefunden. Die Wissensdatenbank fasst ihre Kernaussage so zusammen: Die Pest gelangte einmal nach Europa; eine Welle zog später zurück nach Asien und wurde Quelle späterer Pandemien.
+
+## Kernaussagen
+
+- Die Pest gelangte einmal nach Europa; eine Welle zog später zurück nach Asien und wurde Quelle späterer Pandemien.
+
+## Verbindungen zum Wiki
+
+- Epoche: [Spätmittelalter](../epochen/spaetmittelalter.md)
+- Begriff: [Schwarzer Tod](../begriffe/schwarzer-tod.md)
+- Weitere Studie zur Epoche: [A draft genome of Yersinia pestis from victims of the Black Death](./bos-2011-a-draft-genome-of-yersinia-pestis.md)
+- Weitere Studie zur Epoche: [Climate-driven changes in Mediterranean grain trade … introduced the Black Death to medieval Europe](./bauch-2025-climate-driven-changes-in-mediterranean-grain-trade.md)
+- Weitere Studie zur Epoche: [Die Pest und die Juden – Mythen, Fakten, Topoi](./bergdolt-2019-die-pest-und-die-juden.md)
+- Weitere Studie zur Epoche: [Plague, Politics, and Pogroms: The Black Death, the Rule of Law, and the Persecution of Jews in the Holy Roman Empire](./finley-2018-plague-politics-and-pogroms-the-black.md)
+- Weitere Studie zur Epoche: [Ein erster „hansischer“ Moment: Lübeck, die „Seestädte“ und die Frühformen der hansischen Konsensbildung im späten 13. Jahrhundert](./boestad-2024-ein-erster-hansischer-moment-luebeck-die.md)
+
+## Offene Fragen
+
+- Die Wissensdatenbank enthält nur die Kernaussage. Methode, Datengrundlage und Einschränkungen der Studie sind im Original nachzulesen.
+
+## Original
+
+- [Historical Y. pestis Genomes Reveal the European Black Death as the Source of Ancient and Modern Plague Pandemics](https://consensus.app/papers/details/w:fbcb7e0c-cda2-4615-9daf-5013e392eb72/) (Consensus)
+
+---
+
+[Startseite](../index.md) · [Spätmittelalter](../epochen/spaetmittelalter.md)

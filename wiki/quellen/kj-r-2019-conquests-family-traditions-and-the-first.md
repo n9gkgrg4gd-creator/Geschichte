@@ -1,0 +1,48 @@
+---
+title: "Conquests, family traditions and the First Crusade"
+slug: "kj-r-2019-conquests-family-traditions-and-the-first"
+type: "source"
+date_ingested: "2026-12-20"
+original_file: "daten.js (FORSCHUNG.hochmittelalter)"
+authors: ["Kjær"]
+year: 2019
+journal: "Journal of Medieval History"
+url: "https://consensus.app/papers/details/w:72522d59-4646-4263-a603-943aa46828bd/"
+epoche: "epochen/hochmittelalter"
+tags: ["hochmittelalter", "forschung", "consensus"]
+related_concepts: ["begriffe/kreuzzuege"]
+related_entities: []
+---
+
+# Conquests, family traditions and the First Crusade
+
+**Studie** · Kjær (2019) · *Journal of Medieval History* · Epoche: [Hochmittelalter](../epochen/hochmittelalter.md)
+
+## Zusammenfassung
+
+Fachstudie von Kjær aus dem Jahr 2019, erschienen in *Journal of Medieval History*. Sie ist in der Wissensdatenbank der Epoche [Hochmittelalter](../epochen/hochmittelalter.md) zugeordnet und wurde über Consensus gefunden. Die Wissensdatenbank fasst ihre Kernaussage so zusammen: Viele Teilnehmer des Ersten Kreuzzugs folgten Vorbildern ihrer Väter (Sizilien 1061, England 1066, Iberien); Eroberungsträume waren wohl so wichtig wie religiöse Motive.
+
+## Kernaussagen
+
+- Viele Teilnehmer des Ersten Kreuzzugs folgten Vorbildern ihrer Väter (Sizilien 1061, England 1066, Iberien); Eroberungsträume waren wohl so wichtig wie religiöse Motive.
+
+## Verbindungen zum Wiki
+
+- Epoche: [Hochmittelalter](../epochen/hochmittelalter.md)
+- Begriff: [Kreuzzüge](../begriffe/kreuzzuege.md)
+- Weitere Studie zur Epoche: [Climate and society in European history](./ljungqvist-2020-climate-and-society-in-european-history.md)
+- Weitere Studie zur Epoche: [The Population of European Cities from 700 to 2000](./buringh-2021-the-population-of-european-cities-from.md)
+- Weitere Studie zur Epoche: [The Crisis in the Investiture Crisis Narrative](./miller-2009-the-crisis-in-the-investiture-crisis.md)
+- Weitere Studie zur Epoche: [The Rule of Law in Cities of the Medieval Low Countries: Community-Building in Context](./de-2023-the-rule-of-law-in-cities.md)
+
+## Offene Fragen
+
+- Die Wissensdatenbank enthält nur die Kernaussage. Methode, Datengrundlage und Einschränkungen der Studie sind im Original nachzulesen.
+
+## Original
+
+- [Conquests, family traditions and the First Crusade](https://consensus.app/papers/details/w:72522d59-4646-4263-a603-943aa46828bd/) (Consensus)
+
+---
+
+[Startseite](../index.md) · [Hochmittelalter](../epochen/hochmittelalter.md)

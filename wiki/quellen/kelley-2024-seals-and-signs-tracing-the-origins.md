@@ -1,0 +1,49 @@
+---
+title: "Seals and signs: tracing the origins of writing in ancient South-west Asia"
+slug: "kelley-2024-seals-and-signs-tracing-the-origins"
+type: "source"
+date_ingested: "2026-12-20"
+original_file: "daten.js (FORSCHUNG.hochkulturen)"
+authors: ["Kelley u. a."]
+year: 2024
+journal: "Antiquity"
+url: "https://consensus.app/papers/details/w:a5ae54d6-19f5-4b00-a7ff-32c0ba3ae4ba/"
+epoche: "epochen/hochkulturen"
+tags: ["hochkulturen", "forschung", "consensus"]
+related_concepts: ["begriffe/keilschrift"]
+related_entities: []
+---
+
+# Seals and signs: tracing the origins of writing in ancient South-west Asia
+
+**Studie** · Kelley u. a. (2024) · *Antiquity* · Epoche: [Frühe Hochkulturen](../epochen/hochkulturen.md)
+
+## Zusammenfassung
+
+Fachstudie von Kelley u. a. aus dem Jahr 2024, erschienen in *Antiquity*. Sie ist in der Wissensdatenbank der Epoche [Frühe Hochkulturen](../epochen/hochkulturen.md) zugeordnet und wurde über Consensus gefunden. Die Wissensdatenbank fasst ihre Kernaussage so zusammen: Motive auf vorschriftlichen Rollsiegeln des 4. Jahrtausends v. Chr. (Transport von Gefäßen und Textilien) sind Vorläufer grundlegender Zeichen der proto-keilschriftlichen Schrift.
+
+## Kernaussagen
+
+- Motive auf vorschriftlichen Rollsiegeln des 4. Jahrtausends v. Chr. (Transport von Gefäßen und Textilien) sind Vorläufer grundlegender Zeichen der proto-keilschriftlichen Schrift.
+
+## Verbindungen zum Wiki
+
+- Epoche: [Frühe Hochkulturen](../epochen/hochkulturen.md)
+- Begriff: [Keilschrift](../begriffe/keilschrift.md)
+- Weitere Studie zur Epoche: [Crisis in Context: The End of the Late Bronze Age in the Eastern Mediterranean](./knapp-2015-crisis-in-context-the-end-of.md)
+- Weitere Studie zur Epoche: [Environmental Roots of the Late Bronze Age Crisis](./kaniewski-2013-environmental-roots-of-the-late-bronze.md)
+- Weitere Studie zur Epoche: [Climate and the Late Bronze Collapse: New Evidence from the Southern Levant](./langgut-2013-climate-and-the-late-bronze-collapse.md)
+- Weitere Studie zur Epoche: [Cultic resilience and inter-city engagement at the dawn of urban history: protohistoric Mesopotamia and the ‘city seals’, 3200–2750 BC](./matthews-2018-cultic-resilience-and-inter-city-engagement-at.md)
+- Weitere Studie zur Epoche: [Pharaonic Egypt: a Singular Pathway to Statehood in the Early Bronze Age](./moreno-2023-pharaonic-egypt-a-singular-pathway-to.md)
+
+## Offene Fragen
+
+- Die Wissensdatenbank enthält nur die Kernaussage. Methode, Datengrundlage und Einschränkungen der Studie sind im Original nachzulesen.
+
+## Original
+
+- [Seals and signs: tracing the origins of writing in ancient South-west Asia](https://consensus.app/papers/details/w:a5ae54d6-19f5-4b00-a7ff-32c0ba3ae4ba/) (Consensus)
+
+---
+
+[Startseite](../index.md) · [Frühe Hochkulturen](../epochen/hochkulturen.md)

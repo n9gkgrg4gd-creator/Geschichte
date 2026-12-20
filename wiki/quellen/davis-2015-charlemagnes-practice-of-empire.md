@@ -1,0 +1,49 @@
+---
+title: "Charlemagne's Practice of Empire"
+slug: "davis-2015-charlemagnes-practice-of-empire"
+type: "source"
+date_ingested: "2026-12-20"
+original_file: "daten.js (FORSCHUNG.fruehmittelalter)"
+authors: ["Davis"]
+year: 2015
+journal: "Cambridge University Press"
+url: "https://consensus.app/papers/details/w:b84217ad-4dd8-4a9f-8ad1-12f5427bb83e/"
+epoche: "epochen/fruehmittelalter"
+tags: ["fruehmittelalter", "forschung", "consensus"]
+related_concepts: []
+related_entities: ["personen/karl-der-grosse"]
+---
+
+# Charlemagne's Practice of Empire
+
+**Studie** · Davis (2015) · *Cambridge University Press* · Epoche: [Frühmittelalter](../epochen/fruehmittelalter.md)
+
+## Zusammenfassung
+
+Fachstudie von Davis aus dem Jahr 2015, erschienen in *Cambridge University Press*. Sie ist in der Wissensdatenbank der Epoche [Frühmittelalter](../epochen/fruehmittelalter.md) zugeordnet und wurde über Consensus gefunden. Die Wissensdatenbank fasst ihre Kernaussage so zusammen: Karl der Große regierte sein Reich nicht nach festem Modell, sondern lernte aus den eroberten Regionen; das Reich war flexibler und vielfältiger als lange angenommen.
+
+## Kernaussagen
+
+- Karl der Große regierte sein Reich nicht nach festem Modell, sondern lernte aus den eroberten Regionen; das Reich war flexibler und vielfältiger als lange angenommen.
+
+## Verbindungen zum Wiki
+
+- Epoche: [Frühmittelalter](../epochen/fruehmittelalter.md)
+- Kopf/Fund: [Karl der Große](../personen/karl-der-grosse.md)
+- Weitere Studie zur Epoche: [Cooling and societal change during the Late Antique Little Ice Age from 536 to around 660 AD](./buentgen-2016-cooling-and-societal-change-during-the.md)
+- Weitere Studie zur Epoche: [The Justinianic Plague: An inconsequential pandemic?](./mordechai-2019-the-justinianic-plague-an-inconsequential-pandemic.md)
+- Weitere Studie zur Epoche: [New Approaches to the ‘Plague of Justinian’](./sarris-2021-new-approaches-to-the-plague-of.md)
+- Weitere Studie zur Epoche: [Charlemagne: The Formation of a European Identity](./mckitterick-2008-charlemagne-the-formation-of-a-european.md)
+- Weitere Studie zur Epoche: [The Prophet and the Age of the Caliphates: The Islamic Near East from the Sixth to the Eleventh Century](./kennedy-2022-the-prophet-and-the-age-of.md)
+
+## Offene Fragen
+
+- Die Wissensdatenbank enthält nur die Kernaussage. Methode, Datengrundlage und Einschränkungen der Studie sind im Original nachzulesen.
+
+## Original
+
+- [Charlemagne's Practice of Empire](https://consensus.app/papers/details/w:b84217ad-4dd8-4a9f-8ad1-12f5427bb83e/) (Consensus)
+
+---
+
+[Startseite](../index.md) · [Frühmittelalter](../epochen/fruehmittelalter.md)

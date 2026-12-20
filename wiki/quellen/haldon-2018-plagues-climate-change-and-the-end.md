@@ -1,0 +1,51 @@
+---
+title: "Plagues, climate change, and the end of an empire: A response to Kyle Harper’s The Fate of Rome"
+slug: "haldon-2018-plagues-climate-change-and-the-end"
+type: "source"
+date_ingested: "2026-12-20"
+original_file: "daten.js (FORSCHUNG.antike)"
+authors: ["Haldon u. a."]
+year: 2018
+journal: "History Compass"
+url: "https://consensus.app/papers/details/w:db753a12-c81b-4a61-bf50-b626e93e48bb/"
+epoche: "epochen/antike"
+tags: ["antike", "forschung", "consensus"]
+related_concepts: []
+related_entities: []
+---
+
+# Plagues, climate change, and the end of an empire: A response to Kyle Harper’s The Fate of Rome
+
+**Studie** · Haldon u. a. (2018) · *History Compass* · Epoche: [Antike](../epochen/antike.md)
+
+## Zusammenfassung
+
+Fachstudie von Haldon u. a. aus dem Jahr 2018, erschienen in *History Compass*. Sie ist in der Wissensdatenbank der Epoche [Antike](../epochen/antike.md) zugeordnet und wurde über Consensus gefunden. Die Wissensdatenbank fasst ihre Kernaussage so zusammen: Kritische Gegenstimme: Klima und Seuchen allein erklären den Untergang Roms nicht; Quellen und Klimadaten würden oft überinterpretiert.
+
+## Kernaussagen
+
+- Kritische Gegenstimme: Klima und Seuchen allein erklären den Untergang Roms nicht; Quellen und Klimadaten würden oft überinterpretiert.
+
+## Verbindungen zum Wiki
+
+- Epoche: [Antike](../epochen/antike.md)
+- Weitere Studie zur Epoche: [Reconstructing the Roman Republic: An Ancient Political Culture and Modern Research](./hoelkeskamp-2010-reconstructing-the-roman-republic-an-ancient.md)
+- Weitere Studie zur Epoche: [Politics in the Roman Republic](./mouritsen-2017-politics-in-the-roman-republic.md)
+- Weitere Studie zur Epoche: [Cleisthenes’ Choice: The Emergence of Direct Democracy in Ancient Athens](./tridimas-2011-cleisthenes-choice-the-emergence-of-direct.md)
+
+> [!contradiction] Gegenposition zu [Climate Change during and after the Roman Empire](./mccormick-2012-climate-change-during-and-after-the.md) – Thema: Rolle von Klima und Seuchen beim Untergang Roms („Kritische Gegenstimme: Klima und Seuchen allein erklären den Untergang Roms nicht“). Die Wissensdatenbank nennt beide Positionen; das Wiki entscheidet den Streit nicht.
+
+> [!contradiction] Gegenposition zu [Climate change, society, and pandemic disease in Roman Italy between 200 BCE and 600 CE](./zonneveld-2024-climate-change-society-and-pandemic-disease.md) – Thema: Rolle von Klima und Seuchen beim Untergang Roms („Kritische Gegenstimme: Klima und Seuchen allein erklären den Untergang Roms nicht“). Die Wissensdatenbank nennt beide Positionen; das Wiki entscheidet den Streit nicht.
+
+## Offene Fragen
+
+- Die Wissensdatenbank enthält nur die Kernaussage. Methode, Datengrundlage und Einschränkungen der Studie sind im Original nachzulesen.
+- Wie ist die Gegenposition innerhalb der Forschung zu gewichten? (siehe Callout oben)
+
+## Original
+
+- [Plagues, climate change, and the end of an empire: A response to Kyle Harper’s The Fate of Rome](https://consensus.app/papers/details/w:db753a12-c81b-4a61-bf50-b626e93e48bb/) (Consensus)
+
+---
+
+[Startseite](../index.md) · [Antike](../epochen/antike.md)

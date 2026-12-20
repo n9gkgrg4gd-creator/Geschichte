@@ -1,0 +1,208 @@
+# Index – Wissensdatenbank Geschichte
+
+_210 Seiten – 11 Epochen, 73 Köpfe & Funde, 65 Begriffe, 61 Quellen. Zuletzt aktualisiert: 2026-12-20._
+
+Verlinktes Wiki zur Weltgeschichte, gespeist aus [`daten.js`](../daten.js). Synthese: [Überblick](overview.md) · Aktivität: [Log](log.md) · Konventionen: [Schema](SCHEMA.md)
+
+## Epochen
+
+| # | Epoche | Zeitraum | Köpfe & Funde | Begriffe | Quellen |
+| --- | --- | --- | --- | --- | --- |
+| 1 | [Ur- und Frühgeschichte](./epochen/urgeschichte.md) | ca. 2,6 Mio. – ca. 3200 v. Chr. | 5 | 5 | 6 |
+| 2 | [Frühe Hochkulturen](./epochen/hochkulturen.md) | ca. 3200 – ca. 800 v. Chr. | 6 | 6 | 6 |
+| 3 | [Antike](./epochen/antike.md) | ca. 800 v. Chr. – ca. 500 n. Chr. | 7 | 6 | 6 |
+| 4 | [Frühmittelalter](./epochen/fruehmittelalter.md) | ca. 500 – 1050 | 6 | 6 | 6 |
+| 5 | [Hochmittelalter](./epochen/hochmittelalter.md) | ca. 1050 – 1250 | 7 | 6 | 5 |
+| 6 | [Spätmittelalter](./epochen/spaetmittelalter.md) | ca. 1250 – 1500 | 6 | 6 | 6 |
+| 7 | [Frühe Neuzeit](./epochen/fruehe-neuzeit.md) | ca. 1500 – 1789 | 8 | 6 | 5 |
+| 8 | [Zeitalter der Revolutionen](./epochen/revolutionen.md) | 1789 – 1914 | 7 | 6 | 6 |
+| 9 | [Zeitalter der Weltkriege](./epochen/weltkriege.md) | 1914 – 1945 | 8 | 6 | 5 |
+| 10 | [Kalter Krieg](./epochen/kalter-krieg.md) | 1945 – 1991 | 7 | 6 | 5 |
+| 11 | [Zeitgeschichte seit 1991](./epochen/gegenwart.md) | 1991 – heute | 6 | 6 | 5 |
+
+## Register: Köpfe & Funde
+
+**A** – [Abraham Lincoln](./personen/abraham-lincoln.md) <small>(Zeitalter der Revolutionen)</small> · [Adolf Hitler](./personen/adolf-hitler.md) <small>(Zeitalter der Weltkriege)</small> · [Alexander der Große](./personen/alexander-der-grosse.md) <small>(Antike)</small> · [Alfred der Große](./personen/alfred-der-grosse.md) <small>(Frühmittelalter)</small> · [Angela Merkel](./personen/angela-merkel.md) <small>(Zeitgeschichte seit 1991)</small> · [Aristoteles](./personen/aristoteles.md) <small>(Antike)</small> · [Augustus](./personen/augustus.md) <small>(Antike)</small>
+
+**B** – [Barack Obama](./personen/barack-obama.md) <small>(Zeitgeschichte seit 1991)</small>
+
+**C** – [Charles Darwin](./personen/charles-darwin.md) <small>(Zeitalter der Revolutionen)</small> · [Chlodwig I.](./personen/chlodwig-i.md) <small>(Frühmittelalter)</small>
+
+**D** – [Dante Alighieri](./personen/dante-alighieri.md) <small>(Spätmittelalter)</small> · [Dschingis Khan](./personen/dschingis-khan.md) <small>(Hochmittelalter)</small>
+
+**E** – [Echnaton](./personen/echnaton.md) <small>(Frühe Hochkulturen)</small> · [Elisabeth I.](./personen/elisabeth-i.md) <small>(Frühe Neuzeit)</small>
+
+**F** – [Franklin D. Roosevelt](./personen/franklin-d-roosevelt.md) <small>(Zeitalter der Weltkriege)</small> · [Friedrich I. Barbarossa](./personen/friedrich-i-barbarossa.md) <small>(Hochmittelalter)</small> · [Friedrich II.](./personen/friedrich-ii.md) <small>(Hochmittelalter)</small> · [Friedrich II. von Preußen](./personen/friedrich-ii-von-preussen.md) <small>(Frühe Neuzeit)</small>
+
+**G** – [Gaius Julius Caesar](./personen/gaius-julius-caesar.md) <small>(Antike)</small> · [Galileo Galilei](./personen/galileo-galilei.md) <small>(Frühe Neuzeit)</small> · [Gilgamesch](./personen/gilgamesch.md) <small>(Frühe Hochkulturen)</small> · [Göbekli Tepe](./personen/goebekli-tepe.md) <small>(Ur- und Frühgeschichte)</small> · [Gustav Stresemann](./personen/gustav-stresemann.md) <small>(Zeitalter der Weltkriege)</small>
+
+**H** – [Hammurapi](./personen/hammurapi.md) <small>(Frühe Hochkulturen)</small> · [Hatschepsut](./personen/hatschepsut.md) <small>(Frühe Hochkulturen)</small> · [Heinrich IV.](./personen/heinrich-iv.md) <small>(Hochmittelalter)</small> · [Helmut Kohl](./personen/helmut-kohl.md) <small>(Zeitgeschichte seit 1991)</small> · [Hildegard von Bingen](./personen/hildegard-von-bingen.md) <small>(Hochmittelalter)</small> · [Homo erectus](./personen/homo-erectus.md) <small>(Ur- und Frühgeschichte)</small>
+
+**I** – [Immanuel Kant](./personen/immanuel-kant.md) <small>(Frühe Neuzeit)</small>
+
+**J** – [Jan Hus](./personen/jan-hus.md) <small>(Spätmittelalter)</small> · [Jeanne d’Arc](./personen/jeanne-darc.md) <small>(Spätmittelalter)</small> · [Johannes Gutenberg](./personen/johannes-gutenberg.md) <small>(Spätmittelalter)</small> · [John F. Kennedy](./personen/john-f-kennedy.md) <small>(Kalter Krieg)</small> · [Josef Stalin](./personen/josef-stalin.md) <small>(Zeitalter der Weltkriege)</small> · [Justinian I.](./personen/justinian-i.md) <small>(Frühmittelalter)</small>
+
+**K** – [Karl der Große](./personen/karl-der-grosse.md) <small>(Frühmittelalter)</small> · [Karl Marx](./personen/karl-marx.md) <small>(Zeitalter der Revolutionen)</small> · [Karl V.](./personen/karl-v.md) <small>(Frühe Neuzeit)</small> · [Klemens von Metternich](./personen/klemens-von-metternich.md) <small>(Zeitalter der Revolutionen)</small> · [Konrad Adenauer](./personen/konrad-adenauer.md) <small>(Kalter Krieg)</small> · [Konstantin der Große](./personen/konstantin-der-grosse.md) <small>(Antike)</small>
+
+**L** – [Ludwig XIV.](./personen/ludwig-xiv.md) <small>(Frühe Neuzeit)</small>
+
+**M** – [Mahatma Gandhi](./personen/mahatma-gandhi.md) <small>(Kalter Krieg)</small> · [Malala Yousafzai](./personen/malala-yousafzai.md) <small>(Zeitgeschichte seit 1991)</small> · [Mao Zedong](./personen/mao-zedong.md) <small>(Kalter Krieg)</small> · [Marco Polo](./personen/marco-polo.md) <small>(Spätmittelalter)</small> · [Maria Theresia](./personen/maria-theresia.md) <small>(Frühe Neuzeit)</small> · [Martin Luther](./personen/martin-luther.md) <small>(Frühe Neuzeit)</small> · [Martin Luther King](./personen/martin-luther-king.md) <small>(Kalter Krieg)</small> · [Mehmed II.](./personen/mehmed-ii.md) <small>(Spätmittelalter)</small> · [Michail Gorbatschow](./personen/michail-gorbatschow.md) <small>(Kalter Krieg)</small> · [Mohammed](./personen/mohammed.md) <small>(Frühmittelalter)</small>
+
+**N** – [Napoleon Bonaparte](./personen/napoleon-bonaparte.md) <small>(Zeitalter der Revolutionen)</small> · [Neandertaler](./personen/neandertaler.md) <small>(Ur- und Frühgeschichte)</small> · [Nelson Mandela](./personen/nelson-mandela.md) <small>(Zeitgeschichte seit 1991)</small>
+
+**O** – [Otto I.](./personen/otto-i.md) <small>(Frühmittelalter)</small> · [Otto von Bismarck](./personen/otto-von-bismarck.md) <small>(Zeitalter der Revolutionen)</small> · [Ötzi](./personen/oetzi.md) <small>(Ur- und Frühgeschichte)</small>
+
+**P** – [Papst Gregor VII.](./personen/papst-gregor-vii.md) <small>(Hochmittelalter)</small> · [Perikles](./personen/perikles.md) <small>(Antike)</small>
+
+**Q** – [Queen Victoria](./personen/queen-victoria.md) <small>(Zeitalter der Revolutionen)</small>
+
+**R** – [Ramses II.](./personen/ramses-ii.md) <small>(Frühe Hochkulturen)</small>
+
+**S** – [Saladin](./personen/saladin.md) <small>(Hochmittelalter)</small> · [Sargon von Akkad](./personen/sargon-von-akkad.md) <small>(Frühe Hochkulturen)</small> · [Sokrates](./personen/sokrates.md) <small>(Antike)</small> · [Sophie Scholl](./personen/sophie-scholl.md) <small>(Zeitalter der Weltkriege)</small>
+
+**V** – [Venus vom Hohle Fels](./personen/venus-vom-hohle-fels.md) <small>(Ur- und Frühgeschichte)</small>
+
+**W** – [Wilhelm II.](./personen/wilhelm-ii.md) <small>(Zeitalter der Weltkriege)</small> · [Willy Brandt](./personen/willy-brandt.md) <small>(Kalter Krieg)</small> · [Winston Churchill](./personen/winston-churchill.md) <small>(Zeitalter der Weltkriege)</small> · [Wladimir Lenin](./personen/wladimir-lenin.md) <small>(Zeitalter der Weltkriege)</small> · [Wladimir Putin](./personen/wladimir-putin.md) <small>(Zeitgeschichte seit 1991)</small>
+
+## Register: Begriffe
+
+**A** – [Absolutismus](./begriffe/absolutismus.md) <small>(Frühe Neuzeit)</small> · [Appeasement](./begriffe/appeasement.md) <small>(Zeitalter der Weltkriege)</small> · [Archäologie](./begriffe/archaeologie.md) <small>(Ur- und Frühgeschichte)</small> · [Aufklärung](./begriffe/aufklaerung.md) <small>(Frühe Neuzeit)</small>
+
+**B** – [Bronzezeit](./begriffe/bronzezeit.md) <small>(Frühe Hochkulturen)</small> · [Byzanz](./begriffe/byzanz.md) <small>(Frühmittelalter)</small>
+
+**C** – [Containment](./begriffe/containment.md) <small>(Kalter Krieg)</small>
+
+**D** – [Dekolonisation](./begriffe/dekolonisation.md) <small>(Kalter Krieg)</small> · [Demokratie](./begriffe/demokratie.md) <small>(Antike)</small> · [Digitalisierung](./begriffe/digitalisierung.md) <small>(Zeitgeschichte seit 1991)</small>
+
+**E** – [Eiserner Vorhang](./begriffe/eiserner-vorhang.md) <small>(Kalter Krieg)</small> · [Entspannungspolitik](./begriffe/entspannungspolitik.md) <small>(Kalter Krieg)</small> · [Europäische Union](./begriffe/europaeische-union.md) <small>(Zeitgeschichte seit 1991)</small>
+
+**F** – [Friedliche Revolution](./begriffe/friedliche-revolution.md) <small>(Kalter Krieg)</small>
+
+**G** – [Globalisierung](./begriffe/globalisierung.md) <small>(Zeitgeschichte seit 1991)</small> · [Gotik](./begriffe/gotik.md) <small>(Hochmittelalter)</small> · [Grundherrschaft](./begriffe/grundherrschaft.md) <small>(Frühmittelalter)</small>
+
+**H** – [Hanse](./begriffe/hanse.md) <small>(Spätmittelalter)</small> · [Hellenismus](./begriffe/hellenismus.md) <small>(Antike)</small> · [Hochkultur](./begriffe/hochkultur.md) <small>(Frühe Hochkulturen)</small> · [Holocaust / Shoah](./begriffe/holocaust-shoah.md) <small>(Zeitalter der Weltkriege)</small> · [Humanismus](./begriffe/humanismus.md) <small>(Spätmittelalter)</small>
+
+**I** – [Imperialismus](./begriffe/imperialismus.md) <small>(Zeitalter der Revolutionen)</small> · [Industrielle Revolution](./begriffe/industrielle-revolution.md) <small>(Zeitalter der Revolutionen)</small> · [Investiturstreit](./begriffe/investiturstreit.md) <small>(Hochmittelalter)</small>
+
+**K** – [Kalifat](./begriffe/kalifat.md) <small>(Frühmittelalter)</small> · [Karolingische Renaissance](./begriffe/karolingische-renaissance.md) <small>(Frühmittelalter)</small> · [Keilschrift](./begriffe/keilschrift.md) <small>(Frühe Hochkulturen)</small> · [Klimawandel](./begriffe/klimawandel.md) <small>(Zeitgeschichte seit 1991)</small> · [Kloster](./begriffe/kloster.md) <small>(Frühmittelalter)</small> · [Kolonialismus](./begriffe/kolonialismus.md) <small>(Frühe Neuzeit)</small> · [Konziliarismus](./begriffe/konziliarismus.md) <small>(Spätmittelalter)</small> · [Kreuzzüge](./begriffe/kreuzzuege.md) <small>(Hochmittelalter)</small> · [Kurfürsten](./begriffe/kurfuersten.md) <small>(Spätmittelalter)</small>
+
+**L** – [Lehnswesen](./begriffe/lehnswesen.md) <small>(Frühmittelalter)</small> · [Liberalismus](./begriffe/liberalismus.md) <small>(Zeitalter der Revolutionen)</small> · [Limes](./begriffe/limes.md) <small>(Antike)</small>
+
+**M** – [Merkantilismus](./begriffe/merkantilismus.md) <small>(Frühe Neuzeit)</small> · [Mesolithikum](./begriffe/mesolithikum.md) <small>(Ur- und Frühgeschichte)</small> · [Multipolarität](./begriffe/multipolaritaet.md) <small>(Zeitgeschichte seit 1991)</small>
+
+**N** – [Nationalismus](./begriffe/nationalismus.md) <small>(Zeitalter der Revolutionen)</small> · [Nationalsozialismus](./begriffe/nationalsozialismus.md) <small>(Zeitalter der Weltkriege)</small> · [Neolithikum](./begriffe/neolithikum.md) <small>(Ur- und Frühgeschichte)</small> · [Neolithische Revolution](./begriffe/neolithische-revolution.md) <small>(Ur- und Frühgeschichte)</small>
+
+**P** – [Paläolithikum](./begriffe/palaeolithikum.md) <small>(Ur- und Frühgeschichte)</small> · [Pax Romana](./begriffe/pax-romana.md) <small>(Antike)</small> · [Pharao](./begriffe/pharao.md) <small>(Frühe Hochkulturen)</small> · [Polis](./begriffe/polis.md) <small>(Antike)</small> · [Populismus](./begriffe/populismus.md) <small>(Zeitgeschichte seit 1991)</small>
+
+**R** – [Reformation](./begriffe/reformation.md) <small>(Frühe Neuzeit)</small> · [Renaissance](./begriffe/renaissance.md) <small>(Frühe Neuzeit)</small> · [Res publica](./begriffe/res-publica.md) <small>(Antike)</small> · [Restauration](./begriffe/restauration.md) <small>(Zeitalter der Revolutionen)</small> · [Rittertum](./begriffe/rittertum.md) <small>(Hochmittelalter)</small>
+
+**S** – [Scholastik](./begriffe/scholastik.md) <small>(Hochmittelalter)</small> · [Schwarzer Tod](./begriffe/schwarzer-tod.md) <small>(Spätmittelalter)</small> · [Soziale Frage](./begriffe/soziale-frage.md) <small>(Zeitalter der Revolutionen)</small> · [Stadtluft macht frei](./begriffe/stadtluft-macht-frei.md) <small>(Hochmittelalter)</small> · [Stadtstaat](./begriffe/stadtstaat.md) <small>(Frühe Hochkulturen)</small>
+
+**T** – [Totaler Krieg](./begriffe/totaler-krieg.md) <small>(Zeitalter der Weltkriege)</small> · [Totalitarismus](./begriffe/totalitarismus.md) <small>(Zeitalter der Weltkriege)</small>
+
+**W** – [Weimarer Republik](./begriffe/weimarer-republik.md) <small>(Zeitalter der Weltkriege)</small> · [Wirtschaftswunder](./begriffe/wirtschaftswunder.md) <small>(Kalter Krieg)</small>
+
+**Z** – [Zikkurat](./begriffe/zikkurat.md) <small>(Frühe Hochkulturen)</small> · [Zunft](./begriffe/zunft.md) <small>(Spätmittelalter)</small>
+
+## Quellen
+
+**Ur- und Frühgeschichte**
+
+- [Genomic insights into the origin of farming in the ancient Near East](./quellen/lazaridis-2016-genomic-insights-into-the-origin-of.md) – Lazaridis u. a. (2016). Alte DNA von 44 Menschen zeigt: Die ersten Bauern der Levante und des Zagros stammten von lokalen Jägern und Sammlern ab; anatolische Bauern wanderten später nach Europa.
+- [The genomic origins of the world’s first farmers](./quellen/marchi-2022-the-genomic-origins-of-the-worlds.md) – Marchi u. a. (2022). Die frühen Bauern Anatoliens und Europas entstanden aus einer mehrstufigen Vermischung südwestasiatischer Gruppen mit westlichen Jägern und Sammlern.
+- [The Ant and the Grasshopper: Seasonality and the Invention of Agriculture](./quellen/matranga-2024-the-ant-and-the-grasshopper-seasonality.md) – Matranga (2024). Stärkere jahreszeitliche Klimaschwankungen zwangen zu Vorratshaltung und Sesshaftigkeit – das begünstigte die mehrfache unabhängige Erfindung des Ackerbaus.
+- [Massive migration from the steppe was a source for Indo-European languages in Europe](./quellen/haak-2015-massive-migration-from-the-steppe-was.md) – Haak u. a. (2015). Genomdaten von 69 Europäern (8000–3000 v. heute) zeigen eine massive Einwanderung von Jamnaja-Steppenhirten nach Mitteleuropa um 2500 v. Chr. – gestützt wird so ein Steppenursprung indoeuropäischer Sprachen.
+- [New flutes document the earliest musical tradition in southwestern Germany](./quellen/conard-2009-new-flutes-document-the-earliest-musical.md) – Conard u. a. (2009). Flöten aus Knochen und Mammutelfenbein aus Höhlen der Schwäbischen Alb belegen eine etablierte Musiktradition schon vor über 35 000 Jahren, als moderne Menschen Europa besiedelten.
+- [Blasinstrumente aus dem europäischen Jungpaläolithikum. Fundmaterial, Interpretation und musikwissenschaftliche Aspekte](./quellen/praxmarer-2019-blasinstrumente-aus-dem-europaeischen-jungpalaeolithikum-fundmaterial.md) – Praxmarer (2019). Ordnet jungpaläolithische ‚Flöten‘ typologisch (Pfeifen, Panflöten, echte Aerophone) und zeigt mit Nachbauten, dass Musik schon damals eine wichtige soziokulturelle Kraft war.
+
+**Frühe Hochkulturen**
+
+- [Crisis in Context: The End of the Late Bronze Age in the Eastern Mediterranean](./quellen/knapp-2015-crisis-in-context-the-end-of.md) – Knapp & Manning (2015). Überblick über die Erklärungen für den Zusammenbruch um 1200 v. Chr.: Es gibt keine einzelne Ursache, sondern viele, regional verschiedene Entwicklungen.
+- [Environmental Roots of the Late Bronze Age Crisis](./quellen/kaniewski-2013-environmental-roots-of-the-late-bronze.md) – Kaniewski u. a. (2013). Klimadaten aus Zypern verbinden eine abrupte Dürre mit Hungersnöten, den Angriffen der Seevölker und dem Zerfall der Reiche.
+- [Climate and the Late Bronze Collapse: New Evidence from the Southern Levant](./quellen/langgut-2013-climate-and-the-late-bronze-collapse.md) – Langgut u. a. (2013). Pollen aus dem See Genezareth belegen die trockenste Phase der Bronze- und Eisenzeit zwischen etwa 1250 und 1100 v. Chr.
+- [Seals and signs: tracing the origins of writing in ancient South-west Asia](./quellen/kelley-2024-seals-and-signs-tracing-the-origins.md) – Kelley u. a. (2024). Motive auf vorschriftlichen Rollsiegeln des 4. Jahrtausends v. Chr. (Transport von Gefäßen und Textilien) sind Vorläufer grundlegender Zeichen der proto-keilschriftlichen Schrift.
+- [Cultic resilience and inter-city engagement at the dawn of urban history: protohistoric Mesopotamia and the ‘city seals’, 3200–2750 BC](./quellen/matthews-2018-cultic-resilience-and-inter-city-engagement-at.md) – Matthews u. a. (2018). ‚Städtesiegel‘ mit Namen mesopotamischer Städte auf frühen Tontafeln gelten als ältester Beleg für Zusammenarbeit zwischen Städten in der Frühzeit des Urbanismus.
+- [Pharaonic Egypt: a Singular Pathway to Statehood in the Early Bronze Age](./quellen/moreno-2023-pharaonic-egypt-a-singular-pathway-to.md) – Moreno García (2023). Ägyptens Staatlichkeit schwankte über Jahrtausende zwischen Zentralstaat, Städtebünden und Regionalreichen; Kontrolle über Handel und Güterströme war dabei ein entscheidender Faktor.
+
+**Antike**
+
+- [Climate Change during and after the Roman Empire](./quellen/mccormick-2012-climate-change-during-and-after-the.md) – McCormick u. a. (2012). Das Römische Reich wuchs in einer Phase stabilen, günstigen Klimas; die Verschlechterung fiel mit der Krise des 3. Jahrhunderts zusammen.
+- [Climate change, society, and pandemic disease in Roman Italy between 200 BCE and 600 CE](./quellen/zonneveld-2024-climate-change-society-and-pandemic-disease.md) – Zonneveld u. a. (2024). Kalte Phasen um 160–180, 245–275 und nach 530 n. Chr. fallen mit großen Seuchen im Römischen Reich zusammen.
+- [Plagues, climate change, and the end of an empire: A response to Kyle Harper’s The Fate of Rome](./quellen/haldon-2018-plagues-climate-change-and-the-end.md) – Haldon u. a. (2018). Kritische Gegenstimme: Klima und Seuchen allein erklären den Untergang Roms nicht; Quellen und Klimadaten würden oft überinterpretiert.
+- [Reconstructing the Roman Republic: An Ancient Political Culture and Modern Research](./quellen/hoelkeskamp-2010-reconstructing-the-roman-republic-an-ancient.md) – Hölkeskamp (2010). Gegen die These einer ‚römischen Demokratie‘ verteidigt Hölkeskamp die Republik als eigentümlich aristokratisch-oligarchische politische Kultur, geprägt von Wettbewerb, Werten und Ritualen der Nobilität.
+- [Politics in the Roman Republic](./quellen/mouritsen-2017-politics-in-the-roman-republic.md) – Mouritsen (2017). Synthese zu Institutionen und Praxis der Republik: Rolle des Volkes und der Volksversammlungen, ‚Parteien‘ und Ideologie sowie der Übergang zur Monarchie.
+- [Cleisthenes’ Choice: The Emergence of Direct Democracy in Ancient Athens](./quellen/tridimas-2011-cleisthenes-choice-the-emergence-of-direct.md) – Tridimas (2011). Polit-ökonomische Deutung: Kleisthenes wählte um 508 v. Chr. die direkte Beteiligung der Bürger mit Mehrheitsregel, weil sie ihm und den Bürgern den besten Schutz bot.
+
+**Frühmittelalter**
+
+- [Cooling and societal change during the Late Antique Little Ice Age from 536 to around 660 AD](./quellen/buentgen-2016-cooling-and-societal-change-during-the.md) – Büntgen u. a. (2016). Baumringe zeigen nach Vulkanausbrüchen 536, 540 und 547 eine lange Kältephase, die mit Seuchen, Wanderungen und politischen Umbrüchen zusammenfiel.
+- [The Justinianic Plague: An inconsequential pandemic?](./quellen/mordechai-2019-the-justinianic-plague-an-inconsequential-pandemic.md) – Mordechai u. a. (2019). Münzen, Papyri, Pollen und Gräber sprechen gegen eine Pest mit Dutzenden Millionen Toten; vieles deutet auf Kontinuität.
+- [New Approaches to the ‘Plague of Justinian’](./quellen/sarris-2021-new-approaches-to-the-plague-of.md) – Sarris (2021). Gegenposition: Genetische Befunde bestätigen die Reichweite der Pandemie; ihre Bedeutung werde heute unterschätzt.
+- [Charlemagne: The Formation of a European Identity](./quellen/mckitterick-2008-charlemagne-the-formation-of-a-european.md) – McKitterick (2008). Quellenkritische Neubewertung Karls des Großen: Dynastiebildung, Hof, Kommunikation und religiös-kulturelle Strategien formten eine karolingische politische Identität.
+- [Charlemagne's Practice of Empire](./quellen/davis-2015-charlemagnes-practice-of-empire.md) – Davis (2015). Karl der Große regierte sein Reich nicht nach festem Modell, sondern lernte aus den eroberten Regionen; das Reich war flexibler und vielfältiger als lange angenommen.
+- [The Prophet and the Age of the Caliphates: The Islamic Near East from the Sixth to the Eleventh Century](./quellen/kennedy-2022-the-prophet-and-the-age-of.md) – Kennedy (2022). Überblick von Mohammed über die arabischen Eroberungen und die Kalifate der Umayyaden und Abbasiden bis zu den Seldschuken, mit Blick auf langfristige soziale und wirtschaftliche Prozesse.
+
+**Hochmittelalter**
+
+- [Climate and society in European history](./quellen/ljungqvist-2020-climate-and-society-in-european-history.md) – Ljungqvist u. a. (2020). Auswertung von 165 Studien zu Klima und Gesellschaft in Europa 700–1815; warnt vor zu einfachen Ursache-Wirkungs-Schlüssen.
+- [The Population of European Cities from 700 to 2000](./quellen/buringh-2021-the-population-of-european-cities-from.md) – Buringh (2021). Datensatz mit Einwohnerzahlen von über 2200 europäischen Städten – zeigt das Städtewachstum seit dem Hochmittelalter.
+- [The Crisis in the Investiture Crisis Narrative](./quellen/miller-2009-the-crisis-in-the-investiture-crisis.md) – Miller (2009). Neuere Forschung löst Canossa von der Frage der Laieninvestitur; die Autorin fordert eine neue Deutung des Investiturstreits jenseits konfessioneller Sichtweisen.
+- [Conquests, family traditions and the First Crusade](./quellen/kj-r-2019-conquests-family-traditions-and-the-first.md) – Kjær (2019). Viele Teilnehmer des Ersten Kreuzzugs folgten Vorbildern ihrer Väter (Sizilien 1061, England 1066, Iberien); Eroberungsträume waren wohl so wichtig wie religiöse Motive.
+- [The Rule of Law in Cities of the Medieval Low Countries: Community-Building in Context](./quellen/de-2023-the-rule-of-law-in-cities.md) – De ruysscher (2023). Städte des 12./13. Jh. verstanden sich als ‚Kommunen‘; frühe Rechtsstaatsideen, Gilden, Räte und Bürgermeister prägten die städtische Gemeinschaftsbildung.
+
+**Spätmittelalter**
+
+- [A draft genome of Yersinia pestis from victims of the Black Death](./quellen/bos-2011-a-draft-genome-of-yersinia-pestis.md) – Bos u. a. (2011). Das Erbgut des Pesterregers aus Londoner Pestgräbern (1348–1350) zeigt: Der Schwarze Tod verbreitete den Vorfahren aller heutigen menschenpathogenen Stämme.
+- [Historical Y. pestis Genomes Reveal the European Black Death as the Source of Ancient and Modern Plague Pandemics](./quellen/spyrou-2016-historical-y-pestis-genomes-reveal-the.md) – Spyrou u. a. (2016). Die Pest gelangte einmal nach Europa; eine Welle zog später zurück nach Asien und wurde Quelle späterer Pandemien.
+- [Climate-driven changes in Mediterranean grain trade … introduced the Black Death to medieval Europe](./quellen/bauch-2025-climate-driven-changes-in-mediterranean-grain-trade.md) – Bauch u. a. (2025). Nach einer vulkanisch bedingten Kälte importierten Venedig und Genua 1347 Getreide vom Schwarzen Meer – und mit ihm die Pest.
+- [Die Pest und die Juden – Mythen, Fakten, Topoi](./quellen/bergdolt-2019-die-pest-und-die-juden.md) – Bergdolt (2019). Die Judenpogrome von 1348/49 fanden meist vor dem Eintreffen der Pest statt; Brunnenvergiftungsvorwürfe, Angst und finanzielle Interessen trieben die Verfolgungen an.
+- [Plague, Politics, and Pogroms: The Black Death, the Rule of Law, and the Persecution of Jews in the Holy Roman Empire](./quellen/finley-2018-plague-politics-and-pogroms-the-black.md) – Finley u. a. (2018). In Bischofsstädten und Reichsstädten waren die Pestpogrome heftiger als unter direkter kaiserlicher Herrschaft – politische Zersplitterung machte Juden verwundbarer.
+- [Ein erster „hansischer“ Moment: Lübeck, die „Seestädte“ und die Frühformen der hansischen Konsensbildung im späten 13. Jahrhundert](./quellen/boestad-2024-ein-erster-hansischer-moment-luebeck-die.md) – Boestad (2024). Schon im späten 13. Jh. traten Lübeck und verbündete ‚Seestädte‘ gemeinsam auf (z. B. Handelsblockaden) – ein früher, vorhansischer Raum politischer Abstimmung.
+
+**Frühe Neuzeit**
+
+- [Printing and Protestants: An Empirical Test of the Role of Printing in the Reformation](./quellen/rubin-2014-printing-and-protestants-an-empirical-test.md) – Rubin (2014). Städte mit einer Druckerpresse bis 1500 wurden um mindestens 29 Prozentpunkte wahrscheinlicher bis 1600 protestantisch.
+- [A time to print, a time to reform](./quellen/boerner-2021-a-time-to-print-a-time.md) – Boerner u. a. (2021). Städte mit öffentlichen Uhren hatten das technische Können für den Buchdruck – und förderten so indirekt die Reformation.
+- [Der Westfälische Frieden 1648](./quellen/westphal-2020-der-westfaelische-frieden-1648.md) – Westphal (2020). Der in Münster und Osnabrück ausgehandelte Frieden beendete den Dreißigjährigen Krieg, sicherte den Reichsfrieden bis 1806 und wurde Vorbild für spätere europäische Friedenskongresse.
+- [Sovereignty, International Relations, and the Westphalian Myth](./quellen/osiander-2001-sovereignty-international-relations-and-the-westphalian.md) – Osiander (2001). Das Bild von 1648 als Geburtsstunde des souveränen Staatensystems ist ein Mythos des 19./20. Jh.; der Frieden bestätigte vielmehr die Ordnung des Heiligen Römischen Reiches.
+- [A Meta-Analysis Of Critiques Of Jonathan Israel's Radical Enlightenment](./quellen/eigenauer-2019-a-meta-analysis-of-critiques-of-jonathan.md) – Eigenauer (2019). Wertet die zahlreichen Kritiken an Israels These aus, moderne Werte wie Demokratie und Gleichheit gingen vor allem auf Spinozas radikale Aufklärung zurück.
+
+**Zeitalter der Revolutionen**
+
+- [The Mechanics of the Industrial Revolution](./quellen/kelly-2022-the-mechanics-of-the-industrial-revolution.md) – Kelly, Mokyr & Ó Gráda (2022). Industrialisierung entstand in englischen Grafschaften mit niedrigen Löhnen, aber hohem mechanischem Können; die Reallöhne im Norden stiegen deutlich.
+- [Dating the Great Divergence](./quellen/goldstone-2021-dating-the-great-divergence.md) – Goldstone (2021). Ein dauerhafter Wohlstandsvorsprung Nordwesteuropas gegenüber China und Italien entstand erst um 1800.
+- [The Industrial Revolution and the Great Divergence: recent findings from historical national accounting](./quellen/broadberry-2021-the-industrial-revolution-and-the-great.md) – Broadberry (2021). Großbritannien gelang im 18. Jahrhundert als erstem Land der Übergang zu modernem Wirtschaftswachstum, aufbauend auf früheren Wachstumsphasen.
+- [Origins of the French Revolution](./quellen/bossenga-2007-origins-of-the-french-revolution.md) – Bossenga (2007). Forschungsüberblick: Der Zusammenbruch des Ancien Régime hatte viele zusammenwirkende Ursachen – Widersprüche im Staat, Privilegien, Finanzkrise und neue öffentliche Meinung.
+- [Politische Rhetorik des März und Vormärz](./quellen/burkhardt-2019-politische-rhetorik-des-maerz-und-vormaerz.md) – Burkhardt (2019). Untersucht die politische Sprache von Vormärz und Revolution 1848, vor allem die Debatten der Frankfurter Nationalversammlung: Schlagwörter, Metaphern, Zwischenrufe und Pathos.
+- [The Herero Genocide](./quellen/haeussler-2021-the-herero-genocide.md) – Häußler (2021). Auf Basis neuer Archivquellen zeigt die Studie, dass der Völkermord an den Herero aus Schwäche und militärischem Scheitern des deutschen Kolonialstaats erwuchs.
+
+**Zeitalter der Weltkriege**
+
+- [Austerity and the Rise of the Nazi Party](./quellen/galofre-vila-2021-austerity-and-the-rise-of-the.md) – Galofré-Vilà u. a. (2021). Wo die Sparpolitik 1930–1933 stärker kürzte, erzielte die NSDAP höhere Stimmenanteile.
+- [Ordinary Economic Voting Behavior in the Extraordinary Election of Adolf Hitler](./quellen/king-2008-ordinary-economic-voting-behavior-in-the.md) – King u. a. (2008). Nicht Arbeitslose wählten vor allem NSDAP, sondern von der Krise getroffene Selbstständige und Bauern; Arbeitslose wandten sich eher der KPD zu.
+- [1914: The German War?](./quellen/neilson-2014-1914-the-german-war.md) – Neilson (2014). Bilanz der hundertjährigen Debatte über die Ursachen des Ersten Weltkriegs: Rüstungswettläufe, Bündnisse und neue Deutungen der Julikrise im Vergleich.
+- [The Wannsee Conference, the Fate of German Jews, and Hitler's Decision in Principle to Exterminate All European Jews](./quellen/gerlach-1998-the-wannsee-conference-the-fate-of.md) – Gerlach (1998). Gerlach deutet die Wannsee-Konferenz im Licht einer Grundsatzentscheidung Hitlers vom Dezember 1941, alle europäischen Juden zu ermorden.
+- [The Wannsee Conference in 1942 and the National Socialist living space dystopia](./quellen/wolf-2015-the-wannsee-conference-in-1942-and.md) – Wolf (2015). Ordnet die Wannsee-Konferenz in die NS-Germanisierungs- und Siedlungspolitik im Osten ein; das Protokoll sei wörtlich als Plan der ‚Vernichtung durch Arbeit‘ zu lesen.
+
+**Kalter Krieg**
+
+- [The Separation and Reunification of Germany: Rethinking a Natural Experiment Interpretation](./quellen/becker-2020-the-separation-and-reunification-of-germany.md) – Becker u. a. (2020). Ost- und Westdeutschland unterschieden sich schon vor 1945; zudem floh ein ausgewähltes Fünftel der Bevölkerung vor 1961 in den Westen.
+- [The Economic Consequences of Geopolitical Fragmentation: Evidence from the Cold War](./quellen/campos-2024-the-economic-consequences-of-geopolitical-fragmentation.md) – Campos u. a. (2024). Der Eiserne Vorhang wirkte 1951 wie ein Zoll von 48 % und halbierte den Ost-West-Handel ungefähr (Arbeitspapier).
+- [Cold War II: The Eisenhower Administration, the Bandung Conference, and the Reperiodization of the Postwar Era](./quellen/parker-2006-cold-war-ii-the-eisenhower-administration.md) – Parker (2006). Die Dekolonisation der ‚Dritten Welt‘ und die Bandung-Konferenz 1955 veränderten den Kalten Krieg; der Ost-West-Konflikt verflocht sich mit dem Nord-Süd-Gegensatz.
+- [The Dynamics of Informational Cascades: The Monday Demonstrations in Leipzig, East Germany, 1989–91](./quellen/lohmann-1994-the-dynamics-of-informational-cascades-the.md) – Lohmann (1994). Die Leipziger Montagsdemonstrationen wirkten als Informationskaskade: Sie machten die verborgene Unzufriedenheit öffentlich und untergruben so die Legitimität des SED-Regimes.
+- [End Game: The 1989 Revolution in East Germany](./quellen/kowalczuk-2022-end-game-the-1989-revolution-in.md) – Kowalczuk (2022). Darstellung des Herbstes 1989 ‚von unten‘: Alltagsfrust, wirtschaftlicher Niedergang und Massenproteste in der DDR bis zur ersten freien Volkskammerwahl im März 1990.
+
+**Zeitgeschichte seit 1991**
+
+- [The China Shock: Learning from Labor-Market Adjustment to Large Changes in Trade](./quellen/autor-2016-the-china-shock-learning-from-labor-market.md) – Autor, Dorn & Hanson (2016). Chinas Aufstieg zum Exportweltmeister kostete in betroffenen US-Regionen dauerhaft Arbeitsplätze und Einkommen.
+- [The Trade Origins of Economic Nationalism: Import Competition and Voting Behavior in Western Europe](./quellen/colantone-2018-the-trade-origins-of-economic-nationalism.md) – Colantone & Stanig (2018). In 15 westeuropäischen Ländern stärkte die Importkonkurrenz aus China nationalistische und rechtsradikale Parteien.
+- [Zeitenwende: German Foreign Policy Change in the Wake of Russia's War Against Ukraine](./quellen/mello-2024-zeitenwende-german-foreign-policy-change-in.md) – Mello (2024). Die nach dem russischen Angriff 2022 ausgerufene ‚Zeitenwende‘ ist ein echter Kurswechsel deutscher Sicherheitspolitik, bleibt aber umstritten und in der Umsetzung lückenhaft.
+- [How the war in Ukraine has transformed the EU’s Common Foreign and Security Policy](./quellen/genini-2025-how-the-war-in-ukraine-has.md) – Genini (2025). Der Ukrainekrieg zwang die EU zu neuen Strategien, Missionen und Rüstungsprogrammen, offenbarte aber Schwächen bei Entscheidungsstrukturen, Einsatzfähigkeit und Finanzen.
+- [A systematic review of worldwide causal and correlational evidence on digital media and democracy](./quellen/lorenz-spreen-2022-a-systematic-review-of-worldwide-causal.md) – Lorenz-Spreen u. a. (2022). Auswertung von 496 Studien: Digitale Medien fördern Beteiligung und Information, gehen in etablierten Demokratien aber mit sinkendem Vertrauen, Populismus und Polarisierung einher.
+
+## Sonstige Seiten
+
+- [Überblick (Synthese)](overview.md)
+- [Log](log.md)
+- [Schema & Konventionen](SCHEMA.md)
+- [Konfiguration](config.md)

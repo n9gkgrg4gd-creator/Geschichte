@@ -1,0 +1,49 @@
+---
+title: "Reconstructing the Roman Republic: An Ancient Political Culture and Modern Research"
+slug: "hoelkeskamp-2010-reconstructing-the-roman-republic-an-ancient"
+type: "source"
+date_ingested: "2026-12-20"
+original_file: "daten.js (FORSCHUNG.antike)"
+authors: ["Hölkeskamp"]
+year: 2010
+journal: "Princeton University Press"
+url: "https://consensus.app/papers/details/w:6d4ae62c-50bf-4de2-b543-78ac865a1dfc/"
+epoche: "epochen/antike"
+tags: ["antike", "forschung", "consensus"]
+related_concepts: ["begriffe/res-publica"]
+related_entities: []
+---
+
+# Reconstructing the Roman Republic: An Ancient Political Culture and Modern Research
+
+**Studie** · Hölkeskamp (2010) · *Princeton University Press* · Epoche: [Antike](../epochen/antike.md)
+
+## Zusammenfassung
+
+Fachstudie von Hölkeskamp aus dem Jahr 2010, erschienen in *Princeton University Press*. Sie ist in der Wissensdatenbank der Epoche [Antike](../epochen/antike.md) zugeordnet und wurde über Consensus gefunden. Die Wissensdatenbank fasst ihre Kernaussage so zusammen: Gegen die These einer ‚römischen Demokratie‘ verteidigt Hölkeskamp die Republik als eigentümlich aristokratisch-oligarchische politische Kultur, geprägt von Wettbewerb, Werten und Ritualen der Nobilität.
+
+## Kernaussagen
+
+- Gegen die These einer ‚römischen Demokratie‘ verteidigt Hölkeskamp die Republik als eigentümlich aristokratisch-oligarchische politische Kultur, geprägt von Wettbewerb, Werten und Ritualen der Nobilität.
+
+## Verbindungen zum Wiki
+
+- Epoche: [Antike](../epochen/antike.md)
+- Begriff: [Res publica](../begriffe/res-publica.md)
+- Weitere Studie zur Epoche: [Climate Change during and after the Roman Empire](./mccormick-2012-climate-change-during-and-after-the.md)
+- Weitere Studie zur Epoche: [Climate change, society, and pandemic disease in Roman Italy between 200 BCE and 600 CE](./zonneveld-2024-climate-change-society-and-pandemic-disease.md)
+- Weitere Studie zur Epoche: [Plagues, climate change, and the end of an empire: A response to Kyle Harper’s The Fate of Rome](./haldon-2018-plagues-climate-change-and-the-end.md)
+- Weitere Studie zur Epoche: [Politics in the Roman Republic](./mouritsen-2017-politics-in-the-roman-republic.md)
+- Weitere Studie zur Epoche: [Cleisthenes’ Choice: The Emergence of Direct Democracy in Ancient Athens](./tridimas-2011-cleisthenes-choice-the-emergence-of-direct.md)
+
+## Offene Fragen
+
+- Die Wissensdatenbank enthält nur die Kernaussage. Methode, Datengrundlage und Einschränkungen der Studie sind im Original nachzulesen.
+
+## Original
+
+- [Reconstructing the Roman Republic: An Ancient Political Culture and Modern Research](https://consensus.app/papers/details/w:6d4ae62c-50bf-4de2-b543-78ac865a1dfc/) (Consensus)
+
+---
+
+[Startseite](../index.md) · [Antike](../epochen/antike.md)

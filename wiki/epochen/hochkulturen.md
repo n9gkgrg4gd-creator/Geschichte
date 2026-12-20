@@ -1,0 +1,80 @@
+---
+title: "Frühe Hochkulturen"
+slug: "hochkulturen"
+type: "epoch"
+reihenfolge: 2
+zeitraum: "ca. 3200 – ca. 800 v. Chr."
+von: -3200
+bis: -800
+tags: ["epoche"]
+original_file: "daten.js"
+related_entities: ["personen/gilgamesch", "personen/sargon-von-akkad", "personen/hammurapi", "personen/hatschepsut", "personen/echnaton", "personen/ramses-ii"]
+related_concepts: ["begriffe/hochkultur", "begriffe/keilschrift", "begriffe/pharao", "begriffe/zikkurat", "begriffe/bronzezeit", "begriffe/stadtstaat"]
+related_sources: ["quellen/knapp-2015-crisis-in-context-the-end-of", "quellen/kaniewski-2013-environmental-roots-of-the-late-bronze", "quellen/langgut-2013-climate-and-the-late-bronze-collapse", "quellen/kelley-2024-seals-and-signs-tracing-the-origins", "quellen/matthews-2018-cultic-resilience-and-inter-city-engagement-at", "quellen/moreno-2023-pharaonic-egypt-a-singular-pathway-to"]
+---
+
+# Frühe Hochkulturen
+
+**Zeitraum:** ca. 3200 – ca. 800 v. Chr. · Epoche 2 von 11 · [Startseite](../index.md)
+
+## Überblick
+
+An großen Flüssen – Euphrat und Tigris, Nil, Indus, Gelber Fluss – entstehen die ersten Städte und Staaten. Mit der Schrift beginnt die Geschichte im engeren Sinn: Verwaltung, Gesetze und Mythen werden aufgezeichnet.
+
+## Merkmale
+
+- Bewässerungslandwirtschaft erzeugt Überschüsse und ermöglicht Arbeitsteilung.
+- Herrscher mit religiöser Legitimation, Beamte, Priester und Schreiber.
+- Erfindung von Schrift, Kalender, Mathematik und monumentaler Architektur.
+- Bronze wird zum wichtigsten Werkstoff; Fernhandel verbindet die Reiche.
+- Um 1200 v. Chr. brechen viele Reiche im östlichen Mittelmeerraum zusammen.
+
+## Blick auf die Welt
+
+In Mitteleuropa herrscht die schriftlose Bronzezeit (Himmelsscheibe von Nebra, ca. 1600 v. Chr.); in Mittelamerika entsteht ab etwa 1200 v. Chr. die Kultur der Olmeken.
+
+## Ereignisse
+
+| Datum | Ereignis |
+| --- | --- |
+| ca. 3200 v. Chr. | Keilschrift in Uruk (Sumer) – eine der ältesten Schriften der Welt. |
+| ca. 3100 v. Chr. | Vereinigung von Ober- und Unterägypten; Hieroglyphenschrift. |
+| ca. 2580–2560 v. Chr. | Bau der Cheops-Pyramide in Gizeh. |
+| ca. 2600–1900 v. Chr. | Blütezeit der Induskultur mit planmäßig angelegten Städten wie Mohenjo-Daro. |
+| ca. 2330 v. Chr. | Sargon von Akkad gründet das erste mesopotamische Großreich. |
+| ca. 1754 v. Chr. | Codex Hammurapi: eine der ältesten erhaltenen Gesetzessammlungen. |
+| ca. 1600 v. Chr. | Shang-Dynastie in China; Orakelknochen mit früher chinesischer Schrift. |
+| 1274 v. Chr. | Schlacht bei Kadesch zwischen Ägypten und den Hethitern; um 1259 folgt ein Friedensvertrag. |
+| ca. 1200 v. Chr. | Zusammenbruch der Bronzezeit-Reiche im östlichen Mittelmeer („Seevölker“). |
+| ca. 1050 v. Chr. | Phönizisches Alphabet – Vorläufer des griechischen und lateinischen Alphabets. |
+
+## Köpfe & Funde
+
+- [Gilgamesch](../personen/gilgamesch.md) (sagenhaft, ca. 2700 v. Chr.) – König von Uruk und Held des Gilgamesch-Epos, einer der ältesten Dichtungen.
+- [Sargon von Akkad](../personen/sargon-von-akkad.md) (reg. ca. 2334–2279 v. Chr.) – Gründer des Akkadischen Reiches, gilt als erster Großreichsherrscher.
+- [Hammurapi](../personen/hammurapi.md) (reg. ca. 1792–1750 v. Chr.) – König von Babylon; ließ seine Gesetze auf einer Stele veröffentlichen.
+- [Hatschepsut](../personen/hatschepsut.md) (reg. ca. 1479–1458 v. Chr.) – Eine der wenigen Frauen, die als Pharao herrschten; Handelsexpedition nach Punt.
+- [Echnaton](../personen/echnaton.md) (reg. ca. 1353–1336 v. Chr.) – Pharao, der den Sonnengott Aton zum alleinigen Gott erhob; Gemahl Nofretetes.
+- [Ramses II.](../personen/ramses-ii.md) (reg. ca. 1279–1213 v. Chr.) – Pharao mit gewaltiger Bautätigkeit (Abu Simbel); kämpfte bei Kadesch.
+
+## Begriffe
+
+- [Hochkultur](../begriffe/hochkultur.md) – Gesellschaft mit Städten, Staat, Schrift, Arbeitsteilung und monumentalen Bauten.
+- [Keilschrift](../begriffe/keilschrift.md) – In Ton gedrückte Schrift Mesopotamiens, über 3000 Jahre in Gebrauch.
+- [Pharao](../begriffe/pharao.md) – Titel des ägyptischen Königs, der als Sohn des Sonnengottes galt.
+- [Zikkurat](../begriffe/zikkurat.md) – Stufentempel der mesopotamischen Städte.
+- [Bronzezeit](../begriffe/bronzezeit.md) – Epoche, in der Bronze (Kupfer und Zinn) der wichtigste Werkstoff für Waffen und Werkzeuge war.
+- [Stadtstaat](../begriffe/stadtstaat.md) – Unabhängiger Staat, der aus einer Stadt und ihrem Umland besteht – etwa Ur oder Uruk.
+
+## Forschung
+
+- [Crisis in Context: The End of the Late Bronze Age in the Eastern Mediterranean](../quellen/knapp-2015-crisis-in-context-the-end-of.md) – Knapp & Manning (2015), *American Journal of Archaeology*. Überblick über die Erklärungen für den Zusammenbruch um 1200 v. Chr.: Es gibt keine einzelne Ursache, sondern viele, regional verschiedene Entwicklungen.
+- [Environmental Roots of the Late Bronze Age Crisis](../quellen/kaniewski-2013-environmental-roots-of-the-late-bronze.md) – Kaniewski u. a. (2013), *PLoS ONE*. Klimadaten aus Zypern verbinden eine abrupte Dürre mit Hungersnöten, den Angriffen der Seevölker und dem Zerfall der Reiche.
+- [Climate and the Late Bronze Collapse: New Evidence from the Southern Levant](../quellen/langgut-2013-climate-and-the-late-bronze-collapse.md) – Langgut u. a. (2013), *Tel Aviv*. Pollen aus dem See Genezareth belegen die trockenste Phase der Bronze- und Eisenzeit zwischen etwa 1250 und 1100 v. Chr.
+- [Seals and signs: tracing the origins of writing in ancient South-west Asia](../quellen/kelley-2024-seals-and-signs-tracing-the-origins.md) – Kelley u. a. (2024), *Antiquity*. Motive auf vorschriftlichen Rollsiegeln des 4. Jahrtausends v. Chr. (Transport von Gefäßen und Textilien) sind Vorläufer grundlegender Zeichen der proto-keilschriftlichen Schrift.
+- [Cultic resilience and inter-city engagement at the dawn of urban history: protohistoric Mesopotamia and the ‘city seals’, 3200–2750 BC](../quellen/matthews-2018-cultic-resilience-and-inter-city-engagement-at.md) – Matthews u. a. (2018), *World Archaeology*. ‚Städtesiegel‘ mit Namen mesopotamischer Städte auf frühen Tontafeln gelten als ältester Beleg für Zusammenarbeit zwischen Städten in der Frühzeit des Urbanismus.
+- [Pharaonic Egypt: a Singular Pathway to Statehood in the Early Bronze Age](../quellen/moreno-2023-pharaonic-egypt-a-singular-pathway-to.md) – Moreno García (2023), *Old World: Journal of Ancient Africa and Eurasia*. Ägyptens Staatlichkeit schwankte über Jahrtausende zwischen Zentralstaat, Städtebünden und Regionalreichen; Kontrolle über Handel und Güterströme war dabei ein entscheidender Faktor.
+
+---
+
+← [Ur- und Frühgeschichte](./urgeschichte.md) · [Startseite](../index.md) · [Antike](./antike.md) →

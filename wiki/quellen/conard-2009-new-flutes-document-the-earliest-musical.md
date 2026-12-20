@@ -1,0 +1,49 @@
+---
+title: "New flutes document the earliest musical tradition in southwestern Germany"
+slug: "conard-2009-new-flutes-document-the-earliest-musical"
+type: "source"
+date_ingested: "2026-12-20"
+original_file: "daten.js (FORSCHUNG.urgeschichte)"
+authors: ["Conard u. a."]
+year: 2009
+journal: "Nature"
+url: "https://consensus.app/papers/details/w:64f817df-8c03-411f-88cc-92909f64f769/"
+epoche: "epochen/urgeschichte"
+tags: ["urgeschichte", "forschung", "consensus"]
+related_concepts: ["begriffe/palaeolithikum"]
+related_entities: []
+---
+
+# New flutes document the earliest musical tradition in southwestern Germany
+
+**Studie** · Conard u. a. (2009) · *Nature* · Epoche: [Ur- und Frühgeschichte](../epochen/urgeschichte.md)
+
+## Zusammenfassung
+
+Fachstudie von Conard u. a. aus dem Jahr 2009, erschienen in *Nature*. Sie ist in der Wissensdatenbank der Epoche [Ur- und Frühgeschichte](../epochen/urgeschichte.md) zugeordnet und wurde über Consensus gefunden. Die Wissensdatenbank fasst ihre Kernaussage so zusammen: Flöten aus Knochen und Mammutelfenbein aus Höhlen der Schwäbischen Alb belegen eine etablierte Musiktradition schon vor über 35 000 Jahren, als moderne Menschen Europa besiedelten.
+
+## Kernaussagen
+
+- Flöten aus Knochen und Mammutelfenbein aus Höhlen der Schwäbischen Alb belegen eine etablierte Musiktradition schon vor über 35 000 Jahren, als moderne Menschen Europa besiedelten.
+
+## Verbindungen zum Wiki
+
+- Epoche: [Ur- und Frühgeschichte](../epochen/urgeschichte.md)
+- Begriff: [Paläolithikum](../begriffe/palaeolithikum.md)
+- Weitere Studie zur Epoche: [Genomic insights into the origin of farming in the ancient Near East](./lazaridis-2016-genomic-insights-into-the-origin-of.md)
+- Weitere Studie zur Epoche: [The genomic origins of the world’s first farmers](./marchi-2022-the-genomic-origins-of-the-worlds.md)
+- Weitere Studie zur Epoche: [The Ant and the Grasshopper: Seasonality and the Invention of Agriculture](./matranga-2024-the-ant-and-the-grasshopper-seasonality.md)
+- Weitere Studie zur Epoche: [Massive migration from the steppe was a source for Indo-European languages in Europe](./haak-2015-massive-migration-from-the-steppe-was.md)
+- Weitere Studie zur Epoche: [Blasinstrumente aus dem europäischen Jungpaläolithikum. Fundmaterial, Interpretation und musikwissenschaftliche Aspekte](./praxmarer-2019-blasinstrumente-aus-dem-europaeischen-jungpalaeolithikum-fundmaterial.md)
+
+## Offene Fragen
+
+- Die Wissensdatenbank enthält nur die Kernaussage. Methode, Datengrundlage und Einschränkungen der Studie sind im Original nachzulesen.
+
+## Original
+
+- [New flutes document the earliest musical tradition in southwestern Germany](https://consensus.app/papers/details/w:64f817df-8c03-411f-88cc-92909f64f769/) (Consensus)
+
+---
+
+[Startseite](../index.md) · [Ur- und Frühgeschichte](../epochen/urgeschichte.md)

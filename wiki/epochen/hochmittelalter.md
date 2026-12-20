@@ -1,0 +1,81 @@
+---
+title: "Hochmittelalter"
+slug: "hochmittelalter"
+type: "epoch"
+reihenfolge: 5
+zeitraum: "ca. 1050 – 1250"
+von: 1050
+bis: 1250
+tags: ["epoche"]
+original_file: "daten.js"
+related_entities: ["personen/papst-gregor-vii", "personen/heinrich-iv", "personen/hildegard-von-bingen", "personen/friedrich-i-barbarossa", "personen/saladin", "personen/dschingis-khan", "personen/friedrich-ii"]
+related_concepts: ["begriffe/investiturstreit", "begriffe/kreuzzuege", "begriffe/rittertum", "begriffe/scholastik", "begriffe/gotik", "begriffe/stadtluft-macht-frei"]
+related_sources: ["quellen/ljungqvist-2020-climate-and-society-in-european-history", "quellen/buringh-2021-the-population-of-european-cities-from", "quellen/miller-2009-the-crisis-in-the-investiture-crisis", "quellen/kj-r-2019-conquests-family-traditions-and-the-first", "quellen/de-2023-the-rule-of-law-in-cities"]
+---
+
+# Hochmittelalter
+
+**Zeitraum:** ca. 1050 – 1250 · Epoche 5 von 11 · [Startseite](../index.md)
+
+## Überblick
+
+Europa wächst: Die Bevölkerung nimmt zu, Wälder werden gerodet, Städte gegründet. Kaiser und Papst ringen um die Vorherrschaft, Ritter ziehen auf Kreuzzüge. Gotische Kathedralen und die ersten Universitäten entstehen.
+
+## Merkmale
+
+- Konflikt zwischen geistlicher und weltlicher Macht (Investiturstreit).
+- Kreuzzüge in das Heilige Land, nach Spanien und gegen „Ketzer“.
+- Aufblühen der Städte mit eigenem Recht, Märkten und Bürgertum.
+- Höfische Kultur: Rittertum, Minnesang, Epen wie das Nibelungenlied.
+- Scholastik und Universitäten verbinden Glauben und Vernunft.
+
+## Blick auf die Welt
+
+Dschingis Khan begründet das Mongolische Reich, das größte zusammenhängende Landreich der Geschichte; in China blüht die Song-Dynastie mit Buchdruck und Papiergeld.
+
+## Ereignisse
+
+| Datum | Ereignis |
+| --- | --- |
+| 1054 | Morgenländisches Schisma: Trennung von West- und Ostkirche. |
+| 1066 | Schlacht bei Hastings: Die Normannen erobern England. |
+| 1077 | Gang nach Canossa: Heinrich IV. bittet Papst Gregor VII. um Lösung vom Bann. |
+| 1096–1099 | Erster Kreuzzug; 1099 Eroberung Jerusalems mit einem Massaker an der Bevölkerung. |
+| 1122 | Wormser Konkordat beendet den Investiturstreit. |
+| um 1140 | Chor der Abteikirche Saint-Denis – Beginn der Gotik. |
+| um 1200 | Universitäten in Bologna, Paris und Oxford entstehen. |
+| 1187 | Saladin erobert Jerusalem zurück. |
+| 1204 | Der Vierte Kreuzzug plündert das christliche Konstantinopel. |
+| 1206 | Temüdschin wird als Dschingis Khan Herrscher aller Mongolen. |
+| 1215 | Magna Carta: Der englische König muss Rechte des Adels anerkennen. |
+
+## Köpfe & Funde
+
+- [Papst Gregor VII.](../personen/papst-gregor-vii.md) (ca. 1025–1085) – Reformpapst, beanspruchte den Vorrang der Kirche vor dem Kaiser.
+- [Heinrich IV.](../personen/heinrich-iv.md) (1050–1106) – Römisch-deutscher Kaiser, Gegenspieler Gregors im Investiturstreit.
+- [Hildegard von Bingen](../personen/hildegard-von-bingen.md) (1098–1179) – Äbtissin, Mystikerin, Komponistin und Naturkundlerin.
+- [Friedrich I. Barbarossa](../personen/friedrich-i-barbarossa.md) (ca. 1122–1190) – Staufischer Kaiser; ertrank auf dem Dritten Kreuzzug.
+- [Saladin](../personen/saladin.md) (1137/38–1193) – Sultan von Ägypten und Syrien, eroberte Jerusalem 1187.
+- [Dschingis Khan](../personen/dschingis-khan.md) (ca. 1162–1227) – Einte die mongolischen Stämme und begründete ein Weltreich.
+- [Friedrich II.](../personen/friedrich-ii.md) (1194–1250) – Staufischer Kaiser in Sizilien, hochgebildet; erlangte Jerusalem 1229 durch Verhandlungen.
+
+## Begriffe
+
+- [Investiturstreit](../begriffe/investiturstreit.md) – Streit zwischen Papst und Kaiser darüber, wer Bischöfe einsetzen darf.
+- [Kreuzzüge](../begriffe/kreuzzuege.md) – Von der Kirche ausgerufene Kriegszüge, vor allem zur Eroberung Jerusalems (1096–1291).
+- [Rittertum](../begriffe/rittertum.md) – Stand berittener Krieger mit eigenem Ehrenkodex und höfischer Kultur.
+- [Scholastik](../begriffe/scholastik.md) – Wissenschaftliche Methode, die christliche Lehre mit der Logik des Aristoteles durchdringt.
+- [Gotik](../begriffe/gotik.md) – Baustil mit Spitzbögen, Strebewerk und großen Glasfenstern.
+- [Stadtluft macht frei](../begriffe/stadtluft-macht-frei.md) – Rechtsgrundsatz: Wer Jahr und Tag in einer Stadt lebte, wurde frei von seinem Grundherrn.
+
+## Forschung
+
+- [Climate and society in European history](../quellen/ljungqvist-2020-climate-and-society-in-european-history.md) – Ljungqvist u. a. (2020), *WIREs Climate Change*. Auswertung von 165 Studien zu Klima und Gesellschaft in Europa 700–1815; warnt vor zu einfachen Ursache-Wirkungs-Schlüssen.
+- [The Population of European Cities from 700 to 2000](../quellen/buringh-2021-the-population-of-european-cities-from.md) – Buringh (2021), *Research Data Journal for the Humanities and Social Sciences*. Datensatz mit Einwohnerzahlen von über 2200 europäischen Städten – zeigt das Städtewachstum seit dem Hochmittelalter.
+- [The Crisis in the Investiture Crisis Narrative](../quellen/miller-2009-the-crisis-in-the-investiture-crisis.md) – Miller (2009), *History Compass*. Neuere Forschung löst Canossa von der Frage der Laieninvestitur; die Autorin fordert eine neue Deutung des Investiturstreits jenseits konfessioneller Sichtweisen.
+- [Conquests, family traditions and the First Crusade](../quellen/kj-r-2019-conquests-family-traditions-and-the-first.md) – Kjær (2019), *Journal of Medieval History*. Viele Teilnehmer des Ersten Kreuzzugs folgten Vorbildern ihrer Väter (Sizilien 1061, England 1066, Iberien); Eroberungsträume waren wohl so wichtig wie religiöse Motive.
+- [The Rule of Law in Cities of the Medieval Low Countries: Community-Building in Context](../quellen/de-2023-the-rule-of-law-in-cities.md) – De ruysscher (2023), *Hague Journal on the Rule of Law*. Städte des 12./13. Jh. verstanden sich als ‚Kommunen‘; frühe Rechtsstaatsideen, Gilden, Räte und Bürgermeister prägten die städtische Gemeinschaftsbildung.
+
+---
+
+← [Frühmittelalter](./fruehmittelalter.md) · [Startseite](../index.md) · [Spätmittelalter](./spaetmittelalter.md) →

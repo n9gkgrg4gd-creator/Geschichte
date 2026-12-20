@@ -1,0 +1,49 @@
+---
+title: "Climate and the Late Bronze Collapse: New Evidence from the Southern Levant"
+slug: "langgut-2013-climate-and-the-late-bronze-collapse"
+type: "source"
+date_ingested: "2026-12-20"
+original_file: "daten.js (FORSCHUNG.hochkulturen)"
+authors: ["Langgut u. a."]
+year: 2013
+journal: "Tel Aviv"
+url: "https://consensus.app/papers/details/w:8d32b830-4e45-443a-a824-5ec640214dc9/"
+epoche: "epochen/hochkulturen"
+tags: ["hochkulturen", "forschung", "consensus"]
+related_concepts: ["begriffe/bronzezeit"]
+related_entities: []
+---
+
+# Climate and the Late Bronze Collapse: New Evidence from the Southern Levant
+
+**Studie** · Langgut u. a. (2013) · *Tel Aviv* · Epoche: [Frühe Hochkulturen](../epochen/hochkulturen.md)
+
+## Zusammenfassung
+
+Fachstudie von Langgut u. a. aus dem Jahr 2013, erschienen in *Tel Aviv*. Sie ist in der Wissensdatenbank der Epoche [Frühe Hochkulturen](../epochen/hochkulturen.md) zugeordnet und wurde über Consensus gefunden. Die Wissensdatenbank fasst ihre Kernaussage so zusammen: Pollen aus dem See Genezareth belegen die trockenste Phase der Bronze- und Eisenzeit zwischen etwa 1250 und 1100 v. Chr.
+
+## Kernaussagen
+
+- Pollen aus dem See Genezareth belegen die trockenste Phase der Bronze- und Eisenzeit zwischen etwa 1250 und 1100 v. Chr.
+
+## Verbindungen zum Wiki
+
+- Epoche: [Frühe Hochkulturen](../epochen/hochkulturen.md)
+- Begriff: [Bronzezeit](../begriffe/bronzezeit.md)
+- Weitere Studie zur Epoche: [Crisis in Context: The End of the Late Bronze Age in the Eastern Mediterranean](./knapp-2015-crisis-in-context-the-end-of.md)
+- Weitere Studie zur Epoche: [Environmental Roots of the Late Bronze Age Crisis](./kaniewski-2013-environmental-roots-of-the-late-bronze.md)
+- Weitere Studie zur Epoche: [Seals and signs: tracing the origins of writing in ancient South-west Asia](./kelley-2024-seals-and-signs-tracing-the-origins.md)
+- Weitere Studie zur Epoche: [Cultic resilience and inter-city engagement at the dawn of urban history: protohistoric Mesopotamia and the ‘city seals’, 3200–2750 BC](./matthews-2018-cultic-resilience-and-inter-city-engagement-at.md)
+- Weitere Studie zur Epoche: [Pharaonic Egypt: a Singular Pathway to Statehood in the Early Bronze Age](./moreno-2023-pharaonic-egypt-a-singular-pathway-to.md)
+
+## Offene Fragen
+
+- Die Wissensdatenbank enthält nur die Kernaussage. Methode, Datengrundlage und Einschränkungen der Studie sind im Original nachzulesen.
+
+## Original
+
+- [Climate and the Late Bronze Collapse: New Evidence from the Southern Levant](https://consensus.app/papers/details/w:8d32b830-4e45-443a-a824-5ec640214dc9/) (Consensus)
+
+---
+
+[Startseite](../index.md) · [Frühe Hochkulturen](../epochen/hochkulturen.md)

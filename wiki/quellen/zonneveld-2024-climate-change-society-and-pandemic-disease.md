@@ -1,0 +1,50 @@
+---
+title: "Climate change, society, and pandemic disease in Roman Italy between 200 BCE and 600 CE"
+slug: "zonneveld-2024-climate-change-society-and-pandemic-disease"
+type: "source"
+date_ingested: "2026-12-20"
+original_file: "daten.js (FORSCHUNG.antike)"
+authors: ["Zonneveld u. a."]
+year: 2024
+journal: "Science Advances"
+url: "https://consensus.app/papers/details/w:a43e631f-a7ac-4fa1-83da-5fb1f9b8eb79/"
+epoche: "epochen/antike"
+tags: ["antike", "forschung", "consensus"]
+related_concepts: []
+related_entities: []
+---
+
+# Climate change, society, and pandemic disease in Roman Italy between 200 BCE and 600 CE
+
+**Studie** · Zonneveld u. a. (2024) · *Science Advances* · Epoche: [Antike](../epochen/antike.md)
+
+## Zusammenfassung
+
+Fachstudie von Zonneveld u. a. aus dem Jahr 2024, erschienen in *Science Advances*. Sie ist in der Wissensdatenbank der Epoche [Antike](../epochen/antike.md) zugeordnet und wurde über Consensus gefunden. Die Wissensdatenbank fasst ihre Kernaussage so zusammen: Kalte Phasen um 160–180, 245–275 und nach 530 n. Chr. fallen mit großen Seuchen im Römischen Reich zusammen.
+
+## Kernaussagen
+
+- Kalte Phasen um 160–180, 245–275 und nach 530 n. Chr. fallen mit großen Seuchen im Römischen Reich zusammen.
+
+## Verbindungen zum Wiki
+
+- Epoche: [Antike](../epochen/antike.md)
+- Weitere Studie zur Epoche: [Climate Change during and after the Roman Empire](./mccormick-2012-climate-change-during-and-after-the.md)
+- Weitere Studie zur Epoche: [Reconstructing the Roman Republic: An Ancient Political Culture and Modern Research](./hoelkeskamp-2010-reconstructing-the-roman-republic-an-ancient.md)
+- Weitere Studie zur Epoche: [Politics in the Roman Republic](./mouritsen-2017-politics-in-the-roman-republic.md)
+- Weitere Studie zur Epoche: [Cleisthenes’ Choice: The Emergence of Direct Democracy in Ancient Athens](./tridimas-2011-cleisthenes-choice-the-emergence-of-direct.md)
+
+> [!contradiction] Gegenposition zu [Plagues, climate change, and the end of an empire: A response to Kyle Harper’s The Fate of Rome](./haldon-2018-plagues-climate-change-and-the-end.md) – Thema: Rolle von Klima und Seuchen beim Untergang Roms („Kritische Gegenstimme: Klima und Seuchen allein erklären den Untergang Roms nicht“). Die Wissensdatenbank nennt beide Positionen; das Wiki entscheidet den Streit nicht.
+
+## Offene Fragen
+
+- Die Wissensdatenbank enthält nur die Kernaussage. Methode, Datengrundlage und Einschränkungen der Studie sind im Original nachzulesen.
+- Wie ist die Gegenposition innerhalb der Forschung zu gewichten? (siehe Callout oben)
+
+## Original
+
+- [Climate change, society, and pandemic disease in Roman Italy between 200 BCE and 600 CE](https://consensus.app/papers/details/w:a43e631f-a7ac-4fa1-83da-5fb1f9b8eb79/) (Consensus)
+
+---
+
+[Startseite](../index.md) · [Antike](../epochen/antike.md)

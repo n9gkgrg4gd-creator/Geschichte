@@ -1,0 +1,48 @@
+---
+title: "End Game: The 1989 Revolution in East Germany"
+slug: "kowalczuk-2022-end-game-the-1989-revolution-in"
+type: "source"
+date_ingested: "2026-12-20"
+original_file: "daten.js (FORSCHUNG.kalter-krieg)"
+authors: ["Kowalczuk"]
+year: 2022
+journal: "Berghahn Books"
+url: "https://consensus.app/papers/details/w:82854b29-b32f-43f4-b972-4ea739df9069/"
+epoche: "epochen/kalter-krieg"
+tags: ["kalter-krieg", "forschung", "consensus"]
+related_concepts: ["begriffe/friedliche-revolution"]
+related_entities: []
+---
+
+# End Game: The 1989 Revolution in East Germany
+
+**Studie** · Kowalczuk (2022) · *Berghahn Books* · Epoche: [Kalter Krieg](../epochen/kalter-krieg.md)
+
+## Zusammenfassung
+
+Fachstudie von Kowalczuk aus dem Jahr 2022, erschienen in *Berghahn Books*. Sie ist in der Wissensdatenbank der Epoche [Kalter Krieg](../epochen/kalter-krieg.md) zugeordnet und wurde über Consensus gefunden. Die Wissensdatenbank fasst ihre Kernaussage so zusammen: Darstellung des Herbstes 1989 ‚von unten‘: Alltagsfrust, wirtschaftlicher Niedergang und Massenproteste in der DDR bis zur ersten freien Volkskammerwahl im März 1990.
+
+## Kernaussagen
+
+- Darstellung des Herbstes 1989 ‚von unten‘: Alltagsfrust, wirtschaftlicher Niedergang und Massenproteste in der DDR bis zur ersten freien Volkskammerwahl im März 1990.
+
+## Verbindungen zum Wiki
+
+- Epoche: [Kalter Krieg](../epochen/kalter-krieg.md)
+- Begriff: [Friedliche Revolution](../begriffe/friedliche-revolution.md)
+- Weitere Studie zur Epoche: [The Separation and Reunification of Germany: Rethinking a Natural Experiment Interpretation](./becker-2020-the-separation-and-reunification-of-germany.md)
+- Weitere Studie zur Epoche: [The Economic Consequences of Geopolitical Fragmentation: Evidence from the Cold War](./campos-2024-the-economic-consequences-of-geopolitical-fragmentation.md)
+- Weitere Studie zur Epoche: [Cold War II: The Eisenhower Administration, the Bandung Conference, and the Reperiodization of the Postwar Era](./parker-2006-cold-war-ii-the-eisenhower-administration.md)
+- Weitere Studie zur Epoche: [The Dynamics of Informational Cascades: The Monday Demonstrations in Leipzig, East Germany, 1989–91](./lohmann-1994-the-dynamics-of-informational-cascades-the.md)
+
+## Offene Fragen
+
+- Die Wissensdatenbank enthält nur die Kernaussage. Methode, Datengrundlage und Einschränkungen der Studie sind im Original nachzulesen.
+
+## Original
+
+- [End Game: The 1989 Revolution in East Germany](https://consensus.app/papers/details/w:82854b29-b32f-43f4-b972-4ea739df9069/) (Consensus)
+
+---
+
+[Startseite](../index.md) · [Kalter Krieg](../epochen/kalter-krieg.md)

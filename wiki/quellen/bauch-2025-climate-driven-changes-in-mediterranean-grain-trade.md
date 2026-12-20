@@ -1,0 +1,49 @@
+---
+title: "Climate-driven changes in Mediterranean grain trade … introduced the Black Death to medieval Europe"
+slug: "bauch-2025-climate-driven-changes-in-mediterranean-grain-trade"
+type: "source"
+date_ingested: "2026-12-20"
+original_file: "daten.js (FORSCHUNG.spaetmittelalter)"
+authors: ["Bauch u. a."]
+year: 2025
+journal: "Communications Earth & Environment"
+url: "https://consensus.app/papers/details/w:42d5416c-d619-4722-b050-f13edd79f1af/"
+epoche: "epochen/spaetmittelalter"
+tags: ["spaetmittelalter", "forschung", "consensus"]
+related_concepts: ["begriffe/schwarzer-tod"]
+related_entities: []
+---
+
+# Climate-driven changes in Mediterranean grain trade … introduced the Black Death to medieval Europe
+
+**Studie** · Bauch u. a. (2025) · *Communications Earth & Environment* · Epoche: [Spätmittelalter](../epochen/spaetmittelalter.md)
+
+## Zusammenfassung
+
+Fachstudie von Bauch u. a. aus dem Jahr 2025, erschienen in *Communications Earth & Environment*. Sie ist in der Wissensdatenbank der Epoche [Spätmittelalter](../epochen/spaetmittelalter.md) zugeordnet und wurde über Consensus gefunden. Die Wissensdatenbank fasst ihre Kernaussage so zusammen: Nach einer vulkanisch bedingten Kälte importierten Venedig und Genua 1347 Getreide vom Schwarzen Meer – und mit ihm die Pest.
+
+## Kernaussagen
+
+- Nach einer vulkanisch bedingten Kälte importierten Venedig und Genua 1347 Getreide vom Schwarzen Meer – und mit ihm die Pest.
+
+## Verbindungen zum Wiki
+
+- Epoche: [Spätmittelalter](../epochen/spaetmittelalter.md)
+- Begriff: [Schwarzer Tod](../begriffe/schwarzer-tod.md)
+- Weitere Studie zur Epoche: [A draft genome of Yersinia pestis from victims of the Black Death](./bos-2011-a-draft-genome-of-yersinia-pestis.md)
+- Weitere Studie zur Epoche: [Historical Y. pestis Genomes Reveal the European Black Death as the Source of Ancient and Modern Plague Pandemics](./spyrou-2016-historical-y-pestis-genomes-reveal-the.md)
+- Weitere Studie zur Epoche: [Die Pest und die Juden – Mythen, Fakten, Topoi](./bergdolt-2019-die-pest-und-die-juden.md)
+- Weitere Studie zur Epoche: [Plague, Politics, and Pogroms: The Black Death, the Rule of Law, and the Persecution of Jews in the Holy Roman Empire](./finley-2018-plague-politics-and-pogroms-the-black.md)
+- Weitere Studie zur Epoche: [Ein erster „hansischer“ Moment: Lübeck, die „Seestädte“ und die Frühformen der hansischen Konsensbildung im späten 13. Jahrhundert](./boestad-2024-ein-erster-hansischer-moment-luebeck-die.md)
+
+## Offene Fragen
+
+- Die Wissensdatenbank enthält nur die Kernaussage. Methode, Datengrundlage und Einschränkungen der Studie sind im Original nachzulesen.
+
+## Original
+
+- [Climate-driven changes in Mediterranean grain trade … introduced the Black Death to medieval Europe](https://consensus.app/papers/details/w:42d5416c-d619-4722-b050-f13edd79f1af/) (Consensus)
+
+---
+
+[Startseite](../index.md) · [Spätmittelalter](../epochen/spaetmittelalter.md)
