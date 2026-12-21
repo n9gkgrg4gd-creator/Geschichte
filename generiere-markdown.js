@@ -3,7 +3,8 @@
 const fs = require("fs");
 const path = require("path");
 process.chdir(__dirname);
-const E = require("./daten.js"), L = require("./laender.js"), P = require("./politik.js"), B = require("./biografien.js");
+const E = require("./daten.js"), L = require("./laender.js"), P = require("./politik.js"), B = require("./biografien.js"), K = require("./kapitel.js");
+let BN = {}; try { BN = require("./bilder/nachweis.js"); } catch (e) {}
 [L, P, B].forEach(a => a.forEach(x => x.f = x.f || []));
 
 const epName = (x, i) => `${String(i + 1).padStart(2, "0")}-${x.id}.md`;
@@ -14,8 +15,17 @@ const lnk = {
   ep: id => `[${epN(id)}](../epochen/${epFile(id)})`,
   land: id => `[${L.find(x => x.id === id).n}](../laender/${id}.md)`,
   pol: id => `[${P.find(x => x.id === id).n}](../politik/${id}.md)`,
-  bio: id => `[${B.find(x => x.id === id).n}](../biografien/${id}.md)`
+  bio: id => `[${B.find(x => x.id === id).n}](../biografien/${id}.md)`,
+  kap: id => `[${K.find(x => x.id === id).n}](../kapitel/${id}.md)`
 };
+// Kapitelbaum
+const kids = id => K.filter(k => k.ue === id);
+const epIds = new Set(E.map(x => x.id));
+const kEp = k => epIds.has(k.ue) ? k.ue : kEp(K.find(x => x.id === k.ue));
+const baum = (id, lvl = 0) => kids(id).flatMap(k => [`${"  ".repeat(lvl)}- ${lnk.kap(k.id)} (${k.d})`, ...baum(k.id, lvl + 1)]);
+const norm = s => String(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+const allF = () => [E, L, P, B].flat().flatMap(x => x.f);
+const beleg = q => { const m = q.match(/^(.*) (\d{4})$/); const r = m && allF().find(r => norm(r[1]).startsWith(norm(m[1])) && r[2] == +m[2]); return r ? `[${q}](${r[4]} "${r[0].replace(/"/g, "'")}")` : q; };
 const forschung = f => f.length ? ["## Forschung", "", ...f.map(([t, au, y, j, u, k]) => `- [${t}](${u}) – ${au}, ${y}, *${j}*. ${k}`), ""] : [];
 const stationen = (title, rows) => [`## ${title}`, "", "| Datum | Ereignis | Epoche |", "| --- | --- | --- |", ...rows.map(([d, t, ep]) => `| ${d} | ${t} | ${ep ? lnk.ep(ep) : ""} |`), ""];
 const write = (dir, file, lines) => { fs.mkdirSync(dir, { recursive: true }); fs.writeFileSync(path.join(dir, file), lines.join("\n")); };
@@ -31,11 +41,26 @@ E.forEach((x, i) => {
     "## Ereignisse", "", "| Datum | Ereignis |", "| --- | --- |", ...x.e.map(([d, t]) => `| ${d} | ${t} |`), "",
     "## Köpfe & Funde", "", ...x.p.map(([n, d, t]) => `- **${n}** (${d}): ${t}`), "",
     "## Begriffe", "", ...x.b.map(([n, t]) => `- **${n}**: ${t}`), "",
+    ...(kids(x.id).length ? ["## Teilabschnitte", "", ...baum(x.id).map(l => l.replace("../kapitel/", "../kapitel/")), ""] : []),
     ...(ls.length ? ["## Länder in dieser Epoche", "", ls.map(l => lnk.land(l.id)).join(" · "), ""] : []),
     ...(bs.length ? ["## Biografien", "", bs.map(b => lnk.bio(b.id)).join(" · "), ""] : []),
     ...forschung(x.f),
     "---", "",
     [i > 0 ? `← [${E[i - 1].n}](${epName(E[i - 1], i - 1)})` : "", i < E.length - 1 ? `[${E[i + 1].n}](${epName(E[i + 1], i + 1)}) →` : ""].filter(Boolean).join(" · "), ""
+  ]);
+});
+
+// Kapitel
+K.forEach(x => {
+  const ep = kEp(x), up = x.ue !== ep ? K.find(k => k.id === x.ue) : null, b = BN[x.id];
+  write("kapitel", x.id + ".md", [
+    `# ${x.n}`, "", `**Zeitraum:** ${x.d} · **Epoche:** ${lnk.ep(ep)}${up ? ` · **Teil von:** ${lnk.kap(up.id)}` : ""}`, "",
+    ...(b ? [`![${b.u}](../${b.src})`, "", `*${b.u}* – Bild: ${b.autor}, ${b.lizenz}, [Wikimedia Commons](${b.quelle})`, ""] : []),
+    ...x.t.flatMap(p => [p, ""]),
+    ...(x.k.length ? ["## Widerlegt & umstritten", "", ...x.k.flatMap(([a, c]) => [`- ~~${a}~~  `, `  ${c}`]), ""] : []),
+    ...(x.q.length ? ["## Belege", "", x.q.map(beleg).join(" · "), ""] : []),
+    ...(kids(x.id).length ? ["## Unterkapitel", "", ...baum(x.id), ""] : []),
+    "---", "", `[Zurück zur Epoche](../epochen/${epFile(ep)})`, ""
   ]);
 });
 
@@ -80,14 +105,16 @@ const epOrder = Object.fromEntries(E.map((x, i) => [x.id, i]));
 const readme = [
   "# Geschichte", "",
   "Ein wachsendes Gedächtnis der Weltgeschichte: eine Wissensdatenbank, gegliedert nach **Epochen**, **Ländern**, **politischer Geschichte** und **Biografien**. Alle Bereiche sind miteinander verknüpft und mit Fachliteratur belegt.", "",
-  `**Stand:** ${E.length} Epochen · ${L.length} Länder · ${P.length} Themen · ${B.length} Biografien · ${studies} Studien`, "",
+  `**Stand:** ${E.length} Epochen · ${K.length} Kapitel (${K.reduce((t, k) => t + k.t.join(" ").split(/\s+/).length, 0).toLocaleString("de-DE")} Wörter) · ${L.length} Länder · ${P.length} Themen · ${B.length} Biografien · ${studies} Studien`, "",
   "- **Webseite:** `index.html` im Browser öffnen – vier Bereiche, gemeinsame Suche und Filter.",
-  "- **Markdown:** je Eintrag eine Seite in [`epochen/`](epochen/), [`laender/`](laender/), [`politik/`](politik/) und [`biografien/`](biografien/).",
+  "- **Markdown:** je Eintrag eine Seite in [`epochen/`](epochen/), [`kapitel/`](kapitel/), [`laender/`](laender/), [`politik/`](politik/) und [`biografien/`](biografien/).",
   "- **Wiki:** verlinkte Seiten zu Epochen, Personen, Begriffen und Studien unter [`wiki/`](wiki/index.md).",
   "- **Wachstum:** Wie die Datenbank laufend erweitert wird, steht in [`PFLEGE.md`](PFLEGE.md).", "",
   "## Epochen", "",
   "| # | Epoche | Zeitraum |", "| --- | --- | --- |",
   ...E.map((x, i) => `| ${i + 1} | [${x.n}](epochen/${epName(x, i)}) | ${x.d} |`), "",
+  "## Kapitel", "",
+  ...E.flatMap((x, i) => kids(x.id).length ? [`**${x.n}**`, "", ...baum(x.id).map(l => l.replace(/\.\.\/kapitel\//g, "kapitel/")), ""] : []),
   "## Länder", "",
   "| Land | Region | Stationen |", "| --- | --- | --- |",
   ...L.map(x => `| [${x.n}](laender/${x.id}.md) | ${x.r} | ${x.e.length} |`), "",
@@ -97,11 +124,12 @@ const readme = [
   "| Person | Lebensdaten | Rolle |", "| --- | --- | --- |",
   ...[...B].sort((a, b) => epOrder[a.ep] - epOrder[b.ep]).map(x => `| [${x.n}](biografien/${x.id}.md) | ${x.d} | ${x.r} |`), "",
   "## Inhalte bearbeiten", "",
-  "Die Inhalte stehen in `daten.js` (Epochen), `laender.js`, `politik.js` und `biografien.js`. Neue Literatur sortiert `ergaenze-literatur.js` ein. Nach Änderungen alles neu erzeugen und prüfen:", "",
+  "**Täglicher Ausbau:** In Claude Code den Kurzbefehl `/ausbauen` ausführen (optional mit Schwerpunkt, z. B. `/ausbauen Antike`). Was er tut, steht in [`PFLEGE.md`](PFLEGE.md).", "",
+  "Die Inhalte stehen in `daten.js` (Epochen), `kapitel.js` (Teilabschnitte), `bilder.js` (Bilder), `laender.js`, `politik.js` und `biografien.js`. Neue Literatur sortiert `ergaenze-literatur.js` ein. Nach Änderungen alles neu erzeugen und prüfen:", "",
   "```bash", "node generiere-markdown.js", "```", "",
   "```bash", "node generiere-wiki.js daten.js wiki 2026-12-20", "```", "",
   "```bash", "node pruefe-wiki.js wiki", "```", "",
   "Epochengrenzen sind Hilfskonstruktionen; die Gliederung folgt der in Deutschland üblichen, europäisch geprägten Periodisierung. Frühe Daten sind Näherungswerte. Die Fachliteratur wurde über Consensus, Bibliothekskataloge und Verlagsseiten gefunden; die deutschen Kernaussagen fassen Abstracts oder Verlagstexte knapp zusammen.", ""
 ].join("\n");
 fs.writeFileSync("README.md", readme);
-console.log(`${E.length} Epochen, ${L.length} Länder, ${P.length} Themen, ${B.length} Biografien, ${studies} Studien geschrieben.`);
+console.log(`${E.length} Epochen, ${K.length} Kapitel, ${L.length} Länder, ${P.length} Themen, ${B.length} Biografien, ${studies} Studien geschrieben.`);

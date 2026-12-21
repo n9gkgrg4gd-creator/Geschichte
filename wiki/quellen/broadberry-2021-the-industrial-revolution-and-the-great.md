@@ -2,7 +2,7 @@
 title: "The Industrial Revolution and the Great Divergence: recent findings from historical national accounting"
 slug: "broadberry-2021-the-industrial-revolution-and-the-great"
 type: "source"
-date_ingested: "2026-12-20"
+date_ingested: "2026-12-21"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Broadberry"]
 year: 2021

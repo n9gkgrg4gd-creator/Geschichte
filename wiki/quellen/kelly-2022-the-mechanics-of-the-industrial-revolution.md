@@ -2,7 +2,7 @@
 title: "The Mechanics of the Industrial Revolution"
 slug: "kelly-2022-the-mechanics-of-the-industrial-revolution"
 type: "source"
-date_ingested: "2026-12-20"
+date_ingested: "2026-12-21"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Kelly, Mokyr & Ó Gráda"]
 year: 2022

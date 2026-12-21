@@ -49,6 +49,12 @@ In Mitteleuropa herrscht die schriftlose Bronzezeit (Himmelsscheibe von Nebra, c
 - **Bronzezeit**: Epoche, in der Bronze (Kupfer und Zinn) der wichtigste Werkstoff für Waffen und Werkzeuge war.
 - **Stadtstaat**: Unabhängiger Staat, der aus einer Stadt und ihrem Umland besteht – etwa Ur oder Uruk.
 
+## Teilabschnitte
+
+- [Mesopotamien: Städte, Schrift, Gesetze](../kapitel/mesopotamien.md) (ca. 3500 – 539 v. Chr.)
+- [Das Alte Ägypten](../kapitel/altes-aegypten.md) (ca. 3100 – 30 v. Chr.)
+- [Der Zusammenbruch um 1200 v. Chr.](../kapitel/bronzezeit-kollaps.md) (ca. 1250 – 1100 v. Chr.)
+
 ## Länder in dieser Epoche
 
 [China](../laender/china.md) · [Indien](../laender/indien.md) · [Ägypten](../laender/aegypten.md) · [Türkei](../laender/tuerkei.md)

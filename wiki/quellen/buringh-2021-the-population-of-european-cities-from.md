@@ -2,7 +2,7 @@
 title: "The Population of European Cities from 700 to 2000"
 slug: "buringh-2021-the-population-of-european-cities-from"
 type: "source"
-date_ingested: "2026-12-20"
+date_ingested: "2026-12-21"
 original_file: "daten.js (FORSCHUNG.hochmittelalter)"
 authors: ["Buringh"]
 year: 2021

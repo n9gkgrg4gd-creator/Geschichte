@@ -2,7 +2,7 @@
 title: "Origins of the French Revolution"
 slug: "bossenga-2007-origins-of-the-french-revolution"
 type: "source"
-date_ingested: "2026-12-20"
+date_ingested: "2026-12-21"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Bossenga"]
 year: 2007

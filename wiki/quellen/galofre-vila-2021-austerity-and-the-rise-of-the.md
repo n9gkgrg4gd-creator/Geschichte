@@ -2,7 +2,7 @@
 title: "Austerity and the Rise of the Nazi Party"
 slug: "galofre-vila-2021-austerity-and-the-rise-of-the"
 type: "source"
-date_ingested: "2026-12-20"
+date_ingested: "2026-12-21"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Galofré-Vilà u. a."]
 year: 2021

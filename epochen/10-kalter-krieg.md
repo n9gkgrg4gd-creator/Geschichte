@@ -55,6 +55,14 @@ Indien wird 1947 unabhängig; 1949 wird die Volksrepublik China gegründet; 1960
 - **Entspannungspolitik**: Phase der Annäherung zwischen Ost und West in den 1970er-Jahren.
 - **Friedliche Revolution**: Gewaltloser Sturz der SED-Herrschaft in der DDR im Herbst 1989.
 
+## Teilabschnitte
+
+- [Die Teilung der Welt](../kapitel/blockbildung.md) (1945 – 1962)
+- [Dekolonisation](../kapitel/dekolonisation.md) (1945 – 1975)
+  - [Der Algerienkrieg](../kapitel/algerienkrieg.md) (1954 – 1962)
+- [Zwei deutsche Staaten](../kapitel/zwei-deutsche-staaten.md) (1949 – 1990)
+- [Der Umbruch 1989–1991](../kapitel/umbruch-1989.md) (1985 – 1991)
+
 ## Länder in dieser Epoche
 
 [Deutschland](../laender/deutschland.md) · [Frankreich](../laender/frankreich.md) · [Großbritannien](../laender/grossbritannien.md) · [Italien](../laender/italien.md) · [Spanien](../laender/spanien.md) · [Russland](../laender/russland.md) · [Polen](../laender/polen.md) · [Österreich](../laender/oesterreich.md) · [Vereinigte Staaten](../laender/usa.md) · [China](../laender/china.md) · [Japan](../laender/japan.md) · [Indien](../laender/indien.md) · [Ägypten](../laender/aegypten.md) · [Türkei](../laender/tuerkei.md)

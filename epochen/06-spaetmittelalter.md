@@ -50,6 +50,11 @@ In China folgt 1368 die Ming-Dynastie; die Azteken gründen 1325 Tenochtitlan; d
 - **Konziliarismus**: Lehre, dass ein allgemeines Konzil über dem Papst steht.
 - **Humanismus**: Bildungsbewegung, die sich an antiken Texten und am Menschen als Maß orientiert.
 
+## Teilabschnitte
+
+- [Der Schwarze Tod](../kapitel/schwarzer-tod.md) (1347 – 1353)
+- [Renaissance, Humanismus und Buchdruck](../kapitel/renaissance-humanismus.md) (ca. 1350 – 1530)
+
 ## Länder in dieser Epoche
 
 [Deutschland](../laender/deutschland.md) · [Frankreich](../laender/frankreich.md) · [Italien](../laender/italien.md) · [Spanien](../laender/spanien.md) · [Polen](../laender/polen.md) · [Österreich](../laender/oesterreich.md) · [China](../laender/china.md) · [Türkei](../laender/tuerkei.md)

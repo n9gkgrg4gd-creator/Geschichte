@@ -2,7 +2,7 @@
 title: "Conquests, family traditions and the First Crusade"
 slug: "kj-r-2019-conquests-family-traditions-and-the-first"
 type: "source"
-date_ingested: "2026-12-20"
+date_ingested: "2026-12-21"
 original_file: "daten.js (FORSCHUNG.hochmittelalter)"
 authors: ["Kjær"]
 year: 2019

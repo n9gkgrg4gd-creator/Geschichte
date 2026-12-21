@@ -2,7 +2,7 @@
 title: "A draft genome of Yersinia pestis from victims of the Black Death"
 slug: "bos-2011-a-draft-genome-of-yersinia-pestis"
 type: "source"
-date_ingested: "2026-12-20"
+date_ingested: "2026-12-21"
 original_file: "daten.js (FORSCHUNG.spaetmittelalter)"
 authors: ["Bos u. a."]
 year: 2011

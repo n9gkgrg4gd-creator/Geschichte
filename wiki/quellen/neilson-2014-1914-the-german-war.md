@@ -2,7 +2,7 @@
 title: "1914: The German War?"
 slug: "neilson-2014-1914-the-german-war"
 type: "source"
-date_ingested: "2026-12-20"
+date_ingested: "2026-12-21"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Neilson"]
 year: 2014

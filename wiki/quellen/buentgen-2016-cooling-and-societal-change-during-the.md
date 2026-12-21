@@ -2,7 +2,7 @@
 title: "Cooling and societal change during the Late Antique Little Ice Age from 536 to around 660 AD"
 slug: "buentgen-2016-cooling-and-societal-change-during-the"
 type: "source"
-date_ingested: "2026-12-20"
+date_ingested: "2026-12-21"
 original_file: "daten.js (FORSCHUNG.fruehmittelalter)"
 authors: ["Büntgen u. a."]
 year: 2016

@@ -2,7 +2,7 @@
 title: "Charlemagne's Practice of Empire"
 slug: "davis-2015-charlemagnes-practice-of-empire"
 type: "source"
-date_ingested: "2026-12-20"
+date_ingested: "2026-12-21"
 original_file: "daten.js (FORSCHUNG.fruehmittelalter)"
 authors: ["Davis"]
 year: 2015

@@ -54,6 +54,15 @@ Das Osmanische Reich erreicht unter Süleyman (reg. 1520–1566) seinen Höhepun
 - **Aufklärung**: Geistige Bewegung, die Vernunft, Freiheit und Menschenrechte in den Mittelpunkt stellt.
 - **Kolonialismus**: Inbesitznahme und Ausbeutung fremder Gebiete durch europäische Mächte.
 
+## Teilabschnitte
+
+- [Entdeckungen, Eroberungen, Kolonialreiche](../kapitel/entdeckungen.md) (ca. 1415 – 1800)
+- [Reformation und Glaubensspaltung](../kapitel/reformation.md) (1517 – 1555)
+  - [Der Bauernkrieg](../kapitel/bauernkrieg.md) (1524 – 1525)
+- [Der Dreißigjährige Krieg](../kapitel/dreissigjaehriger-krieg.md) (1618 – 1648)
+  - [Der Westfälische Frieden](../kapitel/westfaelischer-frieden.md) (1643 – 1648)
+- [Absolutismus und Aufklärung](../kapitel/absolutismus-aufklaerung.md) (ca. 1650 – 1789)
+
 ## Länder in dieser Epoche
 
 [Deutschland](../laender/deutschland.md) · [Frankreich](../laender/frankreich.md) · [Großbritannien](../laender/grossbritannien.md) · [Spanien](../laender/spanien.md) · [Russland](../laender/russland.md) · [Polen](../laender/polen.md) · [Österreich](../laender/oesterreich.md) · [Vereinigte Staaten](../laender/usa.md) · [Japan](../laender/japan.md) · [Indien](../laender/indien.md) · [Ägypten](../laender/aegypten.md) · [Türkei](../laender/tuerkei.md)

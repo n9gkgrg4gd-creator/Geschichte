@@ -2,7 +2,7 @@
 title: "Climate change, society, and pandemic disease in Roman Italy between 200 BCE and 600 CE"
 slug: "zonneveld-2024-climate-change-society-and-pandemic-disease"
 type: "source"
-date_ingested: "2026-12-20"
+date_ingested: "2026-12-21"
 original_file: "daten.js (FORSCHUNG.antike)"
 authors: ["Zonneveld u. a."]
 year: 2024

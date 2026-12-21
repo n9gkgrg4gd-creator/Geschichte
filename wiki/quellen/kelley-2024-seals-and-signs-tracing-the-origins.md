@@ -2,7 +2,7 @@
 title: "Seals and signs: tracing the origins of writing in ancient South-west Asia"
 slug: "kelley-2024-seals-and-signs-tracing-the-origins"
 type: "source"
-date_ingested: "2026-12-20"
+date_ingested: "2026-12-21"
 original_file: "daten.js (FORSCHUNG.hochkulturen)"
 authors: ["Kelley u. a."]
 year: 2024

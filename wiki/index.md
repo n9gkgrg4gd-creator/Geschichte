@@ -1,6 +1,6 @@
 # Index – Wissensdatenbank Geschichte
 
-_210 Seiten – 11 Epochen, 73 Köpfe & Funde, 65 Begriffe, 61 Quellen. Zuletzt aktualisiert: 2026-12-20._
+_210 Seiten – 11 Epochen, 73 Köpfe & Funde, 65 Begriffe, 61 Quellen. Zuletzt aktualisiert: 2026-12-21._
 
 Verlinktes Wiki zur Weltgeschichte, gespeist aus [`daten.js`](../daten.js). Synthese: [Überblick](overview.md) · Aktivität: [Log](log.md) · Konventionen: [Schema](SCHEMA.md)
 

@@ -2,7 +2,7 @@
 title: "Printing and Protestants: An Empirical Test of the Role of Printing in the Reformation"
 slug: "rubin-2014-printing-and-protestants-an-empirical-test"
 type: "source"
-date_ingested: "2026-12-20"
+date_ingested: "2026-12-21"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Rubin"]
 year: 2014

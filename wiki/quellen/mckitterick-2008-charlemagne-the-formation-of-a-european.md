@@ -2,7 +2,7 @@
 title: "Charlemagne: The Formation of a European Identity"
 slug: "mckitterick-2008-charlemagne-the-formation-of-a-european"
 type: "source"
-date_ingested: "2026-12-20"
+date_ingested: "2026-12-21"
 original_file: "daten.js (FORSCHUNG.fruehmittelalter)"
 authors: ["McKitterick"]
 year: 2008

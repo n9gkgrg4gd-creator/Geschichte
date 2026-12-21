@@ -51,6 +51,13 @@ Dschingis Khan begründet das Mongolische Reich, das größte zusammenhängende 
 - **Gotik**: Baustil mit Spitzbögen, Strebewerk und großen Glasfenstern.
 - **Stadtluft macht frei**: Rechtsgrundsatz: Wer Jahr und Tag in einer Stadt lebte, wurde frei von seinem Grundherrn.
 
+## Teilabschnitte
+
+- [Kaiser und Papst: Der Investiturstreit](../kapitel/kaiser-papst.md) (1075 – 1122)
+- [Die Kreuzzüge](../kapitel/kreuzzuege.md) (1095 – 1291)
+- [Landesausbau, Städte und Handel](../kapitel/stadt-landesausbau.md) (ca. 1050 – 1300)
+  - [Die Hanse](../kapitel/hanse.md) (ca. 1150 – 1669)
+
 ## Länder in dieser Epoche
 
 [Großbritannien](../laender/grossbritannien.md) · [Italien](../laender/italien.md) · [Russland](../laender/russland.md) · [China](../laender/china.md) · [Japan](../laender/japan.md) · [Türkei](../laender/tuerkei.md)

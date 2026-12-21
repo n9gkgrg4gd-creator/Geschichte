@@ -54,6 +54,15 @@ Achsenzeit: Konfuzius und Buddha lehren um 500 v. Chr.; Kaiser Qin Shihuangdi ei
 - **Pax Romana**: Rund 200 Jahre relativen Friedens im Römischen Reich ab Augustus.
 - **Limes**: Befestigte Grenze des Römischen Reiches, in Deutschland zwischen Rhein und Donau.
 
+## Teilabschnitte
+
+- [Griechenland: Polis, Demokratie und Philosophie](../kapitel/griechenland-klassik.md) (ca. 800 – 338 v. Chr.)
+- [Alexander und der Hellenismus](../kapitel/hellenismus.md) (336 – 30 v. Chr.)
+- [Die Römische Republik](../kapitel/roemische-republik.md) (509 – 27 v. Chr.)
+  - [Die Punischen Kriege](../kapitel/punische-kriege.md) (264 – 146 v. Chr.)
+- [Die Römische Kaiserzeit](../kapitel/kaiserzeit.md) (27 v. Chr. – 284 n. Chr.)
+- [Spätantike und Völkerwanderung](../kapitel/spaetantike.md) (284 – ca. 600)
+
 ## Länder in dieser Epoche
 
 [Deutschland](../laender/deutschland.md) · [Frankreich](../laender/frankreich.md) · [Großbritannien](../laender/grossbritannien.md) · [Italien](../laender/italien.md) · [Spanien](../laender/spanien.md) · [China](../laender/china.md) · [Indien](../laender/indien.md) · [Ägypten](../laender/aegypten.md) · [Türkei](../laender/tuerkei.md)

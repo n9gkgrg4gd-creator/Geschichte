@@ -2,7 +2,7 @@
 title: "A time to print, a time to reform"
 slug: "boerner-2021-a-time-to-print-a-time"
 type: "source"
-date_ingested: "2026-12-20"
+date_ingested: "2026-12-21"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Boerner u. a."]
 year: 2021

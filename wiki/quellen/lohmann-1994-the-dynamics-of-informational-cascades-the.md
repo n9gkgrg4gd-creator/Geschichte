@@ -2,7 +2,7 @@
 title: "The Dynamics of Informational Cascades: The Monday Demonstrations in Leipzig, East Germany, 1989–91"
 slug: "lohmann-1994-the-dynamics-of-informational-cascades-the"
 type: "source"
-date_ingested: "2026-12-20"
+date_ingested: "2026-12-21"
 original_file: "daten.js (FORSCHUNG.kalter-krieg)"
 authors: ["Lohmann"]
 year: 1994

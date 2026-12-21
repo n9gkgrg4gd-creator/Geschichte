@@ -2,7 +2,7 @@
 title: "Genomic insights into the origin of farming in the ancient Near East"
 slug: "lazaridis-2016-genomic-insights-into-the-origin-of"
 type: "source"
-date_ingested: "2026-12-20"
+date_ingested: "2026-12-21"
 original_file: "daten.js (FORSCHUNG.urgeschichte)"
 authors: ["Lazaridis u. a."]
 year: 2016

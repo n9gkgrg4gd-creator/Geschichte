@@ -2,7 +2,7 @@
 title: "New flutes document the earliest musical tradition in southwestern Germany"
 slug: "conard-2009-new-flutes-document-the-earliest-musical"
 type: "source"
-date_ingested: "2026-12-20"
+date_ingested: "2026-12-21"
 original_file: "daten.js (FORSCHUNG.urgeschichte)"
 authors: ["Conard u. a."]
 year: 2009

@@ -2,7 +2,7 @@
 title: "The Wannsee Conference in 1942 and the National Socialist living space dystopia"
 slug: "wolf-2015-the-wannsee-conference-in-1942-and"
 type: "source"
-date_ingested: "2026-12-20"
+date_ingested: "2026-12-21"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Wolf"]
 year: 2015

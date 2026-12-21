@@ -2,7 +2,7 @@
 title: "Cultic resilience and inter-city engagement at the dawn of urban history: protohistoric Mesopotamia and the ‘city seals’, 3200–2750 BC"
 slug: "matthews-2018-cultic-resilience-and-inter-city-engagement-at"
 type: "source"
-date_ingested: "2026-12-20"
+date_ingested: "2026-12-21"
 original_file: "daten.js (FORSCHUNG.hochkulturen)"
 authors: ["Matthews u. a."]
 year: 2018

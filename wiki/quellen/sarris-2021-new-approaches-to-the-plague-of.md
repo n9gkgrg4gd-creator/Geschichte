@@ -2,7 +2,7 @@
 title: "New Approaches to the ‘Plague of Justinian’"
 slug: "sarris-2021-new-approaches-to-the-plague-of"
 type: "source"
-date_ingested: "2026-12-20"
+date_ingested: "2026-12-21"
 original_file: "daten.js (FORSCHUNG.fruehmittelalter)"
 authors: ["Sarris"]
 year: 2021

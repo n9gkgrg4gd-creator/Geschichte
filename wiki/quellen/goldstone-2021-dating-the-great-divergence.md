@@ -2,7 +2,7 @@
 title: "Dating the Great Divergence"
 slug: "goldstone-2021-dating-the-great-divergence"
 type: "source"
-date_ingested: "2026-12-20"
+date_ingested: "2026-12-21"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Goldstone"]
 year: 2021

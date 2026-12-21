@@ -2,7 +2,7 @@
 title: "The Rule of Law in Cities of the Medieval Low Countries: Community-Building in Context"
 slug: "de-2023-the-rule-of-law-in-cities"
 type: "source"
-date_ingested: "2026-12-20"
+date_ingested: "2026-12-21"
 original_file: "daten.js (FORSCHUNG.hochmittelalter)"
 authors: ["De ruysscher"]
 year: 2023

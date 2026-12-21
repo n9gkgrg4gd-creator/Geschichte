@@ -2,7 +2,7 @@
 title: "The Wannsee Conference, the Fate of German Jews, and Hitler's Decision in Principle to Exterminate All European Jews"
 slug: "gerlach-1998-the-wannsee-conference-the-fate-of"
 type: "source"
-date_ingested: "2026-12-20"
+date_ingested: "2026-12-21"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Gerlach"]
 year: 1998

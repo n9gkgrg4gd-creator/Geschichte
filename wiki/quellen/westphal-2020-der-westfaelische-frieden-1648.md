@@ -2,7 +2,7 @@
 title: "Der Westfälische Frieden 1648"
 slug: "westphal-2020-der-westfaelische-frieden-1648"
 type: "source"
-date_ingested: "2026-12-20"
+date_ingested: "2026-12-21"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Westphal"]
 year: 2020

@@ -2,7 +2,7 @@
 title: "Plague, Politics, and Pogroms: The Black Death, the Rule of Law, and the Persecution of Jews in the Holy Roman Empire"
 slug: "finley-2018-plague-politics-and-pogroms-the-black"
 type: "source"
-date_ingested: "2026-12-20"
+date_ingested: "2026-12-21"
 original_file: "daten.js (FORSCHUNG.spaetmittelalter)"
 authors: ["Finley u. a."]
 year: 2018

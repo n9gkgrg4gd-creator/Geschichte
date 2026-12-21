@@ -50,6 +50,12 @@ China erlebt unter der Tang-Dynastie (618–907) eine Blüte; Bagdad wird unter 
 - **Karolingische Renaissance**: Bildungsreform am Hof Karls des Großen; Kopieren antiker Texte, neue Schrift (karolingische Minuskel).
 - **Byzanz**: Das Oströmische Reich mit der Hauptstadt Konstantinopel, bestand bis 1453.
 
+## Teilabschnitte
+
+- [Merowinger und Karolinger](../kapitel/frankenreich.md) (ca. 480 – 911)
+- [Aufstieg des Islam und der Kalifate](../kapitel/islam-expansion.md) (622 – ca. 1050)
+- [Die Wikinger](../kapitel/wikinger.md) (ca. 793 – 1066)
+
 ## Länder in dieser Epoche
 
 [Deutschland](../laender/deutschland.md) · [Frankreich](../laender/frankreich.md) · [Italien](../laender/italien.md) · [Spanien](../laender/spanien.md) · [Russland](../laender/russland.md) · [Polen](../laender/polen.md) · [Österreich](../laender/oesterreich.md) · [China](../laender/china.md) · [Japan](../laender/japan.md) · [Ägypten](../laender/aegypten.md)

@@ -2,7 +2,7 @@
 title: "Politische Rhetorik des März und Vormärz"
 slug: "burkhardt-2019-politische-rhetorik-des-maerz-und-vormaerz"
 type: "source"
-date_ingested: "2026-12-20"
+date_ingested: "2026-12-21"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Burkhardt"]
 year: 2019

@@ -2,7 +2,7 @@
 title: "Climate Change during and after the Roman Empire"
 slug: "mccormick-2012-climate-change-during-and-after-the"
 type: "source"
-date_ingested: "2026-12-20"
+date_ingested: "2026-12-21"
 original_file: "daten.js (FORSCHUNG.antike)"
 authors: ["McCormick u. a."]
 year: 2012

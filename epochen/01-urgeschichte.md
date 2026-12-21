@@ -45,6 +45,12 @@ Die Menschheit entsteht in Afrika und besiedelt nach und nach alle Kontinente; A
 - **Neolithische Revolution**: Übergang zur sesshaften, produzierenden Lebensweise durch Ackerbau und Viehzucht.
 - **Archäologie**: Wissenschaft, die aus materiellen Hinterlassenschaften Erkenntnisse über die Vergangenheit gewinnt.
 
+## Teilabschnitte
+
+- [Altsteinzeit: Jäger und Sammler](../kapitel/altsteinzeit.md) (ca. 2,6 Mio. – 10.000 v. Chr.)
+- [Jungsteinzeit: Die ersten Bauern](../kapitel/jungsteinzeit.md) (ca. 9500 – 2200 v. Chr.)
+- [Kupfer-, Bronze- und Eisenzeit in Europa](../kapitel/metallzeiten.md) (ca. 4500 v. Chr. – Christi Geburt)
+
 ## Länder in dieser Epoche
 
 [Türkei](../laender/tuerkei.md)

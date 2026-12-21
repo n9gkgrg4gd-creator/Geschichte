@@ -2,7 +2,7 @@
 title: "Cleisthenes’ Choice: The Emergence of Direct Democracy in Ancient Athens"
 slug: "tridimas-2011-cleisthenes-choice-the-emergence-of-direct"
 type: "source"
-date_ingested: "2026-12-20"
+date_ingested: "2026-12-21"
 original_file: "daten.js (FORSCHUNG.antike)"
 authors: ["Tridimas"]
 year: 2011

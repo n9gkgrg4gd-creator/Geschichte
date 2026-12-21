@@ -2,7 +2,7 @@
 title: "Cold War II: The Eisenhower Administration, the Bandung Conference, and the Reperiodization of the Postwar Era"
 slug: "parker-2006-cold-war-ii-the-eisenhower-administration"
 type: "source"
-date_ingested: "2026-12-20"
+date_ingested: "2026-12-21"
 original_file: "daten.js (FORSCHUNG.kalter-krieg)"
 authors: ["Parker"]
 year: 2006

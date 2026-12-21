@@ -2,7 +2,7 @@
 title: "End Game: The 1989 Revolution in East Germany"
 slug: "kowalczuk-2022-end-game-the-1989-revolution-in"
 type: "source"
-date_ingested: "2026-12-20"
+date_ingested: "2026-12-21"
 original_file: "daten.js (FORSCHUNG.kalter-krieg)"
 authors: ["Kowalczuk"]
 year: 2022

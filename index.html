@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Wissensdatenbank Geschichte</title>
-<meta name="claude:search" content="Eine durchsuchbare Wissensdatenbank zur Weltgeschichte, geordnet nach elf Epochen, ergänzt um Ländergeschichte, politische Geschichte und Biografien. Jeder Bereich bietet Überblick, datierte Ereignisse, Begriffe, Querverweise und verlinkte Fachstudien. Die Epochen erscheinen als Gesteinsschichten zum Anklicken; Suche und Filter grenzen die Einträge ein. Ähnlich einem Geschichtslexikon oder Nachschlagewerk.">
+<meta name="claude:search" content="Eine durchsuchbare Wissensdatenbank zur Weltgeschichte, geordnet nach elf Epochen mit ausführlichen Kapiteln und Abschnitten zu widerlegten Annahmen, ergänzt um Ländergeschichte, politische Geschichte und Biografien. Jeder Bereich bietet Überblick, datierte Ereignisse, Begriffe, Querverweise und verlinkte Fachstudien. Die Epochen erscheinen als Gesteinsschichten zum Anklicken; Suche und Filter grenzen die Einträge ein. Ähnlich einem Geschichtslexikon oder Nachschlagewerk.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -73,6 +73,12 @@ nav.sub{top:62px;z-index:4}nav.sub a{font-size:14.5px;min-height:40px}
 .nm{font-weight:700;color:var(--acc);text-decoration:none;display:block}.pe .d{display:block}
 .bio .col.pe ul li{border:0;padding:0}.bio .col.pe{margin:6px 0}.bio h2{font-size:clamp(28px,3.5vw,38px)}
 .view.hide{display:none}
+.teile{margin-top:14px;padding:12px 14px;border-left:4px solid var(--c);background:var(--card);border-radius:0 8px 8px 0}.teile b{display:block;font-size:14px;color:var(--mut);margin-bottom:4px}.teile a{display:block;color:var(--ink);text-decoration:none;padding:5px 0;font-weight:600}.teile a:hover{color:var(--acc)}.teile small{font-weight:400;color:var(--mut)}
+.kap h2{font-size:clamp(28px,3.6vw,40px)}.pfad{margin:0 0 8px;font-size:14px;color:var(--mut)}.pfad .ept{margin:0}.pfad a{color:var(--acc)}
+.kgrid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);margin-top:14px}@media(max-width:860px){.kgrid{grid-template-columns:minmax(0,1fr)}}
+.tx ul{list-style:none;margin:0;padding:0}.tx li{padding:0;border:0}.tx p{margin:0 0 14px;font-size:17px;max-width:40em}
+figure{margin:0 0 18px}figure img{width:100%;height:auto;border-radius:8px;display:block}figcaption{font-size:14px;color:var(--mut);margin-top:6px}figcaption small{display:block;font-size:13px}figcaption a{color:var(--acc)}
+.ko h3{border-bottom-color:#b3261e}.ko li{display:grid;gap:4px}.ko .an{font-weight:600;text-decoration:line-through;text-decoration-color:#b3261e;text-decoration-thickness:2px}.ko .be{color:var(--ink)}
 .empty{padding:40px 0;font-size:18px;color:var(--mut)}
 footer{background:var(--head);color:#e6d6cd;font-size:15px}
 footer h3{color:#fff;font-size:24px;margin-bottom:8px}
@@ -86,7 +92,7 @@ footer p{max-width:52em;margin:0 0 8px}
   <div class="wrap hero">
     <div>
       <h1>Wissensdatenbank Geschichte</h1>
-      <p class="lead">Ein wachsendes Gedächtnis der Weltgeschichte, gegliedert nach Epochen, Ländern, politischer Geschichte und Biografien – alles miteinander verknüpft und belegt mit Fachliteratur.</p>
+      <p class="lead">Ein wachsendes Gedächtnis der Weltgeschichte, gegliedert nach Epochen mit ausführlichen Kapiteln, Ländern, politischer Geschichte und Biografien – alles miteinander verknüpft und belegt mit Fachliteratur.</p>
       <ul class="stats" id="stats"></ul>
       <label class="s" for="q">Suchen</label>
       <div class="sbox"><input id="q" type="search" placeholder="z. B. Reformation, Polen, Bismarck, 1648 …" autocomplete="off"></div>
@@ -95,6 +101,8 @@ footer p{max-width:52em;margin:0 0 8px}
         <button type="button" data-k="ev" aria-pressed="false">Ereignisse</button>
         <button type="button" data-k="pe" aria-pressed="false">Köpfe &amp; Funde</button>
         <button type="button" data-k="be" aria-pressed="false">Begriffe</button>
+        <button type="button" data-k="tx" aria-pressed="false">Kapiteltexte</button>
+        <button type="button" data-k="ko" aria-pressed="false">Widerlegt &amp; umstritten</button>
         <button type="button" data-k="fo" aria-pressed="false">Forschung</button>
       </div>
     </div>
@@ -110,6 +118,7 @@ footer p{max-width:52em;margin:0 0 8px}
   <div class="wrap">
     <p id="info" aria-live="polite"></p>
     <div id="v-epochen" class="view"></div>
+    <div id="v-kapitel" class="view"></div>
     <div id="v-laender" class="view"></div>
     <div id="v-politik" class="view"></div>
     <div id="v-biografien" class="view"></div>
@@ -128,17 +137,21 @@ footer p{max-width:52em;margin:0 0 8px}
 <script src="laender.js"></script>
 <script src="politik.js"></script>
 <script src="biografien.js"></script>
+<script src="kapitel.js"></script>
+<script src="bilder.js"></script>
+<script src="bilder/nachweis.js"></script>
 <script>
 {
-const E = EPOCHEN, L = LAENDER, P = POLITIK, B = BIOGRAFIEN;
-[L, P, B].forEach(a => a.forEach(x => x.f = x.f || []));
+const E = EPOCHEN, L = LAENDER, P = POLITIK, B = BIOGRAFIEN, K = KAPITEL;
+const BN = typeof BILDNACHWEIS === "object" ? BILDNACHWEIS : {};
+[L, P, B, K].forEach(a => a.forEach(x => x.f = x.f || []));
 const cols = ["#3b2a20","#58391f","#764826","#8b5629","#a0672e","#b27a37","#c38f47","#d0a35c","#dbb672","#e5c78c","#eed9ad"];
 const fg = i => i < 6 ? "#f8efe8" : "#2a1a10";
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const norm = s => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
 const epI = Object.fromEntries(E.map((x, i) => [x.id, i]));
 const byId = (a, id) => a.find(x => x.id === id);
-const sid = { epochen: id => id, laender: id => "land-" + id, politik: id => "pol-" + id, biografien: id => "bio-" + id };
+const sid = { epochen: id => id, kapitel: id => "kap-" + id, laender: id => "land-" + id, politik: id => "pol-" + id, biografien: id => "bio-" + id };
 
 // Verknüpfungen
 const bioLand = id => B.filter(b => b.l.includes(id) || (byId(L, id).p || []).includes(b.id));
@@ -147,6 +160,16 @@ const link = (v, x) => `<a href="#${sid[v](x.id)}">${esc(x.n)}</a>`;
 const epTag = id => `<a class="ept" href="#${id}" style="--c:${cols[epI[id]]}">${esc(E[epI[id]].n)}</a>`;
 const tags = (label, html) => html ? `<p class="tags"><b>${label}</b>${html}</p>` : "";
 
+// Kapitelbaum: Kinder eines Knotens (Epoche oder Kapitel), in Datenreihenfolge
+const kids = id => K.filter(k => k.ue === id);
+const kEp = k => epI[k.ue] !== undefined ? k.ue : kEp(K.find(x => x.id === k.ue));
+const kOrder = []; const walk = (id, lvl) => kids(id).forEach(k => { kOrder.push([k, lvl]); walk(k.id, lvl + 1); });
+E.forEach(e => walk(e.id, 0));
+// Belege "Autor Jahr" der Fachliteratur der Datenbank zuordnen
+const allF = [E, L, P, B].flat().flatMap(x => x.f);
+const beleg = q => { const m = q.match(/^(.*) (\d{4})$/); const r = m && allF.find(r => norm(r[1]).startsWith(norm(m[1])) && r[2] == +m[2]);
+  return r ? `<a href="${esc(r[4])}" target="_blank" rel="noopener" title="${esc(r[0])}">${esc(q)}</a>` : esc(q); };
+const figur = id => { const b = BN[id]; return b ? `<figure><img src="${esc(b.src)}" alt="${esc(b.u)}" loading="lazy"><figcaption>${esc(b.u)} <small>Bild: ${esc(b.autor)}, ${esc(b.lizenz)}, <a href="${esc(b.quelle)}" target="_blank" rel="noopener">Wikimedia Commons</a></small></figcaption></figure>` : ""; };
 const li = (t, html) => `<li data-t="${esc(norm(t))}">${html}</li>`;
 const col = (cls, h, items) => items.length ? `<div class="col ${cls}"><h3>${h}</h3><ul>${items.join("")}</ul></div>` : "";
 const fo = f => f.length ? `<div class="col fo"><h3>Forschung</h3><ul>${f.map(([t, a, y, j, u, k]) => li([t, a, y, j, k].join(" "), `<a class="x" href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a><span class="d">${esc(a)}, ${esc(y)} · ${esc(j)}</span><span class="x">${esc(k)}</span>`)).join("")}</ul></div>` : "";
@@ -162,6 +185,7 @@ const V = {
     <h2><span class="dot" style="background:${cols[i]}"></span>${esc(x.n)}</h2>
     <p class="dt">${esc(x.d)}</p><p>${esc(x.ov)}</p>
     ${tags("Länder", ls.map(l => link("laender", l)).join(""))}${tags("Biografien", bs.map(b => link("biografien", b)).join(""))}
+    ${kids(x.id).length ? `<div class="teile"><b>Teilabschnitte</b>${kOrder.filter(([k]) => kEp(k) === x.id).map(([k, l]) => `<a href="#kap-${k.id}" style="margin-left:${l * 1.2}em">${esc(k.n)} <small>${esc(k.d)}</small></a>`).join("")}</div>` : ""}
   </div><div>
     <ul>${x.m.map(m => `<li>${esc(m)}</li>`).join("")}</ul>
     <div class="welt"><b>Blick auf die Welt</b>${esc(x.w)}</div>
@@ -171,6 +195,19 @@ const V = {
     ${col("pe", "Köpfe &amp; Funde", x.p.map(([n, d, t]) => li(n + " " + d + " " + t, `<b class="x">${esc(n)}</b><span class="d">${esc(d)}</span><div class="x">${esc(t)}</div>`)))}
     ${col("be", "Begriffe", x.b.map(termItem))}
   </div>${fo(x.f)}</section>`; } },
+  kapitel: { n: "Kapitel", list: kOrder.map(([k]) => k), html: (x) => {
+    const lvl = kOrder.find(([k]) => k === x)[1], ep = kEp(x), up = x.ue !== ep ? K.find(k => k.id === x.ue) : null;
+    return `<section class="ep kap" id="kap-${x.id}" style="--c:${cols[epI[ep]]};${lvl ? `margin-left:${Math.min(lvl, 3) * 24}px` : ""}">
+  <p class="pfad">${epTag(ep)}${up ? ` › <a href="#kap-${up.id}">${esc(up.n)}</a>` : ""}</p>
+  <h2>${esc(x.n)}</h2><p class="dt">${esc(x.d)}</p>
+  <div class="kgrid">
+    <div class="col tx"><ul>${x.t.map(p => li(x.n + " " + p, `<p class="x">${esc(p)}</p>`)).join("")}</ul></div>
+    <div>${figur(x.id)}
+      ${x.k.length ? `<div class="col ko"><h3>Widerlegt &amp; umstritten</h3><ul>${x.k.map(([a, b]) => li(a + " " + b, `<span class="an x">${esc(a)}</span><span class="be x">${esc(b)}</span>`)).join("")}</ul></div>` : ""}
+      ${x.q.length ? `<p class="tags"><b>Belege</b>${x.q.map(beleg).join("")}</p>` : ""}
+      ${kids(x.id).length ? tags("Unterkapitel", kids(x.id).map(k => `<a href="#kap-${k.id}">${esc(k.n)}</a>`).join("")) : ""}
+    </div>
+  </div></section>`; } },
   laender: { n: "Länder", list: L, html: x => `<section class="ep" id="land-${x.id}" style="--c:var(--head)">
   <div class="eh"><div>
     <h2>${esc(x.n)}</h2><p class="dt">${esc(x.r)}</p><p>${esc(x.ov)}</p>
@@ -192,10 +229,10 @@ const V = {
 B.sort((a, b) => epI[a.ep] - epI[b.ep]);
 Object.entries(V).forEach(([v, o]) => document.getElementById("v-" + v).innerHTML = o.list.map(o.html).join(""));
 
-const count = x => (x.e || []).length + (x.p || []).length + (x.b || []).length + (x.k || []).length + (x.s || []).length + x.f.length + (x.t ? 1 : 0);
-const total = [E, L, P, B].flat().reduce((a, x) => a + count(x), 0);
+const count = x => (x.k && x.t ? x.t.length + x.k.length : 0) + (x.e || []).length + (x.p || []).length + (x.b || []).length + (x.k || []).length + (x.s || []).length + x.f.length + (x.t ? 1 : 0);
+const total = [E, L, P, B, K].flat().reduce((a, x) => a + count(x), 0);
 const studies = [E, L, P, B].flat().reduce((a, x) => a + x.f.length, 0);
-document.getElementById("stats").innerHTML = [[E.length, "Epochen"], [L.length, "Länder"], [P.length, "Themen"], [B.length, "Biografien"], [studies, "Studien"]]
+document.getElementById("stats").innerHTML = [[E.length, "Epochen"], [K.length, "Kapitel"], [L.length, "Länder"], [P.length, "Themen"], [B.length, "Biografien"], [studies, "Studien"]]
   .map(([n, t]) => `<li><b>${n}</b><span>${t}</span></li>`).join("");
 document.getElementById("strata").innerHTML = E.map((x, i) =>
   `<a href="#${x.id}" style="background:${cols[i]};color:${fg(i)}">${esc(x.n)}<small>${esc(x.d)}</small></a>`).join("");
@@ -207,7 +244,7 @@ function show(v) {
   view = v;
   Object.keys(V).forEach(k => document.getElementById("v-" + k).classList.toggle("hide", k !== v));
   tabs.querySelectorAll("a").forEach(a => a.setAttribute("aria-current", a.dataset.v === v ? "page" : "false"));
-  nav.innerHTML = V[v].list.map((x, i) => `<a href="#${sid[v](x.id)}">${v === "epochen" ? `<i style="background:${cols[i]}"></i>` : ""}${esc(x.n)}</a>`).join("");
+  nav.innerHTML = V[v].list.map((x, i) => `<a href="#${sid[v](x.id)}">${v === "epochen" ? `<i style="background:${cols[i]}"></i>` : v === "kapitel" ? `<i style="background:${cols[epI[kEp(x)]]}"></i>` : ""}${esc(x.n)}</a>`).join("");
   apply();
 }
 function route() {
@@ -270,6 +307,7 @@ addEventListener("claude:export", e => {
     x.b.forEach(([n, t]) => rows.push({Bereich: "Epoche", Eintrag: x.n, Art: "Begriff", Datum: "", Titel: n, Beschreibung: t}));
     fr("Epoche", x.n, x.f);
   });
+  K.forEach(x => { x.t.forEach(p => rows.push({Bereich: "Kapitel", Eintrag: x.n, Art: "Text", Datum: x.d, Titel: "", Beschreibung: p})); x.k.forEach(([a, b]) => rows.push({Bereich: "Kapitel", Eintrag: x.n, Art: "Widerlegt/umstritten", Datum: "", Titel: a, Beschreibung: b})); });
   L.forEach(x => { x.e.forEach(([d, t]) => rows.push({Bereich: "Land", Eintrag: x.n, Art: "Station", Datum: d, Titel: "", Beschreibung: t})); fr("Land", x.n, x.f); });
   P.forEach(x => { x.e.forEach(([d, t]) => rows.push({Bereich: "Politik", Eintrag: x.n, Art: "Meilenstein", Datum: d, Titel: "", Beschreibung: t})); x.k.forEach(([n, t]) => rows.push({Bereich: "Politik", Eintrag: x.n, Art: "Begriff", Datum: "", Titel: n, Beschreibung: t})); fr("Politik", x.n, x.f); });
   B.forEach(x => { rows.push({Bereich: "Biografie", Eintrag: x.n, Art: "Lebensbild", Datum: x.d, Titel: x.r, Beschreibung: x.t}); x.s.forEach(([d, t]) => rows.push({Bereich: "Biografie", Eintrag: x.n, Art: "Station", Datum: d, Titel: "", Beschreibung: t})); fr("Biografie", x.n, x.f); });

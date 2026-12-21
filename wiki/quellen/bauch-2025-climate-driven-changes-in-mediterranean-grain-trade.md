@@ -2,7 +2,7 @@
 title: "Climate-driven changes in Mediterranean grain trade … introduced the Black Death to medieval Europe"
 slug: "bauch-2025-climate-driven-changes-in-mediterranean-grain-trade"
 type: "source"
-date_ingested: "2026-12-20"
+date_ingested: "2026-12-21"
 original_file: "daten.js (FORSCHUNG.spaetmittelalter)"
 authors: ["Bauch u. a."]
 year: 2025

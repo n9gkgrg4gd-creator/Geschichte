@@ -2,7 +2,7 @@
 title: "The Economic Consequences of Geopolitical Fragmentation: Evidence from the Cold War"
 slug: "campos-2024-the-economic-consequences-of-geopolitical-fragmentation"
 type: "source"
-date_ingested: "2026-12-20"
+date_ingested: "2026-12-21"
 original_file: "daten.js (FORSCHUNG.kalter-krieg)"
 authors: ["Campos u. a."]
 year: 2024

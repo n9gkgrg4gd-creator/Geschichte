@@ -2,7 +2,7 @@
 title: "Massive migration from the steppe was a source for Indo-European languages in Europe"
 slug: "haak-2015-massive-migration-from-the-steppe-was"
 type: "source"
-date_ingested: "2026-12-20"
+date_ingested: "2026-12-21"
 original_file: "daten.js (FORSCHUNG.urgeschichte)"
 authors: ["Haak u. a."]
 year: 2015

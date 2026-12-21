@@ -2,7 +2,7 @@
 title: "Zeitenwende: German Foreign Policy Change in the Wake of Russia's War Against Ukraine"
 slug: "mello-2024-zeitenwende-german-foreign-policy-change-in"
 type: "source"
-date_ingested: "2026-12-20"
+date_ingested: "2026-12-21"
 original_file: "daten.js (FORSCHUNG.gegenwart)"
 authors: ["Mello"]
 year: 2024

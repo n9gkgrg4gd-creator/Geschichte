@@ -52,6 +52,12 @@ Das Ende der Apartheid in Südafrika, der Aufstieg Chinas und Indiens zu Wirtsch
 - **Multipolarität**: Weltordnung mit mehreren Machtzentren statt einer oder zweier Supermächte.
 - **Populismus**: Politikstil, der „das Volk“ gegen „die Eliten“ stellt.
 
+## Teilabschnitte
+
+- [Globalisierung und digitale Revolution](../kapitel/globalisierung.md) (seit 1991)
+- [Die Europäische Union](../kapitel/europa-integration.md) (seit 1992)
+- [Neue Kriege und die Rückkehr der Großmächte](../kapitel/neue-konflikte.md) (seit 2001)
+
 ## Länder in dieser Epoche
 
 [Großbritannien](../laender/grossbritannien.md) · [Russland](../laender/russland.md) · [Polen](../laender/polen.md) · [Österreich](../laender/oesterreich.md) · [Vereinigte Staaten](../laender/usa.md) · [Japan](../laender/japan.md) · [Ägypten](../laender/aegypten.md)

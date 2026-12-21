@@ -2,7 +2,7 @@
 title: "The Justinianic Plague: An inconsequential pandemic?"
 slug: "mordechai-2019-the-justinianic-plague-an-inconsequential-pandemic"
 type: "source"
-date_ingested: "2026-12-20"
+date_ingested: "2026-12-21"
 original_file: "daten.js (FORSCHUNG.fruehmittelalter)"
 authors: ["Mordechai u. a."]
 year: 2019

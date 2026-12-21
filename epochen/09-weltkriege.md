@@ -55,6 +55,15 @@ Im Ersten Weltkrieg sterben rund 17 Millionen Menschen, im Zweiten über 60 Mill
 - **Appeasement**: Beschwichtigungspolitik Großbritanniens und Frankreichs gegenüber Hitler bis 1939.
 - **Totaler Krieg**: Krieg, der alle Kräfte einer Gesellschaft mobilisiert und kaum zwischen Front und Heimat unterscheidet.
 
+## Teilabschnitte
+
+- [Der Erste Weltkrieg](../kapitel/erster-weltkrieg.md) (1914 – 1918)
+  - [Die Julikrise 1914](../kapitel/julikrise.md) (28. Juni – 4. August 1914)
+- [Die Weimarer Republik](../kapitel/weimarer-republik.md) (1918/19 – 1933)
+- [NS-Diktatur und Holocaust](../kapitel/ns-holocaust.md) (1933 – 1945)
+  - [Widerstand gegen den Nationalsozialismus](../kapitel/widerstand.md) (1933 – 1945)
+- [Der Zweite Weltkrieg](../kapitel/zweiter-weltkrieg.md) (1939 – 1945)
+
 ## Länder in dieser Epoche
 
 [Deutschland](../laender/deutschland.md) · [Frankreich](../laender/frankreich.md) · [Großbritannien](../laender/grossbritannien.md) · [Italien](../laender/italien.md) · [Spanien](../laender/spanien.md) · [Russland](../laender/russland.md) · [Polen](../laender/polen.md) · [Österreich](../laender/oesterreich.md) · [Vereinigte Staaten](../laender/usa.md) · [China](../laender/china.md) · [Japan](../laender/japan.md) · [Indien](../laender/indien.md) · [Türkei](../laender/tuerkei.md)

@@ -2,7 +2,7 @@
 title: "Pharaonic Egypt: a Singular Pathway to Statehood in the Early Bronze Age"
 slug: "moreno-2023-pharaonic-egypt-a-singular-pathway-to"
 type: "source"
-date_ingested: "2026-12-20"
+date_ingested: "2026-12-21"
 original_file: "daten.js (FORSCHUNG.hochkulturen)"
 authors: ["Moreno García"]
 year: 2023

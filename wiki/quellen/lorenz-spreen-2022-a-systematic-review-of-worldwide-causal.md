@@ -2,7 +2,7 @@
 title: "A systematic review of worldwide causal and correlational evidence on digital media and democracy"
 slug: "lorenz-spreen-2022-a-systematic-review-of-worldwide-causal"
 type: "source"
-date_ingested: "2026-12-20"
+date_ingested: "2026-12-21"
 original_file: "daten.js (FORSCHUNG.gegenwart)"
 authors: ["Lorenz-Spreen u. a."]
 year: 2022

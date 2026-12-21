@@ -2,7 +2,7 @@
 title: "Plagues, climate change, and the end of an empire: A response to Kyle Harper’s The Fate of Rome"
 slug: "haldon-2018-plagues-climate-change-and-the-end"
 type: "source"
-date_ingested: "2026-12-20"
+date_ingested: "2026-12-21"
 original_file: "daten.js (FORSCHUNG.antike)"
 authors: ["Haldon u. a."]
 year: 2018

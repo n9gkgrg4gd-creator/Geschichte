@@ -7,5 +7,16 @@ const rows = Object.entries(bereiche).flatMap(([b, a]) => a.map(x => ({ bereich:
 rows.sort((a, b) => a.studien - b.studien || a.bereich.localeCompare(b.bereich));
 console.log("Bereich      Studien  id");
 rows.slice(0, n).forEach(r => console.log(r.bereich.padEnd(12), String(r.studien).padStart(7), " ", r.id, "–", r.name));
+// Kapitel: Textumfang je Epoche und kürzeste Kapitel
+const K = require("./kapitel.js"), E = bereiche.epochen;
+const ids = new Set(E.map(x => x.id)), ep = k => ids.has(k.ue) ? k.ue : ep(K.find(x => x.id === k.ue));
+const w = k => k.t.join(" ").split(/\s+/).length;
+console.log("\nKapitel je Epoche (Anzahl, Wörter):");
+E.forEach(e => { const ks = K.filter(k => ep(k) === e.id); console.log(" ", e.id.padEnd(18), String(ks.length).padStart(2), String(ks.reduce((t, k) => t + w(k), 0)).padStart(6)); });
+console.log("\nKürzeste Kapitel (zuerst ausbauen):");
+[...K].sort((a, b) => w(a) - w(b)).slice(0, n).forEach(k => console.log(" ", String(w(k)).padStart(4), "Wörter ", k.id, "–", k.n, k.k.length ? "" : "(noch keine Kontroversen)"));
+let BN = {}; try { BN = require("./bilder/nachweis.js"); } catch (e) {}
+const ohneBild = K.filter(k => !BN[k.id]).length;
+console.log(`\nBilder: ${Object.keys(BN).length} geladen; ${ohneBild} Kapitel ohne Bild.`);
 const sum = Object.fromEntries(Object.entries(bereiche).map(([b, a]) => [b, `${a.length} Einträge, ${a.reduce((t, x) => t + (x.f || []).length, 0)} Studien`]));
 console.log("\nGesamt:", JSON.stringify(sum, null, 1));

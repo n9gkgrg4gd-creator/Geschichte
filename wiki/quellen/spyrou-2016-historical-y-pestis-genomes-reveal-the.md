@@ -2,7 +2,7 @@
 title: "Historical Y. pestis Genomes Reveal the European Black Death as the Source of Ancient and Modern Plague Pandemics"
 slug: "spyrou-2016-historical-y-pestis-genomes-reveal-the"
 type: "source"
-date_ingested: "2026-12-20"
+date_ingested: "2026-12-21"
 original_file: "daten.js (FORSCHUNG.spaetmittelalter)"
 authors: ["Spyrou u. a."]
 year: 2016

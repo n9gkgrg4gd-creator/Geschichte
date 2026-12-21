@@ -50,6 +50,15 @@ Lateinamerika wird bis 1825 weitgehend unabhängig; Japan modernisiert sich ab 1
 - **Soziale Frage**: Elend der Arbeiterschaft in der Industrialisierung und die Suche nach Lösungen.
 - **Imperialismus**: Streben der Großmächte nach Ausdehnung ihrer Herrschaft über andere Länder.
 
+## Teilabschnitte
+
+- [Die Französische Revolution](../kapitel/franzoesische-revolution.md) (1789 – 1799)
+  - [Die Schreckensherrschaft](../kapitel/terreur.md) (1793 – 1794)
+- [Die Industrialisierung](../kapitel/industrialisierung.md) (ca. 1760 – 1914)
+- [1848 und die Nationalstaaten](../kapitel/nationalstaaten.md) (1815 – 1871)
+  - [Der Wiener Kongress](../kapitel/wiener-kongress.md) (1814 – 1815)
+- [Imperialismus](../kapitel/imperialismus.md) (ca. 1880 – 1914)
+
 ## Länder in dieser Epoche
 
 [Deutschland](../laender/deutschland.md) · [Frankreich](../laender/frankreich.md) · [Großbritannien](../laender/grossbritannien.md) · [Italien](../laender/italien.md) · [Spanien](../laender/spanien.md) · [Russland](../laender/russland.md) · [Polen](../laender/polen.md) · [Österreich](../laender/oesterreich.md) · [Vereinigte Staaten](../laender/usa.md) · [China](../laender/china.md) · [Japan](../laender/japan.md) · [Indien](../laender/indien.md) · [Ägypten](../laender/aegypten.md) · [Türkei](../laender/tuerkei.md)

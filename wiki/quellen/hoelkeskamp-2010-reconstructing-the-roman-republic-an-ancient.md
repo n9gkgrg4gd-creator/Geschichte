@@ -2,7 +2,7 @@
 title: "Reconstructing the Roman Republic: An Ancient Political Culture and Modern Research"
 slug: "hoelkeskamp-2010-reconstructing-the-roman-republic-an-ancient"
 type: "source"
-date_ingested: "2026-12-20"
+date_ingested: "2026-12-21"
 original_file: "daten.js (FORSCHUNG.antike)"
 authors: ["Hölkeskamp"]
 year: 2010

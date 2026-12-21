@@ -2,7 +2,7 @@
 title: "The Trade Origins of Economic Nationalism: Import Competition and Voting Behavior in Western Europe"
 slug: "colantone-2018-the-trade-origins-of-economic-nationalism"
 type: "source"
-date_ingested: "2026-12-20"
+date_ingested: "2026-12-21"
 original_file: "daten.js (FORSCHUNG.gegenwart)"
 authors: ["Colantone & Stanig"]
 year: 2018

@@ -2,7 +2,7 @@
 title: "Crisis in Context: The End of the Late Bronze Age in the Eastern Mediterranean"
 slug: "knapp-2015-crisis-in-context-the-end-of"
 type: "source"
-date_ingested: "2026-12-20"
+date_ingested: "2026-12-21"
 original_file: "daten.js (FORSCHUNG.hochkulturen)"
 authors: ["Knapp & Manning"]
 year: 2015

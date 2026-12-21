@@ -57,18 +57,36 @@ Querverweise:
    `index.html` im Browser öffnen; es darf keine Skriptfehler geben.
 6. **Festhalten:** im Protokoll unten eine Zeile ergänzen, dann committen und auf `main` pushen.
 
-## Automatische, tägliche Erweiterung
+## Kurzbefehl `/ausbauen` – der tägliche Ausbau
 
-Diese Anweisung lässt sich als geplante Aufgabe in Claude Code einrichten (täglich, jeweils in einer neuen Sitzung):
+In Claude Code (Sitzung mit diesem Repository) einfach eingeben:
 
 ```text
-Erweitere die deutschsprachige Geschichts-Wissensdatenbank im GitHub-Repository n9gkgrg4gd-creator/geschichte um einen Durchgang.
-1. Hänge das Repository mit add_repo (access push) an und klone es nach /home/user/geschichte.
-2. Lies PFLEGE.md und befolge das Verfahren für genau einen Erweiterungsdurchgang: Literatur für die 6–8 Einträge mit der wenigsten Literatur (node abdeckung.js 8), ein neuer Eintrag aus der Warteschlange, Markdown und Wiki neu erzeugen und prüfen, index.html mit Playwright auf Skriptfehler testen, Protokollzeile ergänzen.
-3. Nichts erfinden: Titel, Autor, Jahr und Verlag müssen in einem Suchergebnis gesehen worden sein; keine Rezensionen statt Büchern, keine selbst gebildeten DOIs. Ist keine Quelle erreichbar, keine Literatur hinzufügen und das sagen.
-4. Auf main committen und pushen.
-5. Am Ende auf Deutsch in 3–5 Zeilen zusammenfassen, was hinzugekommen ist und welche Probleme es gab.
+/ausbauen
 ```
+
+oder mit Schwerpunkt, z. B. `/ausbauen Antike`, `/ausbauen Polen`, `/ausbauen Bismarck`.
+
+Der Befehl liegt in `.claude/commands/ausbauen.md` und führt einen vollständigen Durchgang aus:
+Kapitel verlängern, neue Unterkapitel (Verzweigungen) anlegen, „Widerlegt & umstritten“ ergänzen,
+vorhandene Quellen im Text auswerten, neue Fachliteratur einsortieren, Bilder laden, einen Eintrag
+aus der Warteschlange anlegen, alles prüfen, committen und pushen.
+
+### Als tägliche geplante Aufgabe
+
+Wer ihn täglich automatisch laufen lassen will, legt in Claude Code eine geplante Aufgabe (täglich)
+mit diesem Repository an und gibt als Anweisung ein:
+
+```text
+Hänge das Repository n9gkgrg4gd-creator/geschichte an (push), lies .claude/commands/ausbauen.md und führe genau diesen Ausbau-Durchgang ohne Rückfragen aus. Nichts erfinden; auf main pushen; am Ende kurzer Bericht auf Deutsch.
+```
+
+### Kapitel und Verzweigungen
+
+- `kapitel.js` enthält die Teilabschnitte. `ue` ist die übergeordnete Epoche oder das übergeordnete Kapitel – so wächst ein Baum beliebiger Tiefe.
+- `k` sammelt „Widerlegt & umstritten“: `[verbreitete Annahme, Forschungsbefund]`.
+- `q` verknüpft Belege als `"Autor Jahr"` mit den Literaturlisten aller Bereiche.
+- Bilder: Eintrag in `bilder.js`, dann `node lade-bilder.js` (nur freie Lizenzen von Wikimedia Commons, Nachweis in `bilder/nachweis.js`).
 
 ## Warteschlange neuer Einträge
 
@@ -123,3 +141,4 @@ Erweitere die deutschsprachige Geschichts-Wissensdatenbank im GitHub-Repository 
 | Datum | Änderung |
 | --- | --- |
 | 2026-12-20 | Gliederung um Länder (14), Politik (8) und Biografien (30) erweitert; Literatur für alle Bereiche. |
+| 2026-12-21 | Kapitelbaum eingeführt: 47 Teilabschnitte (9 Unterkapitel zweiter Ebene, u. a. Hanse, Westfälischer Frieden, Wiener Kongress, Algerienkrieg), rund 6.750 Wörter, 76 Einträge „Widerlegt & umstritten“; Bilderverzeichnis und Ladeskript; Kurzbefehl `/ausbauen`. Bilder noch nicht geladen (Wikimedia im Netzwerk gesperrt). |

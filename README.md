@@ -2,10 +2,10 @@
 
 Ein wachsendes Gedächtnis der Weltgeschichte: eine Wissensdatenbank, gegliedert nach **Epochen**, **Ländern**, **politischer Geschichte** und **Biografien**. Alle Bereiche sind miteinander verknüpft und mit Fachliteratur belegt.
 
-**Stand:** 11 Epochen · 14 Länder · 8 Themen · 30 Biografien · 139 Studien
+**Stand:** 11 Epochen · 47 Kapitel (6.751 Wörter) · 14 Länder · 8 Themen · 30 Biografien · 139 Studien
 
 - **Webseite:** `index.html` im Browser öffnen – vier Bereiche, gemeinsame Suche und Filter.
-- **Markdown:** je Eintrag eine Seite in [`epochen/`](epochen/), [`laender/`](laender/), [`politik/`](politik/) und [`biografien/`](biografien/).
+- **Markdown:** je Eintrag eine Seite in [`epochen/`](epochen/), [`kapitel/`](kapitel/), [`laender/`](laender/), [`politik/`](politik/) und [`biografien/`](biografien/).
 - **Wiki:** verlinkte Seiten zu Epochen, Personen, Begriffen und Studien unter [`wiki/`](wiki/index.md).
 - **Wachstum:** Wie die Datenbank laufend erweitert wird, steht in [`PFLEGE.md`](PFLEGE.md).
 
@@ -24,6 +24,88 @@ Ein wachsendes Gedächtnis der Weltgeschichte: eine Wissensdatenbank, gegliedert
 | 9 | [Zeitalter der Weltkriege](epochen/09-weltkriege.md) | 1914 – 1945 |
 | 10 | [Kalter Krieg](epochen/10-kalter-krieg.md) | 1945 – 1991 |
 | 11 | [Zeitgeschichte seit 1991](epochen/11-gegenwart.md) | 1991 – heute |
+
+## Kapitel
+
+**Ur- und Frühgeschichte**
+
+- [Altsteinzeit: Jäger und Sammler](kapitel/altsteinzeit.md) (ca. 2,6 Mio. – 10.000 v. Chr.)
+- [Jungsteinzeit: Die ersten Bauern](kapitel/jungsteinzeit.md) (ca. 9500 – 2200 v. Chr.)
+- [Kupfer-, Bronze- und Eisenzeit in Europa](kapitel/metallzeiten.md) (ca. 4500 v. Chr. – Christi Geburt)
+
+**Frühe Hochkulturen**
+
+- [Mesopotamien: Städte, Schrift, Gesetze](kapitel/mesopotamien.md) (ca. 3500 – 539 v. Chr.)
+- [Das Alte Ägypten](kapitel/altes-aegypten.md) (ca. 3100 – 30 v. Chr.)
+- [Der Zusammenbruch um 1200 v. Chr.](kapitel/bronzezeit-kollaps.md) (ca. 1250 – 1100 v. Chr.)
+
+**Antike**
+
+- [Griechenland: Polis, Demokratie und Philosophie](kapitel/griechenland-klassik.md) (ca. 800 – 338 v. Chr.)
+- [Alexander und der Hellenismus](kapitel/hellenismus.md) (336 – 30 v. Chr.)
+- [Die Römische Republik](kapitel/roemische-republik.md) (509 – 27 v. Chr.)
+  - [Die Punischen Kriege](kapitel/punische-kriege.md) (264 – 146 v. Chr.)
+- [Die Römische Kaiserzeit](kapitel/kaiserzeit.md) (27 v. Chr. – 284 n. Chr.)
+- [Spätantike und Völkerwanderung](kapitel/spaetantike.md) (284 – ca. 600)
+
+**Frühmittelalter**
+
+- [Merowinger und Karolinger](kapitel/frankenreich.md) (ca. 480 – 911)
+- [Aufstieg des Islam und der Kalifate](kapitel/islam-expansion.md) (622 – ca. 1050)
+- [Die Wikinger](kapitel/wikinger.md) (ca. 793 – 1066)
+
+**Hochmittelalter**
+
+- [Kaiser und Papst: Der Investiturstreit](kapitel/kaiser-papst.md) (1075 – 1122)
+- [Die Kreuzzüge](kapitel/kreuzzuege.md) (1095 – 1291)
+- [Landesausbau, Städte und Handel](kapitel/stadt-landesausbau.md) (ca. 1050 – 1300)
+  - [Die Hanse](kapitel/hanse.md) (ca. 1150 – 1669)
+
+**Spätmittelalter**
+
+- [Der Schwarze Tod](kapitel/schwarzer-tod.md) (1347 – 1353)
+- [Renaissance, Humanismus und Buchdruck](kapitel/renaissance-humanismus.md) (ca. 1350 – 1530)
+
+**Frühe Neuzeit**
+
+- [Entdeckungen, Eroberungen, Kolonialreiche](kapitel/entdeckungen.md) (ca. 1415 – 1800)
+- [Reformation und Glaubensspaltung](kapitel/reformation.md) (1517 – 1555)
+  - [Der Bauernkrieg](kapitel/bauernkrieg.md) (1524 – 1525)
+- [Der Dreißigjährige Krieg](kapitel/dreissigjaehriger-krieg.md) (1618 – 1648)
+  - [Der Westfälische Frieden](kapitel/westfaelischer-frieden.md) (1643 – 1648)
+- [Absolutismus und Aufklärung](kapitel/absolutismus-aufklaerung.md) (ca. 1650 – 1789)
+
+**Zeitalter der Revolutionen**
+
+- [Die Französische Revolution](kapitel/franzoesische-revolution.md) (1789 – 1799)
+  - [Die Schreckensherrschaft](kapitel/terreur.md) (1793 – 1794)
+- [Die Industrialisierung](kapitel/industrialisierung.md) (ca. 1760 – 1914)
+- [1848 und die Nationalstaaten](kapitel/nationalstaaten.md) (1815 – 1871)
+  - [Der Wiener Kongress](kapitel/wiener-kongress.md) (1814 – 1815)
+- [Imperialismus](kapitel/imperialismus.md) (ca. 1880 – 1914)
+
+**Zeitalter der Weltkriege**
+
+- [Der Erste Weltkrieg](kapitel/erster-weltkrieg.md) (1914 – 1918)
+  - [Die Julikrise 1914](kapitel/julikrise.md) (28. Juni – 4. August 1914)
+- [Die Weimarer Republik](kapitel/weimarer-republik.md) (1918/19 – 1933)
+- [NS-Diktatur und Holocaust](kapitel/ns-holocaust.md) (1933 – 1945)
+  - [Widerstand gegen den Nationalsozialismus](kapitel/widerstand.md) (1933 – 1945)
+- [Der Zweite Weltkrieg](kapitel/zweiter-weltkrieg.md) (1939 – 1945)
+
+**Kalter Krieg**
+
+- [Die Teilung der Welt](kapitel/blockbildung.md) (1945 – 1962)
+- [Dekolonisation](kapitel/dekolonisation.md) (1945 – 1975)
+  - [Der Algerienkrieg](kapitel/algerienkrieg.md) (1954 – 1962)
+- [Zwei deutsche Staaten](kapitel/zwei-deutsche-staaten.md) (1949 – 1990)
+- [Der Umbruch 1989–1991](kapitel/umbruch-1989.md) (1985 – 1991)
+
+**Zeitgeschichte seit 1991**
+
+- [Globalisierung und digitale Revolution](kapitel/globalisierung.md) (seit 1991)
+- [Die Europäische Union](kapitel/europa-integration.md) (seit 1992)
+- [Neue Kriege und die Rückkehr der Großmächte](kapitel/neue-konflikte.md) (seit 2001)
 
 ## Länder
 
@@ -92,7 +174,9 @@ Ein wachsendes Gedächtnis der Weltgeschichte: eine Wissensdatenbank, gegliedert
 
 ## Inhalte bearbeiten
 
-Die Inhalte stehen in `daten.js` (Epochen), `laender.js`, `politik.js` und `biografien.js`. Neue Literatur sortiert `ergaenze-literatur.js` ein. Nach Änderungen alles neu erzeugen und prüfen:
+**Täglicher Ausbau:** In Claude Code den Kurzbefehl `/ausbauen` ausführen (optional mit Schwerpunkt, z. B. `/ausbauen Antike`). Was er tut, steht in [`PFLEGE.md`](PFLEGE.md).
+
+Die Inhalte stehen in `daten.js` (Epochen), `kapitel.js` (Teilabschnitte), `bilder.js` (Bilder), `laender.js`, `politik.js` und `biografien.js`. Neue Literatur sortiert `ergaenze-literatur.js` ein. Nach Änderungen alles neu erzeugen und prüfen:
 
 ```bash
 node generiere-markdown.js

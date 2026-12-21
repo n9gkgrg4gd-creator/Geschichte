@@ -2,7 +2,7 @@
 title: "The Herero Genocide"
 slug: "haeussler-2021-the-herero-genocide"
 type: "source"
-date_ingested: "2026-12-20"
+date_ingested: "2026-12-21"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Häußler"]
 year: 2021

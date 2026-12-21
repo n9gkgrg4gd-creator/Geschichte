@@ -2,7 +2,7 @@
 title: "The China Shock: Learning from Labor-Market Adjustment to Large Changes in Trade"
 slug: "autor-2016-the-china-shock-learning-from-labor-market"
 type: "source"
-date_ingested: "2026-12-20"
+date_ingested: "2026-12-21"
 original_file: "daten.js (FORSCHUNG.gegenwart)"
 authors: ["Autor, Dorn & Hanson"]
 year: 2016

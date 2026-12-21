@@ -2,7 +2,7 @@
 title: "Climate and the Late Bronze Collapse: New Evidence from the Southern Levant"
 slug: "langgut-2013-climate-and-the-late-bronze-collapse"
 type: "source"
-date_ingested: "2026-12-20"
+date_ingested: "2026-12-21"
 original_file: "daten.js (FORSCHUNG.hochkulturen)"
 authors: ["Langgut u. a."]
 year: 2013
