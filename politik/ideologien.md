@@ -58,6 +58,7 @@ Der Populismus beruft sich auf „das Volk“ gegen die Eliten und zeigt ein „
 - [Exclusionary vs. Inclusionary Populism: Comparing Contemporary Europe and Latin America](https://doi.org/10.1017/gov.2012.11) – Mudde & Kaltwasser, 2012, *Government and Opposition*. Populismus ist eine dünne Ideologie, die in Europa vor allem ausgrenzend und in Lateinamerika vor allem einschließend auftritt.
 - [From Fascism to Populism in History](https://doi.org/10.2307/j.ctvpb3vkk) – Finchelstein, 2019, *University of California Press*. Der Populismus der Nachkriegszeit ging aus dem Faschismus hervor, ist aber eine eigenständige, formal demokratische Entwicklungslinie, die von ihm unterschieden werden muss.
 - [Cultural Backlash: Trump, Brexit, and Authoritarian Populism](https://doi.org/10.1017/9781108595841) – Norris & Inglehart, 2019, *Cambridge University Press*. Der Aufstieg des autoritären Populismus ist eine kulturelle Gegenreaktion auf den langfristigen Wertewandel hin zu liberalen, postmaterialistischen Einstellungen.
+- [Faith In Nation: Exclusionary Origins Of Nationalism](https://doi.org/10.1093/oso/9780195154825.001.0001) – Marx, 2003, *OpenAlex*. Die liberalen, säkularen Nationalstaaten des Westens gründen auf illiberalen, religiös-exklusiven Ursprüngen des frühneuzeitlichen Nationalismus.
 
 ---
 

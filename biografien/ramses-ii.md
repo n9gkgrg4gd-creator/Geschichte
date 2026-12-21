@@ -36,6 +36,7 @@ Seine Selbstdarstellung war ein Programm: Gleich nach dem Regierungsantritt lie�
 - [Revealing the face of Ramesses II through computed tomography, digital 3D facial reconstruction and computer-generated Imagery](https://doi.org/10.1016/j.jas.2023.105884) – Wilkinson u. a., 2023, *Journal of Archaeological Science*. Computertomographie und digitale Gesichtsrekonstruktion machen das Aussehen Ramses’ II. in zwei Lebensaltern wissenschaftlich nachvollziehbar sichtbar.
 - [Did Ramesses II really have ankylosing spondylitis? A reappraisal.](https://openalex.org/W185756079) – Chhem u. a., 2004, *PubMed*. Ramses II. litt nach radiologischer Neubewertung wohl nicht an Morbus Bechterew, sondern an DISH, was eine CT-Untersuchung bestätigen sollte.
 - [Diverging Accounts within the Kadesh Inscriptions of Ramesses II](https://doi.org/10.1093/acprof:oso/9780190658809.003.0002) – Berman, 2017, *Oxford University Press*. Die widersprüchlichen Kadesch-Berichte Ramses’ II. sind nicht nach modernen Maßstäben historischer Zuverlässigkeit, sondern nach vormodernen Konventionen des Geschichtserzählens zu lesen.
+- [The Military Posts of Ramesses II on the Coastal Road and the Western Part of the Delta](https://openalex.org/W2584534507) – Habachi, 1980, *OpenAlex*. Ramses II. sicherte Ägyptens Westgrenze gegen Libyer und Seevölker durch eine planmäßige Kette von Militärposten entlang der Küstenstraße und des westlichen Deltas.
 
 ---
 

@@ -59,6 +59,7 @@ Die Dekolonisation verlief unterschiedlich gewaltsam, je nachdem, wie viele Veto
 - [‘Funk Money’: The End of Empires, The Expansion of Tax Havens, and Decolonization as an Economic and Financial Event](https://doi.org/10.1093/pastj/gtaa001) – Ogle, 2020, *Past & Present*. Dekolonisation war auch ein wirtschaftliches und finanzielles Ereignis, das den Aufstieg der Steueroasen beförderte.
 - [Environment and Empire](https://doi.org/10.1093/oso/9780199260317.001.0001) – Beinart & Hughes, 2007, *Oxford University Press*. Die Geschichte des Britischen Empire ist zugleich eine Umweltgeschichte von Ausbeutung und Naturschutz.
 - [From Slave Trade to 'Legitimate' Commerce: The Commercial Transition in Nineteenth-Century West Africa](https://doi.org/10.1017/cbo9780511523861) – Law, 1995, *Cambridge University Press*. Das Ende des Sklavenhandels veränderte westafrikanische Gesellschaften tiefgreifend und bildete eine Brücke zum Kolonialimperialismus.
+- [Culture and Conquest in Mongol Eurasia](https://doi.org/10.1017/cbo9780511497445) – Allsen, 2001, *Cambridge University Press*. Das Mongolenreich war nicht nur ein Eroberungsimperium, sondern ein bewusst gesteuerter Motor des Kultur- und Wissensaustauschs zwischen China und Iran.
 
 ---
 

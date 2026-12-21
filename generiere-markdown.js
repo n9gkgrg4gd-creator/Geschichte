@@ -25,7 +25,7 @@ const kEp = k => epIds.has(k.ue) ? k.ue : kEp(K.find(x => x.id === k.ue));
 const baum = (id, lvl = 0) => kids(id).flatMap(k => [`${"  ".repeat(lvl)}- ${lnk.kap(k.id)} (${k.d})`, ...baum(k.id, lvl + 1)]);
 const norm = s => String(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
 const allF = () => [E, L, P, B].flat().flatMap(x => x.f);
-const beleg = q => { const m = q.match(/^(.*) (\d{4})$/); const r = m && (allF().find(r => norm(r[1]) === norm(m[1]) && r[2] == +m[2]) || allF().find(r => norm(r[1]).startsWith(norm(m[1])) && r[2] == +m[2])); return r ? `[${q}](${r[4]} "${r[0].replace(/"/g, "'")}")` : q; };
+const beleg = q => { const m = q.match(/^(.*?) (\d{4})(?: \((.+)\))?$/); const hint = r => !m[3] || norm(r[0]).includes(norm(m[3])); const r = m && (allF().find(r => norm(r[1]) === norm(m[1]) && r[2] == +m[2] && hint(r)) || allF().find(r => norm(r[1]).startsWith(norm(m[1])) && r[2] == +m[2] && hint(r))); return r ? `[${m[1]} ${m[2]}](${r[4]} "${r[0].replace(/"/g, "'")}")` : q; };
 let VT = {}; try { VT = require("./vertiefung.js"); } catch (e) {}
 const mitBelegMd = p => p.replace(/\[\[(.+?)\]\]/g, (_, q) => "(" + beleg(q) + ")");
 const vtMd = (bereich, x) => { const t = (VT[bereich] || {})[x.id] || []; return t.length ? ["## Vertiefung aus der Forschung", "", ...t.flatMap(p => [mitBelegMd(p), ""])] : []; };

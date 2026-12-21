@@ -59,6 +59,7 @@ Siegermächte bauen stabile Nachkriegsordnungen, wenn sie ihre eigene Macht durc
 - [The emergence of cooperation: national epistemic communities and the international evolution of the idea of nuclear arms control](https://doi.org/10.1017/s0020818300001466) – Adler, 1992, *International Organization*. Nukleare Rüstungskontrolle entstand aus Ideen einer nationalen Expertengemeinschaft, die sich über politische Auswahl international verbreiteten und im ABM-Vertrag institutionalisiert wurden.
 - [Toward Nuclear Abolition: A History of the World Nuclear Disarmament Movement, 1971-Present](https://doi.org/10.1515/9781503624320) – Wittner, 2003, *Stanford University Press*. Die weltweite Anti-Atom-Bewegung zwang Regierungen seit den 1970er-Jahren maßgeblich zu nuklearer Rüstungskontrolle und Abrüstung.
 - [THE CAUSES OF WAR AND THE CONDITIONS OF PEACE](https://doi.org/10.1146/annurev.polisci.1.1.139) – Levy, 1998, *Annual Review of Political Science*. Die Kriegsursachenforschung kennt kaum allgemeingültige Gesetze, ist aber theoretisch und methodisch deutlich präziser geworden.
+- [New Histories of the United Nations](https://doi.org/10.1353/jwh.0.0021) – Amrith & Sluga, 2008, *Journal of world history*. Die Geschichte der Vereinten Nationen ist mehr als Diplomatiegeschichte: Sie ist ein Schauplatz, an dem Fragen von Rasse, Dekolonisation, Entwicklung und Geschlecht in der Nachkriegsordnung verhandelt wurden.
 
 ---
 

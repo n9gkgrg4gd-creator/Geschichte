@@ -169,8 +169,8 @@ const kOrder = []; const walk = (id, lvl) => kids(id).forEach(k => { kOrder.push
 E.forEach(e => walk(e.id, 0));
 // Belege "Autor Jahr" der Fachliteratur der Datenbank zuordnen
 const allF = [E, L, P, B].flat().flatMap(x => x.f);
-const beleg = q => { const m = q.match(/^(.*) (\d{4})$/); const r = m && (allF.find(r => norm(r[1]) === norm(m[1]) && r[2] == +m[2]) || allF.find(r => norm(r[1]).startsWith(norm(m[1])) && r[2] == +m[2]));
-  return r ? `<a href="${esc(r[4])}" target="_blank" rel="noopener" title="${esc(r[0])}">${esc(q)}</a>` : esc(q); };
+const beleg = q => { const m = q.match(/^(.*?) (\d{4})(?: \((.+)\))?$/); const hint = r => !m[3] || norm(r[0]).includes(norm(m[3])); const r = m && (allF.find(r => norm(r[1]) === norm(m[1]) && r[2] == +m[2] && hint(r)) || allF.find(r => norm(r[1]).startsWith(norm(m[1])) && r[2] == +m[2] && hint(r)));
+  return r ? `<a href="${esc(r[4])}" target="_blank" rel="noopener" title="${esc(r[0])}">${esc(m[1] + " " + m[2])}</a>` : esc(q); };
 const VT = typeof VERTIEFUNG === "object" ? VERTIEFUNG : {};
 const mitBeleg = p => esc(p).replace(/\[\[(.+?)\]\]/g, (_, q) => `<span class="bl">${beleg(q)}</span>`);
 const vt = (bereich, x) => { const t = (VT[bereich] || {})[x.id]; return t && t.length ? `<div class="vt"><h3>Vertiefung aus der Forschung</h3><div class="col tx"><ul>${t.map(p => li(x.n + " " + p, `<p class="x">${mitBeleg(p)}</p>`)).join("")}</ul></div></div>` : ""; };
