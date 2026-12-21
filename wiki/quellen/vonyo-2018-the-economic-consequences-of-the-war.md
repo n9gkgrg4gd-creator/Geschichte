@@ -36,6 +36,11 @@ Fachstudie von Vonyó aus dem Jahr 2018, erschienen in *Cambridge University Pre
 - Weitere Studie zur Epoche: [End Game: The 1989 Revolution in East Germany](./kowalczuk-2022-end-game-the-1989-revolution-in.md)
 - Weitere Studie zur Epoche: [Behind the Berlin Wall: East Germany and the Frontiers of Power](./major-2009-behind-the-berlin-wall-east-germany.md)
 - Weitere Studie zur Epoche: [The Long-Term Costs of Government Surveillance: Insights from Stasi Spying in East Germany](./lichter-2020-the-long-term-costs-of-government-surveillance.md)
+- Weitere Studie zur Epoche: [The Cambridge History of the Cold War](./leffler-2010-the-cambridge-history-of-the-cold.md)
+- Weitere Studie zur Epoche: [Drawing the Line: The American Decision to Divide Germany, 1944–1949](./eisenberg-1996-drawing-the-line-the-american-decision.md)
+- Weitere Studie zur Epoche: [The Global Cold War: Third World Interventions and the Making of Our Times](./westad-2005-the-global-cold-war-third-world.md)
+- Weitere Studie zur Epoche: [Human Rights Activism and the End of the Cold War: A Transnational History of the Helsinki Network](./snyder-2011-human-rights-activism-and-the-end.md)
+- Weitere Studie zur Epoche: [Collapse: The Fall of the Soviet Union](./zubok-2021-collapse-the-fall-of-the-soviet.md)
 
 ## Offene Fragen
 

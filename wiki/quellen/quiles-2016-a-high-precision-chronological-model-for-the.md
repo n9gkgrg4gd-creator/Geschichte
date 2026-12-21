@@ -1,0 +1,53 @@
+---
+title: "A high-precision chronological model for the decorated Upper Paleolithic cave of Chauvet-Pont d’Arc, Ardèche, France"
+slug: "quiles-2016-a-high-precision-chronological-model-for-the"
+type: "source"
+date_ingested: "2026-12-21"
+original_file: "daten.js (FORSCHUNG.urgeschichte)"
+authors: ["Quilès u. a."]
+year: 2016
+journal: "Proceedings of the National Academy of Sciences"
+url: "https://doi.org/10.1073/pnas.1523158113"
+epoche: "epochen/urgeschichte"
+tags: ["urgeschichte", "forschung", "consensus"]
+related_concepts: []
+related_entities: []
+---
+
+# A high-precision chronological model for the decorated Upper Paleolithic cave of Chauvet-Pont d’Arc, Ardèche, France
+
+**Studie** · Quilès u. a. (2016) · *Proceedings of the National Academy of Sciences* · Epoche: [Ur- und Frühgeschichte](../epochen/urgeschichte.md)
+
+## Zusammenfassung
+
+Fachstudie von Quilès u. a. aus dem Jahr 2016, erschienen in *Proceedings of the National Academy of Sciences*. Sie ist in der Wissensdatenbank der Epoche [Ur- und Frühgeschichte](../epochen/urgeschichte.md) zugeordnet und wurde über Consensus gefunden. Die Wissensdatenbank fasst ihre Kernaussage so zusammen: Die Höhlenkunst von Chauvet gehört zu den ältesten Zeugnissen figürlicher Kunst und lässt sich zwei klar getrennten Nutzungsphasen im Jungpaläolithikum zuordnen.
+
+## Kernaussagen
+
+- Die Höhlenkunst von Chauvet gehört zu den ältesten Zeugnissen figürlicher Kunst und lässt sich zwei klar getrennten Nutzungsphasen im Jungpaläolithikum zuordnen.
+
+## Verbindungen zum Wiki
+
+- Epoche: [Ur- und Frühgeschichte](../epochen/urgeschichte.md)
+- Weitere Studie zur Epoche: [Genomic insights into the origin of farming in the ancient Near East](./lazaridis-2016-genomic-insights-into-the-origin-of.md)
+- Weitere Studie zur Epoche: [The genomic origins of the world’s first farmers](./marchi-2022-the-genomic-origins-of-the-worlds.md)
+- Weitere Studie zur Epoche: [The Ant and the Grasshopper: Seasonality and the Invention of Agriculture](./matranga-2024-the-ant-and-the-grasshopper-seasonality.md)
+- Weitere Studie zur Epoche: [Massive migration from the steppe was a source for Indo-European languages in Europe](./haak-2015-massive-migration-from-the-steppe-was.md)
+- Weitere Studie zur Epoche: [New flutes document the earliest musical tradition in southwestern Germany](./conard-2009-new-flutes-document-the-earliest-musical.md)
+- Weitere Studie zur Epoche: [Blasinstrumente aus dem europäischen Jungpaläolithikum. Fundmaterial, Interpretation und musikwissenschaftliche Aspekte](./praxmarer-2019-blasinstrumente-aus-dem-europaeischen-jungpalaeolithikum-fundmaterial.md)
+- Weitere Studie zur Epoche: [The Agricultural Revolution in Prehistory: Why did Foragers become Farmers?](./barker-2006-the-agricultural-revolution-in-prehistory-why.md)
+- Weitere Studie zur Epoche: [Genetic Discontinuity Between Local Hunter-Gatherers and Central Europe’s First Farmers](./bramanti-2009-genetic-discontinuity-between-local-hunter-gatherers-and.md)
+- Weitere Studie zur Epoche: [The first horse herders and the impact of early Bronze Age steppe expansions into Asia](./damgaard-2018-the-first-horse-herders-and-the.md)
+- Weitere Studie zur Epoche: [The Political Economy and Metal Trade in Bronze Age Europe: Understanding Regional Variability in Terms of Comparative Advantages and Articulations](./earle-2015-the-political-economy-and-metal-trade.md)
+
+## Offene Fragen
+
+- Die Wissensdatenbank enthält nur die Kernaussage. Methode, Datengrundlage und Einschränkungen der Studie sind im Original nachzulesen.
+
+## Original
+
+- [A high-precision chronological model for the decorated Upper Paleolithic cave of Chauvet-Pont d’Arc, Ardèche, France](https://doi.org/10.1073/pnas.1523158113) (Consensus)
+
+---
+
+[Startseite](../index.md) · [Ur- und Frühgeschichte](../epochen/urgeschichte.md)

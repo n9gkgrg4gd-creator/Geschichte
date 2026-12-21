@@ -1,0 +1,55 @@
+---
+title: "The Early Roman Empire: Consumption"
+slug: "jongman-2007-the-early-roman-empire-consumption"
+type: "source"
+date_ingested: "2026-12-21"
+original_file: "daten.js (FORSCHUNG.antike)"
+authors: ["Jongman"]
+year: 2007
+journal: "Cambridge University Press"
+url: "https://doi.org/10.1017/chol9780521780537.023"
+epoche: "epochen/antike"
+tags: ["antike", "forschung", "consensus"]
+related_concepts: []
+related_entities: []
+---
+
+# The Early Roman Empire: Consumption
+
+**Studie** · Jongman (2007) · *Cambridge University Press* · Epoche: [Antike](../epochen/antike.md)
+
+## Zusammenfassung
+
+Fachstudie von Jongman aus dem Jahr 2007, erschienen in *Cambridge University Press*. Sie ist in der Wissensdatenbank der Epoche [Antike](../epochen/antike.md) zugeordnet und wurde über Consensus gefunden. Die Wissensdatenbank fasst ihre Kernaussage so zusammen: Das frühe Römische Reich verband beispiellosen Wohlstand und öffentlichen Konsum mit verbreiteter Armut der breiten Bevölkerung.
+
+## Kernaussagen
+
+- Das frühe Römische Reich verband beispiellosen Wohlstand und öffentlichen Konsum mit verbreiteter Armut der breiten Bevölkerung.
+
+## Verbindungen zum Wiki
+
+- Epoche: [Antike](../epochen/antike.md)
+- Weitere Studie zur Epoche: [Climate Change during and after the Roman Empire](./mccormick-2012-climate-change-during-and-after-the.md)
+- Weitere Studie zur Epoche: [Climate change, society, and pandemic disease in Roman Italy between 200 BCE and 600 CE](./zonneveld-2024-climate-change-society-and-pandemic-disease.md)
+- Weitere Studie zur Epoche: [Plagues, climate change, and the end of an empire: A response to Kyle Harper’s The Fate of Rome](./haldon-2018-plagues-climate-change-and-the-end.md)
+- Weitere Studie zur Epoche: [Reconstructing the Roman Republic: An Ancient Political Culture and Modern Research](./hoelkeskamp-2010-reconstructing-the-roman-republic-an-ancient.md)
+- Weitere Studie zur Epoche: [Politics in the Roman Republic](./mouritsen-2017-politics-in-the-roman-republic.md)
+- Weitere Studie zur Epoche: [Cleisthenes’ Choice: The Emergence of Direct Democracy in Ancient Athens](./tridimas-2011-cleisthenes-choice-the-emergence-of-direct.md)
+- Weitere Studie zur Epoche: [Between Rome and Carthage: Southern Italy during the Second Punic War](./fronda-2010-between-rome-and-carthage-southern-italy.md)
+- Weitere Studie zur Epoche: [Cannae: The Experience of Battle in the Second Punic War](./daly-2005-cannae-the-experience-of-battle-in.md)
+- Weitere Studie zur Epoche: [The Strategy of the Second Punic War](./salmon-1960-the-strategy-of-the-second-punic.md)
+- Weitere Studie zur Epoche: [The Athenian Revolution: Essays on Ancient Greek Democracy and Political Theory](./ober-1996-the-athenian-revolution-essays-on-ancient.md)
+- Weitere Studie zur Epoche: [The Making of the Ancient Greek Economy: Institutions, Markets, and Growth in the City-States](./bresson-2015-the-making-of-the-ancient-greek.md)
+- Weitere Studie zur Epoche: [The New Environmental Fall of Rome: A Methodological Consideration](./sessa-2019-the-new-environmental-fall-of-rome.md)
+
+## Offene Fragen
+
+- Die Wissensdatenbank enthält nur die Kernaussage. Methode, Datengrundlage und Einschränkungen der Studie sind im Original nachzulesen.
+
+## Original
+
+- [The Early Roman Empire: Consumption](https://doi.org/10.1017/chol9780521780537.023) (Consensus)
+
+---
+
+[Startseite](../index.md) · [Antike](../epochen/antike.md)

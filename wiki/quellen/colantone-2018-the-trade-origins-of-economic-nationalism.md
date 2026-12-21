@@ -35,6 +35,11 @@ Fachstudie von Colantone & Stanig aus dem Jahr 2018, erschienen in *American Jou
 - Weitere Studie zur Epoche: [Zeitenwende: German Foreign Policy Change in the Wake of Russia's War Against Ukraine](./mello-2024-zeitenwende-german-foreign-policy-change-in.md)
 - Weitere Studie zur Epoche: [How the war in Ukraine has transformed the EU’s Common Foreign and Security Policy](./genini-2025-how-the-war-in-ukraine-has.md)
 - Weitere Studie zur Epoche: [A systematic review of worldwide causal and correlational evidence on digital media and democracy](./lorenz-spreen-2022-a-systematic-review-of-worldwide-causal.md)
+- Weitere Studie zur Epoche: [A Postfunctionalist Theory of European Integration: From Permissive Consensus to Constraining Dissensus](./hooghe-2009-a-postfunctionalist-theory-of-european-integration.md)
+- Weitere Studie zur Epoche: [Deciphering the Liquidity and Credit Crunch 2007–2008](./brunnermeier-2009-deciphering-the-liquidity-and-credit-crunch.md)
+- Weitere Studie zur Epoche: [Why Does Globalization Fuel Populism? Economics, Culture, and the Rise of Right-Wing Populism](./rodrik-2021-why-does-globalization-fuel-populism-economics.md)
+- Weitere Studie zur Epoche: [The trajectory of the Anthropocene: The Great Acceleration](./steffen-2015-the-trajectory-of-the-anthropocene-the.md)
+- Weitere Studie zur Epoche: [Social Implications of the Internet](./dimaggio-2001-social-implications-of-the-internet.md)
 
 ## Offene Fragen
 

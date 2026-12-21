@@ -1,0 +1,52 @@
+---
+title: "Abrupt weakening of the summer monsoon in northwest India 4100 yr ago"
+slug: "dixit-2014-abrupt-weakening-of-the-summer-monsoon"
+type: "source"
+date_ingested: "2026-12-21"
+original_file: "daten.js (FORSCHUNG.hochkulturen)"
+authors: ["Dixit u. a."]
+year: 2014
+journal: "Geology"
+url: "https://doi.org/10.1130/g35236.1"
+epoche: "epochen/hochkulturen"
+tags: ["hochkulturen", "forschung", "consensus"]
+related_concepts: []
+related_entities: []
+---
+
+# Abrupt weakening of the summer monsoon in northwest India 4100 yr ago
+
+**Studie** · Dixit u. a. (2014) · *Geology* · Epoche: [Frühe Hochkulturen](../epochen/hochkulturen.md)
+
+## Zusammenfassung
+
+Fachstudie von Dixit u. a. aus dem Jahr 2014, erschienen in *Geology*. Sie ist in der Wissensdatenbank der Epoche [Frühe Hochkulturen](../epochen/hochkulturen.md) zugeordnet und wurde über Consensus gefunden. Die Wissensdatenbank fasst ihre Kernaussage so zusammen: Eine abrupte Monsunschwäche vor rund 4100 Jahren könnte zum Niedergang der städtischen Induskultur beigetragen haben.
+
+## Kernaussagen
+
+- Eine abrupte Monsunschwäche vor rund 4100 Jahren könnte zum Niedergang der städtischen Induskultur beigetragen haben.
+
+## Verbindungen zum Wiki
+
+- Epoche: [Frühe Hochkulturen](../epochen/hochkulturen.md)
+- Weitere Studie zur Epoche: [Crisis in Context: The End of the Late Bronze Age in the Eastern Mediterranean](./knapp-2015-crisis-in-context-the-end-of.md)
+- Weitere Studie zur Epoche: [Environmental Roots of the Late Bronze Age Crisis](./kaniewski-2013-environmental-roots-of-the-late-bronze.md)
+- Weitere Studie zur Epoche: [Climate and the Late Bronze Collapse: New Evidence from the Southern Levant](./langgut-2013-climate-and-the-late-bronze-collapse.md)
+- Weitere Studie zur Epoche: [Seals and signs: tracing the origins of writing in ancient South-west Asia](./kelley-2024-seals-and-signs-tracing-the-origins.md)
+- Weitere Studie zur Epoche: [Cultic resilience and inter-city engagement at the dawn of urban history: protohistoric Mesopotamia and the ‘city seals’, 3200–2750 BC](./matthews-2018-cultic-resilience-and-inter-city-engagement-at.md)
+- Weitere Studie zur Epoche: [Pharaonic Egypt: a Singular Pathway to Statehood in the Early Bronze Age](./moreno-2023-pharaonic-egypt-a-singular-pathway-to.md)
+- Weitere Studie zur Epoche: [Myths of the Archaic State: Evolution of the Earliest Cities, States, and Civilizations](./yoffee-2005-myths-of-the-archaic-state-evolution.md)
+- Weitere Studie zur Epoche: [From counting to cuneiform](./schmandt-besserat-1992-from-counting-to-cuneiform.md)
+- Weitere Studie zur Epoche: [Erlitou and the Formation of Chinese Civilization: Toward a New Paradigm](./allan-2007-erlitou-and-the-formation-of-chinese.md)
+
+## Offene Fragen
+
+- Die Wissensdatenbank enthält nur die Kernaussage. Methode, Datengrundlage und Einschränkungen der Studie sind im Original nachzulesen.
+
+## Original
+
+- [Abrupt weakening of the summer monsoon in northwest India 4100 yr ago](https://doi.org/10.1130/g35236.1) (Consensus)
+
+---
+
+[Startseite](../index.md) · [Frühe Hochkulturen](../epochen/hochkulturen.md)

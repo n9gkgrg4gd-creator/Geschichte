@@ -35,6 +35,11 @@ Fachstudie von Conard u. a. aus dem Jahr 2009, erschienen in *Nature*. Sie ist i
 - Weitere Studie zur Epoche: [The Ant and the Grasshopper: Seasonality and the Invention of Agriculture](./matranga-2024-the-ant-and-the-grasshopper-seasonality.md)
 - Weitere Studie zur Epoche: [Massive migration from the steppe was a source for Indo-European languages in Europe](./haak-2015-massive-migration-from-the-steppe-was.md)
 - Weitere Studie zur Epoche: [Blasinstrumente aus dem europäischen Jungpaläolithikum. Fundmaterial, Interpretation und musikwissenschaftliche Aspekte](./praxmarer-2019-blasinstrumente-aus-dem-europaeischen-jungpalaeolithikum-fundmaterial.md)
+- Weitere Studie zur Epoche: [The Agricultural Revolution in Prehistory: Why did Foragers become Farmers?](./barker-2006-the-agricultural-revolution-in-prehistory-why.md)
+- Weitere Studie zur Epoche: [Genetic Discontinuity Between Local Hunter-Gatherers and Central Europe’s First Farmers](./bramanti-2009-genetic-discontinuity-between-local-hunter-gatherers-and.md)
+- Weitere Studie zur Epoche: [A high-precision chronological model for the decorated Upper Paleolithic cave of Chauvet-Pont d’Arc, Ardèche, France](./quiles-2016-a-high-precision-chronological-model-for-the.md)
+- Weitere Studie zur Epoche: [The first horse herders and the impact of early Bronze Age steppe expansions into Asia](./damgaard-2018-the-first-horse-herders-and-the.md)
+- Weitere Studie zur Epoche: [The Political Economy and Metal Trade in Bronze Age Europe: Understanding Regional Variability in Terms of Comparative Advantages and Articulations](./earle-2015-the-political-economy-and-metal-trade.md)
 
 ## Offene Fragen
 

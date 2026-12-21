@@ -35,6 +35,10 @@ Fachstudie von Langgut u. a. aus dem Jahr 2013, erschienen in *Tel Aviv*. Sie is
 - Weitere Studie zur Epoche: [Seals and signs: tracing the origins of writing in ancient South-west Asia](./kelley-2024-seals-and-signs-tracing-the-origins.md)
 - Weitere Studie zur Epoche: [Cultic resilience and inter-city engagement at the dawn of urban history: protohistoric Mesopotamia and the ‘city seals’, 3200–2750 BC](./matthews-2018-cultic-resilience-and-inter-city-engagement-at.md)
 - Weitere Studie zur Epoche: [Pharaonic Egypt: a Singular Pathway to Statehood in the Early Bronze Age](./moreno-2023-pharaonic-egypt-a-singular-pathway-to.md)
+- Weitere Studie zur Epoche: [Myths of the Archaic State: Evolution of the Earliest Cities, States, and Civilizations](./yoffee-2005-myths-of-the-archaic-state-evolution.md)
+- Weitere Studie zur Epoche: [From counting to cuneiform](./schmandt-besserat-1992-from-counting-to-cuneiform.md)
+- Weitere Studie zur Epoche: [Erlitou and the Formation of Chinese Civilization: Toward a New Paradigm](./allan-2007-erlitou-and-the-formation-of-chinese.md)
+- Weitere Studie zur Epoche: [Abrupt weakening of the summer monsoon in northwest India 4100 yr ago](./dixit-2014-abrupt-weakening-of-the-summer-monsoon.md)
 
 ## Offene Fragen
 

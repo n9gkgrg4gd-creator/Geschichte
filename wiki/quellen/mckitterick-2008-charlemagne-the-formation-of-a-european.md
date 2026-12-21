@@ -35,6 +35,11 @@ Fachstudie von McKitterick aus dem Jahr 2008, erschienen in *Cambridge Universit
 - Weitere Studie zur Epoche: [New Approaches to the ‘Plague of Justinian’](./sarris-2021-new-approaches-to-the-plague-of.md)
 - Weitere Studie zur Epoche: [Charlemagne's Practice of Empire](./davis-2015-charlemagnes-practice-of-empire.md)
 - Weitere Studie zur Epoche: [The Prophet and the Age of the Caliphates: The Islamic Near East from the Sixth to the Eleventh Century](./kennedy-2022-the-prophet-and-the-age-of.md)
+- Weitere Studie zur Epoche: [Understanding 6th-century barbarian social organization and migration through paleogenomics](./amorim-2018-understanding-6th-century-barbarian-social-organization-and.md)
+- Weitere Studie zur Epoche: [The Carolingian World](./costambeys-2011-the-carolingian-world.md)
+- Weitere Studie zur Epoche: [The Carolingian Economy](./verhulst-2002-the-carolingian-economy.md)
+- Weitere Studie zur Epoche: [Byzantium in the Seventh Century: The Transformation of a Culture](./haldon-1990-byzantium-in-the-seventh-century-the.md)
+- Weitere Studie zur Epoche: [Ancient Yersinia pestis genomes from across Western Europe reveal early diversification during the First Pandemic (541–750)](./keller-2019-ancient-yersinia-pestis-genomes-from-across.md)
 
 ## Offene Fragen
 

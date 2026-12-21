@@ -34,6 +34,11 @@ Fachstudie von Genini aus dem Jahr 2025, erschienen in *Yearbook of European Law
 - Weitere Studie zur Epoche: [The Trade Origins of Economic Nationalism: Import Competition and Voting Behavior in Western Europe](./colantone-2018-the-trade-origins-of-economic-nationalism.md)
 - Weitere Studie zur Epoche: [Zeitenwende: German Foreign Policy Change in the Wake of Russia's War Against Ukraine](./mello-2024-zeitenwende-german-foreign-policy-change-in.md)
 - Weitere Studie zur Epoche: [A systematic review of worldwide causal and correlational evidence on digital media and democracy](./lorenz-spreen-2022-a-systematic-review-of-worldwide-causal.md)
+- Weitere Studie zur Epoche: [A Postfunctionalist Theory of European Integration: From Permissive Consensus to Constraining Dissensus](./hooghe-2009-a-postfunctionalist-theory-of-european-integration.md)
+- Weitere Studie zur Epoche: [Deciphering the Liquidity and Credit Crunch 2007–2008](./brunnermeier-2009-deciphering-the-liquidity-and-credit-crunch.md)
+- Weitere Studie zur Epoche: [Why Does Globalization Fuel Populism? Economics, Culture, and the Rise of Right-Wing Populism](./rodrik-2021-why-does-globalization-fuel-populism-economics.md)
+- Weitere Studie zur Epoche: [The trajectory of the Anthropocene: The Great Acceleration](./steffen-2015-the-trajectory-of-the-anthropocene-the.md)
+- Weitere Studie zur Epoche: [Social Implications of the Internet](./dimaggio-2001-social-implications-of-the-internet.md)
 
 ## Offene Fragen
 

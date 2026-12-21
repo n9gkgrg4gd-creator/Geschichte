@@ -36,6 +36,11 @@ Fachstudie von Kennedy aus dem Jahr 2022, erschienen in *Routledge*. Sie ist in 
 - Weitere Studie zur Epoche: [New Approaches to the ‘Plague of Justinian’](./sarris-2021-new-approaches-to-the-plague-of.md)
 - Weitere Studie zur Epoche: [Charlemagne: The Formation of a European Identity](./mckitterick-2008-charlemagne-the-formation-of-a-european.md)
 - Weitere Studie zur Epoche: [Charlemagne's Practice of Empire](./davis-2015-charlemagnes-practice-of-empire.md)
+- Weitere Studie zur Epoche: [Understanding 6th-century barbarian social organization and migration through paleogenomics](./amorim-2018-understanding-6th-century-barbarian-social-organization-and.md)
+- Weitere Studie zur Epoche: [The Carolingian World](./costambeys-2011-the-carolingian-world.md)
+- Weitere Studie zur Epoche: [The Carolingian Economy](./verhulst-2002-the-carolingian-economy.md)
+- Weitere Studie zur Epoche: [Byzantium in the Seventh Century: The Transformation of a Culture](./haldon-1990-byzantium-in-the-seventh-century-the.md)
+- Weitere Studie zur Epoche: [Ancient Yersinia pestis genomes from across Western Europe reveal early diversification during the First Pandemic (541–750)](./keller-2019-ancient-yersinia-pestis-genomes-from-across.md)
 
 ## Offene Fragen
 

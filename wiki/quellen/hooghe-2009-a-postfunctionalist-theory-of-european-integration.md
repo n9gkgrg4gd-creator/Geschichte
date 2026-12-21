@@ -1,0 +1,52 @@
+---
+title: "A Postfunctionalist Theory of European Integration: From Permissive Consensus to Constraining Dissensus"
+slug: "hooghe-2009-a-postfunctionalist-theory-of-european-integration"
+type: "source"
+date_ingested: "2026-12-21"
+original_file: "daten.js (FORSCHUNG.gegenwart)"
+authors: ["Hooghe & Marks"]
+year: 2009
+journal: "British Journal of Political Science"
+url: "https://doi.org/10.1017/s0007123408000409"
+epoche: "epochen/gegenwart"
+tags: ["gegenwart", "forschung", "consensus"]
+related_concepts: []
+related_entities: []
+---
+
+# A Postfunctionalist Theory of European Integration: From Permissive Consensus to Constraining Dissensus
+
+**Studie** · Hooghe & Marks (2009) · *British Journal of Political Science* · Epoche: [Zeitgeschichte seit 1991](../epochen/gegenwart.md)
+
+## Zusammenfassung
+
+Fachstudie von Hooghe & Marks aus dem Jahr 2009, erschienen in *British Journal of Political Science*. Sie ist in der Wissensdatenbank der Epoche [Zeitgeschichte seit 1991](../epochen/gegenwart.md) zugeordnet und wurde über Consensus gefunden. Die Wissensdatenbank fasst ihre Kernaussage so zusammen: Die europäische Integration hat sich vom stillschweigenden Konsens zu einem politisierten, identitätsgeprägten Konflikt gewandelt, der sie einschränkt.
+
+## Kernaussagen
+
+- Die europäische Integration hat sich vom stillschweigenden Konsens zu einem politisierten, identitätsgeprägten Konflikt gewandelt, der sie einschränkt.
+
+## Verbindungen zum Wiki
+
+- Epoche: [Zeitgeschichte seit 1991](../epochen/gegenwart.md)
+- Weitere Studie zur Epoche: [The China Shock: Learning from Labor-Market Adjustment to Large Changes in Trade](./autor-2016-the-china-shock-learning-from-labor-market.md)
+- Weitere Studie zur Epoche: [The Trade Origins of Economic Nationalism: Import Competition and Voting Behavior in Western Europe](./colantone-2018-the-trade-origins-of-economic-nationalism.md)
+- Weitere Studie zur Epoche: [Zeitenwende: German Foreign Policy Change in the Wake of Russia's War Against Ukraine](./mello-2024-zeitenwende-german-foreign-policy-change-in.md)
+- Weitere Studie zur Epoche: [How the war in Ukraine has transformed the EU’s Common Foreign and Security Policy](./genini-2025-how-the-war-in-ukraine-has.md)
+- Weitere Studie zur Epoche: [A systematic review of worldwide causal and correlational evidence on digital media and democracy](./lorenz-spreen-2022-a-systematic-review-of-worldwide-causal.md)
+- Weitere Studie zur Epoche: [Deciphering the Liquidity and Credit Crunch 2007–2008](./brunnermeier-2009-deciphering-the-liquidity-and-credit-crunch.md)
+- Weitere Studie zur Epoche: [Why Does Globalization Fuel Populism? Economics, Culture, and the Rise of Right-Wing Populism](./rodrik-2021-why-does-globalization-fuel-populism-economics.md)
+- Weitere Studie zur Epoche: [The trajectory of the Anthropocene: The Great Acceleration](./steffen-2015-the-trajectory-of-the-anthropocene-the.md)
+- Weitere Studie zur Epoche: [Social Implications of the Internet](./dimaggio-2001-social-implications-of-the-internet.md)
+
+## Offene Fragen
+
+- Die Wissensdatenbank enthält nur die Kernaussage. Methode, Datengrundlage und Einschränkungen der Studie sind im Original nachzulesen.
+
+## Original
+
+- [A Postfunctionalist Theory of European Integration: From Permissive Consensus to Constraining Dissensus](https://doi.org/10.1017/s0007123408000409) (Consensus)
+
+---
+
+[Startseite](../index.md) · [Zeitgeschichte seit 1991](../epochen/gegenwart.md)

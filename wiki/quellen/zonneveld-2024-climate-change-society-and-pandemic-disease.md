@@ -36,6 +36,10 @@ Fachstudie von Zonneveld u. a. aus dem Jahr 2024, erschienen in *Science Advance
 - Weitere Studie zur Epoche: [Between Rome and Carthage: Southern Italy during the Second Punic War](./fronda-2010-between-rome-and-carthage-southern-italy.md)
 - Weitere Studie zur Epoche: [Cannae: The Experience of Battle in the Second Punic War](./daly-2005-cannae-the-experience-of-battle-in.md)
 - Weitere Studie zur Epoche: [The Strategy of the Second Punic War](./salmon-1960-the-strategy-of-the-second-punic.md)
+- Weitere Studie zur Epoche: [The Athenian Revolution: Essays on Ancient Greek Democracy and Political Theory](./ober-1996-the-athenian-revolution-essays-on-ancient.md)
+- Weitere Studie zur Epoche: [The Making of the Ancient Greek Economy: Institutions, Markets, and Growth in the City-States](./bresson-2015-the-making-of-the-ancient-greek.md)
+- Weitere Studie zur Epoche: [The Early Roman Empire: Consumption](./jongman-2007-the-early-roman-empire-consumption.md)
+- Weitere Studie zur Epoche: [The New Environmental Fall of Rome: A Methodological Consideration](./sessa-2019-the-new-environmental-fall-of-rome.md)
 
 > [!contradiction] Gegenposition zu [Plagues, climate change, and the end of an empire: A response to Kyle Harper’s The Fate of Rome](./haldon-2018-plagues-climate-change-and-the-end.md) – Thema: Rolle von Klima und Seuchen beim Untergang Roms („Kritische Gegenstimme: Klima und Seuchen allein erklären den Untergang Roms nicht“). Die Wissensdatenbank nennt beide Positionen; das Wiki entscheidet den Streit nicht.
 

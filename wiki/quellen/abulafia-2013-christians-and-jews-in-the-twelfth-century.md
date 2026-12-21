@@ -1,0 +1,55 @@
+---
+title: "Christians and Jews in the Twelfth-Century Renaissance"
+slug: "abulafia-2013-christians-and-jews-in-the-twelfth-century"
+type: "source"
+date_ingested: "2026-12-21"
+original_file: "daten.js (FORSCHUNG.hochmittelalter)"
+authors: ["Abulafia & Abulafia"]
+year: 2013
+journal: "Routledge"
+url: "https://doi.org/10.4324/9780203202333"
+epoche: "epochen/hochmittelalter"
+tags: ["hochmittelalter", "forschung", "consensus"]
+related_concepts: []
+related_entities: []
+---
+
+# Christians and Jews in the Twelfth-Century Renaissance
+
+**Studie** · Abulafia & Abulafia (2013) · *Routledge* · Epoche: [Hochmittelalter](../epochen/hochmittelalter.md)
+
+## Zusammenfassung
+
+Fachstudie von Abulafia & Abulafia aus dem Jahr 2013, erschienen in *Routledge*. Sie ist in der Wissensdatenbank der Epoche [Hochmittelalter](../epochen/hochmittelalter.md) zugeordnet und wurde über Consensus gefunden. Die Wissensdatenbank fasst ihre Kernaussage so zusammen: Die geistige Erneuerung des 12. Jahrhunderts förderte zugleich die ideologische Ausgrenzung der Juden aus der christlichen Gesellschaft.
+
+## Kernaussagen
+
+- Die geistige Erneuerung des 12. Jahrhunderts förderte zugleich die ideologische Ausgrenzung der Juden aus der christlichen Gesellschaft.
+
+## Verbindungen zum Wiki
+
+- Epoche: [Hochmittelalter](../epochen/hochmittelalter.md)
+- Weitere Studie zur Epoche: [Climate and society in European history](./ljungqvist-2020-climate-and-society-in-european-history.md)
+- Weitere Studie zur Epoche: [The Population of European Cities from 700 to 2000](./buringh-2021-the-population-of-european-cities-from.md)
+- Weitere Studie zur Epoche: [The Crisis in the Investiture Crisis Narrative](./miller-2009-the-crisis-in-the-investiture-crisis.md)
+- Weitere Studie zur Epoche: [Conquests, family traditions and the First Crusade](./kj-r-2019-conquests-family-traditions-and-the-first.md)
+- Weitere Studie zur Epoche: [The Rule of Law in Cities of the Medieval Low Countries: Community-Building in Context](./de-2023-the-rule-of-law-in-cities.md)
+- Weitere Studie zur Epoche: [The First Crusade and the Persecution of the Jews](./riley-smith-1984-the-first-crusade-and-the-persecution.md)
+- Weitere Studie zur Epoche: [The Impact of Holy Land Crusades on State Formation: War Mobilization, Trade Integration, and Political Development in Medieval Europe](./blaydes-2016-the-impact-of-holy-land-crusades.md)
+- Weitere Studie zur Epoche: [Crusading and the Crusader States](./jotischky-2017-crusading-and-the-crusader-states.md)
+- Weitere Studie zur Epoche: [Pope Gregory VII, 1073–1085](./cowdrey-1998-pope-gregory-vii-1073-1085.md)
+- Weitere Studie zur Epoche: [The Crusades: Islamic Perspectives](./hillenbrand-1999-the-crusades-islamic-perspectives.md)
+- Weitere Studie zur Epoche: [The Rise of Cities in North-West Europe](./verhulst-1999-the-rise-of-cities-in-north-west.md)
+- Weitere Studie zur Epoche: [Winter air temperature variations in western Europe during the Early and High Middle Ages (AD 750–1300)](./pfister-1998-winter-air-temperature-variations-in-western.md)
+
+## Offene Fragen
+
+- Die Wissensdatenbank enthält nur die Kernaussage. Methode, Datengrundlage und Einschränkungen der Studie sind im Original nachzulesen.
+
+## Original
+
+- [Christians and Jews in the Twelfth-Century Renaissance](https://doi.org/10.4324/9780203202333) (Consensus)
+
+---
+
+[Startseite](../index.md) · [Hochmittelalter](../epochen/hochmittelalter.md)

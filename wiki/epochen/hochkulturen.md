@@ -10,7 +10,7 @@ tags: ["epoche"]
 original_file: "daten.js"
 related_entities: ["personen/gilgamesch", "personen/sargon-von-akkad", "personen/hammurapi", "personen/hatschepsut", "personen/echnaton", "personen/ramses-ii"]
 related_concepts: ["begriffe/hochkultur", "begriffe/keilschrift", "begriffe/pharao", "begriffe/zikkurat", "begriffe/bronzezeit", "begriffe/stadtstaat"]
-related_sources: ["quellen/knapp-2015-crisis-in-context-the-end-of", "quellen/kaniewski-2013-environmental-roots-of-the-late-bronze", "quellen/langgut-2013-climate-and-the-late-bronze-collapse", "quellen/kelley-2024-seals-and-signs-tracing-the-origins", "quellen/matthews-2018-cultic-resilience-and-inter-city-engagement-at", "quellen/moreno-2023-pharaonic-egypt-a-singular-pathway-to"]
+related_sources: ["quellen/knapp-2015-crisis-in-context-the-end-of", "quellen/kaniewski-2013-environmental-roots-of-the-late-bronze", "quellen/langgut-2013-climate-and-the-late-bronze-collapse", "quellen/kelley-2024-seals-and-signs-tracing-the-origins", "quellen/matthews-2018-cultic-resilience-and-inter-city-engagement-at", "quellen/moreno-2023-pharaonic-egypt-a-singular-pathway-to", "quellen/yoffee-2005-myths-of-the-archaic-state-evolution", "quellen/schmandt-besserat-1992-from-counting-to-cuneiform", "quellen/allan-2007-erlitou-and-the-formation-of-chinese", "quellen/dixit-2014-abrupt-weakening-of-the-summer-monsoon"]
 ---
 
 # Frühe Hochkulturen
@@ -74,6 +74,10 @@ In Mitteleuropa herrscht die schriftlose Bronzezeit (Himmelsscheibe von Nebra, c
 - [Seals and signs: tracing the origins of writing in ancient South-west Asia](../quellen/kelley-2024-seals-and-signs-tracing-the-origins.md) – Kelley u. a. (2024), *Antiquity*. Motive auf vorschriftlichen Rollsiegeln des 4. Jahrtausends v. Chr. (Transport von Gefäßen und Textilien) sind Vorläufer grundlegender Zeichen der proto-keilschriftlichen Schrift.
 - [Cultic resilience and inter-city engagement at the dawn of urban history: protohistoric Mesopotamia and the ‘city seals’, 3200–2750 BC](../quellen/matthews-2018-cultic-resilience-and-inter-city-engagement-at.md) – Matthews u. a. (2018), *World Archaeology*. ‚Städtesiegel‘ mit Namen mesopotamischer Städte auf frühen Tontafeln gelten als ältester Beleg für Zusammenarbeit zwischen Städten in der Frühzeit des Urbanismus.
 - [Pharaonic Egypt: a Singular Pathway to Statehood in the Early Bronze Age](../quellen/moreno-2023-pharaonic-egypt-a-singular-pathway-to.md) – Moreno García (2023), *Old World: Journal of Ancient Africa and Eurasia*. Ägyptens Staatlichkeit schwankte über Jahrtausende zwischen Zentralstaat, Städtebünden und Regionalreichen; Kontrolle über Handel und Güterströme war dabei ein entscheidender Faktor.
+- [Myths of the Archaic State: Evolution of the Earliest Cities, States, and Civilizations](../quellen/yoffee-2005-myths-of-the-archaic-state-evolution.md) – Yoffee (2005), *Cambridge University Press*. Frühe Staaten entstanden auf vielfältigen Wegen aus sozialen Prozessen des Alltagslebens und nicht als einheitliche despotische Bürokratien.
+- [From counting to cuneiform](../quellen/schmandt-besserat-1992-from-counting-to-cuneiform.md) – Schmandt-Besserat & Hallo (1992), *University of Texas Press*. Die Keilschrift entwickelte sich schrittweise aus einem jahrtausendealten Buchführungssystem mit Tonmarken.
+- [Erlitou and the Formation of Chinese Civilization: Toward a New Paradigm](../quellen/allan-2007-erlitou-and-the-formation-of-chinese.md) – Allan (2007), *The Journal of Asian Studies*. Die chinesische Zivilisation entstand als kulturelle Hegemonie einer rituellen Bronzekultur, die von Erlitou ausging.
+- [Abrupt weakening of the summer monsoon in northwest India 4100 yr ago](../quellen/dixit-2014-abrupt-weakening-of-the-summer-monsoon.md) – Dixit u. a. (2014), *Geology*. Eine abrupte Monsunschwäche vor rund 4100 Jahren könnte zum Niedergang der städtischen Induskultur beigetragen haben.
 
 ---
 

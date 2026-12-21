@@ -37,6 +37,11 @@ Fachstudie von Boestad aus dem Jahr 2024, erschienen in *Hansische GeschichtsblÃ
 - Weitere Studie zur Epoche: [Plague, Politics, and Pogroms: The Black Death, the Rule of Law, and the Persecution of Jews in the Holy Roman Empire](./finley-2018-plague-politics-and-pogroms-the-black.md)
 - Weitere Studie zur Epoche: [Information Technology and Economic Change: The Impact of The Printing Press](./dittmar-2011-information-technology-and-economic-change-the.md)
 - Weitere Studie zur Epoche: [Humanism and the Culture of Renaissance Europe](./nauert-2006-humanism-and-the-culture-of-renaissance.md)
+- Weitere Studie zur Epoche: [THE BLACK DEATH](./horrox-1994-the-black-death.md)
+- Weitere Studie zur Epoche: [The Great Famine: Northern Europe in the Early Fourteenth Century](./jordan-1996-the-great-famine-northern-europe-in.md)
+- Weitere Studie zur Epoche: [The Hundred Years War: England and France at War c.1300â€“c.1450](./allmand-1988-the-hundred-years-war-england-and.md)
+- Weitere Studie zur Epoche: [A Companion to the Hanseatic League](./harreld-2015-a-companion-to-the-hanseatic-league.md)
+- Weitere Studie zur Epoche: [Epidemics, Inequality, and Poverty in Preindustrial and Early Industrial Times](./alfani-2022-epidemics-inequality-and-poverty-in-preindustrial.md)
 
 ## Offene Fragen
 

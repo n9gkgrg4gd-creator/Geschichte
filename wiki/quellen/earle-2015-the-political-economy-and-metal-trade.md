@@ -1,0 +1,53 @@
+---
+title: "The Political Economy and Metal Trade in Bronze Age Europe: Understanding Regional Variability in Terms of Comparative Advantages and Articulations"
+slug: "earle-2015-the-political-economy-and-metal-trade"
+type: "source"
+date_ingested: "2026-12-21"
+original_file: "daten.js (FORSCHUNG.urgeschichte)"
+authors: ["Earle u. a."]
+year: 2015
+journal: "European Journal of Archaeology"
+url: "https://doi.org/10.1179/1461957115y.0000000008"
+epoche: "epochen/urgeschichte"
+tags: ["urgeschichte", "forschung", "consensus"]
+related_concepts: []
+related_entities: []
+---
+
+# The Political Economy and Metal Trade in Bronze Age Europe: Understanding Regional Variability in Terms of Comparative Advantages and Articulations
+
+**Studie** · Earle u. a. (2015) · *European Journal of Archaeology* · Epoche: [Ur- und Frühgeschichte](../epochen/urgeschichte.md)
+
+## Zusammenfassung
+
+Fachstudie von Earle u. a. aus dem Jahr 2015, erschienen in *European Journal of Archaeology*. Sie ist in der Wissensdatenbank der Epoche [Ur- und Frühgeschichte](../epochen/urgeschichte.md) zugeordnet und wurde über Consensus gefunden. Die Wissensdatenbank fasst ihre Kernaussage so zusammen: Der Metallhandel der Bronzezeit veränderte die Art, wie aufstrebende Eliten Ressourcen für politische Zwecke mobilisierten.
+
+## Kernaussagen
+
+- Der Metallhandel der Bronzezeit veränderte die Art, wie aufstrebende Eliten Ressourcen für politische Zwecke mobilisierten.
+
+## Verbindungen zum Wiki
+
+- Epoche: [Ur- und Frühgeschichte](../epochen/urgeschichte.md)
+- Weitere Studie zur Epoche: [Genomic insights into the origin of farming in the ancient Near East](./lazaridis-2016-genomic-insights-into-the-origin-of.md)
+- Weitere Studie zur Epoche: [The genomic origins of the world’s first farmers](./marchi-2022-the-genomic-origins-of-the-worlds.md)
+- Weitere Studie zur Epoche: [The Ant and the Grasshopper: Seasonality and the Invention of Agriculture](./matranga-2024-the-ant-and-the-grasshopper-seasonality.md)
+- Weitere Studie zur Epoche: [Massive migration from the steppe was a source for Indo-European languages in Europe](./haak-2015-massive-migration-from-the-steppe-was.md)
+- Weitere Studie zur Epoche: [New flutes document the earliest musical tradition in southwestern Germany](./conard-2009-new-flutes-document-the-earliest-musical.md)
+- Weitere Studie zur Epoche: [Blasinstrumente aus dem europäischen Jungpaläolithikum. Fundmaterial, Interpretation und musikwissenschaftliche Aspekte](./praxmarer-2019-blasinstrumente-aus-dem-europaeischen-jungpalaeolithikum-fundmaterial.md)
+- Weitere Studie zur Epoche: [The Agricultural Revolution in Prehistory: Why did Foragers become Farmers?](./barker-2006-the-agricultural-revolution-in-prehistory-why.md)
+- Weitere Studie zur Epoche: [Genetic Discontinuity Between Local Hunter-Gatherers and Central Europe’s First Farmers](./bramanti-2009-genetic-discontinuity-between-local-hunter-gatherers-and.md)
+- Weitere Studie zur Epoche: [A high-precision chronological model for the decorated Upper Paleolithic cave of Chauvet-Pont d’Arc, Ardèche, France](./quiles-2016-a-high-precision-chronological-model-for-the.md)
+- Weitere Studie zur Epoche: [The first horse herders and the impact of early Bronze Age steppe expansions into Asia](./damgaard-2018-the-first-horse-herders-and-the.md)
+
+## Offene Fragen
+
+- Die Wissensdatenbank enthält nur die Kernaussage. Methode, Datengrundlage und Einschränkungen der Studie sind im Original nachzulesen.
+
+## Original
+
+- [The Political Economy and Metal Trade in Bronze Age Europe: Understanding Regional Variability in Terms of Comparative Advantages and Articulations](https://doi.org/10.1179/1461957115y.0000000008) (Consensus)
+
+---
+
+[Startseite](../index.md) · [Ur- und Frühgeschichte](../epochen/urgeschichte.md)

@@ -37,6 +37,10 @@ Fachstudie von Fronda aus dem Jahr 2010, erschienen in *Cambridge University Pre
 - Weitere Studie zur Epoche: [Cleisthenes’ Choice: The Emergence of Direct Democracy in Ancient Athens](./tridimas-2011-cleisthenes-choice-the-emergence-of-direct.md)
 - Weitere Studie zur Epoche: [Cannae: The Experience of Battle in the Second Punic War](./daly-2005-cannae-the-experience-of-battle-in.md)
 - Weitere Studie zur Epoche: [The Strategy of the Second Punic War](./salmon-1960-the-strategy-of-the-second-punic.md)
+- Weitere Studie zur Epoche: [The Athenian Revolution: Essays on Ancient Greek Democracy and Political Theory](./ober-1996-the-athenian-revolution-essays-on-ancient.md)
+- Weitere Studie zur Epoche: [The Making of the Ancient Greek Economy: Institutions, Markets, and Growth in the City-States](./bresson-2015-the-making-of-the-ancient-greek.md)
+- Weitere Studie zur Epoche: [The Early Roman Empire: Consumption](./jongman-2007-the-early-roman-empire-consumption.md)
+- Weitere Studie zur Epoche: [The New Environmental Fall of Rome: A Methodological Consideration](./sessa-2019-the-new-environmental-fall-of-rome.md)
 
 ## Offene Fragen
 

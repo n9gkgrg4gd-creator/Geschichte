@@ -36,6 +36,11 @@ Fachstudie von De ruysscher aus dem Jahr 2023, erschienen in *Hague Journal on t
 - Weitere Studie zur Epoche: [The First Crusade and the Persecution of the Jews](./riley-smith-1984-the-first-crusade-and-the-persecution.md)
 - Weitere Studie zur Epoche: [The Impact of Holy Land Crusades on State Formation: War Mobilization, Trade Integration, and Political Development in Medieval Europe](./blaydes-2016-the-impact-of-holy-land-crusades.md)
 - Weitere Studie zur Epoche: [Crusading and the Crusader States](./jotischky-2017-crusading-and-the-crusader-states.md)
+- Weitere Studie zur Epoche: [Pope Gregory VII, 1073–1085](./cowdrey-1998-pope-gregory-vii-1073-1085.md)
+- Weitere Studie zur Epoche: [The Crusades: Islamic Perspectives](./hillenbrand-1999-the-crusades-islamic-perspectives.md)
+- Weitere Studie zur Epoche: [The Rise of Cities in North-West Europe](./verhulst-1999-the-rise-of-cities-in-north-west.md)
+- Weitere Studie zur Epoche: [Winter air temperature variations in western Europe during the Early and High Middle Ages (AD 750–1300)](./pfister-1998-winter-air-temperature-variations-in-western.md)
+- Weitere Studie zur Epoche: [Christians and Jews in the Twelfth-Century Renaissance](./abulafia-2013-christians-and-jews-in-the-twelfth-century.md)
 
 ## Offene Fragen
 

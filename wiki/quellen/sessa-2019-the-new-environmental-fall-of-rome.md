@@ -1,0 +1,55 @@
+---
+title: "The New Environmental Fall of Rome: A Methodological Consideration"
+slug: "sessa-2019-the-new-environmental-fall-of-rome"
+type: "source"
+date_ingested: "2026-12-21"
+original_file: "daten.js (FORSCHUNG.antike)"
+authors: ["Sessa"]
+year: 2019
+journal: "Journal of late antiquity"
+url: "https://doi.org/10.1353/jla.2019.0008"
+epoche: "epochen/antike"
+tags: ["antike", "forschung", "consensus"]
+related_concepts: []
+related_entities: []
+---
+
+# The New Environmental Fall of Rome: A Methodological Consideration
+
+**Studie** · Sessa (2019) · *Journal of late antiquity* · Epoche: [Antike](../epochen/antike.md)
+
+## Zusammenfassung
+
+Fachstudie von Sessa aus dem Jahr 2019, erschienen in *Journal of late antiquity*. Sie ist in der Wissensdatenbank der Epoche [Antike](../epochen/antike.md) zugeordnet und wurde über Consensus gefunden. Die Wissensdatenbank fasst ihre Kernaussage so zusammen: Umweltgeschichtliche Erklärungen für den Fall Roms brauchen mehr methodische Vorsicht gegenüber Determinismus und einfachen Kausalketten.
+
+## Kernaussagen
+
+- Umweltgeschichtliche Erklärungen für den Fall Roms brauchen mehr methodische Vorsicht gegenüber Determinismus und einfachen Kausalketten.
+
+## Verbindungen zum Wiki
+
+- Epoche: [Antike](../epochen/antike.md)
+- Weitere Studie zur Epoche: [Climate Change during and after the Roman Empire](./mccormick-2012-climate-change-during-and-after-the.md)
+- Weitere Studie zur Epoche: [Climate change, society, and pandemic disease in Roman Italy between 200 BCE and 600 CE](./zonneveld-2024-climate-change-society-and-pandemic-disease.md)
+- Weitere Studie zur Epoche: [Plagues, climate change, and the end of an empire: A response to Kyle Harper’s The Fate of Rome](./haldon-2018-plagues-climate-change-and-the-end.md)
+- Weitere Studie zur Epoche: [Reconstructing the Roman Republic: An Ancient Political Culture and Modern Research](./hoelkeskamp-2010-reconstructing-the-roman-republic-an-ancient.md)
+- Weitere Studie zur Epoche: [Politics in the Roman Republic](./mouritsen-2017-politics-in-the-roman-republic.md)
+- Weitere Studie zur Epoche: [Cleisthenes’ Choice: The Emergence of Direct Democracy in Ancient Athens](./tridimas-2011-cleisthenes-choice-the-emergence-of-direct.md)
+- Weitere Studie zur Epoche: [Between Rome and Carthage: Southern Italy during the Second Punic War](./fronda-2010-between-rome-and-carthage-southern-italy.md)
+- Weitere Studie zur Epoche: [Cannae: The Experience of Battle in the Second Punic War](./daly-2005-cannae-the-experience-of-battle-in.md)
+- Weitere Studie zur Epoche: [The Strategy of the Second Punic War](./salmon-1960-the-strategy-of-the-second-punic.md)
+- Weitere Studie zur Epoche: [The Athenian Revolution: Essays on Ancient Greek Democracy and Political Theory](./ober-1996-the-athenian-revolution-essays-on-ancient.md)
+- Weitere Studie zur Epoche: [The Making of the Ancient Greek Economy: Institutions, Markets, and Growth in the City-States](./bresson-2015-the-making-of-the-ancient-greek.md)
+- Weitere Studie zur Epoche: [The Early Roman Empire: Consumption](./jongman-2007-the-early-roman-empire-consumption.md)
+
+## Offene Fragen
+
+- Die Wissensdatenbank enthält nur die Kernaussage. Methode, Datengrundlage und Einschränkungen der Studie sind im Original nachzulesen.
+
+## Original
+
+- [The New Environmental Fall of Rome: A Methodological Consideration](https://doi.org/10.1353/jla.2019.0008) (Consensus)
+
+---
+
+[Startseite](../index.md) · [Antike](../epochen/antike.md)

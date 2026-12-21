@@ -38,6 +38,10 @@ Fachstudie von Tridimas aus dem Jahr 2011, erschienen in *The Journal of Economi
 - Weitere Studie zur Epoche: [Between Rome and Carthage: Southern Italy during the Second Punic War](./fronda-2010-between-rome-and-carthage-southern-italy.md)
 - Weitere Studie zur Epoche: [Cannae: The Experience of Battle in the Second Punic War](./daly-2005-cannae-the-experience-of-battle-in.md)
 - Weitere Studie zur Epoche: [The Strategy of the Second Punic War](./salmon-1960-the-strategy-of-the-second-punic.md)
+- Weitere Studie zur Epoche: [The Athenian Revolution: Essays on Ancient Greek Democracy and Political Theory](./ober-1996-the-athenian-revolution-essays-on-ancient.md)
+- Weitere Studie zur Epoche: [The Making of the Ancient Greek Economy: Institutions, Markets, and Growth in the City-States](./bresson-2015-the-making-of-the-ancient-greek.md)
+- Weitere Studie zur Epoche: [The Early Roman Empire: Consumption](./jongman-2007-the-early-roman-empire-consumption.md)
+- Weitere Studie zur Epoche: [The New Environmental Fall of Rome: A Methodological Consideration](./sessa-2019-the-new-environmental-fall-of-rome.md)
 
 ## Offene Fragen
 
