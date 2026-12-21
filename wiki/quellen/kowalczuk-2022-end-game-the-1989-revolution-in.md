@@ -34,6 +34,9 @@ Fachstudie von Kowalczuk aus dem Jahr 2022, erschienen in *Berghahn Books*. Sie 
 - Weitere Studie zur Epoche: [The Economic Consequences of Geopolitical Fragmentation: Evidence from the Cold War](./campos-2024-the-economic-consequences-of-geopolitical-fragmentation.md)
 - Weitere Studie zur Epoche: [Cold War II: The Eisenhower Administration, the Bandung Conference, and the Reperiodization of the Postwar Era](./parker-2006-cold-war-ii-the-eisenhower-administration.md)
 - Weitere Studie zur Epoche: [The Dynamics of Informational Cascades: The Monday Demonstrations in Leipzig, East Germany, 1989–91](./lohmann-1994-the-dynamics-of-informational-cascades-the.md)
+- Weitere Studie zur Epoche: [The Economic Consequences of the War: West Germany's Growth Miracle after 1945](./vonyo-2018-the-economic-consequences-of-the-war.md)
+- Weitere Studie zur Epoche: [Behind the Berlin Wall: East Germany and the Frontiers of Power](./major-2009-behind-the-berlin-wall-east-germany.md)
+- Weitere Studie zur Epoche: [The Long-Term Costs of Government Surveillance: Insights from Stasi Spying in East Germany](./lichter-2020-the-long-term-costs-of-government-surveillance.md)
 
 ## Offene Fragen
 

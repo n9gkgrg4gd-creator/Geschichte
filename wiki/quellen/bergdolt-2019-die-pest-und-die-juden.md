@@ -35,6 +35,8 @@ Fachstudie von Bergdolt aus dem Jahr 2019, erschienen in *Aschkenas*. Sie ist in
 - Weitere Studie zur Epoche: [Climate-driven changes in Mediterranean grain trade … introduced the Black Death to medieval Europe](./bauch-2025-climate-driven-changes-in-mediterranean-grain-trade.md)
 - Weitere Studie zur Epoche: [Plague, Politics, and Pogroms: The Black Death, the Rule of Law, and the Persecution of Jews in the Holy Roman Empire](./finley-2018-plague-politics-and-pogroms-the-black.md)
 - Weitere Studie zur Epoche: [Ein erster „hansischer“ Moment: Lübeck, die „Seestädte“ und die Frühformen der hansischen Konsensbildung im späten 13. Jahrhundert](./boestad-2024-ein-erster-hansischer-moment-luebeck-die.md)
+- Weitere Studie zur Epoche: [Information Technology and Economic Change: The Impact of The Printing Press](./dittmar-2011-information-technology-and-economic-change-the.md)
+- Weitere Studie zur Epoche: [Humanism and the Culture of Renaissance Europe](./nauert-2006-humanism-and-the-culture-of-renaissance.md)
 
 ## Offene Fragen
 

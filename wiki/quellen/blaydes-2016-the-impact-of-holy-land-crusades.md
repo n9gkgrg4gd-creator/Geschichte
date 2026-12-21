@@ -1,0 +1,50 @@
+---
+title: "The Impact of Holy Land Crusades on State Formation: War Mobilization, Trade Integration, and Political Development in Medieval Europe"
+slug: "blaydes-2016-the-impact-of-holy-land-crusades"
+type: "source"
+date_ingested: "2026-12-21"
+original_file: "daten.js (FORSCHUNG.hochmittelalter)"
+authors: ["Blaydes & Paik"]
+year: 2016
+journal: "International Organization"
+url: "https://doi.org/10.1017/s0020818316000096"
+epoche: "epochen/hochmittelalter"
+tags: ["hochmittelalter", "forschung", "consensus"]
+related_concepts: []
+related_entities: []
+---
+
+# The Impact of Holy Land Crusades on State Formation: War Mobilization, Trade Integration, and Political Development in Medieval Europe
+
+**Studie** · Blaydes & Paik (2016) · *International Organization* · Epoche: [Hochmittelalter](../epochen/hochmittelalter.md)
+
+## Zusammenfassung
+
+Fachstudie von Blaydes & Paik aus dem Jahr 2016, erschienen in *International Organization*. Sie ist in der Wissensdatenbank der Epoche [Hochmittelalter](../epochen/hochmittelalter.md) zugeordnet und wurde über Consensus gefunden. Die Wissensdatenbank fasst ihre Kernaussage so zusammen: Die Kreuzzüge förderten über Kriegsmobilisierung und Handel die Staatsbildung in Europa.
+
+## Kernaussagen
+
+- Die Kreuzzüge förderten über Kriegsmobilisierung und Handel die Staatsbildung in Europa.
+
+## Verbindungen zum Wiki
+
+- Epoche: [Hochmittelalter](../epochen/hochmittelalter.md)
+- Weitere Studie zur Epoche: [Climate and society in European history](./ljungqvist-2020-climate-and-society-in-european-history.md)
+- Weitere Studie zur Epoche: [The Population of European Cities from 700 to 2000](./buringh-2021-the-population-of-european-cities-from.md)
+- Weitere Studie zur Epoche: [The Crisis in the Investiture Crisis Narrative](./miller-2009-the-crisis-in-the-investiture-crisis.md)
+- Weitere Studie zur Epoche: [Conquests, family traditions and the First Crusade](./kj-r-2019-conquests-family-traditions-and-the-first.md)
+- Weitere Studie zur Epoche: [The Rule of Law in Cities of the Medieval Low Countries: Community-Building in Context](./de-2023-the-rule-of-law-in-cities.md)
+- Weitere Studie zur Epoche: [The First Crusade and the Persecution of the Jews](./riley-smith-1984-the-first-crusade-and-the-persecution.md)
+- Weitere Studie zur Epoche: [Crusading and the Crusader States](./jotischky-2017-crusading-and-the-crusader-states.md)
+
+## Offene Fragen
+
+- Die Wissensdatenbank enthält nur die Kernaussage. Methode, Datengrundlage und Einschränkungen der Studie sind im Original nachzulesen.
+
+## Original
+
+- [The Impact of Holy Land Crusades on State Formation: War Mobilization, Trade Integration, and Political Development in Medieval Europe](https://doi.org/10.1017/s0020818316000096) (Consensus)
+
+---
+
+[Startseite](../index.md) · [Hochmittelalter](../epochen/hochmittelalter.md)

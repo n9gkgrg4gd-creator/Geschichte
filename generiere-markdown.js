@@ -26,6 +26,9 @@ const baum = (id, lvl = 0) => kids(id).flatMap(k => [`${"  ".repeat(lvl)}- ${lnk
 const norm = s => String(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
 const allF = () => [E, L, P, B].flat().flatMap(x => x.f);
 const beleg = q => { const m = q.match(/^(.*) (\d{4})$/); const r = m && allF().find(r => norm(r[1]).startsWith(norm(m[1])) && r[2] == +m[2]); return r ? `[${q}](${r[4]} "${r[0].replace(/"/g, "'")}")` : q; };
+let VT = {}; try { VT = require("./vertiefung.js"); } catch (e) {}
+const mitBelegMd = p => p.replace(/\[\[(.+?)\]\]/g, (_, q) => "(" + beleg(q) + ")");
+const vtMd = (bereich, x) => { const t = (VT[bereich] || {})[x.id] || []; return t.length ? ["## Vertiefung aus der Forschung", "", ...t.flatMap(p => [mitBelegMd(p), ""])] : []; };
 const forschung = f => f.length ? ["## Forschung", "", ...f.map(([t, au, y, j, u, k]) => `- [${t}](${u}) – ${au}, ${y}, *${j}*. ${k}`), ""] : [];
 const stationen = (title, rows) => [`## ${title}`, "", "| Datum | Ereignis | Epoche |", "| --- | --- | --- |", ...rows.map(([d, t, ep]) => `| ${d} | ${t} | ${ep ? lnk.ep(ep) : ""} |`), ""];
 const write = (dir, file, lines) => { fs.mkdirSync(dir, { recursive: true }); fs.writeFileSync(path.join(dir, file), lines.join("\n")); };
@@ -44,7 +47,7 @@ E.forEach((x, i) => {
     ...(kids(x.id).length ? ["## Teilabschnitte", "", ...baum(x.id).map(l => l.replace("../kapitel/", "../kapitel/")), ""] : []),
     ...(ls.length ? ["## Länder in dieser Epoche", "", ls.map(l => lnk.land(l.id)).join(" · "), ""] : []),
     ...(bs.length ? ["## Biografien", "", bs.map(b => lnk.bio(b.id)).join(" · "), ""] : []),
-    ...forschung(x.f),
+    ...vtMd("epochen", x), ...forschung(x.f),
     "---", "",
     [i > 0 ? `← [${E[i - 1].n}](${epName(E[i - 1], i - 1)})` : "", i < E.length - 1 ? `[${E[i + 1].n}](${epName(E[i + 1], i + 1)}) →` : ""].filter(Boolean).join(" · "), ""
   ]);
@@ -56,7 +59,7 @@ K.forEach(x => {
   write("kapitel", x.id + ".md", [
     `# ${x.n}`, "", `**Zeitraum:** ${x.d} · **Epoche:** ${lnk.ep(ep)}${up ? ` · **Teil von:** ${lnk.kap(up.id)}` : ""}`, "",
     ...(b ? [`![${b.u}](../${b.src})`, "", `*${b.u}* – Bild: ${b.autor}, ${b.lizenz}, [Wikimedia Commons](${b.quelle})`, ""] : []),
-    ...x.t.flatMap(p => [p, ""]),
+    ...x.t.flatMap(p => [mitBelegMd(p), ""]),
     ...(x.k.length ? ["## Widerlegt & umstritten", "", ...x.k.flatMap(([a, c]) => [`- ~~${a}~~  `, `  ${c}`]), ""] : []),
     ...(x.q.length ? ["## Belege", "", x.q.map(beleg).join(" · "), ""] : []),
     ...(kids(x.id).length ? ["## Unterkapitel", "", ...baum(x.id), ""] : []),
@@ -69,7 +72,7 @@ L.forEach(x => write("laender", x.id + ".md", [
   `# ${x.n}`, "", `**Region:** ${x.r}`, "", x.ov, "",
   ...stationen("Stationen", x.e),
   ...(bioLand(x.id).length ? ["## Personen", "", ...bioLand(x.id).map(b => `- ${lnk.bio(b.id)} (${b.d}): ${b.r}`), ""] : []),
-  ...forschung(x.f),
+  ...vtMd("laender", x), ...forschung(x.f),
   "---", "", "[Alle Länder](../README.md#länder)", ""
 ]));
 
@@ -81,7 +84,7 @@ P.forEach(x => {
     "## Kernbegriffe", "", ...x.k.map(([n, t]) => `- **${n}**: ${t}`), "",
     ...stationen("Meilensteine", x.e),
     ...(bs.length ? ["## Personen", "", bs.map(b => lnk.bio(b.id)).join(" · "), ""] : []),
-    ...forschung(x.f),
+    ...vtMd("politik", x), ...forschung(x.f),
     "---", "", "[Alle Themen](../README.md#politische-geschichte)", ""
   ]);
 });
@@ -94,7 +97,7 @@ B.forEach(x => write("biografien", x.id + ".md", [
   `- **Epoche:** ${lnk.ep(x.ep)}`,
   ...(x.l.length ? [`- **Länder:** ${x.l.map(lnk.land).join(" · ")}`] : []),
   ...(x.po.length ? [`- **Themen:** ${x.po.map(lnk.pol).join(" · ")}`] : []), "",
-  ...forschung(x.f),
+  ...vtMd("biografien", x), ...forschung(x.f),
   "---", "", "[Alle Biografien](../README.md#biografien)", ""
 ]));
 

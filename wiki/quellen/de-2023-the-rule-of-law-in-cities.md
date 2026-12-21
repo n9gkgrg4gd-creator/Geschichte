@@ -33,6 +33,9 @@ Fachstudie von De ruysscher aus dem Jahr 2023, erschienen in *Hague Journal on t
 - Weitere Studie zur Epoche: [The Population of European Cities from 700 to 2000](./buringh-2021-the-population-of-european-cities-from.md)
 - Weitere Studie zur Epoche: [The Crisis in the Investiture Crisis Narrative](./miller-2009-the-crisis-in-the-investiture-crisis.md)
 - Weitere Studie zur Epoche: [Conquests, family traditions and the First Crusade](./kj-r-2019-conquests-family-traditions-and-the-first.md)
+- Weitere Studie zur Epoche: [The First Crusade and the Persecution of the Jews](./riley-smith-1984-the-first-crusade-and-the-persecution.md)
+- Weitere Studie zur Epoche: [The Impact of Holy Land Crusades on State Formation: War Mobilization, Trade Integration, and Political Development in Medieval Europe](./blaydes-2016-the-impact-of-holy-land-crusades.md)
+- Weitere Studie zur Epoche: [Crusading and the Crusader States](./jotischky-2017-crusading-and-the-crusader-states.md)
 
 ## Offene Fragen
 

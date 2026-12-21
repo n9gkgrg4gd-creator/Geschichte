@@ -18,5 +18,11 @@ console.log("\nKürzeste Kapitel (zuerst ausbauen):");
 let BN = {}; try { BN = require("./bilder/nachweis.js"); } catch (e) {}
 const ohneBild = K.filter(k => !BN[k.id]).length;
 console.log(`\nBilder: ${Object.keys(BN).length} geladen; ${ohneBild} Kapitel ohne Bild.`);
+// Ziele: Fachliteratur und Vertiefungstext je Eintrag
+const ZIEL = { epochen: 10, laender: 10, biografien: 10, politik: 20 };
+let VT = {}; try { VT = require("./vertiefung.js"); } catch (e) {}
+console.log("\nZiel Fachliteratur (Epochen/Länder/Biografien 10, Politik 20) – noch offen:");
+Object.entries(bereiche).forEach(([b, a]) => { const offen = a.filter(x => (x.f || []).length < ZIEL[b]); const ohneVt = a.filter(x => !((VT[b] || {})[x.id] || []).length).length;
+  console.log(" ", b.padEnd(11), `${a.length - offen.length}/${a.length} erreicht, ${ohneVt} ohne Vertiefungstext`, offen.length ? "– offen: " + offen.map(x => `${x.id}(${(x.f || []).length})`).join(", ") : ""); });
 const sum = Object.fromEntries(Object.entries(bereiche).map(([b, a]) => [b, `${a.length} Einträge, ${a.reduce((t, x) => t + (x.f || []).length, 0)} Studien`]));
 console.log("\nGesamt:", JSON.stringify(sum, null, 1));

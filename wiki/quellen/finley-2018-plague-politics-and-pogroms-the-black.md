@@ -35,6 +35,8 @@ Fachstudie von Finley u. a. aus dem Jahr 2018, erschienen in *The Journal of Law
 - Weitere Studie zur Epoche: [Climate-driven changes in Mediterranean grain trade … introduced the Black Death to medieval Europe](./bauch-2025-climate-driven-changes-in-mediterranean-grain-trade.md)
 - Weitere Studie zur Epoche: [Die Pest und die Juden – Mythen, Fakten, Topoi](./bergdolt-2019-die-pest-und-die-juden.md)
 - Weitere Studie zur Epoche: [Ein erster „hansischer“ Moment: Lübeck, die „Seestädte“ und die Frühformen der hansischen Konsensbildung im späten 13. Jahrhundert](./boestad-2024-ein-erster-hansischer-moment-luebeck-die.md)
+- Weitere Studie zur Epoche: [Information Technology and Economic Change: The Impact of The Printing Press](./dittmar-2011-information-technology-and-economic-change-the.md)
+- Weitere Studie zur Epoche: [Humanism and the Culture of Renaissance Europe](./nauert-2006-humanism-and-the-culture-of-renaissance.md)
 
 ## Offene Fragen
 

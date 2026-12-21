@@ -35,6 +35,15 @@ Fachstudie von Rubin aus dem Jahr 2014, erschienen in *The Review of Economics a
 - Weitere Studie zur Epoche: [Der Westfälische Frieden 1648](./westphal-2020-der-westfaelische-frieden-1648.md)
 - Weitere Studie zur Epoche: [Sovereignty, International Relations, and the Westphalian Myth](./osiander-2001-sovereignty-international-relations-and-the-westphalian.md)
 - Weitere Studie zur Epoche: [A Meta-Analysis Of Critiques Of Jonathan Israel's Radical Enlightenment](./eigenauer-2019-a-meta-analysis-of-critiques-of-jonathan.md)
+- Weitere Studie zur Epoche: [Europe's tragedy : a history of the Thirty Years War](./wilson-2009-europes-tragedy-a-history-of.md)
+- Weitere Studie zur Epoche: [Crisis and Catastrophe: The Global Crisis of the Seventeenth Century Reconsidered](./parker-2008-crisis-and-catastrophe-the-global-crisis.md)
+- Weitere Studie zur Epoche: [Bohemia After the Thirty Years' War: Some Theses on Population Structure, Marriage and Family](./cerman-1994-bohemia-after-the-thirty-years-war.md)
+- Weitere Studie zur Epoche: [The German Peasants’ War of 1525: A Conflict Powered by Print](./kaufmann-2026-the-german-peasants-war-of-1525.md)
+- Weitere Studie zur Epoche: [The German Peasants' War and Anabaptist Community of Goods](./stayer-1991-the-german-peasants-war-and-anabaptist.md)
+- Weitere Studie zur Epoche: [Beyond the Heroic Narrative: Towards the Quincentenary of the German Peasants’ War, 1525](./schwerhoff-2023-beyond-the-heroic-narrative-towards-the.md)
+- Weitere Studie zur Epoche: [Absolutism and Society in Seventeenth-Century France: State Power and Provincial Aristocracy in Languedoc](./beik-1985-absolutism-and-society-in-seventeenth-century-france.md)
+- Weitere Studie zur Epoche: [The Rise of the Public in Enlightenment Europe](./melton-2001-the-rise-of-the-public-in.md)
+- Weitere Studie zur Epoche: [Enlightenment Salons: The Convergence of Female and Philosophic Ambitions](./goodman-1989-enlightenment-salons-the-convergence-of-female.md)
 
 ## Offene Fragen
 

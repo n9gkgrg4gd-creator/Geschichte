@@ -1,0 +1,50 @@
+---
+title: "The First Crusade and the Persecution of the Jews"
+slug: "riley-smith-1984-the-first-crusade-and-the-persecution"
+type: "source"
+date_ingested: "2026-12-21"
+original_file: "daten.js (FORSCHUNG.hochmittelalter)"
+authors: ["Riley-Smith"]
+year: 1984
+journal: "Studies in Church History"
+url: "https://doi.org/10.1017/s0424208400007531"
+epoche: "epochen/hochmittelalter"
+tags: ["hochmittelalter", "forschung", "consensus"]
+related_concepts: []
+related_entities: []
+---
+
+# The First Crusade and the Persecution of the Jews
+
+**Studie** · Riley-Smith (1984) · *Studies in Church History* · Epoche: [Hochmittelalter](../epochen/hochmittelalter.md)
+
+## Zusammenfassung
+
+Fachstudie von Riley-Smith aus dem Jahr 1984, erschienen in *Studies in Church History*. Sie ist in der Wissensdatenbank der Epoche [Hochmittelalter](../epochen/hochmittelalter.md) zugeordnet und wurde über Consensus gefunden. Die Wissensdatenbank fasst ihre Kernaussage so zusammen: Der Aufruf zum Ersten Kreuzzug löste 1096 die ersten großen Judenverfolgungen in Westeuropa aus, besonders im Rheinland.
+
+## Kernaussagen
+
+- Der Aufruf zum Ersten Kreuzzug löste 1096 die ersten großen Judenverfolgungen in Westeuropa aus, besonders im Rheinland.
+
+## Verbindungen zum Wiki
+
+- Epoche: [Hochmittelalter](../epochen/hochmittelalter.md)
+- Weitere Studie zur Epoche: [Climate and society in European history](./ljungqvist-2020-climate-and-society-in-european-history.md)
+- Weitere Studie zur Epoche: [The Population of European Cities from 700 to 2000](./buringh-2021-the-population-of-european-cities-from.md)
+- Weitere Studie zur Epoche: [The Crisis in the Investiture Crisis Narrative](./miller-2009-the-crisis-in-the-investiture-crisis.md)
+- Weitere Studie zur Epoche: [Conquests, family traditions and the First Crusade](./kj-r-2019-conquests-family-traditions-and-the-first.md)
+- Weitere Studie zur Epoche: [The Rule of Law in Cities of the Medieval Low Countries: Community-Building in Context](./de-2023-the-rule-of-law-in-cities.md)
+- Weitere Studie zur Epoche: [The Impact of Holy Land Crusades on State Formation: War Mobilization, Trade Integration, and Political Development in Medieval Europe](./blaydes-2016-the-impact-of-holy-land-crusades.md)
+- Weitere Studie zur Epoche: [Crusading and the Crusader States](./jotischky-2017-crusading-and-the-crusader-states.md)
+
+## Offene Fragen
+
+- Die Wissensdatenbank enthält nur die Kernaussage. Methode, Datengrundlage und Einschränkungen der Studie sind im Original nachzulesen.
+
+## Original
+
+- [The First Crusade and the Persecution of the Jews](https://doi.org/10.1017/s0424208400007531) (Consensus)
+
+---
+
+[Startseite](../index.md) · [Hochmittelalter](../epochen/hochmittelalter.md)

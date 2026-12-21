@@ -34,6 +34,9 @@ Fachstudie von Kjær aus dem Jahr 2019, erschienen in *Journal of Medieval Histo
 - Weitere Studie zur Epoche: [The Population of European Cities from 700 to 2000](./buringh-2021-the-population-of-european-cities-from.md)
 - Weitere Studie zur Epoche: [The Crisis in the Investiture Crisis Narrative](./miller-2009-the-crisis-in-the-investiture-crisis.md)
 - Weitere Studie zur Epoche: [The Rule of Law in Cities of the Medieval Low Countries: Community-Building in Context](./de-2023-the-rule-of-law-in-cities.md)
+- Weitere Studie zur Epoche: [The First Crusade and the Persecution of the Jews](./riley-smith-1984-the-first-crusade-and-the-persecution.md)
+- Weitere Studie zur Epoche: [The Impact of Holy Land Crusades on State Formation: War Mobilization, Trade Integration, and Political Development in Medieval Europe](./blaydes-2016-the-impact-of-holy-land-crusades.md)
+- Weitere Studie zur Epoche: [Crusading and the Crusader States](./jotischky-2017-crusading-and-the-crusader-states.md)
 
 ## Offene Fragen
 

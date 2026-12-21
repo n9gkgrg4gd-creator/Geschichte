@@ -79,6 +79,9 @@ Achsenzeit: Konfuzius und Buddha lehren um 500 v. Chr.; Kaiser Qin Shihuangdi ei
 - [Reconstructing the Roman Republic: An Ancient Political Culture and Modern Research](https://consensus.app/papers/details/w:6d4ae62c-50bf-4de2-b543-78ac865a1dfc/) – Hölkeskamp, 2010, *Princeton University Press*. Gegen die These einer ‚römischen Demokratie‘ verteidigt Hölkeskamp die Republik als eigentümlich aristokratisch-oligarchische politische Kultur, geprägt von Wettbewerb, Werten und Ritualen der Nobilität.
 - [Politics in the Roman Republic](https://consensus.app/papers/details/w:34a46f9b-e437-43a7-8723-5b03f65f3ad6/) – Mouritsen, 2017, *Cambridge University Press*. Synthese zu Institutionen und Praxis der Republik: Rolle des Volkes und der Volksversammlungen, ‚Parteien‘ und Ideologie sowie der Übergang zur Monarchie.
 - [Cleisthenes’ Choice: The Emergence of Direct Democracy in Ancient Athens](https://consensus.app/papers/details/w:109c5247-f449-4089-9ece-d0bd99e2d90f/) – Tridimas, 2011, *The Journal of Economic Asymmetries*. Polit-ökonomische Deutung: Kleisthenes wählte um 508 v. Chr. die direkte Beteiligung der Bürger mit Mehrheitsregel, weil sie ihm und den Bürgern den besten Schutz bot.
+- [Between Rome and Carthage: Southern Italy during the Second Punic War](https://doi.org/10.1017/cbo9780511750830) – Fronda, 2010, *Cambridge University Press*. Hannibals Scheitern lag wesentlich daran, dass viele italische Gemeinden aus eigenen Interessen bei Rom blieben.
+- [Cannae: The Experience of Battle in the Second Punic War](https://doi.org/10.4324/9780203987506) – Daly, 2005, *Routledge*. Cannae war Hannibals größter Sieg und zugleich ein Beispiel für die Grausamkeit antiker Schlachten.
+- [The Strategy of the Second Punic War](https://doi.org/10.1017/s0017383500014571) – Salmon, 1960, *Greece and Rome*. Karthago bereitete den Zweiten Punischen Krieg von Spanien aus gezielt als Rachekrieg gegen Rom vor.
 
 ---
 

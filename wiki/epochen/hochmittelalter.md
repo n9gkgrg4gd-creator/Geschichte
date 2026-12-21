@@ -10,7 +10,7 @@ tags: ["epoche"]
 original_file: "daten.js"
 related_entities: ["personen/papst-gregor-vii", "personen/heinrich-iv", "personen/hildegard-von-bingen", "personen/friedrich-i-barbarossa", "personen/saladin", "personen/dschingis-khan", "personen/friedrich-ii"]
 related_concepts: ["begriffe/investiturstreit", "begriffe/kreuzzuege", "begriffe/rittertum", "begriffe/scholastik", "begriffe/gotik", "begriffe/stadtluft-macht-frei"]
-related_sources: ["quellen/ljungqvist-2020-climate-and-society-in-european-history", "quellen/buringh-2021-the-population-of-european-cities-from", "quellen/miller-2009-the-crisis-in-the-investiture-crisis", "quellen/kj-r-2019-conquests-family-traditions-and-the-first", "quellen/de-2023-the-rule-of-law-in-cities"]
+related_sources: ["quellen/ljungqvist-2020-climate-and-society-in-european-history", "quellen/buringh-2021-the-population-of-european-cities-from", "quellen/miller-2009-the-crisis-in-the-investiture-crisis", "quellen/kj-r-2019-conquests-family-traditions-and-the-first", "quellen/de-2023-the-rule-of-law-in-cities", "quellen/riley-smith-1984-the-first-crusade-and-the-persecution", "quellen/blaydes-2016-the-impact-of-holy-land-crusades", "quellen/jotischky-2017-crusading-and-the-crusader-states"]
 ---
 
 # Hochmittelalter
@@ -75,6 +75,9 @@ Dschingis Khan begründet das Mongolische Reich, das größte zusammenhängende 
 - [The Crisis in the Investiture Crisis Narrative](../quellen/miller-2009-the-crisis-in-the-investiture-crisis.md) – Miller (2009), *History Compass*. Neuere Forschung löst Canossa von der Frage der Laieninvestitur; die Autorin fordert eine neue Deutung des Investiturstreits jenseits konfessioneller Sichtweisen.
 - [Conquests, family traditions and the First Crusade](../quellen/kj-r-2019-conquests-family-traditions-and-the-first.md) – Kjær (2019), *Journal of Medieval History*. Viele Teilnehmer des Ersten Kreuzzugs folgten Vorbildern ihrer Väter (Sizilien 1061, England 1066, Iberien); Eroberungsträume waren wohl so wichtig wie religiöse Motive.
 - [The Rule of Law in Cities of the Medieval Low Countries: Community-Building in Context](../quellen/de-2023-the-rule-of-law-in-cities.md) – De ruysscher (2023), *Hague Journal on the Rule of Law*. Städte des 12./13. Jh. verstanden sich als ‚Kommunen‘; frühe Rechtsstaatsideen, Gilden, Räte und Bürgermeister prägten die städtische Gemeinschaftsbildung.
+- [The First Crusade and the Persecution of the Jews](../quellen/riley-smith-1984-the-first-crusade-and-the-persecution.md) – Riley-Smith (1984), *Studies in Church History*. Der Aufruf zum Ersten Kreuzzug löste 1096 die ersten großen Judenverfolgungen in Westeuropa aus, besonders im Rheinland.
+- [The Impact of Holy Land Crusades on State Formation: War Mobilization, Trade Integration, and Political Development in Medieval Europe](../quellen/blaydes-2016-the-impact-of-holy-land-crusades.md) – Blaydes & Paik (2016), *International Organization*. Die Kreuzzüge förderten über Kriegsmobilisierung und Handel die Staatsbildung in Europa.
+- [Crusading and the Crusader States](../quellen/jotischky-2017-crusading-and-the-crusader-states.md) – Jotischky (2017), *Routledge*. Kreuzzüge waren ein zentraler Bestandteil der europäischen Erfahrung im Mittelalter und wirkten weit über ihre militärischen Erfolge hinaus.
 
 ---
 

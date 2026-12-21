@@ -6,6 +6,10 @@ Nach Napoleons Niederlage stellte der Wiener Kongress die alte Ordnung weitgehen
 
 Die nationale Einheit kam später „von oben“: Italien wurde 1861 Königreich, Deutschland 1871 nach drei Kriegen unter preußischer Führung Kaiserreich. Nationalismus wurde zur prägenden Kraft – einigend nach innen, oft ausgrenzend gegen Minderheiten und Nachbarn.
 
+Die Revolutionen von 1848 erfassten Europa vom Atlantik bis zur Ukraine und brachten Millionen Menschen ins politische Leben. Die neuen Regierungen unterlagen bald der Gegenrevolution, doch nationale, soziale und feministische Forderungen wirkten bis 1914 und darüber hinaus nach ([Sperber 2005](https://doi.org/10.1017/cbo9780511817717 "The European Revolutions, 1848-1851")). Eine quantitative Studie über 27 Länder zeigt, dass vor allem akute wirtschaftliche Not – die Ernährungskrisen von 1845 bis 1847 und der folgende Einbruch der Industrie – die Aufstände auslöste ([Berger 2001](https://doi.org/10.1017/s0022050701028029 "ECONOMIC CRISES AND THE EUROPEAN REVOLUTIONS OF 1848")).
+
+In Italien destabilisierte eine Reihe von Krisen die Staaten der Restauration und führte 1860/61 zur Gründung eines Nationalstaats, der von Beginn an von Spannungen geprägt war ([Riall 2002](https://doi.org/10.4324/9780203412343 "The Italian Risorgimento: State, Society and National Unification")).
+
 ## Widerlegt & umstritten
 
 - ~~Die Revolution von 1848 war folgenlos.~~  
@@ -13,7 +17,7 @@ Die nationale Einheit kam später „von oben“: Italien wurde 1861 Königreich
 
 ## Belege
 
-[Burkhardt 2019](https://consensus.app/papers/details/w:43fc1eed-ce55-43f0-99a4-6279d4ffbb88/ "Politische Rhetorik des März und Vormärz") · [Steinberg 2011](https://search.worldcat.org/oclc/663438587 "Bismarck: A Life")
+[Burkhardt 2019](https://consensus.app/papers/details/w:43fc1eed-ce55-43f0-99a4-6279d4ffbb88/ "Politische Rhetorik des März und Vormärz") · [Steinberg 2011](https://search.worldcat.org/oclc/663438587 "Bismarck: A Life") · [Sperber 2005](https://doi.org/10.1017/cbo9780511817717 "The European Revolutions, 1848-1851") · [Berger 2001](https://doi.org/10.1017/s0022050701028029 "ECONOMIC CRISES AND THE EUROPEAN REVOLUTIONS OF 1848") · [Riall 2002](https://doi.org/10.4324/9780203412343 "The Italian Risorgimento: State, Society and National Unification")
 
 ## Unterkapitel
 

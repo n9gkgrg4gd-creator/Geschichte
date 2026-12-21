@@ -35,6 +35,9 @@ Fachstudie von Tridimas aus dem Jahr 2011, erschienen in *The Journal of Economi
 - Weitere Studie zur Epoche: [Plagues, climate change, and the end of an empire: A response to Kyle Harper’s The Fate of Rome](./haldon-2018-plagues-climate-change-and-the-end.md)
 - Weitere Studie zur Epoche: [Reconstructing the Roman Republic: An Ancient Political Culture and Modern Research](./hoelkeskamp-2010-reconstructing-the-roman-republic-an-ancient.md)
 - Weitere Studie zur Epoche: [Politics in the Roman Republic](./mouritsen-2017-politics-in-the-roman-republic.md)
+- Weitere Studie zur Epoche: [Between Rome and Carthage: Southern Italy during the Second Punic War](./fronda-2010-between-rome-and-carthage-southern-italy.md)
+- Weitere Studie zur Epoche: [Cannae: The Experience of Battle in the Second Punic War](./daly-2005-cannae-the-experience-of-battle-in.md)
+- Weitere Studie zur Epoche: [The Strategy of the Second Punic War](./salmon-1960-the-strategy-of-the-second-punic.md)
 
 ## Offene Fragen
 

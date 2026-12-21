@@ -35,6 +35,14 @@ Fachstudie von Gerlach aus dem Jahr 1998, erschienen in *The Journal of Modern H
 - Weitere Studie zur Epoche: [Ordinary Economic Voting Behavior in the Extraordinary Election of Adolf Hitler](./king-2008-ordinary-economic-voting-behavior-in-the.md)
 - Weitere Studie zur Epoche: [1914: The German War?](./neilson-2014-1914-the-german-war.md)
 - Weitere Studie zur Epoche: [The Wannsee Conference in 1942 and the National Socialist living space dystopia](./wolf-2015-the-wannsee-conference-in-1942-and.md)
+- Weitere Studie zur Epoche: [Im Widerstand: Größe und Scheitern der Opposition gegen Hitler](./benz-2019-im-widerstand-groesse-und-scheitern-der.md)
+- Weitere Studie zur Epoche: [Towards a New History of German Resistance to Hitler](./hill-1981-towards-a-new-history-of-german.md)
+- Weitere Studie zur Epoche: [Religious Minorities and Resistance to Genocide: The Collective Rescue of Jews in the Netherlands during the Holocaust](./braun-2016-religious-minorities-and-resistance-to-genocide.md)
+- Weitere Studie zur Epoche: [Paper and Iron: Hamburg Business and German Politics in the Era of Inflation, 1897–1927](./ferguson-1995-paper-and-iron-hamburg-business-and.md)
+- Weitere Studie zur Epoche: [Bowling for Fascism: Social Capital and the Rise of the Nazi Party](./satyanath-2017-bowling-for-fascism-social-capital-and.md)
+- Weitere Studie zur Epoche: [Great War, Total War: Combat and Mobilization on the Western Front, 1914–1918](./chickering-2000-great-war-total-war-combat-and.md)
+- Weitere Studie zur Epoche: [Paths of Infection: The First World War and the Origins of the 1918 Influenza Pandemic](./humphries-2014-paths-of-infection-the-first-world.md)
+- Weitere Studie zur Epoche: [Updating the Accounts: Global Mortality of the 1918-1920 "Spanish" Influenza Pandemic](./johnson-2002-updating-the-accounts-global-mortality-of.md)
 
 ## Offene Fragen
 

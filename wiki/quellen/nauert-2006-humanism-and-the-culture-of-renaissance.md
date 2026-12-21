@@ -1,0 +1,50 @@
+---
+title: "Humanism and the Culture of Renaissance Europe"
+slug: "nauert-2006-humanism-and-the-culture-of-renaissance"
+type: "source"
+date_ingested: "2026-12-21"
+original_file: "daten.js (FORSCHUNG.spaetmittelalter)"
+authors: ["Nauert"]
+year: 2006
+journal: "Cambridge University Press"
+url: "https://doi.org/10.1017/cbo9780511808388"
+epoche: "epochen/spaetmittelalter"
+tags: ["spaetmittelalter", "forschung", "consensus"]
+related_concepts: []
+related_entities: []
+---
+
+# Humanism and the Culture of Renaissance Europe
+
+**Studie** · Nauert (2006) · *Cambridge University Press* · Epoche: [Spätmittelalter](../epochen/spaetmittelalter.md)
+
+## Zusammenfassung
+
+Fachstudie von Nauert aus dem Jahr 2006, erschienen in *Cambridge University Press*. Sie ist in der Wissensdatenbank der Epoche [Spätmittelalter](../epochen/spaetmittelalter.md) zugeordnet und wurde über Consensus gefunden. Die Wissensdatenbank fasst ihre Kernaussage so zusammen: Der Humanismus entwickelte sich von einer italienischen Elitenkultur zu einer prägenden Kraft der europäischen Kultur und Reformation.
+
+## Kernaussagen
+
+- Der Humanismus entwickelte sich von einer italienischen Elitenkultur zu einer prägenden Kraft der europäischen Kultur und Reformation.
+
+## Verbindungen zum Wiki
+
+- Epoche: [Spätmittelalter](../epochen/spaetmittelalter.md)
+- Weitere Studie zur Epoche: [A draft genome of Yersinia pestis from victims of the Black Death](./bos-2011-a-draft-genome-of-yersinia-pestis.md)
+- Weitere Studie zur Epoche: [Historical Y. pestis Genomes Reveal the European Black Death as the Source of Ancient and Modern Plague Pandemics](./spyrou-2016-historical-y-pestis-genomes-reveal-the.md)
+- Weitere Studie zur Epoche: [Climate-driven changes in Mediterranean grain trade … introduced the Black Death to medieval Europe](./bauch-2025-climate-driven-changes-in-mediterranean-grain-trade.md)
+- Weitere Studie zur Epoche: [Die Pest und die Juden – Mythen, Fakten, Topoi](./bergdolt-2019-die-pest-und-die-juden.md)
+- Weitere Studie zur Epoche: [Plague, Politics, and Pogroms: The Black Death, the Rule of Law, and the Persecution of Jews in the Holy Roman Empire](./finley-2018-plague-politics-and-pogroms-the-black.md)
+- Weitere Studie zur Epoche: [Ein erster „hansischer“ Moment: Lübeck, die „Seestädte“ und die Frühformen der hansischen Konsensbildung im späten 13. Jahrhundert](./boestad-2024-ein-erster-hansischer-moment-luebeck-die.md)
+- Weitere Studie zur Epoche: [Information Technology and Economic Change: The Impact of The Printing Press](./dittmar-2011-information-technology-and-economic-change-the.md)
+
+## Offene Fragen
+
+- Die Wissensdatenbank enthält nur die Kernaussage. Methode, Datengrundlage und Einschränkungen der Studie sind im Original nachzulesen.
+
+## Original
+
+- [Humanism and the Culture of Renaissance Europe](https://doi.org/10.1017/cbo9780511808388) (Consensus)
+
+---
+
+[Startseite](../index.md) · [Spätmittelalter](../epochen/spaetmittelalter.md)

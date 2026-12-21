@@ -33,6 +33,9 @@ Fachstudie von McCormick u. a. aus dem Jahr 2012, erschienen in *The Journal of 
 - Weitere Studie zur Epoche: [Reconstructing the Roman Republic: An Ancient Political Culture and Modern Research](./hoelkeskamp-2010-reconstructing-the-roman-republic-an-ancient.md)
 - Weitere Studie zur Epoche: [Politics in the Roman Republic](./mouritsen-2017-politics-in-the-roman-republic.md)
 - Weitere Studie zur Epoche: [Cleisthenes’ Choice: The Emergence of Direct Democracy in Ancient Athens](./tridimas-2011-cleisthenes-choice-the-emergence-of-direct.md)
+- Weitere Studie zur Epoche: [Between Rome and Carthage: Southern Italy during the Second Punic War](./fronda-2010-between-rome-and-carthage-southern-italy.md)
+- Weitere Studie zur Epoche: [Cannae: The Experience of Battle in the Second Punic War](./daly-2005-cannae-the-experience-of-battle-in.md)
+- Weitere Studie zur Epoche: [The Strategy of the Second Punic War](./salmon-1960-the-strategy-of-the-second-punic.md)
 
 > [!contradiction] Gegenposition zu [Plagues, climate change, and the end of an empire: A response to Kyle Harper’s The Fate of Rome](./haldon-2018-plagues-climate-change-and-the-end.md) – Thema: Rolle von Klima und Seuchen beim Untergang Roms („Kritische Gegenstimme: Klima und Seuchen allein erklären den Untergang Roms nicht“). Die Wissensdatenbank nennt beide Positionen; das Wiki entscheidet den Streit nicht.
 

@@ -10,7 +10,7 @@ tags: ["epoche"]
 original_file: "daten.js"
 related_entities: ["personen/marco-polo", "personen/dante-alighieri", "personen/jan-hus", "personen/jeanne-darc", "personen/johannes-gutenberg", "personen/mehmed-ii"]
 related_concepts: ["begriffe/schwarzer-tod", "begriffe/hanse", "begriffe/kurfuersten", "begriffe/zunft", "begriffe/konziliarismus", "begriffe/humanismus"]
-related_sources: ["quellen/bos-2011-a-draft-genome-of-yersinia-pestis", "quellen/spyrou-2016-historical-y-pestis-genomes-reveal-the", "quellen/bauch-2025-climate-driven-changes-in-mediterranean-grain-trade", "quellen/bergdolt-2019-die-pest-und-die-juden", "quellen/finley-2018-plague-politics-and-pogroms-the-black", "quellen/boestad-2024-ein-erster-hansischer-moment-luebeck-die"]
+related_sources: ["quellen/bos-2011-a-draft-genome-of-yersinia-pestis", "quellen/spyrou-2016-historical-y-pestis-genomes-reveal-the", "quellen/bauch-2025-climate-driven-changes-in-mediterranean-grain-trade", "quellen/bergdolt-2019-die-pest-und-die-juden", "quellen/finley-2018-plague-politics-and-pogroms-the-black", "quellen/boestad-2024-ein-erster-hansischer-moment-luebeck-die", "quellen/dittmar-2011-information-technology-and-economic-change-the", "quellen/nauert-2006-humanism-and-the-culture-of-renaissance"]
 ---
 
 # Spätmittelalter
@@ -75,6 +75,8 @@ In China folgt 1368 die Ming-Dynastie; die Azteken gründen 1325 Tenochtitlan; d
 - [Die Pest und die Juden – Mythen, Fakten, Topoi](../quellen/bergdolt-2019-die-pest-und-die-juden.md) – Bergdolt (2019), *Aschkenas*. Die Judenpogrome von 1348/49 fanden meist vor dem Eintreffen der Pest statt; Brunnenvergiftungsvorwürfe, Angst und finanzielle Interessen trieben die Verfolgungen an.
 - [Plague, Politics, and Pogroms: The Black Death, the Rule of Law, and the Persecution of Jews in the Holy Roman Empire](../quellen/finley-2018-plague-politics-and-pogroms-the-black.md) – Finley u. a. (2018), *The Journal of Law and Economics*. In Bischofsstädten und Reichsstädten waren die Pestpogrome heftiger als unter direkter kaiserlicher Herrschaft – politische Zersplitterung machte Juden verwundbarer.
 - [Ein erster „hansischer“ Moment: Lübeck, die „Seestädte“ und die Frühformen der hansischen Konsensbildung im späten 13. Jahrhundert](../quellen/boestad-2024-ein-erster-hansischer-moment-luebeck-die.md) – Boestad (2024), *Hansische Geschichtsblätter*. Schon im späten 13. Jh. traten Lübeck und verbündete ‚Seestädte‘ gemeinsam auf (z. B. Handelsblockaden) – ein früher, vorhansischer Raum politischer Abstimmung.
+- [Information Technology and Economic Change: The Impact of The Printing Press](../quellen/dittmar-2011-information-technology-and-economic-change-the.md) – Dittmar (2011), *The Quarterly Journal of Economics*. Der Buchdruck beschleunigte das Wachstum der Städte, die ihn früh einführten, deutlich.
+- [Humanism and the Culture of Renaissance Europe](../quellen/nauert-2006-humanism-and-the-culture-of-renaissance.md) – Nauert (2006), *Cambridge University Press*. Der Humanismus entwickelte sich von einer italienischen Elitenkultur zu einer prägenden Kraft der europäischen Kultur und Reformation.
 
 ---
 

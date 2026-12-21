@@ -1,0 +1,50 @@
+---
+title: "The Economic Consequences of the War: West Germany's Growth Miracle after 1945"
+slug: "vonyo-2018-the-economic-consequences-of-the-war"
+type: "source"
+date_ingested: "2026-12-21"
+original_file: "daten.js (FORSCHUNG.kalter-krieg)"
+authors: ["Vonyó"]
+year: 2018
+journal: "Cambridge University Press"
+url: "https://doi.org/10.1017/9781316414927"
+epoche: "epochen/kalter-krieg"
+tags: ["kalter-krieg", "forschung", "consensus"]
+related_concepts: []
+related_entities: []
+---
+
+# The Economic Consequences of the War: West Germany's Growth Miracle after 1945
+
+**Studie** · Vonyó (2018) · *Cambridge University Press* · Epoche: [Kalter Krieg](../epochen/kalter-krieg.md)
+
+## Zusammenfassung
+
+Fachstudie von Vonyó aus dem Jahr 2018, erschienen in *Cambridge University Press*. Sie ist in der Wissensdatenbank der Epoche [Kalter Krieg](../epochen/kalter-krieg.md) zugeordnet und wurde über Consensus gefunden. Die Wissensdatenbank fasst ihre Kernaussage so zusammen: Das westdeutsche Wirtschaftswunder beruhte stärker auf Kriegsfolgen und Staatseingriffen als auf liberalen Reformen.
+
+## Kernaussagen
+
+- Das westdeutsche Wirtschaftswunder beruhte stärker auf Kriegsfolgen und Staatseingriffen als auf liberalen Reformen.
+
+## Verbindungen zum Wiki
+
+- Epoche: [Kalter Krieg](../epochen/kalter-krieg.md)
+- Weitere Studie zur Epoche: [The Separation and Reunification of Germany: Rethinking a Natural Experiment Interpretation](./becker-2020-the-separation-and-reunification-of-germany.md)
+- Weitere Studie zur Epoche: [The Economic Consequences of Geopolitical Fragmentation: Evidence from the Cold War](./campos-2024-the-economic-consequences-of-geopolitical-fragmentation.md)
+- Weitere Studie zur Epoche: [Cold War II: The Eisenhower Administration, the Bandung Conference, and the Reperiodization of the Postwar Era](./parker-2006-cold-war-ii-the-eisenhower-administration.md)
+- Weitere Studie zur Epoche: [The Dynamics of Informational Cascades: The Monday Demonstrations in Leipzig, East Germany, 1989–91](./lohmann-1994-the-dynamics-of-informational-cascades-the.md)
+- Weitere Studie zur Epoche: [End Game: The 1989 Revolution in East Germany](./kowalczuk-2022-end-game-the-1989-revolution-in.md)
+- Weitere Studie zur Epoche: [Behind the Berlin Wall: East Germany and the Frontiers of Power](./major-2009-behind-the-berlin-wall-east-germany.md)
+- Weitere Studie zur Epoche: [The Long-Term Costs of Government Surveillance: Insights from Stasi Spying in East Germany](./lichter-2020-the-long-term-costs-of-government-surveillance.md)
+
+## Offene Fragen
+
+- Die Wissensdatenbank enthält nur die Kernaussage. Methode, Datengrundlage und Einschränkungen der Studie sind im Original nachzulesen.
+
+## Original
+
+- [The Economic Consequences of the War: West Germany's Growth Miracle after 1945](https://doi.org/10.1017/9781316414927) (Consensus)
+
+---
+
+[Startseite](../index.md) · [Kalter Krieg](../epochen/kalter-krieg.md)

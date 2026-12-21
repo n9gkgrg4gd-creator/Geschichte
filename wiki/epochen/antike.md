@@ -10,7 +10,7 @@ tags: ["epoche"]
 original_file: "daten.js"
 related_entities: ["personen/perikles", "personen/sokrates", "personen/aristoteles", "personen/alexander-der-grosse", "personen/gaius-julius-caesar", "personen/augustus", "personen/konstantin-der-grosse"]
 related_concepts: ["begriffe/polis", "begriffe/demokratie", "begriffe/hellenismus", "begriffe/res-publica", "begriffe/pax-romana", "begriffe/limes"]
-related_sources: ["quellen/mccormick-2012-climate-change-during-and-after-the", "quellen/zonneveld-2024-climate-change-society-and-pandemic-disease", "quellen/haldon-2018-plagues-climate-change-and-the-end", "quellen/hoelkeskamp-2010-reconstructing-the-roman-republic-an-ancient", "quellen/mouritsen-2017-politics-in-the-roman-republic", "quellen/tridimas-2011-cleisthenes-choice-the-emergence-of-direct"]
+related_sources: ["quellen/mccormick-2012-climate-change-during-and-after-the", "quellen/zonneveld-2024-climate-change-society-and-pandemic-disease", "quellen/haldon-2018-plagues-climate-change-and-the-end", "quellen/hoelkeskamp-2010-reconstructing-the-roman-republic-an-ancient", "quellen/mouritsen-2017-politics-in-the-roman-republic", "quellen/tridimas-2011-cleisthenes-choice-the-emergence-of-direct", "quellen/fronda-2010-between-rome-and-carthage-southern-italy", "quellen/daly-2005-cannae-the-experience-of-battle-in", "quellen/salmon-1960-the-strategy-of-the-second-punic"]
 ---
 
 # Antike
@@ -79,6 +79,9 @@ Achsenzeit: Konfuzius und Buddha lehren um 500 v. Chr.; Kaiser Qin Shihuangdi ei
 - [Reconstructing the Roman Republic: An Ancient Political Culture and Modern Research](../quellen/hoelkeskamp-2010-reconstructing-the-roman-republic-an-ancient.md) – Hölkeskamp (2010), *Princeton University Press*. Gegen die These einer ‚römischen Demokratie‘ verteidigt Hölkeskamp die Republik als eigentümlich aristokratisch-oligarchische politische Kultur, geprägt von Wettbewerb, Werten und Ritualen der Nobilität.
 - [Politics in the Roman Republic](../quellen/mouritsen-2017-politics-in-the-roman-republic.md) – Mouritsen (2017), *Cambridge University Press*. Synthese zu Institutionen und Praxis der Republik: Rolle des Volkes und der Volksversammlungen, ‚Parteien‘ und Ideologie sowie der Übergang zur Monarchie.
 - [Cleisthenes’ Choice: The Emergence of Direct Democracy in Ancient Athens](../quellen/tridimas-2011-cleisthenes-choice-the-emergence-of-direct.md) – Tridimas (2011), *The Journal of Economic Asymmetries*. Polit-ökonomische Deutung: Kleisthenes wählte um 508 v. Chr. die direkte Beteiligung der Bürger mit Mehrheitsregel, weil sie ihm und den Bürgern den besten Schutz bot.
+- [Between Rome and Carthage: Southern Italy during the Second Punic War](../quellen/fronda-2010-between-rome-and-carthage-southern-italy.md) – Fronda (2010), *Cambridge University Press*. Hannibals Scheitern lag wesentlich daran, dass viele italische Gemeinden aus eigenen Interessen bei Rom blieben.
+- [Cannae: The Experience of Battle in the Second Punic War](../quellen/daly-2005-cannae-the-experience-of-battle-in.md) – Daly (2005), *Routledge*. Cannae war Hannibals größter Sieg und zugleich ein Beispiel für die Grausamkeit antiker Schlachten.
+- [The Strategy of the Second Punic War](../quellen/salmon-1960-the-strategy-of-the-second-punic.md) – Salmon (1960), *Greece and Rome*. Karthago bereitete den Zweiten Punischen Krieg von Spanien aus gezielt als Rachekrieg gegen Rom vor.
 
 ---
 

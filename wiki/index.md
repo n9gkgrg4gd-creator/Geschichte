@@ -1,6 +1,6 @@
 # Index – Wissensdatenbank Geschichte
 
-_210 Seiten – 11 Epochen, 73 Köpfe & Funde, 65 Begriffe, 61 Quellen. Zuletzt aktualisiert: 2026-12-21._
+_250 Seiten – 11 Epochen, 73 Köpfe & Funde, 65 Begriffe, 101 Quellen. Zuletzt aktualisiert: 2026-12-21._
 
 Verlinktes Wiki zur Weltgeschichte, gespeist aus [`daten.js`](../daten.js). Synthese: [Überblick](overview.md) · Aktivität: [Log](log.md) · Konventionen: [Schema](SCHEMA.md)
 
@@ -10,14 +10,14 @@ Verlinktes Wiki zur Weltgeschichte, gespeist aus [`daten.js`](../daten.js). Synt
 | --- | --- | --- | --- | --- | --- |
 | 1 | [Ur- und Frühgeschichte](./epochen/urgeschichte.md) | ca. 2,6 Mio. – ca. 3200 v. Chr. | 5 | 5 | 6 |
 | 2 | [Frühe Hochkulturen](./epochen/hochkulturen.md) | ca. 3200 – ca. 800 v. Chr. | 6 | 6 | 6 |
-| 3 | [Antike](./epochen/antike.md) | ca. 800 v. Chr. – ca. 500 n. Chr. | 7 | 6 | 6 |
+| 3 | [Antike](./epochen/antike.md) | ca. 800 v. Chr. – ca. 500 n. Chr. | 7 | 6 | 9 |
 | 4 | [Frühmittelalter](./epochen/fruehmittelalter.md) | ca. 500 – 1050 | 6 | 6 | 6 |
-| 5 | [Hochmittelalter](./epochen/hochmittelalter.md) | ca. 1050 – 1250 | 7 | 6 | 5 |
-| 6 | [Spätmittelalter](./epochen/spaetmittelalter.md) | ca. 1250 – 1500 | 6 | 6 | 6 |
-| 7 | [Frühe Neuzeit](./epochen/fruehe-neuzeit.md) | ca. 1500 – 1789 | 8 | 6 | 5 |
-| 8 | [Zeitalter der Revolutionen](./epochen/revolutionen.md) | 1789 – 1914 | 7 | 6 | 6 |
-| 9 | [Zeitalter der Weltkriege](./epochen/weltkriege.md) | 1914 – 1945 | 8 | 6 | 5 |
-| 10 | [Kalter Krieg](./epochen/kalter-krieg.md) | 1945 – 1991 | 7 | 6 | 5 |
+| 5 | [Hochmittelalter](./epochen/hochmittelalter.md) | ca. 1050 – 1250 | 7 | 6 | 8 |
+| 6 | [Spätmittelalter](./epochen/spaetmittelalter.md) | ca. 1250 – 1500 | 6 | 6 | 8 |
+| 7 | [Frühe Neuzeit](./epochen/fruehe-neuzeit.md) | ca. 1500 – 1789 | 8 | 6 | 14 |
+| 8 | [Zeitalter der Revolutionen](./epochen/revolutionen.md) | 1789 – 1914 | 7 | 6 | 18 |
+| 9 | [Zeitalter der Weltkriege](./epochen/weltkriege.md) | 1914 – 1945 | 8 | 6 | 13 |
+| 10 | [Kalter Krieg](./epochen/kalter-krieg.md) | 1945 – 1991 | 7 | 6 | 8 |
 | 11 | [Zeitgeschichte seit 1991](./epochen/gegenwart.md) | 1991 – heute | 6 | 6 | 5 |
 
 ## Register: Köpfe & Funde
@@ -132,6 +132,9 @@ Verlinktes Wiki zur Weltgeschichte, gespeist aus [`daten.js`](../daten.js). Synt
 - [Reconstructing the Roman Republic: An Ancient Political Culture and Modern Research](./quellen/hoelkeskamp-2010-reconstructing-the-roman-republic-an-ancient.md) – Hölkeskamp (2010). Gegen die These einer ‚römischen Demokratie‘ verteidigt Hölkeskamp die Republik als eigentümlich aristokratisch-oligarchische politische Kultur, geprägt von Wettbewerb, Werten und Ritualen der Nobilität.
 - [Politics in the Roman Republic](./quellen/mouritsen-2017-politics-in-the-roman-republic.md) – Mouritsen (2017). Synthese zu Institutionen und Praxis der Republik: Rolle des Volkes und der Volksversammlungen, ‚Parteien‘ und Ideologie sowie der Übergang zur Monarchie.
 - [Cleisthenes’ Choice: The Emergence of Direct Democracy in Ancient Athens](./quellen/tridimas-2011-cleisthenes-choice-the-emergence-of-direct.md) – Tridimas (2011). Polit-ökonomische Deutung: Kleisthenes wählte um 508 v. Chr. die direkte Beteiligung der Bürger mit Mehrheitsregel, weil sie ihm und den Bürgern den besten Schutz bot.
+- [Between Rome and Carthage: Southern Italy during the Second Punic War](./quellen/fronda-2010-between-rome-and-carthage-southern-italy.md) – Fronda (2010). Hannibals Scheitern lag wesentlich daran, dass viele italische Gemeinden aus eigenen Interessen bei Rom blieben.
+- [Cannae: The Experience of Battle in the Second Punic War](./quellen/daly-2005-cannae-the-experience-of-battle-in.md) – Daly (2005). Cannae war Hannibals größter Sieg und zugleich ein Beispiel für die Grausamkeit antiker Schlachten.
+- [The Strategy of the Second Punic War](./quellen/salmon-1960-the-strategy-of-the-second-punic.md) – Salmon (1960). Karthago bereitete den Zweiten Punischen Krieg von Spanien aus gezielt als Rachekrieg gegen Rom vor.
 
 **Frühmittelalter**
 
@@ -149,6 +152,9 @@ Verlinktes Wiki zur Weltgeschichte, gespeist aus [`daten.js`](../daten.js). Synt
 - [The Crisis in the Investiture Crisis Narrative](./quellen/miller-2009-the-crisis-in-the-investiture-crisis.md) – Miller (2009). Neuere Forschung löst Canossa von der Frage der Laieninvestitur; die Autorin fordert eine neue Deutung des Investiturstreits jenseits konfessioneller Sichtweisen.
 - [Conquests, family traditions and the First Crusade](./quellen/kj-r-2019-conquests-family-traditions-and-the-first.md) – Kjær (2019). Viele Teilnehmer des Ersten Kreuzzugs folgten Vorbildern ihrer Väter (Sizilien 1061, England 1066, Iberien); Eroberungsträume waren wohl so wichtig wie religiöse Motive.
 - [The Rule of Law in Cities of the Medieval Low Countries: Community-Building in Context](./quellen/de-2023-the-rule-of-law-in-cities.md) – De ruysscher (2023). Städte des 12./13. Jh. verstanden sich als ‚Kommunen‘; frühe Rechtsstaatsideen, Gilden, Räte und Bürgermeister prägten die städtische Gemeinschaftsbildung.
+- [The First Crusade and the Persecution of the Jews](./quellen/riley-smith-1984-the-first-crusade-and-the-persecution.md) – Riley-Smith (1984). Der Aufruf zum Ersten Kreuzzug löste 1096 die ersten großen Judenverfolgungen in Westeuropa aus, besonders im Rheinland.
+- [The Impact of Holy Land Crusades on State Formation: War Mobilization, Trade Integration, and Political Development in Medieval Europe](./quellen/blaydes-2016-the-impact-of-holy-land-crusades.md) – Blaydes & Paik (2016). Die Kreuzzüge förderten über Kriegsmobilisierung und Handel die Staatsbildung in Europa.
+- [Crusading and the Crusader States](./quellen/jotischky-2017-crusading-and-the-crusader-states.md) – Jotischky (2017). Kreuzzüge waren ein zentraler Bestandteil der europäischen Erfahrung im Mittelalter und wirkten weit über ihre militärischen Erfolge hinaus.
 
 **Spätmittelalter**
 
@@ -158,6 +164,8 @@ Verlinktes Wiki zur Weltgeschichte, gespeist aus [`daten.js`](../daten.js). Synt
 - [Die Pest und die Juden – Mythen, Fakten, Topoi](./quellen/bergdolt-2019-die-pest-und-die-juden.md) – Bergdolt (2019). Die Judenpogrome von 1348/49 fanden meist vor dem Eintreffen der Pest statt; Brunnenvergiftungsvorwürfe, Angst und finanzielle Interessen trieben die Verfolgungen an.
 - [Plague, Politics, and Pogroms: The Black Death, the Rule of Law, and the Persecution of Jews in the Holy Roman Empire](./quellen/finley-2018-plague-politics-and-pogroms-the-black.md) – Finley u. a. (2018). In Bischofsstädten und Reichsstädten waren die Pestpogrome heftiger als unter direkter kaiserlicher Herrschaft – politische Zersplitterung machte Juden verwundbarer.
 - [Ein erster „hansischer“ Moment: Lübeck, die „Seestädte“ und die Frühformen der hansischen Konsensbildung im späten 13. Jahrhundert](./quellen/boestad-2024-ein-erster-hansischer-moment-luebeck-die.md) – Boestad (2024). Schon im späten 13. Jh. traten Lübeck und verbündete ‚Seestädte‘ gemeinsam auf (z. B. Handelsblockaden) – ein früher, vorhansischer Raum politischer Abstimmung.
+- [Information Technology and Economic Change: The Impact of The Printing Press](./quellen/dittmar-2011-information-technology-and-economic-change-the.md) – Dittmar (2011). Der Buchdruck beschleunigte das Wachstum der Städte, die ihn früh einführten, deutlich.
+- [Humanism and the Culture of Renaissance Europe](./quellen/nauert-2006-humanism-and-the-culture-of-renaissance.md) – Nauert (2006). Der Humanismus entwickelte sich von einer italienischen Elitenkultur zu einer prägenden Kraft der europäischen Kultur und Reformation.
 
 **Frühe Neuzeit**
 
@@ -166,6 +174,15 @@ Verlinktes Wiki zur Weltgeschichte, gespeist aus [`daten.js`](../daten.js). Synt
 - [Der Westfälische Frieden 1648](./quellen/westphal-2020-der-westfaelische-frieden-1648.md) – Westphal (2020). Der in Münster und Osnabrück ausgehandelte Frieden beendete den Dreißigjährigen Krieg, sicherte den Reichsfrieden bis 1806 und wurde Vorbild für spätere europäische Friedenskongresse.
 - [Sovereignty, International Relations, and the Westphalian Myth](./quellen/osiander-2001-sovereignty-international-relations-and-the-westphalian.md) – Osiander (2001). Das Bild von 1648 als Geburtsstunde des souveränen Staatensystems ist ein Mythos des 19./20. Jh.; der Frieden bestätigte vielmehr die Ordnung des Heiligen Römischen Reiches.
 - [A Meta-Analysis Of Critiques Of Jonathan Israel's Radical Enlightenment](./quellen/eigenauer-2019-a-meta-analysis-of-critiques-of-jonathan.md) – Eigenauer (2019). Wertet die zahlreichen Kritiken an Israels These aus, moderne Werte wie Demokratie und Gleichheit gingen vor allem auf Spinozas radikale Aufklärung zurück.
+- [Europe's tragedy : a history of the Thirty Years War](./quellen/wilson-2009-europes-tragedy-a-history-of.md) – Wilson (2009). Die Verflechtung religiöser und politischer Motive machte den Dreißigjährigen Krieg zu einer kaum zu beendenden europäischen Tragödie.
+- [Crisis and Catastrophe: The Global Crisis of the Seventeenth Century Reconsidered](./quellen/parker-2008-crisis-and-catastrophe-the-global-crisis.md) – Parker (2008). Der Dreißigjährige Krieg war Teil einer weltweiten Krise des 17. Jahrhunderts mit Staatszusammenbrüchen, Aufständen, Dauerkriegen und hoher Sterblichkeit.
+- [Bohemia After the Thirty Years' War: Some Theses on Population Structure, Marriage and Family](./quellen/cerman-1994-bohemia-after-the-thirty-years-war.md) – Cerman (1994). Die Bevölkerungsverluste durch den Dreißigjährigen Krieg sind regional differenziert und quellenkritisch zu prüfen, statt pauschal übernommen zu werden.
+- [The German Peasants’ War of 1525: A Conflict Powered by Print](./quellen/kaufmann-2026-the-german-peasants-war-of-1525.md) – Kaufmann (2026). Der Bauernkrieg von 1525 war ein vom Buchdruck angetriebenes Medienereignis, dessen Programm die Zwölf Artikel bildeten.
+- [The German Peasants' War and Anabaptist Community of Goods](./quellen/stayer-1991-the-german-peasants-war-and-anabaptist.md) – Stayer (1991). Die täuferische Gütergemeinschaft war eine Fortsetzung der Ziele des Bauernkriegs mit anderen Mitteln.
+- [Beyond the Heroic Narrative: Towards the Quincentenary of the German Peasants’ War, 1525](./quellen/schwerhoff-2023-beyond-the-heroic-narrative-towards-the.md) – Schwerhoff (2023). Die Bauernkriegsforschung sollte das heroische, auf Programme fixierte Narrativ überwinden und die widersprüchliche Ereignisdynamik stärker beachten.
+- [Absolutism and Society in Seventeenth-Century France: State Power and Provincial Aristocracy in Languedoc](./quellen/beik-1985-absolutism-and-society-in-seventeenth-century-france.md) – Beik (1985). Der Absolutismus Ludwigs XIV. beruhte auf einem Zusammenwirken von Krone und regionaler Aristokratie, nicht auf deren bloßer Unterwerfung.
+- [The Rise of the Public in Enlightenment Europe](./quellen/melton-2001-the-rise-of-the-public-in.md) – Melton (2001). In der Aufklärung entstand eine neue Öffentlichkeit, deren Meinung zu einer politischen Macht wurde.
+- [Enlightenment Salons: The Convergence of Female and Philosophic Ambitions](./quellen/goodman-1989-enlightenment-salons-the-convergence-of-female.md) – Goodman (1989). Die von Frauen geführten Salons waren eine zentrale Institution der französischen Aufklärung.
 
 **Zeitalter der Revolutionen**
 
@@ -175,6 +192,18 @@ Verlinktes Wiki zur Weltgeschichte, gespeist aus [`daten.js`](../daten.js). Synt
 - [Origins of the French Revolution](./quellen/bossenga-2007-origins-of-the-french-revolution.md) – Bossenga (2007). Forschungsüberblick: Der Zusammenbruch des Ancien Régime hatte viele zusammenwirkende Ursachen – Widersprüche im Staat, Privilegien, Finanzkrise und neue öffentliche Meinung.
 - [Politische Rhetorik des März und Vormärz](./quellen/burkhardt-2019-politische-rhetorik-des-maerz-und-vormaerz.md) – Burkhardt (2019). Untersucht die politische Sprache von Vormärz und Revolution 1848, vor allem die Debatten der Frankfurter Nationalversammlung: Schlagwörter, Metaphern, Zwischenrufe und Pathos.
 - [The Herero Genocide](./quellen/haeussler-2021-the-herero-genocide.md) – Häußler (2021). Auf Basis neuer Archivquellen zeigt die Studie, dass der Völkermord an den Herero aus Schwäche und militärischem Scheitern des deutschen Kolonialstaats erwuchs.
+- [The Scramble for Africa](./quellen/chamberlain-2014-the-scramble-for-africa.md) – Chamberlain (2014). Die Aufteilung Afrikas war ein schneller Prozess, der nur aus europäischer und afrikanischer Geschichte zusammen verständlich wird.
+- [Concessions, Violence, and Indirect Rule: Evidence from the Congo Free State](./quellen/lowes-2021-concessions-violence-and-indirect-rule-evidence.md) – Lowes & Montero (2021). Die gewaltsame Konzessionswirtschaft im Kongo-Freistaat hat langfristig negative Folgen für Entwicklung und Institutionen.
+- [From the herero to the Holocaust? Some remarks on the current debate](./quellen/kundrus-2005-from-the-herero-to-the-holocaust.md) – Kundrus (2005). Zwischen dem Völkermord an Herero und Nama und dem Holocaust bestehen strukturelle Parallelen, aber keine direkte Kontinuität.
+- [Pessimism Perpetuated: Real Wages and the Standard of Living in Britain during and after the Industrial Revolution](./quellen/feinstein-1998-pessimism-perpetuated-real-wages-and-the.md) – Feinstein (1998). Die Arbeiterschaft profitierte während der Industriellen Revolution bis zur Mitte des 19. Jahrhunderts kaum von steigendem Wohlstand.
+- [Some Dimensions of the ‘Quality of Life’ During the British Industrial Revolution](./quellen/crafts-1997-some-dimensions-of-the-quality-of.md) – Crafts (1997). Die Lebensqualität während der Industriellen Revolution war nicht eindeutig schlechter, doch die städtische Sterblichkeit blieb ein großes Problem.
+- [Coal and the European Industrial Revolution](./quellen/fernihough-2020-coal-and-the-european-industrial-revolution.md) – Fernihough & O’Rourke (2020). Kohle war ein wesentlicher Motor des städtischen Wachstums in der europäischen Industriellen Revolution.
+- [ECONOMIC CRISES AND THE EUROPEAN REVOLUTIONS OF 1848](./quellen/berger-2001-economic-crises-and-the-european-revolutions.md) – Berger & Spoerer (2001). Die Revolutionen von 1848 wurden in erster Linie durch akute Wirtschaftskrisen ausgelöst.
+- [The European Revolutions, 1848-1851](./quellen/sperber-2005-the-european-revolutions-1848-1851.md) – Sperber (2005). Die Revolutionen von 1848 scheiterten kurzfristig, setzten aber nationale und soziale Fragen auf die Tagesordnung Europas.
+- [The Italian Risorgimento: State, Society and National Unification](./quellen/riall-2002-the-italian-risorgimento-state-society-and.md) – Riall (2002). Die italienische Einigung ging aus Krisen der Restaurationsstaaten hervor und schuf einen von Beginn an spannungsreichen Nationalstaat.
+- [Macroeconomic Features of the French Revolution](./quellen/sargent-1995-macroeconomic-features-of-the-french-revolution.md) – Sargent & Velde (1995). Die Finanzkrise des Ancien Régime und ihre Folgen prägten den Verlauf der Revolution bis zur Hyperinflation.
+- [Inventing the French Revolution: Essays on French Political Culture in the Eighteenth Century](./quellen/baker-1990-inventing-the-french-revolution-essays-on.md) – Baker (1990). Die Revolution wurde durch einen Wandel der politischen Kultur und neuer Begriffe wie öffentliche Meinung möglich.
+- [The French Revolution: A Very Short Introduction](./quellen/doyle-2001-the-french-revolution-a-very-short.md) – Doyle (2001). Die Französische Revolution zerstörte die alte Ordnung und hinterließ bleibende Errungenschaften wie die Idee der Menschenrechte.
 
 **Zeitalter der Weltkriege**
 
@@ -183,6 +212,14 @@ Verlinktes Wiki zur Weltgeschichte, gespeist aus [`daten.js`](../daten.js). Synt
 - [1914: The German War?](./quellen/neilson-2014-1914-the-german-war.md) – Neilson (2014). Bilanz der hundertjährigen Debatte über die Ursachen des Ersten Weltkriegs: Rüstungswettläufe, Bündnisse und neue Deutungen der Julikrise im Vergleich.
 - [The Wannsee Conference, the Fate of German Jews, and Hitler's Decision in Principle to Exterminate All European Jews](./quellen/gerlach-1998-the-wannsee-conference-the-fate-of.md) – Gerlach (1998). Gerlach deutet die Wannsee-Konferenz im Licht einer Grundsatzentscheidung Hitlers vom Dezember 1941, alle europäischen Juden zu ermorden.
 - [The Wannsee Conference in 1942 and the National Socialist living space dystopia](./quellen/wolf-2015-the-wannsee-conference-in-1942-and.md) – Wolf (2015). Ordnet die Wannsee-Konferenz in die NS-Germanisierungs- und Siedlungspolitik im Osten ein; das Protokoll sei wörtlich als Plan der ‚Vernichtung durch Arbeit‘ zu lesen.
+- [Im Widerstand: Größe und Scheitern der Opposition gegen Hitler](./quellen/benz-2019-im-widerstand-groesse-und-scheitern-der.md) – Benz (2019). Widerstand gegen Hitler war die mutige Tat weniger, während die große Mehrheit der Deutschen passiv blieb.
+- [Towards a New History of German Resistance to Hitler](./quellen/hill-1981-towards-a-new-history-of-german.md) – Hill (1981). Die Geschichte des deutschen Widerstands muss zeitlich, räumlich und sozial breiter gefasst werden als im Bild eines rein konservativ-militärischen Widerstands.
+- [Religious Minorities and Resistance to Genocide: The Collective Rescue of Jews in the Netherlands during the Holocaust](./quellen/braun-2016-religious-minorities-and-resistance-to-genocide.md) – Braun (2016). Religiöse Minderheiten bildeten besonders wirksame Netzwerke zur Rettung von Juden während des Holocaust.
+- [Paper and Iron: Hamburg Business and German Politics in the Era of Inflation, 1897–1927](./quellen/ferguson-1995-paper-and-iron-hamburg-business-and.md) – Ferguson (1995). Die Inflation war vermeidbar und eine Katastrophe, deren Ursachen bis in die wilhelminische Zeit zurückreichen.
+- [Bowling for Fascism: Social Capital and the Rise of the Nazi Party](./quellen/satyanath-2017-bowling-for-fascism-social-capital-and.md) – Satyanath u. a. (2017). Ein dichtes Vereinsleben half der NSDAP beim Aufstieg und trug so zur Zerstörung der ersten deutschen Demokratie bei.
+- [Great War, Total War: Combat and Mobilization on the Western Front, 1914–1918](./quellen/chickering-2000-great-war-total-war-combat-and.md) – Chickering & Förster (2000). Der Stillstand an der Westfront machte den Ersten Weltkrieg zum totalen Krieg, der Front und Heimat verschmelzen ließ.
+- [Paths of Infection: The First World War and the Origins of the 1918 Influenza Pandemic](./quellen/humphries-2014-paths-of-infection-the-first-world.md) – Humphries (2014). Der Erste Weltkrieg schuf die Wege, auf denen sich die Grippepandemie von 1918 weltweit ausbreitete.
+- [Updating the Accounts: Global Mortality of the 1918-1920 "Spanish" Influenza Pandemic](./quellen/johnson-2002-updating-the-accounts-global-mortality-of.md) – Johnson & Mueller (2002). Die Spanische Grippe forderte weltweit rund 50 Millionen Tote, möglicherweise sogar deutlich mehr.
 
 **Kalter Krieg**
 
@@ -191,6 +228,9 @@ Verlinktes Wiki zur Weltgeschichte, gespeist aus [`daten.js`](../daten.js). Synt
 - [Cold War II: The Eisenhower Administration, the Bandung Conference, and the Reperiodization of the Postwar Era](./quellen/parker-2006-cold-war-ii-the-eisenhower-administration.md) – Parker (2006). Die Dekolonisation der ‚Dritten Welt‘ und die Bandung-Konferenz 1955 veränderten den Kalten Krieg; der Ost-West-Konflikt verflocht sich mit dem Nord-Süd-Gegensatz.
 - [The Dynamics of Informational Cascades: The Monday Demonstrations in Leipzig, East Germany, 1989–91](./quellen/lohmann-1994-the-dynamics-of-informational-cascades-the.md) – Lohmann (1994). Die Leipziger Montagsdemonstrationen wirkten als Informationskaskade: Sie machten die verborgene Unzufriedenheit öffentlich und untergruben so die Legitimität des SED-Regimes.
 - [End Game: The 1989 Revolution in East Germany](./quellen/kowalczuk-2022-end-game-the-1989-revolution-in.md) – Kowalczuk (2022). Darstellung des Herbstes 1989 ‚von unten‘: Alltagsfrust, wirtschaftlicher Niedergang und Massenproteste in der DDR bis zur ersten freien Volkskammerwahl im März 1990.
+- [The Economic Consequences of the War: West Germany's Growth Miracle after 1945](./quellen/vonyo-2018-the-economic-consequences-of-the-war.md) – Vonyó (2018). Das westdeutsche Wirtschaftswunder beruhte stärker auf Kriegsfolgen und Staatseingriffen als auf liberalen Reformen.
+- [Behind the Berlin Wall: East Germany and the Frontiers of Power](./quellen/major-2009-behind-the-berlin-wall-east-germany.md) – Major (2009). Der Mauerbau stoppte die Massenflucht, doch die internationale Anerkennung der DDR setzte Kräfte frei, die 1989 zu ihrem Ende beitrugen.
+- [The Long-Term Costs of Government Surveillance: Insights from Stasi Spying in East Germany](./quellen/lichter-2020-the-long-term-costs-of-government-surveillance.md) – Lichter u. a. (2020). Die Überwachung durch die Stasi schädigte Vertrauen und Wirtschaft in Ostdeutschland weit über 1990 hinaus.
 
 **Zeitgeschichte seit 1991**
 

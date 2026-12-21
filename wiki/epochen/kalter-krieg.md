@@ -10,7 +10,7 @@ tags: ["epoche"]
 original_file: "daten.js"
 related_entities: ["personen/mahatma-gandhi", "personen/konrad-adenauer", "personen/mao-zedong", "personen/john-f-kennedy", "personen/martin-luther-king", "personen/willy-brandt", "personen/michail-gorbatschow"]
 related_concepts: ["begriffe/eiserner-vorhang", "begriffe/containment", "begriffe/dekolonisation", "begriffe/wirtschaftswunder", "begriffe/entspannungspolitik", "begriffe/friedliche-revolution"]
-related_sources: ["quellen/becker-2020-the-separation-and-reunification-of-germany", "quellen/campos-2024-the-economic-consequences-of-geopolitical-fragmentation", "quellen/parker-2006-cold-war-ii-the-eisenhower-administration", "quellen/lohmann-1994-the-dynamics-of-informational-cascades-the", "quellen/kowalczuk-2022-end-game-the-1989-revolution-in"]
+related_sources: ["quellen/becker-2020-the-separation-and-reunification-of-germany", "quellen/campos-2024-the-economic-consequences-of-geopolitical-fragmentation", "quellen/parker-2006-cold-war-ii-the-eisenhower-administration", "quellen/lohmann-1994-the-dynamics-of-informational-cascades-the", "quellen/kowalczuk-2022-end-game-the-1989-revolution-in", "quellen/vonyo-2018-the-economic-consequences-of-the-war", "quellen/major-2009-behind-the-berlin-wall-east-germany", "quellen/lichter-2020-the-long-term-costs-of-government-surveillance"]
 ---
 
 # Kalter Krieg
@@ -79,6 +79,9 @@ Indien wird 1947 unabhängig; 1949 wird die Volksrepublik China gegründet; 1960
 - [Cold War II: The Eisenhower Administration, the Bandung Conference, and the Reperiodization of the Postwar Era](../quellen/parker-2006-cold-war-ii-the-eisenhower-administration.md) – Parker (2006), *Diplomatic History*. Die Dekolonisation der ‚Dritten Welt‘ und die Bandung-Konferenz 1955 veränderten den Kalten Krieg; der Ost-West-Konflikt verflocht sich mit dem Nord-Süd-Gegensatz.
 - [The Dynamics of Informational Cascades: The Monday Demonstrations in Leipzig, East Germany, 1989–91](../quellen/lohmann-1994-the-dynamics-of-informational-cascades-the.md) – Lohmann (1994), *World Politics*. Die Leipziger Montagsdemonstrationen wirkten als Informationskaskade: Sie machten die verborgene Unzufriedenheit öffentlich und untergruben so die Legitimität des SED-Regimes.
 - [End Game: The 1989 Revolution in East Germany](../quellen/kowalczuk-2022-end-game-the-1989-revolution-in.md) – Kowalczuk (2022), *Berghahn Books*. Darstellung des Herbstes 1989 ‚von unten‘: Alltagsfrust, wirtschaftlicher Niedergang und Massenproteste in der DDR bis zur ersten freien Volkskammerwahl im März 1990.
+- [The Economic Consequences of the War: West Germany's Growth Miracle after 1945](../quellen/vonyo-2018-the-economic-consequences-of-the-war.md) – Vonyó (2018), *Cambridge University Press*. Das westdeutsche Wirtschaftswunder beruhte stärker auf Kriegsfolgen und Staatseingriffen als auf liberalen Reformen.
+- [Behind the Berlin Wall: East Germany and the Frontiers of Power](../quellen/major-2009-behind-the-berlin-wall-east-germany.md) – Major (2009), *OpenAlex*. Der Mauerbau stoppte die Massenflucht, doch die internationale Anerkennung der DDR setzte Kräfte frei, die 1989 zu ihrem Ende beitrugen.
+- [The Long-Term Costs of Government Surveillance: Insights from Stasi Spying in East Germany](../quellen/lichter-2020-the-long-term-costs-of-government-surveillance.md) – Lichter u. a. (2020), *Journal of the European Economic Association*. Die Überwachung durch die Stasi schädigte Vertrauen und Wirtschaft in Ostdeutschland weit über 1990 hinaus.
 
 ---
 

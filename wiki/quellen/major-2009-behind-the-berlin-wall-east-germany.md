@@ -1,0 +1,50 @@
+---
+title: "Behind the Berlin Wall: East Germany and the Frontiers of Power"
+slug: "major-2009-behind-the-berlin-wall-east-germany"
+type: "source"
+date_ingested: "2026-12-21"
+original_file: "daten.js (FORSCHUNG.kalter-krieg)"
+authors: ["Major"]
+year: 2009
+journal: "OpenAlex"
+url: "https://doi.org/10.1093/acprof:oso/9780199243280.001.0001"
+epoche: "epochen/kalter-krieg"
+tags: ["kalter-krieg", "forschung", "consensus"]
+related_concepts: []
+related_entities: []
+---
+
+# Behind the Berlin Wall: East Germany and the Frontiers of Power
+
+**Studie** · Major (2009) · *OpenAlex* · Epoche: [Kalter Krieg](../epochen/kalter-krieg.md)
+
+## Zusammenfassung
+
+Fachstudie von Major aus dem Jahr 2009, erschienen in *OpenAlex*. Sie ist in der Wissensdatenbank der Epoche [Kalter Krieg](../epochen/kalter-krieg.md) zugeordnet und wurde über Consensus gefunden. Die Wissensdatenbank fasst ihre Kernaussage so zusammen: Der Mauerbau stoppte die Massenflucht, doch die internationale Anerkennung der DDR setzte Kräfte frei, die 1989 zu ihrem Ende beitrugen.
+
+## Kernaussagen
+
+- Der Mauerbau stoppte die Massenflucht, doch die internationale Anerkennung der DDR setzte Kräfte frei, die 1989 zu ihrem Ende beitrugen.
+
+## Verbindungen zum Wiki
+
+- Epoche: [Kalter Krieg](../epochen/kalter-krieg.md)
+- Weitere Studie zur Epoche: [The Separation and Reunification of Germany: Rethinking a Natural Experiment Interpretation](./becker-2020-the-separation-and-reunification-of-germany.md)
+- Weitere Studie zur Epoche: [The Economic Consequences of Geopolitical Fragmentation: Evidence from the Cold War](./campos-2024-the-economic-consequences-of-geopolitical-fragmentation.md)
+- Weitere Studie zur Epoche: [Cold War II: The Eisenhower Administration, the Bandung Conference, and the Reperiodization of the Postwar Era](./parker-2006-cold-war-ii-the-eisenhower-administration.md)
+- Weitere Studie zur Epoche: [The Dynamics of Informational Cascades: The Monday Demonstrations in Leipzig, East Germany, 1989–91](./lohmann-1994-the-dynamics-of-informational-cascades-the.md)
+- Weitere Studie zur Epoche: [End Game: The 1989 Revolution in East Germany](./kowalczuk-2022-end-game-the-1989-revolution-in.md)
+- Weitere Studie zur Epoche: [The Economic Consequences of the War: West Germany's Growth Miracle after 1945](./vonyo-2018-the-economic-consequences-of-the-war.md)
+- Weitere Studie zur Epoche: [The Long-Term Costs of Government Surveillance: Insights from Stasi Spying in East Germany](./lichter-2020-the-long-term-costs-of-government-surveillance.md)
+
+## Offene Fragen
+
+- Die Wissensdatenbank enthält nur die Kernaussage. Methode, Datengrundlage und Einschränkungen der Studie sind im Original nachzulesen.
+
+## Original
+
+- [Behind the Berlin Wall: East Germany and the Frontiers of Power](https://doi.org/10.1093/acprof:oso/9780199243280.001.0001) (Consensus)
+
+---
+
+[Startseite](../index.md) · [Kalter Krieg](../epochen/kalter-krieg.md)

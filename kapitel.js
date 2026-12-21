@@ -167,13 +167,15 @@ var KAPITEL = [
 { id: "kreuzzuege", ue: "hochmittelalter", n: "Die Kreuzzüge", d: "1095 – 1291",
   t: [
     "1095 rief Papst Urban II. in Clermont zur Befreiung Jerusalems auf. Der Erste Kreuzzug eroberte 1099 die Stadt unter einem Massaker an Muslimen und Juden; auf dem Weg dorthin hatten Kreuzfahrer bereits jüdische Gemeinden im Rheinland ermordet. Es entstanden Kreuzfahrerstaaten in Syrien und Palästina.",
-    "Saladin eroberte Jerusalem 1187 zurück. Spätere Kreuzzüge blieben weitgehend erfolglos; der Vierte plünderte 1204 sogar das christliche Konstantinopel. Mit dem Fall Akkons 1291 endete die Kreuzfahrerherrschaft im Heiligen Land. Kreuzzüge richteten sich auch gegen „Ketzer“ in Südfrankreich, gegen Heiden im Baltikum und gegen Muslime in Spanien."
+    "Saladin eroberte Jerusalem 1187 zurück. Spätere Kreuzzüge blieben weitgehend erfolglos; der Vierte plünderte 1204 sogar das christliche Konstantinopel. Mit dem Fall Akkons 1291 endete die Kreuzfahrerherrschaft im Heiligen Land. Kreuzzüge richteten sich auch gegen „Ketzer“ in Südfrankreich, gegen Heiden im Baltikum und gegen Muslime in Spanien.",
+    "Die Kreuzzugspredigt hatte eine dunkle Kehrseite: Zwischen Dezember 1095 und Juli 1096 ereignete sich der erste Pogrom der westeuropäischen Geschichte. Nach ersten Ausschreitungen in Frankreich, etwa in Rouen, traf die Gewalt am 3. Mai 1096 die jüdische Gemeinde in Speyer, wo sich ein Heer unter Graf Emich von Leiningen sammelte; es folgten Worms, Mainz und weitere Gemeinden am Rhein. Klagelieder für die Ermordeten werden bis heute in Synagogen vorgetragen [[Riley-Smith 1984]].",
+    "Die Kreuzzüge gehörten zu den größten militärischen Mobilisierungen des Mittelalters. Eine Studie findet, dass Gebiete mit vielen Kreuzfahrern danach mehr politische Stabilität, Urbanisierung, Handel und Kapitalbildung erlebten – die Kreuzzüge hätten so die Staatsbildung in Europa beschleunigt [[Blaydes 2016]]. Andrew Jotischky zeigt, wie die Idee des heiligen Krieges aus der unruhigen Gesellschaft des 11. Jahrhunderts entstand, warum Jerusalem so zentral war und warum Kreuzzüge trotz militärischer Fehlschläge bis ins 15. Jahrhundert populär blieben [[Jotischky 2017]]."
   ],
   k: [
     ["Die Kreuzfahrer zogen nur aus religiösen Gründen.", "Frömmigkeit und Sündenvergebung waren wichtig, aber auch Familientraditionen, Eroberungshoffnungen und Vorbilder aus Sizilien, England und Spanien spielten eine Rolle."],
     ["Die Kreuzzüge brachten den Orient nach Europa.", "Der kulturelle Austausch lief vor allem über Spanien, Sizilien und den Handel italienischer Städte; die Kreuzzüge waren dafür nicht der Hauptweg."]
   ],
-  q: ["Kjær 2019"] },
+  q: ["Kjær 2019", "Riley-Smith 1984", "Blaydes 2016", "Jotischky 2017"] },
 { id: "stadt-landesausbau", ue: "hochmittelalter", n: "Landesausbau, Städte und Handel", d: "ca. 1050 – 1300",
   t: [
     "Zwischen dem 11. und 13. Jahrhundert wuchs Europas Bevölkerung stark. Wälder wurden gerodet, Sümpfe trockengelegt, im Osten des Reiches siedelten Bauern aus dem Westen. Neue Techniken wie der Räderpflug, die Dreifelderwirtschaft und Wassermühlen steigerten die Erträge.",
@@ -201,12 +203,14 @@ var KAPITEL = [
 { id: "renaissance-humanismus", ue: "spaetmittelalter", n: "Renaissance, Humanismus und Buchdruck", d: "ca. 1350 – 1530",
   t: [
     "In den reichen Städten Italiens – Florenz, Venedig, Rom – wandten sich Gelehrte wie Petrarca den antiken Texten zu. Dieser Humanismus stellte Bildung, Sprache und den Menschen in den Mittelpunkt. Künstler wie Brunelleschi, Leonardo da Vinci und Michelangelo entwickelten Zentralperspektive, Anatomiestudien und neue Bauformen nach antikem Vorbild; Mäzene wie die Medici förderten sie.",
-    "Um 1450 entwickelte Johannes Gutenberg in Mainz den Druck mit beweglichen Metalllettern. Bis 1500 arbeiteten Druckereien in über 200 europäischen Städten. Bücher wurden billiger, Wissen und Streitschriften verbreiteten sich schneller als je zuvor – eine Voraussetzung für Reformation und wissenschaftliche Revolution."
+    "Um 1450 entwickelte Johannes Gutenberg in Mainz den Druck mit beweglichen Metalllettern. Bis 1500 arbeiteten Druckereien in über 200 europäischen Städten. Bücher wurden billiger, Wissen und Streitschriften verbreiteten sich schneller als je zuvor – eine Voraussetzung für Reformation und wissenschaftliche Revolution.",
+    "Der Humanismus entstand im 14. Jahrhundert unter den besonderen Bedingungen Italiens als Kultur der Eliten und verbreitete sich nach und nach im übrigen Europa. Im 15. und 16. Jahrhundert prägte er Kunst und Volkskultur und wirkte stark auf die protestantische wie die katholische Reformation [[Nauert 2006]].",
+    "Die Wirkung des Buchdrucks lässt sich messen: Europäische Städte, die im 15. Jahrhundert eine Druckerpresse erhielten, wuchsen zwischen 1500 und 1600 um 60 Prozent schneller als vergleichbare Städte [[Dittmar 2011]]. Städte mit einer Druckerei vor 1500 wurden zudem mit deutlich höherer Wahrscheinlichkeit bis 1600 protestantisch – der Buchdruck war eine wesentliche Bedingung für die Ausbreitung der Reformation [[Rubin 2014]]."
   ],
   k: [
     ["Die Renaissance beendete ein „finsteres“ Mittelalter.", "Der Gegensatz stammt von den Humanisten selbst und aus dem 19. Jahrhundert. Das Mittelalter kannte eigene Erneuerungen (karolingische Renaissance, Universitäten, Gotik); die Übergänge waren fließend."]
   ],
-  q: ["Boerner 2021"] }
+  q: ["Boerner 2021", "Nauert 2006", "Dittmar 2011", "Rubin 2014"] }
 ,
 // ---------- Frühe Neuzeit ----------
 { id: "entdeckungen", ue: "fruehe-neuzeit", n: "Entdeckungen, Eroberungen, Kolonialreiche", d: "ca. 1415 – 1800",
@@ -231,82 +235,98 @@ var KAPITEL = [
 { id: "dreissigjaehriger-krieg", ue: "fruehe-neuzeit", n: "Der Dreißigjährige Krieg", d: "1618 – 1648",
   t: [
     "Mit dem Prager Fenstersturz 1618 begann ein Aufstand böhmischer Protestanten gegen die katholischen Habsburger. Daraus wurde ein europäischer Krieg, in den Dänemark, Schweden und Frankreich eingriffen – zunehmend weniger um Religion als um Macht im Reich und in Europa.",
-    "Söldnerheere lebten aus dem Land, Seuchen und Hunger folgten ihnen. In manchen Regionen Deutschlands starb mehr als die Hälfte der Bevölkerung. Die Westfälischen Friedensverträge von Münster und Osnabrück 1648 erkannten neben Katholiken und Lutheranern auch die Reformierten an, stärkten die Reichsstände und sicherten dem Reich eine Friedensordnung bis 1806."
+    "Söldnerheere lebten aus dem Land, Seuchen und Hunger folgten ihnen. In manchen Regionen Deutschlands starb mehr als die Hälfte der Bevölkerung. Die Westfälischen Friedensverträge von Münster und Osnabrück 1648 erkannten neben Katholiken und Lutheranern auch die Reformierten an, stärkten die Reichsstände und sicherten dem Reich eine Friedensordnung bis 1806.",
+    "Nach Peter H. Wilson tötete der Krieg vielleicht ein Viertel aller Deutschen; manche Städte und Regionen erholten sich nie. Außer England waren alle großen Mächte Europas beteiligt. Jede Seite begann mit rationalen Kriegszielen, doch der Krieg geriet außer Kontrolle: Große Schlachten wichen marodierenden Banden hungernder Soldaten, die Seuchen und Mord verbreiteten. Gerade die Verflechtung religiöser und politischer Motive machte es so schwer, ihn zu beenden [[Wilson 2009]].",
+    "Geoffrey Parker ordnet den Krieg in eine weltweite „Allgemeine Krise“ des 17. Jahrhunderts ein: Nie zuvor oder danach brachen so viele Staaten gleichzeitig zusammen; zwischen 1611 und 1669 herrschte in jedem Jahr Krieg zwischen europäischen Staaten, und mehr als die Hälfte der 25 großen Bauernaufstände in Deutschland und der Schweiz fiel in die Jahre 1626 bis 1650 [[Parker 2008]]. Regionale Studien mahnen zugleich zur Vorsicht: Für Böhmen wurden die Bevölkerungsverluste wohl überschätzt, weil ungenaue Quellen und Abwanderung als Kriegstote gezählt wurden [[Cerman 1994]]."
   ],
   k: [
     ["Der Westfälische Friede schuf das moderne System souveräner Staaten.", "Diese Deutung ist ein Mythos des 19. und 20. Jahrhunderts. Die Verträge ordneten vor allem das Heilige Römische Reich und bestätigten dessen Verfassung; von „Souveränität“ ist darin kaum die Rede."]
   ],
-  q: ["Westphal 2020", "Osiander 2001"] },
+  q: ["Westphal 2020", "Osiander 2001", "Wilson 2009", "Parker 2008", "Cerman 1994"] },
 { id: "absolutismus-aufklaerung", ue: "fruehe-neuzeit", n: "Absolutismus und Aufklärung", d: "ca. 1650 – 1789",
   t: [
     "Fürsten wie Ludwig XIV. bauten stehende Heere und eine Beamtenschaft auf und beanspruchten, ohne Mitwirkung der Stände zu regieren. Prachtvolle Residenzen wie Versailles inszenierten ihre Macht. In England dagegen setzte das Parlament 1688/89 seine Rechte gegenüber der Krone durch.",
-    "Zugleich veränderte die wissenschaftliche Revolution das Weltbild: Kopernikus, Galilei und Newton erklärten die Natur mit Beobachtung, Experiment und Mathematik. Daran knüpfte die Aufklärung an. Locke, Montesquieu, Voltaire, Rousseau und Kant forderten Vernunft, Toleranz, Gewaltenteilung und Menschenrechte. Manche Herrscher, etwa Friedrich II. von Preußen oder Joseph II., übernahmen Ideen davon als „aufgeklärte Absolutisten“, ohne ihre Macht zu teilen."
+    "Zugleich veränderte die wissenschaftliche Revolution das Weltbild: Kopernikus, Galilei und Newton erklärten die Natur mit Beobachtung, Experiment und Mathematik. Daran knüpfte die Aufklärung an. Locke, Montesquieu, Voltaire, Rousseau und Kant forderten Vernunft, Toleranz, Gewaltenteilung und Menschenrechte. Manche Herrscher, etwa Friedrich II. von Preußen oder Joseph II., übernahmen Ideen davon als „aufgeklärte Absolutisten“, ohne ihre Macht zu teilen.",
+    "Der Absolutismus war weniger allmächtig, als der Begriff nahelegt. William Beik zeigt am Beispiel des Languedoc, dass Ludwig XIV. die Adligen, die Richelieu und Mazarin noch zu schaffen gemacht hatten, nicht einfach unterwarf, sondern in ein Bündnis von Krone und regionaler Aristokratie einband, das die alte Gesellschaftsordnung stützte [[Beik 1985]].",
+    "Mit der Aufklärung entstand eine neue Öffentlichkeit: Eine wachsende Druckkultur schuf neue Lesepublika, Salons, Kaffeehäuser und Freimaurerlogen förderten neue Formen der Geselligkeit, und Regierungen mussten die Macht der öffentlichen Meinung zunehmend anerkennen [[Melton 2001]]. In Paris bildeten die von Frauen geführten Salons das Zentrum der Gelehrtenrepublik; das gemeinsame Projekt der Enzyklopädie stärkte das Gemeinschaftsgefühl der Philosophen [[Goodman 1989]]."
   ],
   k: [
     ["Absolute Herrscher regierten unbeschränkt.", "Auch „absolute“ Monarchen waren auf Adel, Kirche, Gerichte und Steuerbewilligung angewiesen; der Begriff beschreibt eher einen Anspruch als die Wirklichkeit."],
     ["Die Aufklärung war eine einheitliche Bewegung.", "Die Forschung streitet etwa über die These einer „radikalen Aufklärung“, die moderne Werte vor allem auf Spinoza zurückführt; viele Historiker betonen die Vielfalt aufklärerischer Strömungen."]
   ],
-  q: ["Eigenauer 2019", "Burke 1992", "Blanning 2015"] },
+  q: ["Eigenauer 2019", "Burke 1992", "Blanning 2015", "Beik 1985", "Melton 2001", "Goodman 1989"] },
 // ---------- Zeitalter der Revolutionen ----------
 { id: "franzoesische-revolution", ue: "revolutionen", n: "Die Französische Revolution", d: "1789 – 1799",
   t: [
     "Frankreich war 1789 hoch verschuldet. Um neue Steuern durchzusetzen, berief der König die Generalstände ein. Die Abgeordneten des Dritten Standes erklärten sich zur Nationalversammlung; am 14. Juli stürmten Pariser Bürger die Bastille. Im August wurden die Vorrechte des Adels abgeschafft und die Erklärung der Menschen- und Bürgerrechte verkündet.",
-    "Die Revolution radikalisierte sich: Krieg gegen die europäischen Monarchien, 1792 die Republik, 1793 die Hinrichtung Ludwigs XVI. Unter den Jakobinern um Robespierre starben in der Terrorherrschaft Zehntausende. Nach seinem Sturz regierte das Direktorium, bis Napoleon 1799 die Macht übernahm. Die Ideen von Freiheit, Gleichheit und Volkssouveränität wirkten weit über Frankreich hinaus."
+    "Die Revolution radikalisierte sich: Krieg gegen die europäischen Monarchien, 1792 die Republik, 1793 die Hinrichtung Ludwigs XVI. Unter den Jakobinern um Robespierre starben in der Terrorherrschaft Zehntausende. Nach seinem Sturz regierte das Direktorium, bis Napoleon 1799 die Macht übernahm. Die Ideen von Freiheit, Gleichheit und Volkssouveränität wirkten weit über Frankreich hinaus.",
+    "Am Anfang stand eine Finanzkrise: Die Schuldenlast des Ancien Régime zwang zur Einberufung der Generalstände, und finanzielle Zwänge trieben die Revolution später in Geldexperimente, die mit den Assignaten in einer Hyperinflation endeten [[Sargent 1995]]. Keith Michael Baker fragt, wie die Revolution überhaupt denkbar wurde: Im Streit zwischen Anhängern und Kritikern der absoluten Monarchie entstand die „öffentliche Meinung“ als neue politische Autorität, und Spannungen in Begriffen wie Repräsentation und Souveränität trieben die revolutionäre Dynamik an [[Baker 1990]].",
+    "Ihr Erbe prägt die Gegenwart: Rationalität in öffentlichen Angelegenheiten, verantwortliche Regierung, das Dezimalsystem und die Idee der Menschenrechte gehen auf die Revolution zurück [[Doyle 2001]]."
   ],
   k: [
     ["Marie Antoinette sagte: „Sollen sie doch Kuchen essen.“", "Der Satz ist für sie nicht belegt; eine ähnliche Anekdote findet sich bereits bei Rousseau, als Marie Antoinette noch ein Kind war."],
     ["Die Revolution hatte eine einzige Ursache.", "Die Forschung sieht ein Zusammenwirken von Finanzkrise, Widersprüchen im Staat, Privilegien, Missernten und einer neuen öffentlichen Meinung."]
   ],
-  q: ["Bossenga 2007"] },
+  q: ["Bossenga 2007", "Sargent 1995", "Baker 1990", "Doyle 2001"] },
 { id: "industrialisierung", ue: "revolutionen", n: "Die Industrialisierung", d: "ca. 1760 – 1914",
   t: [
     "In England verbanden sich ab etwa 1760 Kohle, Eisen, Baumwolle und neue Maschinen wie Spinnmaschine und Dampfmaschine zu einem neuen Wirtschaftssystem: der Fabrik. Erstmals wuchs die Wirtschaft dauerhaft schneller als die Bevölkerung. Eisenbahnen ab den 1820er-Jahren verkürzten Entfernungen und schufen Märkte. Deutschland, Belgien, die USA und später Japan folgten.",
-    "Die Städte wuchsen rasant, oft mit elenden Wohnverhältnissen, Kinderarbeit und langen Arbeitstagen. Aus dieser „Sozialen Frage“ entstanden Gewerkschaften, Arbeiterparteien, kirchliche Sozialarbeit und, in Deutschland unter Bismarck, die ersten staatlichen Sozialversicherungen. Global öffnete die Industrialisierung eine Kluft im Wohlstand zwischen Europa und weiten Teilen Asiens und Afrikas."
+    "Die Städte wuchsen rasant, oft mit elenden Wohnverhältnissen, Kinderarbeit und langen Arbeitstagen. Aus dieser „Sozialen Frage“ entstanden Gewerkschaften, Arbeiterparteien, kirchliche Sozialarbeit und, in Deutschland unter Bismarck, die ersten staatlichen Sozialversicherungen. Global öffnete die Industrialisierung eine Kluft im Wohlstand zwischen Europa und weiten Teilen Asiens und Afrikas.",
+    "Profitierten die Arbeiter von der Industriellen Revolution? Neue Schätzungen von Charles Feinstein kommen zu einem ernüchternden Ergebnis: Rechnet man Arbeitslosigkeit, Familiengröße und die Kosten der Verstädterung ein, stieg der Lebensstandard einer durchschnittlichen britischen Arbeiterfamilie zwischen den 1780er- und den 1850er-Jahren um weniger als 15 Prozent [[Feinstein 1998]]. Nicholas Crafts betont, dass das Urteil von der Gewichtung der Faktoren abhängt; am schlechtesten stand es um die hohe Sterblichkeit in den Städten [[Crafts 1997]].",
+    "Kohle war ein Motor des Wandels: Vor 1750 spielte die Nähe zu Kohlefeldern für das Wachstum europäischer Städte keine Rolle, danach wuchsen Städte in der Nähe von Kohlevorkommen deutlich schneller als andere [[Fernihough 2020]]."
   ],
   k: [
     ["Die Industrialisierung machte die Arbeiter ärmer.", "Für die Zeit bis etwa 1850 ist das umstritten. Neuere Daten zeigen, dass die Reallöhne in den Industrieregionen Nordenglands deutlich stiegen, während sie im agrarischen Süden sanken; die Lebensbedingungen in den Städten blieben aber oft schlecht."],
     ["Europa war schon lange vor 1800 reicher als China.", "Neue Berechnungen zeigen, dass ein dauerhafter Wohlstandsvorsprung Nordwesteuropas erst um 1800 entstand."]
   ],
-  q: ["Kelly 2022", "Goldstone 2021", "Broadberry 2021"] },
+  q: ["Kelly 2022", "Goldstone 2021", "Broadberry 2021", "Feinstein 1998", "Crafts 1997", "Fernihough 2020"] },
 { id: "nationalstaaten", ue: "revolutionen", n: "1848 und die Nationalstaaten", d: "1815 – 1871",
   t: [
     "Nach Napoleons Niederlage stellte der Wiener Kongress die alte Ordnung weitgehend wieder her. Doch liberale und nationale Bewegungen forderten Verfassungen, Pressefreiheit und Einheit. 1848 erhoben sich Menschen in Paris, Wien, Berlin, Mailand und Budapest. In der Frankfurter Paulskirche tagte das erste gesamtdeutsche Parlament und beschloss eine Verfassung mit Grundrechten; der preußische König lehnte die Kaiserkrone jedoch ab, und die Revolution scheiterte.",
-    "Die nationale Einheit kam später „von oben“: Italien wurde 1861 Königreich, Deutschland 1871 nach drei Kriegen unter preußischer Führung Kaiserreich. Nationalismus wurde zur prägenden Kraft – einigend nach innen, oft ausgrenzend gegen Minderheiten und Nachbarn."
+    "Die nationale Einheit kam später „von oben“: Italien wurde 1861 Königreich, Deutschland 1871 nach drei Kriegen unter preußischer Führung Kaiserreich. Nationalismus wurde zur prägenden Kraft – einigend nach innen, oft ausgrenzend gegen Minderheiten und Nachbarn.",
+    "Die Revolutionen von 1848 erfassten Europa vom Atlantik bis zur Ukraine und brachten Millionen Menschen ins politische Leben. Die neuen Regierungen unterlagen bald der Gegenrevolution, doch nationale, soziale und feministische Forderungen wirkten bis 1914 und darüber hinaus nach [[Sperber 2005]]. Eine quantitative Studie über 27 Länder zeigt, dass vor allem akute wirtschaftliche Not – die Ernährungskrisen von 1845 bis 1847 und der folgende Einbruch der Industrie – die Aufstände auslöste [[Berger 2001]].",
+    "In Italien destabilisierte eine Reihe von Krisen die Staaten der Restauration und führte 1860/61 zur Gründung eines Nationalstaats, der von Beginn an von Spannungen geprägt war [[Riall 2002]]."
   ],
   k: [
     ["Die Revolution von 1848 war folgenlos.", "Sie scheiterte politisch, doch ihre Grundrechte wurden Vorbild für die Weimarer Verfassung und das Grundgesetz; viele Reformen wie die Bauernbefreiung blieben bestehen."]
   ],
-  q: ["Burkhardt 2019", "Steinberg 2011"] },
+  q: ["Burkhardt 2019", "Steinberg 2011", "Sperber 2005", "Berger 2001", "Riall 2002"] },
 { id: "imperialismus", ue: "revolutionen", n: "Imperialismus", d: "ca. 1880 – 1914",
   t: [
     "In den Jahrzehnten vor dem Ersten Weltkrieg teilten die europäischen Mächte fast ganz Afrika und große Teile Asiens unter sich auf. Auf der Berliner Konferenz 1884/85 legten sie Regeln für die Inbesitznahme fest – ohne afrikanische Beteiligung. Antriebe waren Rohstoffe, Märkte, Prestige, strategische Konkurrenz und ein rassistisches Sendungsbewusstsein.",
-    "Koloniale Herrschaft war oft gewaltsam: Im Kongo-Freistaat des belgischen Königs starben Millionen Menschen durch Zwangsarbeit und Terror. Im heutigen Namibia verübten deutsche Truppen 1904 bis 1908 einen Völkermord an den Herero und Nama. Widerstand gab es überall, etwa im Maji-Maji-Krieg in Deutsch-Ostafrika."
+    "Koloniale Herrschaft war oft gewaltsam: Im Kongo-Freistaat des belgischen Königs starben Millionen Menschen durch Zwangsarbeit und Terror. Im heutigen Namibia verübten deutsche Truppen 1904 bis 1908 einen Völkermord an den Herero und Nama. Widerstand gab es überall, etwa im Maji-Maji-Krieg in Deutsch-Ostafrika.",
+    "Das Tempo der Aufteilung Afrikas war atemberaubend: 1870 stand kaum ein Zehntel des Kontinents unter europäischer Kontrolle, 1914 waren nur noch Äthiopien und Liberia unabhängig. In rund 20 Jahren teilten die Mächte Afrika weitgehend ohne Beteiligung seiner Bewohner auf; verstehen lässt sich das nur, wenn man afrikanische Geschichte ebenso betrachtet wie europäische Diplomatie [[Chamberlain 2014]].",
+    "Die Folgen reichen bis heute. Im Kongo-Freistaat König Leopolds II. beuteten private Konzessionsgesellschaften Kautschuk mit Gewalt und über eingesetzte Häuptlinge aus. Gebiete innerhalb der früheren Konzessionen haben bis heute schlechtere Bildung, weniger Wohlstand und schlechtere Gesundheit; ihre Dorfvorsteher sind häufiger erblich und stellen weniger öffentliche Güter bereit [[Lowes 2021]]. Umstritten ist, ob der Völkermord an Herero und Nama 1904–1908 in Deutsch-Südwestafrika direkt zum Holocaust führte: Birthe Kundrus sieht strukturelle Parallelen – Rassenkrieg, Eskalation, Entmenschlichung –, aber keine direkte Kontinuität [[Kundrus 2005]]."
   ],
   k: [
     ["Kolonien waren für Deutschland ein Randthema.", "Die deutsche Kolonialherrschaft war kurz, aber folgenreich; der Völkermord an Herero und Nama wurde 2021 von der Bundesregierung politisch als solcher anerkannt."]
   ],
-  q: ["Häußler 2021"] },
+  q: ["Häußler 2021", "Chamberlain 2014", "Lowes 2021", "Kundrus 2005"] },
 // ---------- Zeitalter der Weltkriege ----------
 { id: "erster-weltkrieg", ue: "weltkriege", n: "Der Erste Weltkrieg", d: "1914 – 1918",
   t: [
     "Nach dem Attentat von Sarajevo im Juni 1914 führte die Julikrise in wenigen Wochen zum Krieg zwischen den Mittelmächten und der Entente. Der erwartete kurze Krieg erstarrte im Westen zum Stellungskrieg; Schlachten wie Verdun und an der Somme kosteten Hunderttausende das Leben. Maschinengewehr, Artillerie, Giftgas, U-Boote und Flugzeuge machten ihn zum ersten industriellen Massenkrieg.",
-    "Die Heimatfront litt unter Hunger und Mangel. 1917 traten die USA in den Krieg ein, in Russland stürzten Revolutionen den Zaren. Im November 1918 brach das Kaiserreich zusammen. Rund 17 Millionen Menschen starben; vier Kaiserreiche zerfielen, und die Friedensverträge von 1919 hinterließen eine instabile Ordnung."
+    "Die Heimatfront litt unter Hunger und Mangel. 1917 traten die USA in den Krieg ein, in Russland stürzten Revolutionen den Zaren. Im November 1918 brach das Kaiserreich zusammen. Rund 17 Millionen Menschen starben; vier Kaiserreiche zerfielen, und die Friedensverträge von 1919 hinterließen eine instabile Ordnung.",
+    "Der Erste Weltkrieg war der erste große industrialisierte Krieg und brachte den „totalen Krieg“ hervor: Der Stillstand an der Westfront übte gewaltigen Druck auf die Gesellschaften aus, und die Grenze zwischen Front und Heimat, Militär und Zivilbevölkerung löste sich zunehmend auf [[Chickering 2000]].",
+    "Am Ende des Krieges stand eine Pandemie. Die „Spanische Grippe“ verlief 1918 bis 1920 in drei Wellen und forderte nach neueren Schätzungen rund 50 Millionen Tote – vielleicht noch deutlich mehr [[Johnson 2002]]. Neue Archivfunde deuten darauf hin, dass sie im Winter 1917/18 in China begann und sich entlang der militärischen Versorgungswege zur Westfront weltweit verbreitete [[Humphries 2014]]."
   ],
   k: [
     ["Deutschland trug die alleinige Schuld am Krieg.", "Die Debatte reicht von Fritz Fischers These deutscher Kriegsziele bis zu Deutungen, nach denen mehrere Mächte wie „Schlafwandler“ in den Krieg schlitterten. Unbestritten ist eine erhebliche Verantwortung der deutschen und österreichischen Führung in der Julikrise."],
     ["Das deutsche Heer war „im Felde unbesiegt“ und wurde von der Heimat erdolcht.", "Die „Dolchstoßlegende“ ist widerlegt: Die militärische Führung selbst verlangte im Herbst 1918 Waffenstillstandsverhandlungen, weil der Krieg verloren war."]
   ],
-  q: ["Neilson 2014"] },
+  q: ["Neilson 2014", "Chickering 2000", "Johnson 2002", "Humphries 2014"] },
 { id: "weimarer-republik", ue: "weltkriege", n: "Die Weimarer Republik", d: "1918/19 – 1933",
   t: [
     "Aus der Novemberrevolution ging die erste deutsche Demokratie hervor, mit Frauenwahlrecht und einer modernen Verfassung. Sie hatte von Anfang an schwere Lasten zu tragen: die Niederlage, den als Diktat empfundenen Versailler Vertrag, Putschversuche von links und rechts, politische Morde und 1923 die Hyperinflation.",
-    "Nach einigen stabileren Jahren unter Außenminister Stresemann traf die Weltwirtschaftskrise ab 1929 Deutschland besonders hart. Die Arbeitslosigkeit stieg auf rund sechs Millionen, Präsidialkabinette regierten mit Notverordnungen und harter Sparpolitik. Die NSDAP wuchs von einer Splitterpartei zur stärksten Kraft; am 30. Januar 1933 ernannte Reichspräsident Hindenburg Hitler zum Reichskanzler."
+    "Nach einigen stabileren Jahren unter Außenminister Stresemann traf die Weltwirtschaftskrise ab 1929 Deutschland besonders hart. Die Arbeitslosigkeit stieg auf rund sechs Millionen, Präsidialkabinette regierten mit Notverordnungen und harter Sparpolitik. Die NSDAP wuchs von einer Splitterpartei zur stärksten Kraft; am 30. Januar 1933 ernannte Reichspräsident Hindenburg Hitler zum Reichskanzler.",
+    "Die Hyperinflation von 1923 gilt im Gedächtnis als eine Wurzel von Hitlers Aufstieg. Viele Historiker hielten die Inflationspolitik der frühen 1920er-Jahre dennoch für nützlich, weil sie Wachstum förderte und Reparationen verringerte. Niall Ferguson widerspricht: Die Inflation sei eine vermeidbare Katastrophe gewesen; 1920 hätte es Alternativen zur Stabilisierung der Währung gegeben, die an langfristigen Schwächen der politischen Institutionen scheiterten [[Ferguson 1995]].",
+    "Für den Aufstieg der NSDAP nennt die Forschung mehrere Faktoren. Eine Auswertung von vier Wahlen zwischen 1930 und 1933 in tausend Bezirken zeigt: Wo die Sparpolitik in der Weltwirtschaftskrise härter ausfiel, war die Not größer und der Stimmenanteil der NSDAP höher [[Galofré-Vilà 2021]]. Überraschend ist ein zweiter Befund: In Städten mit dichtem Vereinsleben traten Menschen schneller in die NSDAP ein – soziale Netzwerke halfen der Partei, sich auszubreiten [[Satyanath 2017]]."
   ],
   k: [
     ["Vor allem Arbeitslose wählten Hitler.", "Statistische Analysen zeigen: Arbeitslose wandten sich eher der KPD zu. Die NSDAP gewann besonders unter selbstständigen Mittelständlern, Bauern und Protestanten."],
     ["Hitler wurde demokratisch zum Kanzler gewählt.", "Die NSDAP erhielt in freien Wahlen nie eine Mehrheit. Hitler wurde vom Reichspräsidenten ernannt, nachdem konservative Eliten glaubten, ihn „einrahmen“ zu können."]
   ],
-  q: ["King 2008", "Galofré-Vilà 2021"] },
+  q: ["King 2008", "Galofré-Vilà 2021", "Ferguson 1995", "Satyanath 2017"] },
 { id: "ns-holocaust", ue: "weltkriege", n: "NS-Diktatur und Holocaust", d: "1933 – 1945",
   t: [
     "Innerhalb weniger Monate nach 1933 beseitigten die Nationalsozialisten Grundrechte, Parteien, Gewerkschaften und freie Presse. Politische Gegner kamen in Konzentrationslager. Jüdinnen und Juden wurden durch Gesetze wie die Nürnberger Gesetze 1935 schrittweise entrechtet, ausgeplündert und bei den Novemberpogromen 1938 offen angegriffen.",
@@ -357,12 +377,14 @@ var KAPITEL = [
 { id: "zwei-deutsche-staaten", ue: "kalter-krieg", n: "Zwei deutsche Staaten", d: "1949 – 1990",
   t: [
     "1949 entstanden aus den Besatzungszonen die Bundesrepublik und die DDR. Die Bundesrepublik wurde unter Adenauer eine parlamentarische Demokratie mit sozialer Marktwirtschaft und band sich an den Westen; das „Wirtschaftswunder“ brachte breiten Wohlstand. Die DDR war eine Diktatur der SED mit Planwirtschaft und Staatssicherheit.",
-    "Bis 1961 flohen rund drei Millionen Menschen aus der DDR in den Westen; dann ließ die SED die Mauer bauen. Willy Brandts Ostpolitik ab 1969 setzte auf „Wandel durch Annäherung“. In beiden Staaten blieb der Umgang mit der NS-Vergangenheit lange schwierig; im Westen brachten die Auschwitz-Prozesse und die Bewegung von 1968 eine Wende."
+    "Bis 1961 flohen rund drei Millionen Menschen aus der DDR in den Westen; dann ließ die SED die Mauer bauen. Willy Brandts Ostpolitik ab 1969 setzte auf „Wandel durch Annäherung“. In beiden Staaten blieb der Umgang mit der NS-Vergangenheit lange schwierig; im Westen brachten die Auschwitz-Prozesse und die Bewegung von 1968 eine Wende.",
+    "Das „Wirtschaftswunder“ wird oft mit Ludwig Erhards Reformen und dem Marshallplan erklärt. Tamás Vonyó betont dagegen Kriegsfolgen: Die industrielle Basis war durch den Krieg gewachsen, Millionen Vertriebene brachten Arbeitskräfte, und die westdeutsche Marktwirtschaft war in Wahrheit eine Wirtschaft regulierter Märkte und staatlicher Eingriffe [[Vonyó 2018]].",
+    "In den 1950er-Jahren verließ jeder sechste Ostdeutsche die DDR; diese Abwanderung zwang Ulbricht und Chruschtschow zum Mauerbau am 13. August 1961. Paradoxerweise wurde der DDR später ihre internationale Anerkennung zum Verhängnis, weil sie eine Menschenrechtsbewegung freisetzte [[Major 2009]]. Die Überwachung durch die Stasi wirkte lange nach: Wo mehr Spitzel tätig waren, ist das Vertrauen in Mitmenschen und Institutionen bis heute geringer, Einkommen sind niedriger und Arbeitslosigkeit höher [[Lichter 2020]]."
   ],
   k: [
     ["Die Teilung ist ein „natürliches Experiment“ zu den Folgen des Kommunismus.", "Ost und West unterschieden sich schon vor 1945; zudem floh bis 1961 eine Auswahl der Bevölkerung in den Westen. Vergleiche müssen das berücksichtigen."]
   ],
-  q: ["Becker 2020"] },
+  q: ["Becker 2020", "Vonyó 2018", "Major 2009", "Lichter 2020"] },
 { id: "umbruch-1989", ue: "kalter-krieg", n: "Der Umbruch 1989–1991", d: "1985 – 1991",
   t: [
     "Michail Gorbatschow versuchte ab 1985, die Sowjetunion mit Offenheit und Umbau zu reformieren, und verzichtete darauf, die Satellitenstaaten mit Gewalt zu halten. In Polen erzwang die Solidarność 1989 halbfreie Wahlen, Ungarn öffnete die Grenze nach Österreich.",
@@ -460,12 +482,14 @@ var KAPITEL = [
 { id: "punische-kriege", ue: "roemische-republik", n: "Die Punischen Kriege", d: "264 – 146 v. Chr.",
   t: [
     "Drei Kriege entschieden den Kampf zwischen Rom und der phönizischen Handelsmacht Karthago um das westliche Mittelmeer. Im Ersten Punischen Krieg (264–241 v. Chr.) baute Rom erstmals eine große Flotte und gewann Sizilien, seine erste Provinz.",
-    "Im Zweiten Punischen Krieg überquerte der karthagische Feldherr Hannibal 218 v. Chr. mit seinem Heer und Kriegselefanten die Alpen und vernichtete 216 v. Chr. bei Cannae ein römisches Heer. Rom gab dennoch nicht auf; Scipio trug den Krieg nach Afrika und siegte 202 v. Chr. bei Zama. Im Dritten Punischen Krieg zerstörte Rom Karthago 146 v. Chr. vollständig – im selben Jahr wie Korinth in Griechenland."
+    "Im Zweiten Punischen Krieg überquerte der karthagische Feldherr Hannibal 218 v. Chr. mit seinem Heer und Kriegselefanten die Alpen und vernichtete 216 v. Chr. bei Cannae ein römisches Heer. Rom gab dennoch nicht auf; Scipio trug den Krieg nach Afrika und siegte 202 v. Chr. bei Zama. Im Dritten Punischen Krieg zerstörte Rom Karthago 146 v. Chr. vollständig – im selben Jahr wie Korinth in Griechenland.",
+    "Nach E. T. Salmon bereitete Karthago den Zweiten Punischen Krieg lange vor: Nach der Niederlage im ersten Krieg baute es in Spanien eine Basis auf, die als Sprungbrett für einen Rachekrieg gegen Rom dienen sollte [[Salmon 1960]]. Bei Cannae errangen die zahlenmäßig unterlegenen Karthager 216 v. Chr. einen Sieg, der mehr als 50.000 Tote hinterließ – wohl die blutigste Schlacht der Antike [[Daly 2005]].",
+    "Warum verlor Hannibal trotzdem? Er wollte Roms italische Bundesgenossen zum Abfall bewegen, hatte damit aber selbst nach Cannae nur teilweise Erfolg: Viele Gemeinden in Süditalien blieben aus eigenen politischen und wirtschaftlichen Interessen bei Rom [[Fronda 2010]]."
   ],
   k: [
     ["Die Römer streuten Salz auf die Felder Karthagos.", "Davon berichtet keine antike Quelle; die Geschichte ist erst in der Neuzeit belegt."]
   ],
-  q: [] },
+  q: ["Salmon 1960", "Daly 2005", "Fronda 2010"] },
 { id: "terreur", ue: "franzoesische-revolution", n: "Die Schreckensherrschaft", d: "1793 – 1794",
   t: [
     "Angesichts von Krieg nach außen, Aufständen im Innern wie in der Vendée und wirtschaftlicher Not übertrug der Nationalkonvent 1793 dem Wohlfahrtsausschuss weitreichende Vollmachten. Unter Maximilien de Robespierre wurde der Terror zum erklärten Mittel der Politik: Revolutionstribunale verurteilten „Verdächtige“ im Schnellverfahren.",
@@ -483,12 +507,14 @@ var KAPITEL = [
 { id: "bauernkrieg", ue: "reformation", n: "Der Bauernkrieg", d: "1524 – 1525",
   t: [
     "In Süd- und Mitteldeutschland erhoben sich 1524/25 Bauern, Bergleute und Stadtbewohner gegen Abgaben, Frondienste und die Einschränkung alter Rechte. In den Zwölf Artikeln von Memmingen beriefen sie sich auf das Evangelium und forderten unter anderem die Abschaffung der Leibeigenschaft und die freie Wahl der Pfarrer.",
-    "Luther, der sich zunächst vermittelnd geäußert hatte, verurteilte die Aufständischen bald in scharfer Form. Die Heere der Fürsten schlugen die Bauernhaufen 1525 vernichtend, etwa bei Frankenhausen, wo der Prediger Thomas Müntzer gefangen genommen wurde. Insgesamt kamen wohl 70.000 bis 75.000 Menschen ums Leben."
+    "Luther, der sich zunächst vermittelnd geäußert hatte, verurteilte die Aufständischen bald in scharfer Form. Die Heere der Fürsten schlugen die Bauernhaufen 1525 vernichtend, etwa bei Frankenhausen, wo der Prediger Thomas Müntzer gefangen genommen wurde. Insgesamt kamen wohl 70.000 bis 75.000 Menschen ums Leben.",
+    "Warum verschmolzen 1525 viele lokale Proteste zu einem großen Aufstand? Thomas Kaufmann sieht den Grund im Buchdruck: Rund 250 gedruckte Schriften aus der Zeit des Bauernkriegs verbanden die Aufstandsregionen, radikalisierten Positionen und machten die Zwölf Artikel zum gemeinsamen Programm – sie erschienen in Auflagen, die mit Luthers wichtigsten Schriften konkurrierten [[Kaufmann 2026]].",
+    "Nach der Niederlage suchten einige der entschiedensten Anhänger sozialer und religiöser Reformen ihre Ziele in der Täuferbewegung zu verwirklichen; deren Gütergemeinschaft setzte den Volksradikalismus von 1525 fort [[Stayer 1991]]. Gerd Schwerhoff kritisiert ein „heroisches Narrativ“, das die Forschung seit dem Jubiläum 1975 in Ost und West gleichermaßen prägte: Es konzentriere sich auf das Programm eines vermeintlich revolutionären Kollektivs und vernachlässige die widersprüchliche, oft zufällige Dynamik der Ereignisse [[Schwerhoff 2023]]."
   ],
   k: [
     ["Der Bauernkrieg war ein reiner Aufstand armer Bauern.", "Beteiligt waren auch wohlhabende Bauern, Handwerker, Bergleute und Städte; es ging um Rechte, Gemeindeautonomie und Glauben, nicht nur um Armut."]
   ],
-  q: [] },
+  q: ["Kaufmann 2026", "Stayer 1991", "Schwerhoff 2023"] },
 { id: "julikrise", ue: "erster-weltkrieg", n: "Die Julikrise 1914", d: "28. Juni – 4. August 1914",
   t: [
     "Nach der Ermordung des österreichischen Thronfolgers Franz Ferdinand in Sarajevo sicherte das Deutsche Reich Österreich-Ungarn Anfang Juli bedingungslose Unterstützung zu („Blankoscheck“). Wien stellte Serbien ein bewusst kaum annehmbares Ultimatum und erklärte am 28. Juli den Krieg.",
@@ -505,11 +531,13 @@ var KAPITEL = [
 { id: "widerstand", ue: "ns-holocaust", n: "Widerstand gegen den Nationalsozialismus", d: "1933 – 1945",
   t: [
     "Widerstand gegen das NS-Regime kam aus vielen Richtungen: von Kommunisten und Sozialdemokraten, die früh verfolgt wurden, von Christen wie Dietrich Bonhoeffer, von Einzelnen wie Georg Elser, der 1939 ein Bombenattentat auf Hitler verübte, und von Studierenden der Weißen Rose um Hans und Sophie Scholl.",
-    "Der bekannteste Umsturzversuch war das Attentat Claus Schenk Graf von Stauffenbergs am 20. Juli 1944. Es scheiterte, Hunderte Beteiligte und Verdächtige wurden hingerichtet. Dazu kamen unzählige Menschen, die Verfolgte versteckten oder retteten. Gemessen an der Bevölkerung blieb der Widerstand dennoch eine kleine Minderheit."
+    "Der bekannteste Umsturzversuch war das Attentat Claus Schenk Graf von Stauffenbergs am 20. Juli 1944. Es scheiterte, Hunderte Beteiligte und Verdächtige wurden hingerichtet. Dazu kamen unzählige Menschen, die Verfolgte versteckten oder retteten. Gemessen an der Bevölkerung blieb der Widerstand dennoch eine kleine Minderheit.",
+    "Der Historiker Wolfgang Benz beschreibt den Widerstand als ein Kapitel „mit mehr Schatten als Licht“: Während Millionen Deutsche untätig blieben, als das Regime Recht brach und Mitbürger verfolgte und ermordete, riskierten nur Einzelne wie Georg Elser, Stauffenberg oder die Weiße Rose ihr Leben [[Benz 2019]]. Schon 1981 forderte Leonidas Hill, die Geschichte des Widerstands breiter zu fassen: Sie solle vor 1933 beginnen, den frühen Widerstand der Jahre 1933 bis 1938 und das Exil stärker gewichten und auch nonkonforme Jugendgruppen einbeziehen, deren Verhalten das Regime zu Recht als subversiv ansah [[Hill 1981]].",
+    "Zum Widerstand im weiteren Sinn gehört die Rettung Verfolgter. Eine Studie zu den Niederlanden, die Daten zu 93 Prozent der niederländischen Juden auswertet, zeigt: Die Nähe zu Gemeinden einer religiösen Minderheit – katholisch in protestantischen, protestantisch in katholischen Gegenden – erhöhte die Chance, im Versteck zu überleben. Die lokale Zivilgesellschaft brachte Hilfsnetzwerke für bedrohte Nachbarn hervor [[Braun 2016]]."
   ],
   k: [
     ["Die Männer des 20. Juli waren von Anfang an Demokraten.", "Viele Verschwörer hatten das Regime anfangs mitgetragen, und manche strebten keine parlamentarische Demokratie an; ihr Handeln unter Einsatz des Lebens bleibt dennoch ein Akt des Widerstands."]
   ],
-  q: [] }
+  q: ["Benz 2019", "Hill 1981", "Braun 2016"] }
 ];
 if (typeof module !== "undefined") module.exports = KAPITEL;

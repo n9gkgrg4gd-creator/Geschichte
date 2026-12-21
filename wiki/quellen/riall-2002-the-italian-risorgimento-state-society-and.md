@@ -1,0 +1,60 @@
+---
+title: "The Italian Risorgimento: State, Society and National Unification"
+slug: "riall-2002-the-italian-risorgimento-state-society-and"
+type: "source"
+date_ingested: "2026-12-21"
+original_file: "daten.js (FORSCHUNG.revolutionen)"
+authors: ["Riall"]
+year: 2002
+journal: "Routledge"
+url: "https://doi.org/10.4324/9780203412343"
+epoche: "epochen/revolutionen"
+tags: ["revolutionen", "forschung", "consensus"]
+related_concepts: []
+related_entities: []
+---
+
+# The Italian Risorgimento: State, Society and National Unification
+
+**Studie** · Riall (2002) · *Routledge* · Epoche: [Zeitalter der Revolutionen](../epochen/revolutionen.md)
+
+## Zusammenfassung
+
+Fachstudie von Riall aus dem Jahr 2002, erschienen in *Routledge*. Sie ist in der Wissensdatenbank der Epoche [Zeitalter der Revolutionen](../epochen/revolutionen.md) zugeordnet und wurde über Consensus gefunden. Die Wissensdatenbank fasst ihre Kernaussage so zusammen: Die italienische Einigung ging aus Krisen der Restaurationsstaaten hervor und schuf einen von Beginn an spannungsreichen Nationalstaat.
+
+## Kernaussagen
+
+- Die italienische Einigung ging aus Krisen der Restaurationsstaaten hervor und schuf einen von Beginn an spannungsreichen Nationalstaat.
+
+## Verbindungen zum Wiki
+
+- Epoche: [Zeitalter der Revolutionen](../epochen/revolutionen.md)
+- Weitere Studie zur Epoche: [The Mechanics of the Industrial Revolution](./kelly-2022-the-mechanics-of-the-industrial-revolution.md)
+- Weitere Studie zur Epoche: [Dating the Great Divergence](./goldstone-2021-dating-the-great-divergence.md)
+- Weitere Studie zur Epoche: [The Industrial Revolution and the Great Divergence: recent findings from historical national accounting](./broadberry-2021-the-industrial-revolution-and-the-great.md)
+- Weitere Studie zur Epoche: [Origins of the French Revolution](./bossenga-2007-origins-of-the-french-revolution.md)
+- Weitere Studie zur Epoche: [Politische Rhetorik des März und Vormärz](./burkhardt-2019-politische-rhetorik-des-maerz-und-vormaerz.md)
+- Weitere Studie zur Epoche: [The Herero Genocide](./haeussler-2021-the-herero-genocide.md)
+- Weitere Studie zur Epoche: [The Scramble for Africa](./chamberlain-2014-the-scramble-for-africa.md)
+- Weitere Studie zur Epoche: [Concessions, Violence, and Indirect Rule: Evidence from the Congo Free State](./lowes-2021-concessions-violence-and-indirect-rule-evidence.md)
+- Weitere Studie zur Epoche: [From the herero to the Holocaust? Some remarks on the current debate](./kundrus-2005-from-the-herero-to-the-holocaust.md)
+- Weitere Studie zur Epoche: [Pessimism Perpetuated: Real Wages and the Standard of Living in Britain during and after the Industrial Revolution](./feinstein-1998-pessimism-perpetuated-real-wages-and-the.md)
+- Weitere Studie zur Epoche: [Some Dimensions of the ‘Quality of Life’ During the British Industrial Revolution](./crafts-1997-some-dimensions-of-the-quality-of.md)
+- Weitere Studie zur Epoche: [Coal and the European Industrial Revolution](./fernihough-2020-coal-and-the-european-industrial-revolution.md)
+- Weitere Studie zur Epoche: [ECONOMIC CRISES AND THE EUROPEAN REVOLUTIONS OF 1848](./berger-2001-economic-crises-and-the-european-revolutions.md)
+- Weitere Studie zur Epoche: [The European Revolutions, 1848-1851](./sperber-2005-the-european-revolutions-1848-1851.md)
+- Weitere Studie zur Epoche: [Macroeconomic Features of the French Revolution](./sargent-1995-macroeconomic-features-of-the-french-revolution.md)
+- Weitere Studie zur Epoche: [Inventing the French Revolution: Essays on French Political Culture in the Eighteenth Century](./baker-1990-inventing-the-french-revolution-essays-on.md)
+- Weitere Studie zur Epoche: [The French Revolution: A Very Short Introduction](./doyle-2001-the-french-revolution-a-very-short.md)
+
+## Offene Fragen
+
+- Die Wissensdatenbank enthält nur die Kernaussage. Methode, Datengrundlage und Einschränkungen der Studie sind im Original nachzulesen.
+
+## Original
+
+- [The Italian Risorgimento: State, Society and National Unification](https://doi.org/10.4324/9780203412343) (Consensus)
+
+---
+
+[Startseite](../index.md) · [Zeitalter der Revolutionen](../epochen/revolutionen.md)

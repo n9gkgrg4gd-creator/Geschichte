@@ -1,0 +1,51 @@
+---
+title: "Between Rome and Carthage: Southern Italy during the Second Punic War"
+slug: "fronda-2010-between-rome-and-carthage-southern-italy"
+type: "source"
+date_ingested: "2026-12-21"
+original_file: "daten.js (FORSCHUNG.antike)"
+authors: ["Fronda"]
+year: 2010
+journal: "Cambridge University Press"
+url: "https://doi.org/10.1017/cbo9780511750830"
+epoche: "epochen/antike"
+tags: ["antike", "forschung", "consensus"]
+related_concepts: []
+related_entities: []
+---
+
+# Between Rome and Carthage: Southern Italy during the Second Punic War
+
+**Studie** · Fronda (2010) · *Cambridge University Press* · Epoche: [Antike](../epochen/antike.md)
+
+## Zusammenfassung
+
+Fachstudie von Fronda aus dem Jahr 2010, erschienen in *Cambridge University Press*. Sie ist in der Wissensdatenbank der Epoche [Antike](../epochen/antike.md) zugeordnet und wurde über Consensus gefunden. Die Wissensdatenbank fasst ihre Kernaussage so zusammen: Hannibals Scheitern lag wesentlich daran, dass viele italische Gemeinden aus eigenen Interessen bei Rom blieben.
+
+## Kernaussagen
+
+- Hannibals Scheitern lag wesentlich daran, dass viele italische Gemeinden aus eigenen Interessen bei Rom blieben.
+
+## Verbindungen zum Wiki
+
+- Epoche: [Antike](../epochen/antike.md)
+- Weitere Studie zur Epoche: [Climate Change during and after the Roman Empire](./mccormick-2012-climate-change-during-and-after-the.md)
+- Weitere Studie zur Epoche: [Climate change, society, and pandemic disease in Roman Italy between 200 BCE and 600 CE](./zonneveld-2024-climate-change-society-and-pandemic-disease.md)
+- Weitere Studie zur Epoche: [Plagues, climate change, and the end of an empire: A response to Kyle Harper’s The Fate of Rome](./haldon-2018-plagues-climate-change-and-the-end.md)
+- Weitere Studie zur Epoche: [Reconstructing the Roman Republic: An Ancient Political Culture and Modern Research](./hoelkeskamp-2010-reconstructing-the-roman-republic-an-ancient.md)
+- Weitere Studie zur Epoche: [Politics in the Roman Republic](./mouritsen-2017-politics-in-the-roman-republic.md)
+- Weitere Studie zur Epoche: [Cleisthenes’ Choice: The Emergence of Direct Democracy in Ancient Athens](./tridimas-2011-cleisthenes-choice-the-emergence-of-direct.md)
+- Weitere Studie zur Epoche: [Cannae: The Experience of Battle in the Second Punic War](./daly-2005-cannae-the-experience-of-battle-in.md)
+- Weitere Studie zur Epoche: [The Strategy of the Second Punic War](./salmon-1960-the-strategy-of-the-second-punic.md)
+
+## Offene Fragen
+
+- Die Wissensdatenbank enthält nur die Kernaussage. Methode, Datengrundlage und Einschränkungen der Studie sind im Original nachzulesen.
+
+## Original
+
+- [Between Rome and Carthage: Southern Italy during the Second Punic War](https://doi.org/10.1017/cbo9780511750830) (Consensus)
+
+---
+
+[Startseite](../index.md) · [Antike](../epochen/antike.md)

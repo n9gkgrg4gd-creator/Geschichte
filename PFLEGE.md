@@ -142,3 +142,4 @@ Hänge das Repository n9gkgrg4gd-creator/geschichte an (push), lies .claude/comm
 | --- | --- |
 | 2026-12-20 | Gliederung um Länder (14), Politik (8) und Biografien (30) erweitert; Literatur für alle Bereiche. |
 | 2026-12-21 | Kapitelbaum eingeführt: 47 Teilabschnitte (9 Unterkapitel zweiter Ebene, u. a. Hanse, Westfälischer Frieden, Wiener Kongress, Algerienkrieg), rund 6.750 Wörter, 76 Einträge „Widerlegt & umstritten“; Bilderverzeichnis und Ladeskript; Kurzbefehl `/ausbauen`. Bilder noch nicht geladen (Wikimedia im Netzwerk gesperrt). |
+| 2026-12-21 | OpenAlex: 42 Werke für 14 Kapitel recherchiert (40 neu in den Epochen-Literaturlisten), 28 neue belegte Absätze; Kapitel jetzt rund 8.400 Wörter. Bereich „Vertiefung aus der Forschung“ für Epochen, Länder, Politik und Biografien angelegt. |

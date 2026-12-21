@@ -77,6 +77,7 @@ nav.sub{top:62px;z-index:4}nav.sub a{font-size:14.5px;min-height:40px}
 .kap h2{font-size:clamp(28px,3.6vw,40px)}.pfad{margin:0 0 8px;font-size:14px;color:var(--mut)}.pfad .ept{margin:0}.pfad a{color:var(--acc)}
 .kgrid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);margin-top:14px}@media(max-width:860px){.kgrid{grid-template-columns:minmax(0,1fr)}}
 .tx ul{list-style:none;margin:0;padding:0}.tx li{padding:0;border:0}.tx p{margin:0 0 14px;font-size:17px;max-width:40em}
+.vt{margin-top:24px;border-top:1px solid var(--line,#e5d9c8);padding-top:16px}.vt h3{margin:0 0 12px}.vt .tx p{max-width:46em}.bl a{font-size:.85em;white-space:nowrap;margin-left:.25em}.bl a::before{content:"["}.bl a::after{content:"]"}
 figure{margin:0 0 18px}figure img{width:100%;height:auto;border-radius:8px;display:block}figcaption{font-size:14px;color:var(--mut);margin-top:6px}figcaption small{display:block;font-size:13px}figcaption a{color:var(--acc)}
 .ko h3{border-bottom-color:#b3261e}.ko li{display:grid;gap:4px}.ko .an{font-weight:600;text-decoration:line-through;text-decoration-color:#b3261e;text-decoration-thickness:2px}.ko .be{color:var(--ink)}
 .empty{padding:40px 0;font-size:18px;color:var(--mut)}
@@ -138,6 +139,7 @@ footer p{max-width:52em;margin:0 0 8px}
 <script src="politik.js"></script>
 <script src="biografien.js"></script>
 <script src="kapitel.js"></script>
+<script src="vertiefung.js"></script>
 <script src="bilder.js"></script>
 <script src="bilder/nachweis.js"></script>
 <script>
@@ -169,6 +171,9 @@ E.forEach(e => walk(e.id, 0));
 const allF = [E, L, P, B].flat().flatMap(x => x.f);
 const beleg = q => { const m = q.match(/^(.*) (\d{4})$/); const r = m && allF.find(r => norm(r[1]).startsWith(norm(m[1])) && r[2] == +m[2]);
   return r ? `<a href="${esc(r[4])}" target="_blank" rel="noopener" title="${esc(r[0])}">${esc(q)}</a>` : esc(q); };
+const VT = typeof VERTIEFUNG === "object" ? VERTIEFUNG : {};
+const mitBeleg = p => esc(p).replace(/\[\[(.+?)\]\]/g, (_, q) => `<span class="bl">${beleg(q)}</span>`);
+const vt = (bereich, x) => { const t = (VT[bereich] || {})[x.id]; return t && t.length ? `<div class="vt"><h3>Vertiefung aus der Forschung</h3><div class="col tx"><ul>${t.map(p => li(x.n + " " + p, `<p class="x">${mitBeleg(p)}</p>`)).join("")}</ul></div></div>` : ""; };
 const figur = id => { const b = BN[id]; return b ? `<figure><img src="${esc(b.src)}" alt="${esc(b.u)}" loading="lazy"><figcaption>${esc(b.u)} <small>Bild: ${esc(b.autor)}, ${esc(b.lizenz)}, <a href="${esc(b.quelle)}" target="_blank" rel="noopener">Wikimedia Commons</a></small></figcaption></figure>` : ""; };
 const li = (t, html) => `<li data-t="${esc(norm(t))}">${html}</li>`;
 const col = (cls, h, items) => items.length ? `<div class="col ${cls}"><h3>${h}</h3><ul>${items.join("")}</ul></div>` : "";
@@ -194,14 +199,14 @@ const V = {
     ${col("ev", "Ereignisse", x.e.map(evItem))}
     ${col("pe", "Köpfe &amp; Funde", x.p.map(([n, d, t]) => li(n + " " + d + " " + t, `<b class="x">${esc(n)}</b><span class="d">${esc(d)}</span><div class="x">${esc(t)}</div>`)))}
     ${col("be", "Begriffe", x.b.map(termItem))}
-  </div>${fo(x.f)}</section>`; } },
+  </div>${vt("epochen", x)}${fo(x.f)}</section>`; } },
   kapitel: { n: "Kapitel", list: kOrder.map(([k]) => k), html: (x) => {
     const lvl = kOrder.find(([k]) => k === x)[1], ep = kEp(x), up = x.ue !== ep ? K.find(k => k.id === x.ue) : null;
     return `<section class="ep kap" id="kap-${x.id}" style="--c:${cols[epI[ep]]};${lvl ? `margin-left:${Math.min(lvl, 3) * 24}px` : ""}">
   <p class="pfad">${epTag(ep)}${up ? ` › <a href="#kap-${up.id}">${esc(up.n)}</a>` : ""}</p>
   <h2>${esc(x.n)}</h2><p class="dt">${esc(x.d)}</p>
   <div class="kgrid">
-    <div class="col tx"><ul>${x.t.map(p => li(x.n + " " + p, `<p class="x">${esc(p)}</p>`)).join("")}</ul></div>
+    <div class="col tx"><ul>${x.t.map(p => li(x.n + " " + p, `<p class="x">${mitBeleg(p)}</p>`)).join("")}</ul></div>
     <div>${figur(x.id)}
       ${x.k.length ? `<div class="col ko"><h3>Widerlegt &amp; umstritten</h3><ul>${x.k.map(([a, b]) => li(a + " " + b, `<span class="an x">${esc(a)}</span><span class="be x">${esc(b)}</span>`)).join("")}</ul></div>` : ""}
       ${x.q.length ? `<p class="tags"><b>Belege</b>${x.q.map(beleg).join("")}</p>` : ""}
@@ -214,17 +219,17 @@ const V = {
   </div><div>
     ${tags("Epochen", [...new Set(x.e.map(e => e[2]))].sort((a, b) => epI[a] - epI[b]).map(epTag).join(""))}
   </div></div>
-  <div class="cols">${col("ev wide", "Stationen", x.e.map(evItem))}${col("pe", "Personen", bioLand(x.id).map(bioItem))}</div>${fo(x.f)}</section>` },
+  <div class="cols">${col("ev wide", "Stationen", x.e.map(evItem))}${col("pe", "Personen", bioLand(x.id).map(bioItem))}</div>${vt("laender", x)}${fo(x.f)}</section>` },
   politik: { n: "Politik", list: P, html: x => `<section class="ep" id="pol-${x.id}" style="--c:var(--acc)">
   <div class="eh"><div><h2>${esc(x.n)}</h2><p>${esc(x.ov)}</p></div>
   <div>${tags("Personen", bioPol(x.id).map(b => link("biografien", b)).join(""))}</div></div>
-  <div class="cols">${col("ev", "Meilensteine", x.e.map(evItem))}${col("be", "Kernbegriffe", x.k.map(termItem))}</div>${fo(x.f)}</section>` },
+  <div class="cols">${col("ev", "Meilensteine", x.e.map(evItem))}${col("be", "Kernbegriffe", x.k.map(termItem))}</div>${vt("politik", x)}${fo(x.f)}</section>` },
   biografien: { n: "Biografien", list: B, html: x => `<section class="ep bio" id="bio-${x.id}" style="--c:${cols[epI[x.ep]]}">
   <div class="eh"><div>
     <h2>${esc(x.n)}</h2><p class="dt">${esc(x.d)} · ${esc(x.r)}</p>
     <div class="col pe"><ul>${li(x.n + " " + x.r + " " + x.t, `<span class="x">${esc(x.t)}</span>`)}</ul></div>
     ${tags("Epoche", epTag(x.ep))}${tags("Länder", x.l.map(id => link("laender", byId(L, id))).join(""))}${tags("Themen", x.po.map(id => link("politik", byId(P, id))).join(""))}
-  </div><div>${col("ev", "Lebensstationen", x.s.map(evItem))}</div></div>${fo(x.f)}</section>` }
+  </div><div>${col("ev", "Lebensstationen", x.s.map(evItem))}</div></div>${vt("biografien", x)}${fo(x.f)}</section>` }
 };
 B.sort((a, b) => epI[a.ep] - epI[b.ep]);
 Object.entries(V).forEach(([v, o]) => document.getElementById("v-" + v).innerHTML = o.list.map(o.html).join(""));
@@ -257,7 +262,7 @@ function route() {
 
 const q = document.getElementById("q"), info = document.getElementById("info");
 let kind = "alle";
-const spans = [...document.querySelectorAll(".col .x, .col .d")];
+const spans = [...document.querySelectorAll(".col .x, .col .d")].filter(s => !s.querySelector("a"));
 spans.forEach(s => s.dataset.o = s.textContent);
 function mark(s, term) {
   const o = s.dataset.o;
@@ -307,7 +312,7 @@ addEventListener("claude:export", e => {
     x.b.forEach(([n, t]) => rows.push({Bereich: "Epoche", Eintrag: x.n, Art: "Begriff", Datum: "", Titel: n, Beschreibung: t}));
     fr("Epoche", x.n, x.f);
   });
-  K.forEach(x => { x.t.forEach(p => rows.push({Bereich: "Kapitel", Eintrag: x.n, Art: "Text", Datum: x.d, Titel: "", Beschreibung: p})); x.k.forEach(([a, b]) => rows.push({Bereich: "Kapitel", Eintrag: x.n, Art: "Widerlegt/umstritten", Datum: "", Titel: a, Beschreibung: b})); });
+  K.forEach(x => { x.t.forEach(p => rows.push({Bereich: "Kapitel", Eintrag: x.n, Art: "Text", Datum: x.d, Titel: "", Beschreibung: p.replace(/\[\[(.+?)\]\]/g, "($1)")})); x.k.forEach(([a, b]) => rows.push({Bereich: "Kapitel", Eintrag: x.n, Art: "Widerlegt/umstritten", Datum: "", Titel: a, Beschreibung: b})); });
   L.forEach(x => { x.e.forEach(([d, t]) => rows.push({Bereich: "Land", Eintrag: x.n, Art: "Station", Datum: d, Titel: "", Beschreibung: t})); fr("Land", x.n, x.f); });
   P.forEach(x => { x.e.forEach(([d, t]) => rows.push({Bereich: "Politik", Eintrag: x.n, Art: "Meilenstein", Datum: d, Titel: "", Beschreibung: t})); x.k.forEach(([n, t]) => rows.push({Bereich: "Politik", Eintrag: x.n, Art: "Begriff", Datum: "", Titel: n, Beschreibung: t})); fr("Politik", x.n, x.f); });
   B.forEach(x => { rows.push({Bereich: "Biografie", Eintrag: x.n, Art: "Lebensbild", Datum: x.d, Titel: x.r, Beschreibung: x.t}); x.s.forEach(([d, t]) => rows.push({Bereich: "Biografie", Eintrag: x.n, Art: "Station", Datum: d, Titel: "", Beschreibung: t})); fr("Biografie", x.n, x.f); });
