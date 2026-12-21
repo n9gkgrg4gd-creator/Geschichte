@@ -169,7 +169,7 @@ const kOrder = []; const walk = (id, lvl) => kids(id).forEach(k => { kOrder.push
 E.forEach(e => walk(e.id, 0));
 // Belege "Autor Jahr" der Fachliteratur der Datenbank zuordnen
 const allF = [E, L, P, B].flat().flatMap(x => x.f);
-const beleg = q => { const m = q.match(/^(.*) (\d{4})$/); const r = m && allF.find(r => norm(r[1]).startsWith(norm(m[1])) && r[2] == +m[2]);
+const beleg = q => { const m = q.match(/^(.*) (\d{4})$/); const r = m && (allF.find(r => norm(r[1]) === norm(m[1]) && r[2] == +m[2]) || allF.find(r => norm(r[1]).startsWith(norm(m[1])) && r[2] == +m[2]));
   return r ? `<a href="${esc(r[4])}" target="_blank" rel="noopener" title="${esc(r[0])}">${esc(q)}</a>` : esc(q); };
 const VT = typeof VERTIEFUNG === "object" ? VERTIEFUNG : {};
 const mitBeleg = p => esc(p).replace(/\[\[(.+?)\]\]/g, (_, q) => `<span class="bl">${beleg(q)}</span>`);
