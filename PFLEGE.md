@@ -145,3 +145,4 @@ Hänge das Repository n9gkgrg4gd-creator/geschichte an (push), lies .claude/comm
 | 2026-12-21 | OpenAlex: 42 Werke für 14 Kapitel recherchiert (40 neu in den Epochen-Literaturlisten), 28 neue belegte Absätze; Kapitel jetzt rund 8.400 Wörter. Bereich „Vertiefung aus der Forschung“ für Epochen, Länder, Politik und Biografien angelegt. |
 | 2026-12-21 | Epochen: Vertiefungstexte für alle 11 Epochen (rund 2.300 Wörter, 129 Belege); 39 weitere OpenAlex-Werke – jede Epoche hat jetzt mindestens 10 Werke. |
 | 2026-12-21 | Länder: Vertiefungstexte für alle 14 Länder; 116 OpenAlex-Werke – jedes Land hat jetzt mindestens 10 Werke. Belegprüfung `pruefe-belege.js`. |
+| 2026-12-21 | Biografien (Ramses II., Jeanne d’Arc, Gutenberg, Kolumbus) und Politik (Staatsformen, Imperien): Vertiefungstexte und OpenAlex-Literatur. Werke dürfen jetzt in mehreren Bereichen stehen. |

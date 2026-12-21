@@ -9,7 +9,7 @@ const d = JSON.parse(fs.readFileSync(inp, "utf8"));
 let K = [], E = [];
 if (modus === "kapitel") { K = require("./kapitel.js"); E = require("./daten.js").map(e => e.id); }
 const ep = id => E.includes(id) ? id : ep(K.find(k => k.id === id).ue);
-const nach = a => a.split(",")[0].trim();
+const nach = a => a.split(",")[0].trim().replace(/\u2010/g, "-");
 const autoren = s => { const teile = s.replace(/;?\s*u\. a\.$/, "").split(";").map(x => x.trim()).filter(Boolean); const viele = /u\. a\./.test(s) || teile.length > 2;
   return viele ? nach(teile[0]) + " u. a." : teile.map(nach).join(" & "); };
 const res = {};

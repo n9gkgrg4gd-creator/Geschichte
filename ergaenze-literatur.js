@@ -2,7 +2,7 @@
 // Aufruf: node ergaenze-literatur.js <bereich> <datei.json>
 //   bereich: epochen | laender | politik | biografien
 //   datei.json: { "<id>": [ ["Titel", "Autor(en)", Jahr, "Zeitschrift/Verlag", "Link", "Kernaussage"] ] }
-// Unbekannte ids und Doppelungen (gleicher Titel oder Link, in allen Bereichen) werden gemeldet und übersprungen.
+// Unbekannte ids und Doppelungen (gleicher Titel oder Link im selben Bereich) werden gemeldet und übersprungen.
 const fs = require("fs");
 const path = require("path");
 const B = {
@@ -19,7 +19,8 @@ const norm = s => String(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u03
 
 // Alles Vorhandene, für die Doppelungsprüfung über alle Bereiche
 const seen = new Set();
-Object.values(B).forEach(([f]) => load(f).forEach(x => (x.f || []).forEach(r => { seen.add("t:" + norm(r[0])); seen.add("u:" + r[4]); })));
+// Doppelungen werden innerhalb des Zielbereichs geprüft; dasselbe Werk darf in mehreren Bereichen stehen.
+load(B[bereich][0]).forEach(x => (x.f || []).forEach(r => { seen.add("t:" + norm(r[0])); seen.add("u:" + r[4]); }));
 
 const [file, arrName, varName] = B[bereich];
 const data = load(file);
@@ -32,7 +33,7 @@ for (const [id, rows] of Object.entries(neu)) {
   for (const r of rows) {
     const ok = Array.isArray(r) && r.length === 6 && typeof r[2] === "number" && /^https?:\/\//.test(r[4]);
     if (!ok) { console.warn("Ungültiger Eintrag übersprungen:", id, JSON.stringify(r).slice(0, 80)); continue; }
-    const nt = norm(r[0]); if (seen.has("t:" + nt) || seen.has("u:" + r[4]) || [...seen].some(k => k.startsWith("t:") && k.length > 12 && (nt.startsWith(k.slice(2)) || k.slice(2).startsWith(nt)))) { console.warn("Doppelt, übersprungen:", id, r[0].slice(0, 60)); continue; }
+    const nt = norm(r[0]); if (seen.has("t:" + nt) || seen.has("u:" + r[4]) || [...seen].some(k => k.startsWith("t:") && Math.min(k.length - 2, nt.length) >= 30 && (nt.startsWith(k.slice(2)) || k.slice(2).startsWith(nt)))) { console.warn("Doppelt, übersprungen:", id, r[0].slice(0, 60)); continue; }
     seen.add("t:" + norm(r[0])); seen.add("u:" + r[4]);
     x.f.push(r); added++;
   }

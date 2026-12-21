@@ -1,6 +1,6 @@
 // Prüft alle Belege [[Autor Jahr]] in vertiefung.js und kapitel.js: jeder muss genau ein Werk treffen.
 process.chdir(__dirname);
-const F = [require("./daten.js"), require("./laender.js"), require("./politik.js"), require("./biografien.js")].flat().flatMap(x => x.f || []);
+const F = [...new Map([require("./daten.js"), require("./laender.js"), require("./politik.js"), require("./biografien.js")].flat().flatMap(x => x.f || []).map(r => [r[4], r])).values()];
 const norm = s => String(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
 const V = require("./vertiefung.js"), K = require("./kapitel.js");
 const texte = [...Object.entries(V).flatMap(([b, o]) => Object.entries(o).map(([id, t]) => [b + "/" + id, t.join(" ")])), ...K.map(k => ["kapitel/" + k.id, k.t.join(" ") + k.q.map(q => " [[" + q + "]]").join("")])];
