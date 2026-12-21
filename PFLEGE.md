@@ -146,3 +146,4 @@ Hänge das Repository n9gkgrg4gd-creator/geschichte an (push), lies .claude/comm
 | 2026-12-21 | Epochen: Vertiefungstexte für alle 11 Epochen (rund 2.300 Wörter, 129 Belege); 39 weitere OpenAlex-Werke – jede Epoche hat jetzt mindestens 10 Werke. |
 | 2026-12-21 | Länder: Vertiefungstexte für alle 14 Länder; 116 OpenAlex-Werke – jedes Land hat jetzt mindestens 10 Werke. Belegprüfung `pruefe-belege.js`. |
 | 2026-12-21 | Biografien (Ramses II., Jeanne d’Arc, Gutenberg, Kolumbus) und Politik (Staatsformen, Imperien): Vertiefungstexte und OpenAlex-Literatur. Werke dürfen jetzt in mehreren Bereichen stehen. |
+| 2026-12-21 | Politik: Vertiefungstexte für alle 8 Themen; 139 Werke aus OpenAlex (18–20 je Thema). |
