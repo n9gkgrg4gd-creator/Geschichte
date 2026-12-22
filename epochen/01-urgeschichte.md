@@ -84,6 +84,9 @@ Um 3000 v. Chr. brachte eine zweite große Wanderung Hirten aus der Steppe nörd
 - [Neandertals revised](https://doi.org/10.1073/pnas.1521269113) – Roebroeks & Soressi, 2016, *Proceedings of the National Academy of Sciences*. Das Bild vom kognitiv unterlegenen Neandertaler ist überholt; die Unterschiede zum modernen Menschen waren geringer als lange angenommen.
 - [Initial Upper Palaeolithic humans in Europe had recent Neanderthal ancestry](https://doi.org/10.1038/s41586-021-03335-3) – Hajdinjak u. a., 2021, *Nature*. Alte Genome aus Bulgarien zeigen, dass die ersten modernen Menschen in Europa sich regelmäßig mit Neandertalern vermischten.
 - [Ahead of the Game: Middle and Upper Palaeolithic Hunting Behaviors in the Southern Caucasus](https://doi.org/10.1086/432455) – Adler u. a., 2006, *Current Anthropology*. Neandertaler und frühe moderne Menschen jagten gleich effizient; der Vorteil des modernen Menschen lag eher in sozialen Strukturen.
+- [Tainted ores and the rise of tin bronzes in Eurasia,c. 6500 years ago](https://doi.org/10.1017/s0003598x0004984x) – Radivojević u. a., 2013, *Antiquity*. Frühe Zinnbronzen auf dem Balkan stellen das herkömmliche Bild einer vom Nahen Osten ausgehenden Metallurgieentwicklung in Frage.
+- [The Provenance, Use, and Circulation of Metals in the European Bronze Age: The State of Debate](https://doi.org/10.1007/s10814-018-9123-9) – Radivojević u. a., 2018, *Journal of Archaeological Research*. Die Erforschung der bronzezeitlichen Metallwirtschaft muss Herkunftsanalysen, Recycling, Umlauf und soziale Bewertung von Metall gemeinsam betrachten.
+- ['Honorary Males' or Women of Substance? Gender, Status, and Power in Iron-Age Europe](https://doi.org/10.1179/096576695800703757) – Arnold, 1995, *Journal of European Archaeology*. Frauen konnten in der eisenzeitlichen Gesellschaft Mitteleuropas eigene Macht und hohen Status besitzen, was die Forschung lange verkannt hat.
 
 ---
 

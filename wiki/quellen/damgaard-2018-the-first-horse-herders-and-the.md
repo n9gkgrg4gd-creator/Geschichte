@@ -45,6 +45,9 @@ Fachstudie von Damgaard u. a. aus dem Jahr 2018, erschienen in *Science*. Sie is
 - Weitere Studie zur Epoche: [Neandertals revised](./roebroeks-2016-neandertals-revised.md)
 - Weitere Studie zur Epoche: [Initial Upper Palaeolithic humans in Europe had recent Neanderthal ancestry](./hajdinjak-2021-initial-upper-palaeolithic-humans-in-europe.md)
 - Weitere Studie zur Epoche: [Ahead of the Game: Middle and Upper Palaeolithic Hunting Behaviors in the Southern Caucasus](./adler-2006-ahead-of-the-game-middle-and.md)
+- Weitere Studie zur Epoche: [Tainted ores and the rise of tin bronzes in Eurasia,c. 6500 years ago](./radivojevic-2013-tainted-ores-and-the-rise-of.md)
+- Weitere Studie zur Epoche: [The Provenance, Use, and Circulation of Metals in the European Bronze Age: The State of Debate](./radivojevic-2018-the-provenance-use-and-circulation-of.md)
+- Weitere Studie zur Epoche: ['Honorary Males' or Women of Substance? Gender, Status, and Power in Iron-Age Europe](./arnold-1995-honorary-males-or-women-of-substance.md)
 
 ## Offene Fragen
 

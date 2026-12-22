@@ -50,6 +50,9 @@ Fachstudie von Häußler aus dem Jahr 2021, erschienen in *Berghahn Books*. Sie 
 - Weitere Studie zur Epoche: [Choosing Terror: Virtue, Friendship, and Authenticity in the French Revolution](./linton-2013-choosing-terror-virtue-friendship-and-authenticity.md)
 - Weitere Studie zur Epoche: [The Terror of Natural Right: Republicanism, the Cult of Nature, and the French Revolution](./edelstein-2009-the-terror-of-natural-right-republicanism.md)
 - Weitere Studie zur Epoche: [The Coming of the Terror in the French Revolution](./tackett-2015-the-coming-of-the-terror-in.md)
+- Weitere Studie zur Epoche: [The Congress of Vienna and its Legacy: War and Great Power Diplomacy after Napoleon](./jarrett-2013-the-congress-of-vienna-and-its.md)
+- Weitere Studie zur Epoche: [A Priceless Grace? The Congress of Vienna of 1815, the Ottoman Empire and Historicising the Eastern Question](./ozavci-2021-a-priceless-grace-the-congress-of.md)
+- Weitere Studie zur Epoche: [Power, Humanitarianism and the Global Liberal Order: Abolition and the Barbary Corsairs in the Vienna Congress System](./vick-2017-power-humanitarianism-and-the-global-liberal.md)
 
 ## Offene Fragen
 

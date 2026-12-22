@@ -43,6 +43,12 @@ Fachstudie von Creber aus dem Jahr 2018, erschienen in *Storicamente*. Sie ist i
 - Weitere Studie zur Epoche: [Winter air temperature variations in western Europe during the Early and High Middle Ages (AD 750–1300)](./pfister-1998-winter-air-temperature-variations-in-western.md)
 - Weitere Studie zur Epoche: [Christians and Jews in the Twelfth-Century Renaissance](./abulafia-2013-christians-and-jews-in-the-twelfth-century.md)
 - Weitere Studie zur Epoche: [Investiturverbot or definition of the canonical procedure for promoting bishops? The Gregorian turn of February 1075 and its consequences until 1122-3](./ronzani-2026-investiturverbot-or-definition-of-the-canonical.md)
+- Weitere Studie zur Epoche: [Institutions of Hanseatic Trade](./ewert-2016-institutions-of-hanseatic-trade.md)
+- Weitere Studie zur Epoche: [The Hanseatic League and the Concept of Functional Overlapping Competing Jurisdictions](./fink-2012-the-hanseatic-league-and-the-concept.md)
+- Weitere Studie zur Epoche: [Communication strategies in the area of the Hanseatic League: The approach by semi-communication](./braunmueller-1997-communication-strategies-in-the-area-of.md)
+- Weitere Studie zur Epoche: [The Commercial Revolution of the Middle Ages, 950–1350](./lopez-1976-the-commercial-revolution-of-the-middle.md)
+- Weitere Studie zur Epoche: [Urban Life in the Middle Ages 1000-1450](./lilley-2002-urban-life-in-the-middle-ages.md)
+- Weitere Studie zur Epoche: [Grainlands. The landscape of open fields in a European perspective](./renes-2010-grainlands-the-landscape-of-open-fields.md)
 
 ## Offene Fragen
 

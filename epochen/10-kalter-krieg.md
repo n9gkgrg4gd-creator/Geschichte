@@ -105,6 +105,8 @@ Zum Ende des Kalten Krieges trug ein transnationales Menschenrechtsnetzwerk bei,
 - [1989: A Global History of Eastern Europe](https://doi.org/10.1017/9781108576703) – Mark u. a., 2019, *Cambridge University Press*. 1989 war kein Eintritt Osteuropas in die Welt, sondern eine Weichenstellung lokaler Eliten innerhalb einer längst globalisierten Geschichte.
 - [The Collapse: The Accidental Opening of the Berlin Wall](https://openalex.org/W648763047) – Sarotte, 2014, *OpenAlex*. Der Mauerfall war das Ergebnis von Pannen und Zufällen im SED-Apparat, zusammen mit dem Mut der Bevölkerung, nicht einer geplanten Entscheidung.
 - [Europe since 1989: A History](https://doi.org/10.2307/j.ctt1wf4db8) – Ther & Hughes-Kreutzmüller, 2016, *Princeton University Press*. Die neoliberale Transformation nach 1989 prägte ganz Europa; ihr Erfolg im Osten beruhte nicht auf der Schocktherapie, sondern auf Kräften von unten.
+- [The Tragedy of American Diplomacy? Rethinking the Marshall Plan](https://doi.org/10.1162/1520397053326202) – Cox & Kennedy-Pipe, 2005, *Journal of Cold War Studies*. Der Marshallplan beschleunigte die Blockbildung, weil er Stalin zur Abschottung und Sowjetisierung Osteuropas veranlasste.
+- [Rethinking the Korean War: A New Diplomatic and Strategic History](https://doi.org/10.1515/9781400847617) – Stueck, 2002, *Princeton University Press*. Der Koreakrieg wuchs aus dem Kalten Krieg hervor, verschärfte ihn durch Militarisierung und zementierte die Teilung der Welt in Blöcke.
 
 ---
 

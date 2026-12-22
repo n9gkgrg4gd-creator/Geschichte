@@ -88,6 +88,9 @@ Der Hundertjährige Krieg zwischen England und Frankreich veränderte Heerwesen 
 - [The Hundred Years War: England and France at War c.1300–c.1450](https://doi.org/10.1017/cbo9781139167789) – Allmand, 1988, *Cambridge University Press*. Der Hundertjährige Krieg veränderte Staat, Steuerwesen und Gesellschaft in England und Frankreich und förderte nationales Bewusstsein.
 - [A Companion to the Hanseatic League](https://doi.org/10.1163/9789004284760) – Harreld, 2015, *BRILL*. Die Hanse war ein weitgespanntes städtisches Handelsnetz, das die Wirtschaft Nordeuropas über Jahrhunderte prägte.
 - [Epidemics, Inequality, and Poverty in Preindustrial and Early Industrial Times](https://doi.org/10.1257/jel.20201640) – Alfani, 2022, *Journal of Economic Literature*. Ob Seuchen wie der Schwarze Tod Ungleichheit verringerten, hing entscheidend von den Institutionen der betroffenen Gesellschaften ab.
+- [The source of the Black Death in fourteenth-century central Eurasia](https://doi.org/10.1038/s41586-022-04800-3) – Spyrou u. a., 2022, *Nature*. Der Ursprung der zweiten Pestpandemie, die als Schwarzer Tod Europa erreichte, lag im frühen 14. Jahrhundert in Zentraleurasien.
+- [The Economic Impact of the Black Death](https://doi.org/10.1257/jel.20201639) – Jedwab u. a., 2022, *Journal of Economic Literature*. Der Schwarze Tod hatte kurzfristig verheerende, langfristig aber regional sehr unterschiedliche und teils wachstumsfördernde wirtschaftliche Folgen.
+- [After the Black Death: labour legislation and attitudes towards labour in late‐medieval western Europe](https://doi.org/10.1111/j.1468-0289.2006.00368.x) – Cohn, 2006, *The Economic History Review*. Die Arbeitsgesetzgebung nach der Pest war weniger rationale Wirtschaftspolitik als Ausdruck sozialer Ängste der Obrigkeiten gegenüber den Unterschichten.
 
 ---
 

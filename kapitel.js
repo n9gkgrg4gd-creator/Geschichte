@@ -33,12 +33,14 @@ var KAPITEL = [
 { id: "metallzeiten", ue: "urgeschichte", n: "Kupfer-, Bronze- und Eisenzeit in Europa", d: "ca. 4500 v. Chr. – Christi Geburt",
   t: [
     "Mit der Verarbeitung von Kupfer begann in Europa eine neue Zeit. Die Gletschermumie Ötzi trug um 3300 v. Chr. ein Beil mit Kupferklinge. Ab etwa 2200 v. Chr. setzte sich Bronze durch, eine Legierung aus Kupfer und Zinn. Da Zinn selten war, entstanden weitreichende Handelsnetze, und mit ihnen eine Oberschicht, die Metall und Handel kontrollierte – sichtbar in reich ausgestatteten Fürstengräbern.",
-    "Ein herausragender Fund ist die Himmelsscheibe von Nebra (um 1600 v. Chr.), die älteste bekannte konkrete Darstellung astronomischer Erscheinungen. Ab etwa 800 v. Chr. folgte die Eisenzeit: Eisenerz war fast überall verfügbar, Werkzeuge und Waffen wurden billiger. In Mitteleuropa entstanden die Kulturen der Hallstatt- und der Latènezeit, die man oft mit den Kelten verbindet – mit befestigten Städten (Oppida), Münzen und Kunsthandwerk, bis Rom große Teile davon eroberte."
+    "Ein herausragender Fund ist die Himmelsscheibe von Nebra (um 1600 v. Chr.), die älteste bekannte konkrete Darstellung astronomischer Erscheinungen. Ab etwa 800 v. Chr. folgte die Eisenzeit: Eisenerz war fast überall verfügbar, Werkzeuge und Waffen wurden billiger. In Mitteleuropa entstanden die Kulturen der Hallstatt- und der Latènezeit, die man oft mit den Kelten verbindet – mit befestigten Städten (Oppida), Münzen und Kunsthandwerk, bis Rom große Teile davon eroberte.",
+    "Die Bronze ist älter als gedacht: Im serbischen Pločnik fand sich Zinnbronzefolie aus der Mitte des 5. Jahrtausends v. Chr., rund 1500 Jahre früher als die bis dahin ältesten Zinnbronzen im Nahen Osten [[Radivojević u. a. 2013]]. Die Forschung zur Herkunft von Kupfer und Zinn achtet inzwischen auch auf Recycling; das Horten von Bronze erscheint als typisch europäisches Phänomen [[Radivojević u. a. 2018]].",
+    "Reiche Frauengräber der Eisenzeit wurden lange von männlich geprägten Vorurteilen gedeutet. Bettina Arnold zeigt, dass sie auf soziale und wirtschaftliche Macht von Frauen hinweisen und sich die Geschlechterverhältnisse am Übergang von der Hallstatt- zur Latènezeit wandelten [[Arnold 1995]]."
   ],
   k: [
     ["Die Kelten waren ein einheitliches Volk.", "„Kelten“ ist eine Sammelbezeichnung antiker Autoren und moderner Forschung für viele Gruppen mit ähnlicher Kultur und verwandten Sprachen, nicht für ein Volk oder einen Staat."]
   ],
-  q: [] },
+  q: ["Radivojević u. a. 2013", "Radivojević u. a. 2018", "Arnold 1995"] },
 // ---------- Frühe Hochkulturen ----------
 { id: "mesopotamien", ue: "hochkulturen", n: "Mesopotamien: Städte, Schrift, Gesetze", d: "ca. 3500 – 539 v. Chr.",
   t: [
@@ -82,22 +84,26 @@ var KAPITEL = [
   t: [
     "Nach den „Dunklen Jahrhunderten“ entstanden in Griechenland Hunderte unabhängiger Stadtstaaten (Poleis). Sie gründeten Kolonien von Spanien bis zum Schwarzen Meer, teilten Sprache, Götter und die Olympischen Spiele, waren politisch aber oft verfeindet. Sparta setzte auf ein Kriegerbürgertum, Athen auf Seehandel und Flotte.",
     "In Athen schufen die Reformen Solons und vor allem des Kleisthenes (508/507 v. Chr.) die Demokratie: Die männlichen Bürger entschieden in der Volksversammlung über Krieg, Gesetze und Finanzen; viele Ämter wurden ausgelost. Frauen, Fremde und Sklaven blieben ausgeschlossen. Nach den Siegen über die Perser erlebte Athen unter Perikles seine Blüte mit dem Parthenon, mit Tragödie und Komödie.",
-    "Philosophen wie Sokrates, Platon und Aristoteles fragten nach Gerechtigkeit, Erkenntnis und der besten Staatsform; Historiker wie Herodot und Thukydides begründeten die Geschichtsschreibung. Der Peloponnesische Krieg (431–404 v. Chr.) schwächte die Poleis, 338 v. Chr. unterwarf sie Philipp II. von Makedonien."
+    "Philosophen wie Sokrates, Platon und Aristoteles fragten nach Gerechtigkeit, Erkenntnis und der besten Staatsform; Historiker wie Herodot und Thukydides begründeten die Geschichtsschreibung. Der Peloponnesische Krieg (431–404 v. Chr.) schwächte die Poleis, 338 v. Chr. unterwarf sie Philipp II. von Makedonien.",
+    "Warum war das demokratische Athen so erfolgreich? Josiah Ober sieht den Schlüssel darin, wie die Polis das Wissen ihrer Bürger sammelte und nutzte; der Nutzen der Beteiligung überwog ihre Kosten bei weitem [[Ober 2008]]. Die griechische Wirtschaft lässt sich heute als eigenständiges System mit Märkten, Geld, Kredit und Fernhandel untersuchen, mit der Polis als wichtigster Institution [[Bresson & Rendall 2015]].",
+    "Die klare Dreiteilung in Bürger, Metöken und Sklaven ist zu einfach: Deborah Kamen unterscheidet im klassischen Athen zehn Statusgruppen, deren Grenzen durchlässiger waren, als die Athener selbst zugaben [[Kamen 2013]]."
   ],
   k: [
     ["Athen war eine Demokratie im heutigen Sinn.", "Nur ein kleiner Teil der Bevölkerung, die erwachsenen männlichen Bürger, hatte politische Rechte; Sklaverei war Grundlage der Wirtschaft. Zugleich war die direkte Beteiligung der Bürger viel stärker als in heutigen Demokratien."],
     ["Die antiken Statuen waren weiß.", "Farbreste und naturwissenschaftliche Analysen zeigen, dass Skulpturen und Tempel ursprünglich bunt bemalt waren."]
   ],
-  q: ["Tridimas 2011"] },
+  q: ["Tridimas 2011", "Ober 2008", "Bresson & Rendall 2015", "Kamen 2013"] },
 { id: "hellenismus", ue: "antike", n: "Alexander und der Hellenismus", d: "336 – 30 v. Chr.",
   t: [
     "Alexander der Große eroberte in elf Jahren das Perserreich von Kleinasien bis an den Indus. Nach seinem Tod 323 v. Chr. teilten seine Generäle, die Diadochen, das Reich unter sich: Die Ptolemäer herrschten in Ägypten, die Seleukiden in Syrien und Mesopotamien, die Antigoniden in Makedonien.",
-    "In den neuen Städten, allen voran Alexandria mit seiner berühmten Bibliothek, verbanden sich griechische und orientalische Kultur. Griechisch wurde zur gemeinsamen Sprache (Koine) des östlichen Mittelmeers. Gelehrte wie Euklid, Archimedes und Eratosthenes – der den Erdumfang erstaunlich genau berechnete – machten die Epoche zu einer Blütezeit der Wissenschaft. Sie endete, als Rom die Königreiche nacheinander eroberte, zuletzt Ägypten 30 v. Chr."
+    "In den neuen Städten, allen voran Alexandria mit seiner berühmten Bibliothek, verbanden sich griechische und orientalische Kultur. Griechisch wurde zur gemeinsamen Sprache (Koine) des östlichen Mittelmeers. Gelehrte wie Euklid, Archimedes und Eratosthenes – der den Erdumfang erstaunlich genau berechnete – machten die Epoche zu einer Blütezeit der Wissenschaft. Sie endete, als Rom die Königreiche nacheinander eroberte, zuletzt Ägypten 30 v. Chr.",
+    "Aus Sicht der Besiegten hing der Widerstand gegen Alexander von früheren Beziehungen zu Makedonien oder Persien und von der Lage vor Ort ab; seine übermäßige Gewalt erwies sich als wirkungslos und kontraproduktiv [[Heckel 2020]]. Nach seinem Tod legten die Diadochen kleinere Siedlungen zu großen Städten zusammen; aus der zersplitterten Welt der Polis wurde ein urbanes Städtenetz, an dessen Entstehung lokale Akteure aktiv mitwirkten [[Boehm 2018]].",
+    "Die Reiche der Ptolemäer und Seleukiden waren nicht durch ethnische Konflikte geschwächt, wie oft angenommen. Sie integrierten ihre vielfältigen Bevölkerungen mindestens so erfolgreich wie später Rom, weil sie lokale Eliten in Verwaltung und Heer einbanden [[Fischer-Bovet 2015]]."
   ],
   k: [
     ["Alexander wollte die Völker bewusst verschmelzen.", "Ob hinter Massenhochzeiten und persischem Hofzeremoniell ein Versöhnungsprogramm stand oder vor allem Machtpolitik, ist in der Forschung umstritten."]
   ],
-  q: [] },
+  q: ["Heckel 2020", "Boehm 2018", "Fischer-Bovet 2015"] },
 { id: "roemische-republik", ue: "antike", n: "Die Römische Republik", d: "509 – 27 v. Chr.",
   t: [
     "Nach der Vertreibung der Könige regierten in Rom jährlich gewählte Beamte, allen voran zwei Konsuln, beraten vom Senat, in dem die erfahrenen Amtsträger saßen. Die Volksversammlungen wählten Beamte und beschlossen Gesetze, doch die Stimmen der Wohlhabenden zählten mehr. In den Ständekämpfen erstritten die Plebejer Zugang zu Ämtern und eigene Volkstribune.",
@@ -205,25 +211,29 @@ var KAPITEL = [
     "Zwischen dem 11. und 13. Jahrhundert wuchs Europas Bevölkerung stark. Wälder wurden gerodet, Sümpfe trockengelegt, im Osten des Reiches siedelten Bauern aus dem Westen. Neue Techniken wie der Räderpflug, die Dreifelderwirtschaft und Wassermühlen steigerten die Erträge.",
     "Überall entstanden Städte mit Märkten, Mauern und eigenem Recht. Bürger schlossen sich zu Gemeinden (Kommunen) zusammen, wählten Räte und Bürgermeister, Handwerker organisierten sich in Zünften, Kaufleute in Gilden. Fernhandel verband Flandern, Italien und die Champagne-Messen; Universitäten in Bologna, Paris und Oxford bildeten Juristen, Ärzte und Theologen aus.",
     "Die Ostsiedlung brachte vom 12. bis 14. Jahrhundert Bauern, Handwerker und Kaufleute aus dem Westen des Reiches in Gebiete östlich von Elbe und Saale, nach Schlesien, Böhmen, Polen und ins Baltikum. Oft riefen slawische Fürsten selbst Siedler ins Land, um ihre Gebiete wirtschaftlich zu erschließen. Viele neue Städte erhielten das Recht von Magdeburg oder Lübeck als Vorbild.",
-    "Das Stadtrecht machte Bürger persönlich frei – daher der später geprägte Spruch „Stadtluft macht frei“: Wer ein Jahr und einen Tag in einer Stadt lebte, konnte von seinem früheren Herrn nicht mehr zurückgefordert werden. Die städtische Gesellschaft war dennoch ungleich: Ratsfamilien, Kaufleute und Handwerksmeister hatten Rechte, Gesellen, Mägde, Arme und Juden standen am Rand. In vielen Städten kam es im 14. Jahrhundert zu Konflikten zwischen Zünften und Patriziat um die Beteiligung am Rat."
+    "Das Stadtrecht machte Bürger persönlich frei – daher der später geprägte Spruch „Stadtluft macht frei“: Wer ein Jahr und einen Tag in einer Stadt lebte, konnte von seinem früheren Herrn nicht mehr zurückgefordert werden. Die städtische Gesellschaft war dennoch ungleich: Ratsfamilien, Kaufleute und Handwerksmeister hatten Rechte, Gesellen, Mägde, Arme und Juden standen am Rand. In vielen Städten kam es im 14. Jahrhundert zu Konflikten zwischen Zünften und Patriziat um die Beteiligung am Rat.",
+    "Robert Lopez sprach von einer „kommerziellen Revolution“ des Mittelalters zwischen 950 und 1350: Ausgangspunkt waren ummauerte Städte und das offene Land, Kaufleute und Handwerker stiegen auf [[Lopez 1976]]. Nach dem Jahr 1000 entstanden in ganz Europa neue Städte, die zu Zentren religiöser, politischer und wirtschaftlicher Aktivität wurden [[Lilley 2002]].",
+    "Das Rückgrat der Landwirtschaft bildeten offene Flursysteme, die sich unter sehr verschiedenen Bedingungen fanden; seit dem Spätmittelalter verlagerten sie sich nach Nordosten, dem Getreidemarkt folgend [[Renes 2010]]."
   ],
   k: [
     ["Im Mittelalter glaubte man, die Erde sei eine Scheibe.", "Gebildete wussten seit der Antike, dass die Erde eine Kugel ist; der Mythos von der „flachen Erde des Mittelalters“ wurde im 19. Jahrhundert verbreitet."],
     ["Im Mittelalter wurde kaum gewaschen und die Städte versanken im Schmutz.", "Städte erließen Ordnungen gegen Unrat, unterhielten Brunnen und Badestuben; Badehäuser waren verbreitete Treffpunkte. Hygieneprobleme gab es, doch das Bild des durchweg schmutzigen Mittelalters ist überzeichnet."]
   ],
-  q: ["De ruysscher 2023", "Buringh 2021", "Ljungqvist 2020"] },
+  q: ["De ruysscher 2023", "Buringh 2021", "Ljungqvist 2020", "Lopez 1976", "Lilley 2002", "Renes 2010"] },
 // ---------- Spätmittelalter ----------
 { id: "schwarzer-tod", ue: "spaetmittelalter", n: "Der Schwarze Tod", d: "1347 – 1353",
   t: [
     "1347 erreichte die Pest über die Häfen des Schwarzen Meeres Sizilien und breitete sich in wenigen Jahren über ganz Europa aus. Erbgutanalysen von Opfern aus Pestgräbern haben bestätigt, dass das Bakterium Yersinia pestis die Seuche verursachte. Etwa ein Drittel bis die Hälfte der Bevölkerung starb; danach kehrte die Pest bis ins 18. Jahrhundert immer wieder.",
     "Die Folgen waren tiefgreifend: Arbeitskräfte wurden knapp, Löhne stiegen, Grundherren verloren Einkünfte, viele Dörfer verödeten. Zugleich lösten Angst und Schuldsuche Gewalt aus. In vielen Städten wurden jüdische Gemeinden ermordet, angeblich wegen Brunnenvergiftung.",
-    "Neue Forschung verbindet den Ausbruch mit dem Klima: Nach vulkanisch bedingten Kältejahren und Hungersnöten importierten italienische Seestädte 1347 Getreide vom Schwarzen Meer – und mit ihm die Pest."
+    "Neue Forschung verbindet den Ausbruch mit dem Klima: Nach vulkanisch bedingten Kältejahren und Hungersnöten importierten italienische Seestädte 1347 Getreide vom Schwarzen Meer – und mit ihm die Pest.",
+    "Woher kam die Pest? Alte DNA aus Gräbern am Issyk-Kul im heutigen Kirgisistan, deren Inschriften für 1338/39 eine „Pestilenz“ nennen, zeigt einen Stamm des Erregers Yersinia pestis, der als Ausgangspunkt der großen Pandemie gilt; er entstand wohl in Zentraleurasien [[Spyrou u. a. 2022]].",
+    "Kurzfristig wirkte die Pest zerstörerisch, danach stiegen Löhne und Einkommen; langfristig wird sie mit dem Ende der Leibeigenschaft in Westeuropa und dem Aufstieg Nordwesteuropas verbunden [[Jedwab u. a. 2022]]. Die Obrigkeiten reagierten mit Lohn- und Preisgesetzen, die weniger wirtschaftlicher Logik folgten als der Furcht vor den Ansprüchen der Unterschichten, im selben Klima der Angst wie Geißlerzüge und Judenverfolgungen [[Cohn 2006]]."
   ],
   k: [
     ["Die Pest löste die Judenpogrome aus.", "Viele Pogrome von 1348/49 fanden statt, bevor die Pest den jeweiligen Ort erreichte. Antrieb waren alte Feindbilder, Angst und oft auch das Interesse, Schulden loszuwerden; wo Herrschaft zersplittert war, waren Juden besonders schutzlos."],
     ["Ob es wirklich die Pest war, ist ungeklärt.", "Diese These wurde lange vertreten, ist aber durch alte DNA aus Pestgräbern in ganz Europa widerlegt."]
   ],
-  q: ["Bos 2011", "Spyrou 2016", "Bauch 2025", "Bergdolt 2019", "Finley 2018"] },
+  q: ["Bos 2011", "Spyrou 2016", "Bauch 2025", "Bergdolt 2019", "Finley 2018", "Spyrou u. a. 2022", "Jedwab u. a. 2022", "Cohn 2006"] },
 { id: "renaissance-humanismus", ue: "spaetmittelalter", n: "Renaissance, Humanismus und Buchdruck", d: "ca. 1350 – 1530",
   t: [
     "In den reichen Städten Italiens – Florenz, Venedig, Rom – wandten sich Gelehrte wie Petrarca den antiken Texten zu. Dieser Humanismus stellte Bildung, Sprache und den Menschen in den Mittelpunkt. Künstler wie Brunelleschi, Leonardo da Vinci und Michelangelo entwickelten Zentralperspektive, Anatomiestudien und neue Bauformen nach antikem Vorbild; Mäzene wie die Medici förderten sie.",
@@ -240,22 +250,26 @@ var KAPITEL = [
 { id: "entdeckungen", ue: "fruehe-neuzeit", n: "Entdeckungen, Eroberungen, Kolonialreiche", d: "ca. 1415 – 1800",
   t: [
     "Portugiesische Seefahrer tasteten sich im 15. Jahrhundert an der Küste Afrikas entlang; 1498 erreichte Vasco da Gama Indien. Kolumbus landete 1492 im Auftrag Spaniens in der Karibik. Binnen weniger Jahrzehnte eroberten spanische Konquistadoren die Reiche der Azteken und Inka. Eingeschleppte Krankheiten wie Pocken, Gewalt und Zwangsarbeit ließen die indigene Bevölkerung Amerikas dramatisch schrumpfen.",
-    "Es entstand ein erstes weltumspannendes Handelssystem: Silber aus Potosí floss nach Europa und China, Gewürze aus Asien nach Europa. Auf Zuckerrohrplantagen in Amerika mussten Millionen aus Afrika verschleppte Menschen arbeiten – über zwölf Millionen wurden bis ins 19. Jahrhundert über den Atlantik verschifft. Nach Spanien und Portugal bauten die Niederlande, England und Frankreich Kolonialreiche und Handelskompanien auf."
+    "Es entstand ein erstes weltumspannendes Handelssystem: Silber aus Potosí floss nach Europa und China, Gewürze aus Asien nach Europa. Auf Zuckerrohrplantagen in Amerika mussten Millionen aus Afrika verschleppte Menschen arbeiten – über zwölf Millionen wurden bis ins 19. Jahrhundert über den Atlantik verschifft. Nach Spanien und Portugal bauten die Niederlande, England und Frankreich Kolonialreiche und Handelskompanien auf.",
+    "Die Folgen der europäischen Ankunft in Amerika waren katastrophal: Eingeschleppte Krankheiten töteten im folgenden Jahrhundert rund 90 Prozent der etwa 60 Millionen Einwohner. Auf dem aufgegebenen Land wuchs Wald nach, der so viel Kohlenstoff band, dass die globalen Temperaturen leicht sanken [[Koch u. a. 2019]].",
+    "In Europa stärkte der Atlantikhandel dort, wo die Monarchie schon begrenzt war, die Kaufleute gegenüber der Krone; sie setzten den Schutz von Eigentumsrechten durch, eine Grundlage späteren Wachstums [[Acemoğlu u. a. 2005]]. In Afrika hinterließ der Sklavenhandel dauerhafte Schäden: Je mehr Menschen aus einem Gebiet verschleppt wurden, desto geringer ist dort heute die Wirtschaftsleistung [[Nunn 2008]]."
   ],
   k: [
     ["Kolumbus wollte beweisen, dass die Erde rund ist.", "Die Kugelgestalt war unter Gebildeten unbestritten. Strittig war die Größe der Erde – Kolumbus unterschätzte sie erheblich und hätte Asien ohne den unbekannten Kontinent nie erreicht."]
   ],
-  q: [] },
+  q: ["Koch u. a. 2019", "Acemoğlu u. a. 2005", "Nunn 2008"] },
 { id: "reformation", ue: "fruehe-neuzeit", n: "Reformation und Glaubensspaltung", d: "1517 – 1555",
   t: [
     "Martin Luthers 95 Thesen gegen den Ablasshandel von 1517 lösten eine Bewegung aus, die die westliche Christenheit spaltete. Luther lehrte, der Mensch werde nicht durch gute Werke, sondern allein durch Gottes Gnade im Glauben gerettet, und die Bibel sei die einzige Richtschnur. Er verweigerte 1521 in Worms den Widerruf und übersetzte die Bibel ins Deutsche.",
-    "Flugschriften trugen die neuen Ideen in Windeseile durch das Reich; Städte mit Druckereien wurden deutlich häufiger evangelisch. Neben Luther wirkten Zwingli in Zürich und Calvin in Genf. Fürsten und Städte führten die Reformation ein und zogen Kirchengut ein. Der Bauernkrieg 1525 berief sich ebenfalls auf das Evangelium, wurde aber blutig niedergeschlagen. Der Augsburger Religionsfriede 1555 erkannte die lutherische Konfession an: Der Landesherr bestimmte die Religion seiner Untertanen."
+    "Flugschriften trugen die neuen Ideen in Windeseile durch das Reich; Städte mit Druckereien wurden deutlich häufiger evangelisch. Neben Luther wirkten Zwingli in Zürich und Calvin in Genf. Fürsten und Städte führten die Reformation ein und zogen Kirchengut ein. Der Bauernkrieg 1525 berief sich ebenfalls auf das Evangelium, wurde aber blutig niedergeschlagen. Der Augsburger Religionsfriede 1555 erkannte die lutherische Konfession an: Der Landesherr bestimmte die Religion seiner Untertanen.",
+    "Der Buchdruck förderte die Reformation messbar: Städte mit einer Druckerpresse vor 1500 wurden bis 1600 mit deutlich höherer Wahrscheinlichkeit protestantisch [[Rubin 2014]]. Max Webers These, der Protestantismus habe das Wirtschaftswachstum begünstigt, bestätigt sich dagegen nicht: Für 272 Städte des Reiches zwischen 1300 und 1900 findet sich kein Effekt [[Cantoni 2014]].",
+    "Auch die Theologie war anfangs weniger einheitlich als die spätere Geschichtsschreibung behauptete. Die erste Generation der Reformatoren verband eher eine gemeinsame „Rhetorik des Dissenses“; feste Rechtfertigungslehren entstanden erst später, als mehrere konkurrierende Orthodoxien [[Fink 2010]]."
   ],
   k: [
     ["Luther schlug die Thesen an die Tür der Schlosskirche.", "Ob der Thesenanschlag stattfand, ist seit den 1960er-Jahren umstritten; sicher ist, dass Luther die Thesen am 31. Oktober 1517 an Erzbischof Albrecht von Mainz schickte."],
     ["Die Reformation setzte sich vor allem durch Luthers Persönlichkeit durch.", "Wirtschaftshistorische Studien zeigen die große Rolle des Buchdrucks: Städte, die früh eine Druckerpresse hatten, wurden deutlich wahrscheinlicher protestantisch."]
   ],
-  q: ["Rubin 2014", "Boerner 2021", "Schilling 2012", "Roper 2016"] },
+  q: ["Rubin 2014", "Boerner 2021", "Schilling 2012", "Roper 2016", "Cantoni 2014", "Fink 2010"] },
 { id: "dreissigjaehriger-krieg", ue: "fruehe-neuzeit", n: "Der Dreißigjährige Krieg", d: "1618 – 1648",
   t: [
     "Mit dem Prager Fenstersturz 1618 begann ein Aufstand böhmischer Protestanten gegen die katholischen Habsburger. Daraus wurde ein europäischer Krieg, in den Dänemark, Schweden und Frankreich eingriffen – zunehmend weniger um Religion als um Macht im Reich und in Europa.",
@@ -382,13 +396,15 @@ var KAPITEL = [
     "Militärbündnisse – NATO 1949 und Warschauer Pakt 1955 – standen sich gegenüber, beide Seiten rüsteten mit Atomwaffen auf. Heiß wurde der Kalte Krieg in Stellvertreterkriegen wie in Korea. In der Kubakrise 1962 stand die Welt am Rand eines Atomkriegs; danach suchten beide Seiten Wege, Krisen zu entschärfen.",
     "Deutschland wurde zum Brennpunkt: Als die Westmächte 1948 in ihren Zonen eine Währungsreform durchführten, sperrte die Sowjetunion die Zufahrtswege nach West-Berlin. Fast ein Jahr lang versorgten amerikanische und britische Flugzeuge die Stadt über die Luftbrücke, bis die Blockade im Mai 1949 endete.",
     "In Asien siegten 1949 die Kommunisten unter Mao Zedong im chinesischen Bürgerkrieg. Der Koreakrieg (1950–1953) kostete Millionen Menschen das Leben und endete mit einem Waffenstillstand, der die Halbinsel bis heute teilt. In Osteuropa schlug die Sowjetunion Aufstände nieder, in der DDR am 17. Juni 1953 und in Ungarn 1956. Seit 1957 der erste Satellit Sputnik startete, wurde der Wettlauf auch im Weltraum ausgetragen.",
-    "Nach der Kubakrise richteten Washington und Moskau 1963 einen direkten Fernschreibdraht ein („heißer Draht“) und schlossen einen Vertrag über das Verbot oberirdischer Atomtests. Das „Gleichgewicht des Schreckens“ – die Gewissheit gegenseitiger Vernichtung im Atomkrieg – trug dazu bei, dass die Supermächte nie direkt gegeneinander kämpften."
+    "Nach der Kubakrise richteten Washington und Moskau 1963 einen direkten Fernschreibdraht ein („heißer Draht“) und schlossen einen Vertrag über das Verbot oberirdischer Atomtests. Das „Gleichgewicht des Schreckens“ – die Gewissheit gegenseitiger Vernichtung im Atomkrieg – trug dazu bei, dass die Supermächte nie direkt gegeneinander kämpften.",
+    "Der Marshallplan war nicht nur ein Akt der Großzügigkeit: Weil die USA die Sowjetunion nicht ernsthaft einbeziehen wollten, sah Moskau seine Sicherheit bedroht und verschärfte seinen Griff auf Osteuropa, was die Teilung Europas verfestigte [[Cox & Kennedy-Pipe 2005]]. Der Koreakrieg militarisierte den Konflikt und zementierte die Teilungen Koreas, Deutschlands und Chinas für Generationen [[Stueck 2002]].",
+    "Die Supermächte trugen den Kalten Krieg auch in die „Dritte Welt“, von Iran über Angola bis Nicaragua; die Ressentiments gegen diese Interventionen prägen viele Konflikte bis heute [[Westad 2005]]."
   ],
   k: [
     ["Der Kalte Krieg hielt Ost und West vollständig getrennt.", "Handel über den Eisernen Vorhang gab es durchgehend, wenn auch stark eingeschränkt; er wurde bis 1989 allmählich leichter."],
     ["Der Kalte Krieg blieb „kalt“.", "Für Europa und Nordamerika weitgehend zutreffend; in Korea, Vietnam, Afghanistan, Angola und anderen Ländern forderten mit dem Ost-West-Konflikt verbundene Kriege Millionen Tote."]
   ],
-  q: ["Campos 2024"] },
+  q: ["Campos 2024", "Cox & Kennedy-Pipe 2005", "Stueck 2002", "Westad 2005"] },
 { id: "dekolonisation", ue: "kalter-krieg", n: "Dekolonisation", d: "1945 – 1975",
   t: [
     "Nach 1945 lösten sich die europäischen Kolonialreiche auf. Indien und Pakistan wurden 1947 unabhängig, Indonesien 1949; 1960 erlangten 17 afrikanische Staaten die Unabhängigkeit. Manchmal verlief der Übergang verhandelt, oft blutig – wie im Algerienkrieg gegen Frankreich oder in den Kriegen um Indochina.",
@@ -438,13 +454,15 @@ var KAPITEL = [
     "Das Internet, ab den 2000er-Jahren Smartphones und soziale Medien, veränderten Arbeit, Kommunikation und Politik. Digitale Medien erleichtern Information und Beteiligung, gehen aber auch mit Desinformation und Polarisierung einher. Die Finanzkrise 2008 und die Corona-Pandemie zeigten, wie eng und verwundbar die Welt verflochten ist.",
     "Grundlage des Wachstums waren sinkende Transportkosten – vor allem durch den Standardcontainer –, der Abbau von Zöllen und die Öffnung früher abgeschotteter Volkswirtschaften in Osteuropa, China und Indien. Produktionsketten verteilten sich über viele Länder: Ein Smartphone oder Auto entsteht heute aus Teilen von Dutzenden Zulieferern auf mehreren Kontinenten.",
     "Die Finanzkrise ab 2007/08 begann mit dem Zusammenbruch des US-Immobilienmarkts und weitete sich nach der Pleite der Bank Lehman Brothers zur weltweiten Wirtschaftskrise aus; Staaten retteten Banken mit Milliardensummen. In Europa folgte die Staatsschuldenkrise im Euroraum. Die Corona-Pandemie ab 2020 unterbrach Lieferketten, und viele Staaten begannen, wichtige Produktion wieder näher an sich zu holen.",
-    "Zu den großen Fragen der Gegenwart gehört der Klimawandel: Die Erwärmung der Erde durch Treibhausgase aus Kohle, Öl und Gas ist wissenschaftlich gut belegt. Mit dem Pariser Abkommen von 2015 vereinbarten fast alle Staaten, die Erwärmung auf deutlich unter zwei Grad zu begrenzen; die Umsetzung bleibt umstritten. Daneben verändern künstliche Intelligenz und die Macht großer Digitalkonzerne Wirtschaft und Öffentlichkeit."
+    "Zu den großen Fragen der Gegenwart gehört der Klimawandel: Die Erwärmung der Erde durch Treibhausgase aus Kohle, Öl und Gas ist wissenschaftlich gut belegt. Mit dem Pariser Abkommen von 2015 vereinbarten fast alle Staaten, die Erwärmung auf deutlich unter zwei Grad zu begrenzen; die Umsetzung bleibt umstritten. Daneben verändern künstliche Intelligenz und die Macht großer Digitalkonzerne Wirtschaft und Öffentlichkeit.",
+    "Zwischen 1988 und 2008 verschob sich die weltweite Einkommensverteilung: Durch den Aufstieg Chinas entstand eine globale Mittelklasse; die größten Gewinner waren Menschen um den Median und das oberste Prozent, die schwächsten Zuwächse hatten Unter- und Mittelschichten reicher Länder [[Lakner & Milanovic 2015]]. In den USA führte die chinesische Importkonkurrenz zu Arbeitslosigkeit und niedrigeren Löhnen und erklärt ein Viertel des Rückgangs der Industriebeschäftigung [[Autor u. a. 2013]].",
+    "Die digitale Revolution schuf neue Ungleichheiten. Die Kluft beim Besitz von Geräten dürfte sich schließen, die Unterschiede bei Kompetenzen und Nutzung werden dagegen eher wachsen [[van Dijk & Hacker 2003]]."
   ],
   k: [
     ["Vom Freihandel profitieren alle.", "Gesamtwirtschaftlich gibt es Gewinne, doch die Verluste konzentrierten sich auf bestimmte Regionen und Branchen. Dort stiegen Arbeitslosigkeit und die Zustimmung zu nationalistischen und rechtsradikalen Parteien."],
     ["Die Globalisierung ist ein Phänomen erst seit 1990.", "Wirtschaftshistoriker sprechen von einer „ersten Globalisierung“ vor 1914, als Handel, Kapitalverkehr und Auswanderung schon ähnlich groß waren; der Erste Weltkrieg und die Weltwirtschaftskrise kehrten diesen Trend für Jahrzehnte um."]
   ],
-  q: ["Autor 2016", "Colantone 2018", "Lorenz-Spreen 2022"] },
+  q: ["Autor 2016", "Colantone 2018", "Lorenz-Spreen 2022", "Lakner & Milanovic 2015", "Autor u. a. 2013", "van Dijk & Hacker 2003"] },
 { id: "europa-integration", ue: "gegenwart", n: "Die Europäische Union", d: "seit 1992",
   t: [
     "Mit dem Vertrag von Maastricht 1992 wurde aus der Wirtschaftsgemeinschaft die Europäische Union mit gemeinsamer Außenpolitik und dem Ziel einer Währungsunion. 2002 kam das Euro-Bargeld, 2004 und 2007 traten zwölf Staaten aus Mittel- und Osteuropa bei.",
@@ -479,12 +497,14 @@ var KAPITEL = [
   t: [
     "Die Hanse war ein Zusammenschluss niederdeutscher Kaufleute und später von Städten, der den Handel im Nord- und Ostseeraum über Jahrhunderte bestimmte. Ausgangspunkt war Lübeck, 1143 gegründet und 1159 unter Heinrich dem Löwen neu gegründet. Von dort aus knüpften Kaufleute Verbindungen nach Gotland, Nowgorod, Bergen, London und Brügge, wo die Hanse Niederlassungen, die Kontore, unterhielt: den Peterhof in Nowgorod, die Deutsche Brücke in Bergen, den Stalhof in London und das Kontor in Brügge.",
     "Gehandelt wurden vor allem Massengüter: Getreide und Holz aus dem Osten, Pelze und Wachs aus Russland, Stockfisch aus Norwegen, Salz aus Lüneburg, Tuch aus Flandern und England. Das wichtigste Schiff war die Kogge. Im Krieg gegen den dänischen König Waldemar IV. setzten die Städte im Frieden von Stralsund 1370 ihre Vorrechte durch – der Höhepunkt ihrer Macht. Beraten wurde auf den Hansetagen, meist in Lübeck.",
-    "Seit dem 15. Jahrhundert verlor die Hanse an Gewicht: Fürstenstaaten wie Dänemark, Schweden, Polen-Litauen und Moskau wurden stärker, niederländische Kaufleute machten Konkurrenz, und der Atlantikhandel verlagerte die Wirtschaftszentren. 1669 trat der letzte Hansetag zusammen. Lübeck, Hamburg und Bremen führen den Titel „Hansestadt“ bis heute."
+    "Seit dem 15. Jahrhundert verlor die Hanse an Gewicht: Fürstenstaaten wie Dänemark, Schweden, Polen-Litauen und Moskau wurden stärker, niederländische Kaufleute machten Konkurrenz, und der Atlantikhandel verlagerte die Wirtschaftszentren. 1669 trat der letzte Hansetag zusammen. Lübeck, Hamburg und Bremen führen den Titel „Hansestadt“ bis heute.",
+    "Der hansische Handel beruhte auf Netzwerken, Reputation und Vertrauen. Diese Einfachheit und Flexibilität half, das Gefälle zwischen West und Ost zu überbrücken, wurde um 1500 aber zur Grenze ihres Monopols [[Ewert & Selzer 2016]]. Die Hanse war keine politische Autorität, die ihre Mitglieder besteuern konnte; ihre Vereinbarungen mussten sich selbst durchsetzen [[Fink 2012]].",
+    "Verständigung gelang oft ohne Übersetzung: Kaufleute sprachen ihre eigene Sprache und verstanden die verwandten Nachbarsprachen, eine Form der „Semikommunikation“ [[Braunmüller 1997]]."
   ],
   k: [
     ["Die Hanse war ein Städtebund mit fester Verfassung, Flotte und Mitgliederliste.", "Die Hanse besaß weder Gründungsurkunde noch stehendes Heer oder feste Mitgliedschaft; sie war ein lockeres, wandelbares Netzwerk von Kaufleuten und Städten, das nur zeitweise gemeinsam handelte."]
   ],
-  q: [] },
+  q: ["Ewert & Selzer 2016", "Fink 2012", "Braunmüller 1997"] },
 { id: "westfaelischer-frieden", ue: "dreissigjaehriger-krieg", n: "Der Westfälische Frieden", d: "1643 – 1648",
   t: [
     "Ab 1643 verhandelten Gesandte fast aller europäischen Mächte in zwei westfälischen Städten: in Münster der Kaiser mit Frankreich, in Osnabrück mit Schweden und den protestantischen Reichsständen. Der Krieg ging während der Verhandlungen weiter. Am 24. Oktober 1648 wurden die Verträge unterzeichnet; schon im Januar 1648 hatten Spanien und die Niederlande in Münster einen eigenen Frieden geschlossen, der die Unabhängigkeit der Niederlande anerkannte.",
@@ -501,12 +521,14 @@ var KAPITEL = [
   t: [
     "Nach dem Sieg über Napoleon berieten Monarchen und Diplomaten von September 1814 bis Juni 1815 in Wien über die Neuordnung Europas. Den Ton gaben die Großmächte Österreich, Russland, Preußen und Großbritannien an; der französische Außenminister Talleyrand erreichte, dass auch das besiegte Frankreich mitverhandeln konnte. Leiter war der österreichische Außenminister Klemens von Metternich.",
     "Leitideen waren Restauration, Legitimität und das Gleichgewicht der Mächte. Russland erhielt den größten Teil Polens, Preußen einen Teil Sachsens und das Rheinland, Österreich Venetien und die Lombardei. An die Stelle des 1806 aufgelösten Heiligen Römischen Reiches trat der Deutsche Bund, ein lockerer Bund souveräner Fürstentümer und freier Städte unter österreichischem Vorsitz. Die Schlussakte wurde am 9. Juni 1815 unterzeichnet, kurz vor Napoleons endgültiger Niederlage bei Waterloo.",
-    "Die Wiener Ordnung bewahrte bis zum Krimkrieg 1853 den Frieden zwischen den Großmächten. Zugleich unterdrückte das „System Metternich“ liberale und nationale Bewegungen, etwa mit den Karlsbader Beschlüssen von 1819. Die Heilige Allianz von Russland, Österreich und Preußen wurde zum Sinnbild der Restauration."
+    "Die Wiener Ordnung bewahrte bis zum Krimkrieg 1853 den Frieden zwischen den Großmächten. Zugleich unterdrückte das „System Metternich“ liberale und nationale Bewegungen, etwa mit den Karlsbader Beschlüssen von 1819. Die Heilige Allianz von Russland, Österreich und Preußen wurde zum Sinnbild der Restauration.",
+    "Der Wiener Kongress und das folgende „Kongresssystem“ bis 1822 waren der erste echte Versuch, eine internationale Ordnung für dauerhaften Frieden zu schaffen, zugleich aber auch ein Instrument der Gegenrevolution [[Jarrett 2013]]. Auch das Osmanische Reich spielte eine Rolle: Die Einbeziehung der russisch-osmanischen Streitfragen in Wien war ein osmanischer Vorschlag, den die Hohe Pforte am Ende selbst ablehnte [[Ozavci 2021]].",
+    "In Wien wurde auch über die Abschaffung des Sklavenhandels verhandelt, verknüpft mit dem Kampf gegen die Barbareskenkorsaren; das zeigt die Ausdehnung humanitärer Normen und einer liberalen Ordnung über Europa hinaus [[Vick 2017]]."
   ],
   k: [
     ["Der Wiener Kongress war ein rückwärtsgewandtes Fürstentreffen voller Bälle („Der Kongress tanzt“).", "Der Historiker Paul W. Schroeder (1994) sah in ihm den Beginn einer neuen Praxis europäischer Diplomatie, die Konflikte durch Konferenzen und Ausgleich einhegte – bei aller Unterdrückung im Innern."]
   ],
-  q: [] },
+  q: ["Jarrett 2013", "Ozavci 2021", "Vick 2017"] },
 { id: "algerienkrieg", ue: "dekolonisation", n: "Der Algerienkrieg", d: "1954 – 1962",
   t: [
     "Algerien war seit 1830 von Frankreich erobert worden und galt seit 1848 als Teil des französischen Staatsgebiets. Rund eine Million europäischstämmiger Siedler, die „Pieds-noirs“, lebten neben etwa neun Millionen muslimischen Algeriern, die politisch weitgehend benachteiligt waren. Am 1. November 1954 begann die Nationale Befreiungsfront (FLN) den bewaffneten Aufstand.",

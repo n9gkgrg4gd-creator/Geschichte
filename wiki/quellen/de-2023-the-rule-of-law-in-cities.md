@@ -43,6 +43,12 @@ Fachstudie von De ruysscher aus dem Jahr 2023, erschienen in *Hague Journal on t
 - Weitere Studie zur Epoche: [Christians and Jews in the Twelfth-Century Renaissance](./abulafia-2013-christians-and-jews-in-the-twelfth-century.md)
 - Weitere Studie zur Epoche: [Investiturverbot or definition of the canonical procedure for promoting bishops? The Gregorian turn of February 1075 and its consequences until 1122-3](./ronzani-2026-investiturverbot-or-definition-of-the-canonical.md)
 - Weitere Studie zur Epoche: [Women at Canossa. The role of royal and aristocratic women in the reconciliation between Pope Gregory VII and Henry IV of Germany](./creber-2018-women-at-canossa-the-role-of.md)
+- Weitere Studie zur Epoche: [Institutions of Hanseatic Trade](./ewert-2016-institutions-of-hanseatic-trade.md)
+- Weitere Studie zur Epoche: [The Hanseatic League and the Concept of Functional Overlapping Competing Jurisdictions](./fink-2012-the-hanseatic-league-and-the-concept.md)
+- Weitere Studie zur Epoche: [Communication strategies in the area of the Hanseatic League: The approach by semi-communication](./braunmueller-1997-communication-strategies-in-the-area-of.md)
+- Weitere Studie zur Epoche: [The Commercial Revolution of the Middle Ages, 950–1350](./lopez-1976-the-commercial-revolution-of-the-middle.md)
+- Weitere Studie zur Epoche: [Urban Life in the Middle Ages 1000-1450](./lilley-2002-urban-life-in-the-middle-ages.md)
+- Weitere Studie zur Epoche: [Grainlands. The landscape of open fields in a European perspective](./renes-2010-grainlands-the-landscape-of-open-fields.md)
 
 ## Offene Fragen
 

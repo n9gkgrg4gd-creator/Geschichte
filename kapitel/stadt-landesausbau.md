@@ -10,6 +10,10 @@ Die Ostsiedlung brachte vom 12. bis 14. Jahrhundert Bauern, Handwerker und Kaufl
 
 Das Stadtrecht machte Bürger persönlich frei – daher der später geprägte Spruch „Stadtluft macht frei“: Wer ein Jahr und einen Tag in einer Stadt lebte, konnte von seinem früheren Herrn nicht mehr zurückgefordert werden. Die städtische Gesellschaft war dennoch ungleich: Ratsfamilien, Kaufleute und Handwerksmeister hatten Rechte, Gesellen, Mägde, Arme und Juden standen am Rand. In vielen Städten kam es im 14. Jahrhundert zu Konflikten zwischen Zünften und Patriziat um die Beteiligung am Rat.
 
+Robert Lopez sprach von einer „kommerziellen Revolution“ des Mittelalters zwischen 950 und 1350: Ausgangspunkt waren ummauerte Städte und das offene Land, Kaufleute und Handwerker stiegen auf ([Lopez 1976](https://doi.org/10.1017/cbo9780511583933 "The Commercial Revolution of the Middle Ages, 950–1350")). Nach dem Jahr 1000 entstanden in ganz Europa neue Städte, die zu Zentren religiöser, politischer und wirtschaftlicher Aktivität wurden ([Lilley 2002](https://doi.org/10.5040/9781350392113 "Urban Life in the Middle Ages 1000-1450")).
+
+Das Rückgrat der Landwirtschaft bildeten offene Flursysteme, die sich unter sehr verschiedenen Bedingungen fanden; seit dem Spätmittelalter verlagerten sie sich nach Nordosten, dem Getreidemarkt folgend ([Renes 2010](https://doi.org/10.1080/01433768.2010.10594621 "Grainlands. The landscape of open fields in a European perspective")).
+
 ## Widerlegt & umstritten
 
 - ~~Im Mittelalter glaubte man, die Erde sei eine Scheibe.~~  
@@ -19,7 +23,7 @@ Das Stadtrecht machte Bürger persönlich frei – daher der später geprägte S
 
 ## Belege
 
-[De ruysscher 2023](https://consensus.app/papers/details/w:540583c5-4dcd-4acc-9222-efbdb522d5a2/ "The Rule of Law in Cities of the Medieval Low Countries: Community-Building in Context") · [Buringh 2021](https://consensus.app/papers/details/w:68377887-3030-4c14-b25a-72b3c1419a29/ "The Population of European Cities from 700 to 2000") · [Ljungqvist 2020](https://consensus.app/papers/details/w:6527973c-9cc3-4cd9-b08d-b511676aaae5/ "Climate and society in European history")
+[De ruysscher 2023](https://consensus.app/papers/details/w:540583c5-4dcd-4acc-9222-efbdb522d5a2/ "The Rule of Law in Cities of the Medieval Low Countries: Community-Building in Context") · [Buringh 2021](https://consensus.app/papers/details/w:68377887-3030-4c14-b25a-72b3c1419a29/ "The Population of European Cities from 700 to 2000") · [Ljungqvist 2020](https://consensus.app/papers/details/w:6527973c-9cc3-4cd9-b08d-b511676aaae5/ "Climate and society in European history") · [Lopez 1976](https://doi.org/10.1017/cbo9780511583933 "The Commercial Revolution of the Middle Ages, 950–1350") · [Lilley 2002](https://doi.org/10.5040/9781350392113 "Urban Life in the Middle Ages 1000-1450") · [Renes 2010](https://doi.org/10.1080/01433768.2010.10594621 "Grainlands. The landscape of open fields in a European perspective")
 
 ## Unterkapitel
 

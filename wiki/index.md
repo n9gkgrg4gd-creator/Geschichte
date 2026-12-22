@@ -1,6 +1,6 @@
 # Index – Wissensdatenbank Geschichte
 
-_345 Seiten – 11 Epochen, 73 Köpfe & Funde, 65 Begriffe, 196 Quellen. Zuletzt aktualisiert: 2026-12-22._
+_375 Seiten – 11 Epochen, 73 Köpfe & Funde, 65 Begriffe, 226 Quellen. Zuletzt aktualisiert: 2026-12-22._
 
 Verlinktes Wiki zur Weltgeschichte, gespeist aus [`daten.js`](../daten.js). Synthese: [Überblick](overview.md) · Aktivität: [Log](log.md) · Konventionen: [Schema](SCHEMA.md)
 
@@ -8,17 +8,17 @@ Verlinktes Wiki zur Weltgeschichte, gespeist aus [`daten.js`](../daten.js). Synt
 
 | # | Epoche | Zeitraum | Köpfe & Funde | Begriffe | Quellen |
 | --- | --- | --- | --- | --- | --- |
-| 1 | [Ur- und Frühgeschichte](./epochen/urgeschichte.md) | ca. 2,6 Mio. – ca. 3200 v. Chr. | 5 | 5 | 17 |
+| 1 | [Ur- und Frühgeschichte](./epochen/urgeschichte.md) | ca. 2,6 Mio. – ca. 3200 v. Chr. | 5 | 5 | 20 |
 | 2 | [Frühe Hochkulturen](./epochen/hochkulturen.md) | ca. 3200 – ca. 800 v. Chr. | 6 | 6 | 17 |
-| 3 | [Antike](./epochen/antike.md) | ca. 800 v. Chr. – ca. 500 n. Chr. | 7 | 6 | 19 |
+| 3 | [Antike](./epochen/antike.md) | ca. 800 v. Chr. – ca. 500 n. Chr. | 7 | 6 | 24 |
 | 4 | [Frühmittelalter](./epochen/fruehmittelalter.md) | ca. 500 – 1050 | 6 | 6 | 19 |
-| 5 | [Hochmittelalter](./epochen/hochmittelalter.md) | ca. 1050 – 1250 | 7 | 6 | 15 |
-| 6 | [Spätmittelalter](./epochen/spaetmittelalter.md) | ca. 1250 – 1500 | 6 | 6 | 13 |
-| 7 | [Frühe Neuzeit](./epochen/fruehe-neuzeit.md) | ca. 1500 – 1789 | 8 | 6 | 16 |
-| 8 | [Zeitalter der Revolutionen](./epochen/revolutionen.md) | 1789 – 1914 | 7 | 6 | 21 |
+| 5 | [Hochmittelalter](./epochen/hochmittelalter.md) | ca. 1050 – 1250 | 7 | 6 | 21 |
+| 6 | [Spätmittelalter](./epochen/spaetmittelalter.md) | ca. 1250 – 1500 | 6 | 6 | 16 |
+| 7 | [Frühe Neuzeit](./epochen/fruehe-neuzeit.md) | ca. 1500 – 1789 | 8 | 6 | 21 |
+| 8 | [Zeitalter der Revolutionen](./epochen/revolutionen.md) | 1789 – 1914 | 7 | 6 | 24 |
 | 9 | [Zeitalter der Weltkriege](./epochen/weltkriege.md) | 1914 – 1945 | 8 | 6 | 22 |
-| 10 | [Kalter Krieg](./epochen/kalter-krieg.md) | 1945 – 1991 | 7 | 6 | 22 |
-| 11 | [Zeitgeschichte seit 1991](./epochen/gegenwart.md) | 1991 – heute | 6 | 6 | 15 |
+| 10 | [Kalter Krieg](./epochen/kalter-krieg.md) | 1945 – 1991 | 7 | 6 | 24 |
+| 11 | [Zeitgeschichte seit 1991](./epochen/gegenwart.md) | 1991 – heute | 6 | 6 | 18 |
 
 ## Register: Köpfe & Funde
 
@@ -125,6 +125,9 @@ Verlinktes Wiki zur Weltgeschichte, gespeist aus [`daten.js`](../daten.js). Synt
 - [Neandertals revised](./quellen/roebroeks-2016-neandertals-revised.md) – Roebroeks & Soressi (2016). Das Bild vom kognitiv unterlegenen Neandertaler ist überholt; die Unterschiede zum modernen Menschen waren geringer als lange angenommen.
 - [Initial Upper Palaeolithic humans in Europe had recent Neanderthal ancestry](./quellen/hajdinjak-2021-initial-upper-palaeolithic-humans-in-europe.md) – Hajdinjak u. a. (2021). Alte Genome aus Bulgarien zeigen, dass die ersten modernen Menschen in Europa sich regelmäßig mit Neandertalern vermischten.
 - [Ahead of the Game: Middle and Upper Palaeolithic Hunting Behaviors in the Southern Caucasus](./quellen/adler-2006-ahead-of-the-game-middle-and.md) – Adler u. a. (2006). Neandertaler und frühe moderne Menschen jagten gleich effizient; der Vorteil des modernen Menschen lag eher in sozialen Strukturen.
+- [Tainted ores and the rise of tin bronzes in Eurasia,c. 6500 years ago](./quellen/radivojevic-2013-tainted-ores-and-the-rise-of.md) – Radivojević u. a. (2013). Frühe Zinnbronzen auf dem Balkan stellen das herkömmliche Bild einer vom Nahen Osten ausgehenden Metallurgieentwicklung in Frage.
+- [The Provenance, Use, and Circulation of Metals in the European Bronze Age: The State of Debate](./quellen/radivojevic-2018-the-provenance-use-and-circulation-of.md) – Radivojević u. a. (2018). Die Erforschung der bronzezeitlichen Metallwirtschaft muss Herkunftsanalysen, Recycling, Umlauf und soziale Bewertung von Metall gemeinsam betrachten.
+- ['Honorary Males' or Women of Substance? Gender, Status, and Power in Iron-Age Europe](./quellen/arnold-1995-honorary-males-or-women-of-substance.md) – Arnold (1995). Frauen konnten in der eisenzeitlichen Gesellschaft Mitteleuropas eigene Macht und hohen Status besitzen, was die Forschung lange verkannt hat.
 
 **Frühe Hochkulturen**
 
@@ -167,6 +170,11 @@ Verlinktes Wiki zur Weltgeschichte, gespeist aus [`daten.js`](../daten.js). Synt
 - [Creolizing the Roman Provinces](./quellen/webster-2001-creolizing-the-roman-provinces.md) – Webster (2001). Statt einseitiger Romanisierung prägte eine Kreolisierung, also eine wechselseitige Vermischung der Kulturen, das Leben der breiten Bevölkerung in den römischen Provinzen.
 - [Lead pollution recorded in Greenland ice indicates European emissions tracked plagues, wars, and imperial expansion during antiquity](./quellen/mcconnell-2018-lead-pollution-recorded-in-greenland-ice.md) – McConnell u. a. (2018). Die Eisbohrkerne belegen ein anhaltendes Wirtschaftswachstum in den ersten beiden Jahrhunderten der Kaiserzeit, das durch die Antoninische Pest beendet wurde.
 - [Peasants, Citizens and Soldiers: Studies in the Demographic History of Roman Italy 225 BC–AD 100](./quellen/de-2012-peasants-citizens-and-soldiers-studies-in.md) – de Ligt (2012). Die Annahme eines Niedergangs der freien Bauernschaft in der späten Republik ist demografisch nicht haltbar.
+- [In the Path of Conquest: Resistance to Alexander the Great](./quellen/heckel-2020-in-the-path-of-conquest-resistance.md) – Heckel (2020). Die Eroberung des Perserreichs wird aus Sicht der Unterworfenen neu gedeutet, wobei viele überkommene Annahmen über Alexanders Motive widerlegt werden.
+- [City and Empire in the Age of the Successors: Urbanization and Social Response in the Making of the Hellenistic Kingdoms](./quellen/boehm-2018-city-and-empire-in-the-age.md) – Boehm (2018). Urbanisierung durch Synoikismos war ein zentrales Instrument beim Aufbau der hellenistischen Reiche, an dem lokale Gemeinschaften aktiv mitwirkten.
+- [Social Unrest and Ethnic Coexistence in Ptolemaic Egypt and the Seleucid Empire](./quellen/fischer-bovet-2015-social-unrest-and-ethnic-coexistence-in.md) – Fischer-Bovet (2015). Die hellenistischen Großreiche in Ägypten und Asien sicherten ihre Stabilität durch die Integration einheimischer Eliten, nicht durch eine ethnische Abgrenzung von Griechen und Einheimischen.
+- [Democracy and Knowledge: Innovation and Learning in Classical Athens](./quellen/ober-2008-democracy-and-knowledge-innovation-and-learning.md) – Ober (2008). Die athenische Demokratie war erfolgreich, weil ihre Institutionen das verstreute Wissen der Bürger effizient für gemeinsame Entscheidungen nutzbar machten.
+- [Status in Classical Athens](./quellen/kamen-2013-status-in-classical-athens.md) – Kamen (2013). Die athenische Gesellschaft kannte statt dreier fester Statusgruppen ein komplexes, durchlässiges Spektrum von Rechtsstellungen, das die Ideologie verschleierte.
 
 **Frühmittelalter**
 
@@ -207,6 +215,12 @@ Verlinktes Wiki zur Weltgeschichte, gespeist aus [`daten.js`](../daten.js). Synt
 - [Christians and Jews in the Twelfth-Century Renaissance](./quellen/abulafia-2013-christians-and-jews-in-the-twelfth-century.md) – Abulafia & Abulafia (2013). Die geistige Erneuerung des 12. Jahrhunderts förderte zugleich die ideologische Ausgrenzung der Juden aus der christlichen Gesellschaft.
 - [Investiturverbot or definition of the canonical procedure for promoting bishops? The Gregorian turn of February 1075 and its consequences until 1122-3](./quellen/ronzani-2026-investiturverbot-or-definition-of-the-canonical.md) – Ronzani (2026). Der Investiturstreit war vor allem ein Streit um das kanonische Verfahren der Bischofserhebung, nicht die Folge eines förmlichen Investiturverbots von 1075.
 - [Women at Canossa. The role of royal and aristocratic women in the reconciliation between Pope Gregory VII and Henry IV of Germany](./quellen/creber-2018-women-at-canossa-the-role-of.md) – Creber (2018). Königliche und adlige Frauen waren als Vermittlerinnen zentral für die Versöhnung von Canossa und für die Politik des 11. Jahrhunderts.
+- [Institutions of Hanseatic Trade](./quellen/ewert-2016-institutions-of-hanseatic-trade.md) – Ewert & Selzer (2016). Die Stärke der Hanse lag in ihrem flexiblen, auf Vertrauen gegründeten Kaufmannsnetzwerk, das um 1500 jedoch an seine Grenzen stieß.
+- [The Hanseatic League and the Concept of Functional Overlapping Competing Jurisdictions](./quellen/fink-2012-the-hanseatic-league-and-the-concept.md) – Fink (2012). Die Hanse war kein Staat oder Bund mit Zwangsgewalt, sondern ein polyzentrisches Gefüge, dessen Zusammenhalt auf selbstdurchsetzenden Absprachen beruhte.
+- [Communication strategies in the area of the Hanseatic League: The approach by semi-communication](./quellen/braunmueller-1997-communication-strategies-in-the-area-of.md) – Braunmüller (1997). Im hansischen Handel mit Skandinavien verständigte man sich häufig ohne Übersetzung, indem Sprecher verwandter Sprachen einander in ihrer jeweiligen Muttersprache verstanden.
+- [The Commercial Revolution of the Middle Ages, 950–1350](./quellen/lopez-1976-the-commercial-revolution-of-the-middle.md) – Lopez (1976). Zwischen 950 und 1350 erlebte Europa eine kommerzielle Revolution, die Städte, Kaufleute und Handwerker zu Trägern wirtschaftlicher Entwicklung machte.
+- [Urban Life in the Middle Ages 1000-1450](./quellen/lilley-2002-urban-life-in-the-middle-ages.md) – Lilley (2002). Das städtische Leben war ein prägender Faktor für die Entstehung des mittelalterlichen Europas, geformt durch Herrschaft, Besitzverhältnisse und Stadtgestalt.
+- [Grainlands. The landscape of open fields in a European perspective](./quellen/renes-2010-grainlands-the-landscape-of-open-fields.md) – Renes (2010). Die Entstehung und Verbreitung der offenen Fluren lässt sich nur in europäischer Perspektive und im Zusammenhang mit Getreidemärkten angemessen erklären.
 
 **Spätmittelalter**
 
@@ -223,6 +237,9 @@ Verlinktes Wiki zur Weltgeschichte, gespeist aus [`daten.js`](../daten.js). Synt
 - [The Hundred Years War: England and France at War c.1300–c.1450](./quellen/allmand-1988-the-hundred-years-war-england-and.md) – Allmand (1988). Der Hundertjährige Krieg veränderte Staat, Steuerwesen und Gesellschaft in England und Frankreich und förderte nationales Bewusstsein.
 - [A Companion to the Hanseatic League](./quellen/harreld-2015-a-companion-to-the-hanseatic-league.md) – Harreld (2015). Die Hanse war ein weitgespanntes städtisches Handelsnetz, das die Wirtschaft Nordeuropas über Jahrhunderte prägte.
 - [Epidemics, Inequality, and Poverty in Preindustrial and Early Industrial Times](./quellen/alfani-2022-epidemics-inequality-and-poverty-in-preindustrial.md) – Alfani (2022). Ob Seuchen wie der Schwarze Tod Ungleichheit verringerten, hing entscheidend von den Institutionen der betroffenen Gesellschaften ab.
+- [The source of the Black Death in fourteenth-century central Eurasia](./quellen/spyrou-2022-the-source-of-the-black-death.md) – Spyrou u. a. (2022). Der Ursprung der zweiten Pestpandemie, die als Schwarzer Tod Europa erreichte, lag im frühen 14. Jahrhundert in Zentraleurasien.
+- [The Economic Impact of the Black Death](./quellen/jedwab-2022-the-economic-impact-of-the-black.md) – Jedwab u. a. (2022). Der Schwarze Tod hatte kurzfristig verheerende, langfristig aber regional sehr unterschiedliche und teils wachstumsfördernde wirtschaftliche Folgen.
+- [After the Black Death: labour legislation and attitudes towards labour in late‐medieval western Europe](./quellen/cohn-2006-after-the-black-death-labour-legislation.md) – Cohn (2006). Die Arbeitsgesetzgebung nach der Pest war weniger rationale Wirtschaftspolitik als Ausdruck sozialer Ängste der Obrigkeiten gegenüber den Unterschichten.
 
 **Frühe Neuzeit**
 
@@ -242,6 +259,11 @@ Verlinktes Wiki zur Weltgeschichte, gespeist aus [`daten.js`](../daten.js). Synt
 - [Enlightenment Salons: The Convergence of Female and Philosophic Ambitions](./quellen/goodman-1989-enlightenment-salons-the-convergence-of-female.md) – Goodman (1989). Die von Frauen geführten Salons waren eine zentrale Institution der französischen Aufklärung.
 - [The Peace of Westphalia as a Secular Constitution](./quellen/straumann-2008-the-peace-of-westphalia-as-a.md) – Straumann (2008). Der Westfälische Frieden war ein erfolgreiches Verfassungsexperiment, das religiöse Konflikte durch eine säkulare Rechtsordnung im Reich entschärfte.
 - [Religious toleration, the Peace of Westphalia and the German territorial estates](./quellen/asch-2000-religious-toleration-the-peace-of-westphalia.md) – Asch (2000). Der Westfälische Frieden schuf keine moderne Religionsfreiheit, sondern behinderte durch die Festschreibung konfessioneller Rechte die Privatisierung religiöser Unterschiede.
+- [The Economic Effects of the Protestant Reformation: Testing the Weber Hypothesis in the German Lands](./quellen/cantoni-2014-the-economic-effects-of-the-protestant.md) – Cantoni (2014). Für die deutschen Länder lässt sich die Weber-These eines wachstumsfördernden Protestantismus empirisch nicht bestätigen.
+- [Was There a “Reformation Doctrine of Justification”?](./quellen/fink-2010-was-there-a-reformation-doctrine-of.md) – Fink (2010). Eine einheitliche „reformatorische Rechtfertigungslehre“ ist ein Konstrukt; die Lehrbildung entstand erst schrittweise im Zuge der Konfessionalisierung.
+- [Earth system impacts of the European arrival and Great Dying in the Americas after 1492](./quellen/koch-2019-earth-system-impacts-of-the-european.md) – Koch u. a. (2019). Die demographische Katastrophe nach der europäischen Ankunft in Amerika war so gewaltig, dass sie über Wiederbewaldung messbar das globale Klima beeinflusste.
+- [The Rise of Europe: Atlantic Trade, Institutional Change, and Economic Growth](./quellen/acemoglu-2005-the-rise-of-europe-atlantic-trade.md) – Acemoğlu u. a. (2005). Atlantischer Fernhandel und Kolonialismus förderten den Aufstieg Westeuropas vor allem dort, wo sie Kaufleute stärkten und eigentumssichernde Institutionen hervorbrachten.
+- [The Long-Term Effects of Africa's Slave Trades](./quellen/nunn-2008-the-long-term-effects-of-africas-slave.md) – Nunn (2008). Ein Teil der heutigen Unterentwicklung Afrikas lässt sich ursächlich auf die frühneuzeitlichen Sklavenhandel zurückführen.
 
 **Zeitalter der Revolutionen**
 
@@ -266,6 +288,9 @@ Verlinktes Wiki zur Weltgeschichte, gespeist aus [`daten.js`](../daten.js). Synt
 - [Choosing Terror: Virtue, Friendship, and Authenticity in the French Revolution](./quellen/linton-2013-choosing-terror-virtue-friendship-and-authenticity.md) – Linton (2013). Der Terror unter den Revolutionsführern entsprang dem Zwang, persönliche Tugend und Authentizität zu beweisen, was in Kriegszeiten zur Selbstzerstörung der Jakobiner führte.
 - [The Terror of Natural Right: Republicanism, the Cult of Nature, and the French Revolution](./quellen/edelstein-2009-the-terror-of-natural-right-republicanism.md) – Edelstein (2009). Der Terror wurde wesentlich durch einen naturrechtlich begründeten Republikanismus legitimiert, der Gegner zu rechtlosen ‚Feinden der Menschheit‘ erklärte.
 - [The Coming of the Terror in the French Revolution](./quellen/tackett-2015-the-coming-of-the-terror-in.md) – Tackett (2015). Der Terror entstand weniger aus einer vorgefassten Ideologie als aus einer sich steigernden Atmosphäre von Misstrauen und Angst unter den Revolutionseliten.
+- [The Congress of Vienna and its Legacy: War and Great Power Diplomacy after Napoleon](./quellen/jarrett-2013-the-congress-of-vienna-and-its.md) – Jarrett (2013). Der Wiener Kongress und das anschließende Kongresssystem bildeten den ersten Versuch einer bewusst gestalteten internationalen Friedensordnung.
+- [A Priceless Grace? The Congress of Vienna of 1815, the Ottoman Empire and Historicising the Eastern Question](./quellen/ozavci-2021-a-priceless-grace-the-congress-of.md) – Ozavci (2021). Das Osmanische Reich blieb nicht einfach von der Wiener Ordnung ausgeschlossen, sondern entschied sich aus inneren und äußeren Gründen selbst gegen eine Einbindung.
+- [Power, Humanitarianism and the Global Liberal Order: Abolition and the Barbary Corsairs in the Vienna Congress System](./quellen/vick-2017-power-humanitarianism-and-the-global-liberal.md) – Vick (2017). Das Wiener Kongresssystem war auch ein Ort, an dem humanitäre Normen und eine liberale globale Ordnung über Europa hinaus entwickelt wurden.
 
 **Zeitalter der Weltkriege**
 
@@ -316,6 +341,8 @@ Verlinktes Wiki zur Weltgeschichte, gespeist aus [`daten.js`](../daten.js). Synt
 - [1989: A Global History of Eastern Europe](./quellen/mark-2019-1989-a-global-history-of-eastern.md) – Mark u. a. (2019). 1989 war kein Eintritt Osteuropas in die Welt, sondern eine Weichenstellung lokaler Eliten innerhalb einer längst globalisierten Geschichte.
 - [The Collapse: The Accidental Opening of the Berlin Wall](./quellen/sarotte-2014-the-collapse-the-accidental-opening-of.md) – Sarotte (2014). Der Mauerfall war das Ergebnis von Pannen und Zufällen im SED-Apparat, zusammen mit dem Mut der Bevölkerung, nicht einer geplanten Entscheidung.
 - [Europe since 1989: A History](./quellen/ther-2016-europe-since-1989-a-history.md) – Ther & Hughes-Kreutzmüller (2016). Die neoliberale Transformation nach 1989 prägte ganz Europa; ihr Erfolg im Osten beruhte nicht auf der Schocktherapie, sondern auf Kräften von unten.
+- [The Tragedy of American Diplomacy? Rethinking the Marshall Plan](./quellen/cox-2005-the-tragedy-of-american-diplomacy-rethinking.md) – Cox & Kennedy-Pipe (2005). Der Marshallplan beschleunigte die Blockbildung, weil er Stalin zur Abschottung und Sowjetisierung Osteuropas veranlasste.
+- [Rethinking the Korean War: A New Diplomatic and Strategic History](./quellen/stueck-2002-rethinking-the-korean-war-a-new.md) – Stueck (2002). Der Koreakrieg wuchs aus dem Kalten Krieg hervor, verschärfte ihn durch Militarisierung und zementierte die Teilung der Welt in Blöcke.
 
 **Zeitgeschichte seit 1991**
 
@@ -334,6 +361,9 @@ Verlinktes Wiki zur Weltgeschichte, gespeist aus [`daten.js`](../daten.js). Synt
 - [Bound to Fail: The Rise and Fall of the Liberal International Order](./quellen/mearsheimer-2019-bound-to-fail-the-rise-and.md) – Mearsheimer (2019). Eine liberale Weltordnung ist nur unter Unipolarität möglich; die neue multipolare Welt wird von realistischen Ordnungen und der Sicherheitskonkurrenz zwischen China und den USA geprägt.
 - [The New Intergovernmentalism: E uropean Integration in the Post‐Maastricht Era](./quellen/bickerton-2014-the-new-intergovernmentalism-e-uropean-integration.md) – Bickerton u. a. (2014). Seit Maastricht vertiefen die Mitgliedstaaten die Integration vor allem über zwischenstaatliche Koordination statt über neue supranationale Kompetenzen.
 - [Europe's Crisis of Legitimacy: Governing by Rules and Ruling by Numbers in the Eurozone](./quellen/schmidt-2020-europes-crisis-of-legitimacy-governing-by.md) – Schmidt (2020). Die regelgebundene Krisenpolitik in der Eurozone untergrub die Legitimität der EU, weil sie weder wirksam noch demokratisch noch transparent war.
+- [Global Income Distribution: From the Fall of the Berlin Wall to the Great Recession](./quellen/lakner-2015-global-income-distribution-from-the-fall.md) – Lakner & Milanovic (2015). Die Globalisierung nach 1989 begünstigte vor allem die aufstrebenden Mittelschichten Asiens und die globalen Spitzenverdiener, während die unteren Mittelschichten reicher Länder zurückfielen.
+- [The China Syndrome: Local Labor Market Effects of Import Competition in the United States](./quellen/autor-2013-the-china-syndrome-local-labor-market.md) – Autor u. a. (2013). Der Aufstieg Chinas als Exportmacht verursachte in den USA regional konzentrierte, erhebliche Arbeitsmarktverluste und widerlegt die Annahme, Handelsgewinne kämen allen zugute.
+- [The Digital Divide as a Complex and Dynamic Phenomenon](./quellen/van-2003-the-digital-divide-as-a-complex.md) – van Dijk & Hacker (2003). Die digitale Spaltung verschiebt sich vom bloßen Zugang zu Geräten hin zu dauerhaften Unterschieden in Kompetenzen und Nutzung.
 
 ## Sonstige Seiten
 

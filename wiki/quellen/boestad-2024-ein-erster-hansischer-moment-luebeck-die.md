@@ -42,6 +42,9 @@ Fachstudie von Boestad aus dem Jahr 2024, erschienen in *Hansische Geschichtsbl�
 - Weitere Studie zur Epoche: [The Hundred Years War: England and France at War c.1300–c.1450](./allmand-1988-the-hundred-years-war-england-and.md)
 - Weitere Studie zur Epoche: [A Companion to the Hanseatic League](./harreld-2015-a-companion-to-the-hanseatic-league.md)
 - Weitere Studie zur Epoche: [Epidemics, Inequality, and Poverty in Preindustrial and Early Industrial Times](./alfani-2022-epidemics-inequality-and-poverty-in-preindustrial.md)
+- Weitere Studie zur Epoche: [The source of the Black Death in fourteenth-century central Eurasia](./spyrou-2022-the-source-of-the-black-death.md)
+- Weitere Studie zur Epoche: [The Economic Impact of the Black Death](./jedwab-2022-the-economic-impact-of-the-black.md)
+- Weitere Studie zur Epoche: [After the Black Death: labour legislation and attitudes towards labour in late‐medieval western Europe](./cohn-2006-after-the-black-death-labour-legislation.md)
 
 ## Offene Fragen
 

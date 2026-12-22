@@ -12,6 +12,10 @@ Die Finanzkrise ab 2007/08 begann mit dem Zusammenbruch des US-Immobilienmarkts 
 
 Zu den großen Fragen der Gegenwart gehört der Klimawandel: Die Erwärmung der Erde durch Treibhausgase aus Kohle, Öl und Gas ist wissenschaftlich gut belegt. Mit dem Pariser Abkommen von 2015 vereinbarten fast alle Staaten, die Erwärmung auf deutlich unter zwei Grad zu begrenzen; die Umsetzung bleibt umstritten. Daneben verändern künstliche Intelligenz und die Macht großer Digitalkonzerne Wirtschaft und Öffentlichkeit.
 
+Zwischen 1988 und 2008 verschob sich die weltweite Einkommensverteilung: Durch den Aufstieg Chinas entstand eine globale Mittelklasse; die größten Gewinner waren Menschen um den Median und das oberste Prozent, die schwächsten Zuwächse hatten Unter- und Mittelschichten reicher Länder ([Lakner & Milanovic 2015](https://doi.org/10.1093/wber/lhv039 "Global Income Distribution: From the Fall of the Berlin Wall to the Great Recession")). In den USA führte die chinesische Importkonkurrenz zu Arbeitslosigkeit und niedrigeren Löhnen und erklärt ein Viertel des Rückgangs der Industriebeschäftigung ([Autor u. a. 2013](https://doi.org/10.1257/aer.103.6.2121 "The China Syndrome: Local Labor Market Effects of Import Competition in the United States")).
+
+Die digitale Revolution schuf neue Ungleichheiten. Die Kluft beim Besitz von Geräten dürfte sich schließen, die Unterschiede bei Kompetenzen und Nutzung werden dagegen eher wachsen ([van Dijk & Hacker 2003](https://doi.org/10.1080/01972240309487 "The Digital Divide as a Complex and Dynamic Phenomenon")).
+
 ## Widerlegt & umstritten
 
 - ~~Vom Freihandel profitieren alle.~~  
@@ -21,7 +25,7 @@ Zu den großen Fragen der Gegenwart gehört der Klimawandel: Die Erwärmung der 
 
 ## Belege
 
-[Autor 2016](https://consensus.app/papers/details/w:259a8962-e8ba-40db-99b7-ac9349c7567b/ "The China Shock: Learning from Labor-Market Adjustment to Large Changes in Trade") · [Colantone 2018](https://consensus.app/papers/details/w:65b97586-9a66-4920-9c00-a994ade8d547/ "The Trade Origins of Economic Nationalism: Import Competition and Voting Behavior in Western Europe") · [Lorenz-Spreen 2022](https://consensus.app/papers/details/w:f5e627f3-a238-4b91-ae85-86463186803b/ "A systematic review of worldwide causal and correlational evidence on digital media and democracy")
+[Autor 2016](https://consensus.app/papers/details/w:259a8962-e8ba-40db-99b7-ac9349c7567b/ "The China Shock: Learning from Labor-Market Adjustment to Large Changes in Trade") · [Colantone 2018](https://consensus.app/papers/details/w:65b97586-9a66-4920-9c00-a994ade8d547/ "The Trade Origins of Economic Nationalism: Import Competition and Voting Behavior in Western Europe") · [Lorenz-Spreen 2022](https://consensus.app/papers/details/w:f5e627f3-a238-4b91-ae85-86463186803b/ "A systematic review of worldwide causal and correlational evidence on digital media and democracy") · [Lakner & Milanovic 2015](https://doi.org/10.1093/wber/lhv039 "Global Income Distribution: From the Fall of the Berlin Wall to the Great Recession") · [Autor u. a. 2013](https://doi.org/10.1257/aer.103.6.2121 "The China Syndrome: Local Labor Market Effects of Import Competition in the United States") · [van Dijk & Hacker 2003](https://doi.org/10.1080/01972240309487 "The Digital Divide as a Complex and Dynamic Phenomenon")
 
 ---
 

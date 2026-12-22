@@ -43,6 +43,9 @@ Fachstudie von Rodrik aus dem Jahr 2021, erschienen in *Annual Review of Economi
 - Weitere Studie zur Epoche: [Bound to Fail: The Rise and Fall of the Liberal International Order](./mearsheimer-2019-bound-to-fail-the-rise-and.md)
 - Weitere Studie zur Epoche: [The New Intergovernmentalism: E uropean Integration in the Post‐Maastricht Era](./bickerton-2014-the-new-intergovernmentalism-e-uropean-integration.md)
 - Weitere Studie zur Epoche: [Europe's Crisis of Legitimacy: Governing by Rules and Ruling by Numbers in the Eurozone](./schmidt-2020-europes-crisis-of-legitimacy-governing-by.md)
+- Weitere Studie zur Epoche: [Global Income Distribution: From the Fall of the Berlin Wall to the Great Recession](./lakner-2015-global-income-distribution-from-the-fall.md)
+- Weitere Studie zur Epoche: [The China Syndrome: Local Labor Market Effects of Import Competition in the United States](./autor-2013-the-china-syndrome-local-labor-market.md)
+- Weitere Studie zur Epoche: [The Digital Divide as a Complex and Dynamic Phenomenon](./van-2003-the-digital-divide-as-a-complex.md)
 
 ## Offene Fragen
 

@@ -50,6 +50,8 @@ Fachstudie von Mark u. a. aus dem Jahr 2019, erschienen in *Cambridge University
 - Weitere Studie zur Epoche: [From Empire to Exile: History and Memory Within the Pied-Noir and Harki Communities, 1962-2012](./eldridge-2016-from-empire-to-exile-history-and.md)
 - Weitere Studie zur Epoche: [The Collapse: The Accidental Opening of the Berlin Wall](./sarotte-2014-the-collapse-the-accidental-opening-of.md)
 - Weitere Studie zur Epoche: [Europe since 1989: A History](./ther-2016-europe-since-1989-a-history.md)
+- Weitere Studie zur Epoche: [The Tragedy of American Diplomacy? Rethinking the Marshall Plan](./cox-2005-the-tragedy-of-american-diplomacy-rethinking.md)
+- Weitere Studie zur Epoche: [Rethinking the Korean War: A New Diplomatic and Strategic History](./stueck-2002-rethinking-the-korean-war-a-new.md)
 
 ## Offene Fragen
 

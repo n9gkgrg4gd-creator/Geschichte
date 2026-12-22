@@ -2,7 +2,7 @@
 
 Ein wachsendes Gedächtnis der Weltgeschichte: eine Wissensdatenbank, gegliedert nach **Epochen**, **Ländern**, **politischer Geschichte** und **Biografien**. Alle Bereiche sind miteinander verknüpft und mit Fachliteratur belegt.
 
-**Stand:** 11 Epochen · 47 Kapitel (10.483 Wörter) · 14 Länder · 8 Themen · 30 Biografien · 802 Studien
+**Stand:** 11 Epochen · 47 Kapitel (11.486 Wörter) · 14 Länder · 8 Themen · 30 Biografien · 832 Studien
 
 - **Webseite:** `index.html` im Browser öffnen – vier Bereiche, gemeinsame Suche und Filter.
 - **Markdown:** je Eintrag eine Seite in [`epochen/`](epochen/), [`kapitel/`](kapitel/), [`laender/`](laender/), [`politik/`](politik/) und [`biografien/`](biografien/).

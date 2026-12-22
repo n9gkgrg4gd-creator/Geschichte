@@ -46,6 +46,11 @@ Fachstudie von Zonneveld u. a. aus dem Jahr 2024, erschienen in *Science Advance
 - Weitere Studie zur Epoche: [Creolizing the Roman Provinces](./webster-2001-creolizing-the-roman-provinces.md)
 - Weitere Studie zur Epoche: [Lead pollution recorded in Greenland ice indicates European emissions tracked plagues, wars, and imperial expansion during antiquity](./mcconnell-2018-lead-pollution-recorded-in-greenland-ice.md)
 - Weitere Studie zur Epoche: [Peasants, Citizens and Soldiers: Studies in the Demographic History of Roman Italy 225 BC–AD 100](./de-2012-peasants-citizens-and-soldiers-studies-in.md)
+- Weitere Studie zur Epoche: [In the Path of Conquest: Resistance to Alexander the Great](./heckel-2020-in-the-path-of-conquest-resistance.md)
+- Weitere Studie zur Epoche: [City and Empire in the Age of the Successors: Urbanization and Social Response in the Making of the Hellenistic Kingdoms](./boehm-2018-city-and-empire-in-the-age.md)
+- Weitere Studie zur Epoche: [Social Unrest and Ethnic Coexistence in Ptolemaic Egypt and the Seleucid Empire](./fischer-bovet-2015-social-unrest-and-ethnic-coexistence-in.md)
+- Weitere Studie zur Epoche: [Democracy and Knowledge: Innovation and Learning in Classical Athens](./ober-2008-democracy-and-knowledge-innovation-and-learning.md)
+- Weitere Studie zur Epoche: [Status in Classical Athens](./kamen-2013-status-in-classical-athens.md)
 
 > [!contradiction] Gegenposition zu [Plagues, climate change, and the end of an empire: A response to Kyle Harper’s The Fate of Rome](./haldon-2018-plagues-climate-change-and-the-end.md) – Thema: Rolle von Klima und Seuchen beim Untergang Roms („Kritische Gegenstimme: Klima und Seuchen allein erklären den Untergang Roms nicht“). Die Wissensdatenbank nennt beide Positionen; das Wiki entscheidet den Streit nicht.
 

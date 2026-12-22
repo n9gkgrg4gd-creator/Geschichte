@@ -44,6 +44,11 @@ Fachstudie von Melton aus dem Jahr 2001, erschienen in *Cambridge University Pre
 - Weitere Studie zur Epoche: [Enlightenment Salons: The Convergence of Female and Philosophic Ambitions](./goodman-1989-enlightenment-salons-the-convergence-of-female.md)
 - Weitere Studie zur Epoche: [The Peace of Westphalia as a Secular Constitution](./straumann-2008-the-peace-of-westphalia-as-a.md)
 - Weitere Studie zur Epoche: [Religious toleration, the Peace of Westphalia and the German territorial estates](./asch-2000-religious-toleration-the-peace-of-westphalia.md)
+- Weitere Studie zur Epoche: [The Economic Effects of the Protestant Reformation: Testing the Weber Hypothesis in the German Lands](./cantoni-2014-the-economic-effects-of-the-protestant.md)
+- Weitere Studie zur Epoche: [Was There a “Reformation Doctrine of Justification”?](./fink-2010-was-there-a-reformation-doctrine-of.md)
+- Weitere Studie zur Epoche: [Earth system impacts of the European arrival and Great Dying in the Americas after 1492](./koch-2019-earth-system-impacts-of-the-european.md)
+- Weitere Studie zur Epoche: [The Rise of Europe: Atlantic Trade, Institutional Change, and Economic Growth](./acemoglu-2005-the-rise-of-europe-atlantic-trade.md)
+- Weitere Studie zur Epoche: [The Long-Term Effects of Africa's Slave Trades](./nunn-2008-the-long-term-effects-of-africas-slave.md)
 
 ## Offene Fragen
 
