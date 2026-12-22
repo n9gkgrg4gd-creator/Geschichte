@@ -19,13 +19,15 @@ var KAPITEL = [
   t: [
     "Nach dem Ende der letzten Eiszeit begannen Menschen im Fruchtbaren Halbmond, wilde Getreide wie Emmer und Gerste anzubauen und Schafe, Ziegen und Rinder zu halten. Diese Neolithische Revolution vollzog sich nicht über Nacht, sondern über Jahrtausende, und sie geschah unabhängig voneinander an mehreren Orten der Welt, etwa auch in China, Mittelamerika und Neuguinea.",
     "Die Sesshaftigkeit veränderte alles: Es entstanden Dörfer, Vorräte und Besitz, Keramik und geschliffene Steinbeile. Göbekli Tepe in Anatolien zeigt, dass Menschen schon vor dem Ackerbau gewaltige Kultanlagen errichteten – vielleicht war gemeinsames Ritual sogar ein Antrieb für die neue Lebensweise.",
-    "Nach Mitteleuropa kam die bäuerliche Lebensweise um 5500 v. Chr. mit den Bandkeramikern. Erbgutanalysen zeigen, dass sie überwiegend von Bauern aus Anatolien abstammten, die sich mit den einheimischen Jägern und Sammlern nur langsam vermischten. Um 2500 v. Chr. brachten Einwanderer aus der Steppe ein weiteres Erbe – möglicherweise auch indoeuropäische Sprachen."
+    "Nach Mitteleuropa kam die bäuerliche Lebensweise um 5500 v. Chr. mit den Bandkeramikern. Erbgutanalysen zeigen, dass sie überwiegend von Bauern aus Anatolien abstammten, die sich mit den einheimischen Jägern und Sammlern nur langsam vermischten. Um 2500 v. Chr. brachten Einwanderer aus der Steppe ein weiteres Erbe – möglicherweise auch indoeuropäische Sprachen.",
+    "Die Landwirtschaft entstand nicht in einem einzigen Kerngebiet. Im Fruchtbaren Halbmond wurden Pflanzen und Tiere etwa gleichzeitig und an vielen Orten domestiziert, teils mehrfach bei derselben Art; ihre Bewirtschaftung reicht mindestens 11.500 Jahre zurück [[Zeder 2011]]. Alte DNA zeigt, dass die frühen Bauern Europas direkt von neolithischen Bauern der Ägäis und Anatoliens abstammen [[Hofmanová u. a. 2016]].",
+    "Der Ackerbau brachte kein stetiges Wachstum: In Mittel- und Nordwesteuropa folgte auf einen Bevölkerungsboom nach seiner Einführung jeweils ein regionaler Zusammenbruch, ohne dass ein Zusammenhang mit dem Klima nachweisbar ist [[Shennan u. a. 2013]]."
   ],
   k: [
     ["Mit dem Ackerbau wurde das Leben besser.", "Frühe Bauern waren oft kleiner und kränker als Jäger und Sammler: einseitige Ernährung, mehr harte Arbeit und Seuchen durch dichtes Zusammenleben. Der Vorteil lag in der größeren Zahl der Menschen, nicht im besseren Leben des Einzelnen."],
     ["Die Landwirtschaft verbreitete sich, weil Jäger und Sammler sie übernahmen.", "In Europa breitete sie sich vor allem durch zuwandernde Bauern aus, wie alte DNA belegt; die einheimischen Gruppen wurden erst allmählich einbezogen."]
   ],
-  q: ["Lazaridis 2016", "Marchi 2022", "Matranga 2024", "Haak 2015"] },
+  q: ["Lazaridis 2016", "Marchi 2022", "Matranga 2024", "Haak 2015", "Zeder 2011", "Hofmanová u. a. 2016", "Shennan u. a. 2013"] },
 { id: "metallzeiten", ue: "urgeschichte", n: "Kupfer-, Bronze- und Eisenzeit in Europa", d: "ca. 4500 v. Chr. – Christi Geburt",
   t: [
     "Mit der Verarbeitung von Kupfer begann in Europa eine neue Zeit. Die Gletschermumie Ötzi trug um 3300 v. Chr. ein Beil mit Kupferklinge. Ab etwa 2200 v. Chr. setzte sich Bronze durch, eine Legierung aus Kupfer und Zinn. Da Zinn selten war, entstanden weitreichende Handelsnetze, und mit ihnen eine Oberschicht, die Metall und Handel kontrollierte – sichtbar in reich ausgestatteten Fürstengräbern.",
@@ -51,13 +53,15 @@ var KAPITEL = [
   t: [
     "Die jährliche Nilflut brachte fruchtbaren Schlamm und machte Ägypten zum Getreidespeicher der Antike. Um 3100 v. Chr. wurde das Land unter einem König geeint; der Pharao galt als Garant der göttlichen Weltordnung (Maat). Die Geschichte gliedert man in das Alte, Mittlere und Neue Reich, getrennt von Zwischenzeiten mit zerfallender Zentralmacht.",
     "Im Alten Reich entstanden die Pyramiden von Gizeh, im Neuen Reich herrschten Pharaonen wie Hatschepsut, Echnaton und Ramses II. über ein Reich, das bis nach Syrien und Nubien reichte. Schreiber, Priester und Beamte trugen den Staat; Hieroglyphen, später die vereinfachte hieratische und demotische Schrift, hielten Wissen fest.",
-    "Nach Perserherrschaft und der Eroberung durch Alexander regierten die griechischen Ptolemäer. Mit dem Tod Kleopatras VII. wurde Ägypten 30 v. Chr. römisch. Die Hieroglyphen konnten erst 1822 durch Jean-François Champollion mithilfe des Steins von Rosette wieder entziffert werden."
+    "Nach Perserherrschaft und der Eroberung durch Alexander regierten die griechischen Ptolemäer. Mit dem Tod Kleopatras VII. wurde Ägypten 30 v. Chr. römisch. Die Hieroglyphen konnten erst 1822 durch Jean-François Champollion mithilfe des Steins von Rosette wieder entziffert werden.",
+    "Die Entstehung des ägyptischen Staates verlief nicht geradlinig. Neue Grabungen im Sudan und im Nildelta zeigen eine „synkopierte“ Entwicklung mit Phasen politischen Experimentierens zwischen etwa 4500 und 3000 v. Chr. [[Stevenson 2016]]. Eine Radiokarbon-Chronologie aus 211 Messungen datiert den Beginn des Neuen Reiches auf 1570 bis 1544 v. Chr. und die Regierung Djosers auf 2691 bis 2625 v. Chr., früher als manche historischen Schätzungen [[Bronk Ramsey u. a. 2010]].",
+    "Juan Carlos Moreno García widerspricht dem Bild eines stabilen, konservativen und einzigartigen Pharaonenstaates: Ägypten glich anderen Gesellschaften der Bronze- und Eisenzeit, und die Macht des Königs war durch Provinzpotentaten und wohlhabende Nicht-Eliten begrenzt [[Moreno García 2020]]."
   ],
   k: [
     ["Die Pyramiden wurden von Sklaven gebaut.", "Ausgrabungen von Arbeitersiedlungen und Gräbern in Gizeh zeigen organisierte, versorgte Arbeitertrupps, die ehrenvoll bestattet wurden. Viele leisteten wohl Dienstpflicht, aber sie waren keine Sklaven im heutigen Sinn."],
     ["Ägypten war ein Jahrtausende lang unveränderter Staat.", "Staatlichkeit schwankte stark zwischen Zentralreich, Teilreichen und Fremdherrschaft; Kontrolle über Handel und Güterströme war entscheidend."]
   ],
-  q: ["Moreno García 2023"] },
+  q: ["Moreno García 2023", "Stevenson 2016", "Bronk Ramsey u. a. 2010", "Moreno García 2020"] },
 { id: "bronzezeit-kollaps", ue: "hochkulturen", n: "Der Zusammenbruch um 1200 v. Chr.", d: "ca. 1250 – 1100 v. Chr.",
   t: [
     "In der späten Bronzezeit war der östliche Mittelmeerraum eng vernetzt: Ägypten, das Hethiterreich, Babylon, Assyrien, die mykenischen Paläste Griechenlands und Handelsstädte wie Ugarit tauschten Gesandte, Geschenke, Kupfer und Zinn. Innerhalb weniger Jahrzehnte um 1200 v. Chr. brach dieses System weitgehend zusammen. Das Hethiterreich verschwand, Ugarit wurde zerstört, die mykenischen Paläste gingen unter, Ägypten wehrte sich nur mühsam gegen die „Seevölker“.",
@@ -101,35 +105,41 @@ var KAPITEL = [
 { id: "kaiserzeit", ue: "antike", n: "Die Römische Kaiserzeit", d: "27 v. Chr. – 284 n. Chr.",
   t: [
     "Augustus wahrte die Formen der Republik, hielt aber die entscheidende Macht über Heer, Provinzen und Finanzen in seiner Hand. Unter ihm und seinen Nachfolgern erlebte das Reich rund zwei Jahrhunderte relativen Friedens, die Pax Romana. Straßen, Städte mit Bädern, Amphitheatern und Wasserleitungen, ein einheitliches Münz- und Rechtssystem verbanden Britannien und Syrien, Nordafrika und den Rhein.",
-    "Im 2. Jahrhundert erreichte das Reich unter Trajan seine größte Ausdehnung. 212 erhielten fast alle freien Bewohner das Bürgerrecht. Doch Seuchen wie die Antoninische Pest, Druck an den Grenzen und rasch wechselnde Soldatenkaiser stürzten das Reich im 3. Jahrhundert in eine tiefe Krise. Klimadaten zeigen, dass die günstigen Bedingungen der frühen Kaiserzeit zu dieser Zeit endeten."
+    "Im 2. Jahrhundert erreichte das Reich unter Trajan seine größte Ausdehnung. 212 erhielten fast alle freien Bewohner das Bürgerrecht. Doch Seuchen wie die Antoninische Pest, Druck an den Grenzen und rasch wechselnde Soldatenkaiser stürzten das Reich im 3. Jahrhundert in eine tiefe Krise. Klimadaten zeigen, dass die günstigen Bedingungen der frühen Kaiserzeit zu dieser Zeit endeten.",
+    "Im Prinzipat erreichte das Reich seine größte Ausdehnung. Peter Garnsey und Richard Saller fragen, wie das riesige Gebiet trotz großer Ungleichheit und hoher Sterblichkeit zusammengehalten wurde und wie weit sich Roms Untertanen seiner Herrschaft widersetzten [[Garnsey & Saller 2014]]. Das Konzept der „Romanisierung“ beschreibt nach Jane Webster gut, wie Provinzeliten römische Symbole übernahmen, nicht aber die Mehrheit der Bevölkerung; sie spricht von „Kreolisierung“, bei der Identitäten nach der Eroberung „von unten“ ausgehandelt wurden [[Webster 2001]].",
+    "Die Wirtschaft der Kaiserzeit lässt sich sogar im Grönlandeis ablesen: Die europäischen Bleiemissionen aus dem Silberbergbau erreichten unter dem Römischen Reich ihr Maximum und brachen zeitgleich mit zwei großen Seuchen im 2. und 3. Jahrhundert ein; zugleich sank der Silbergehalt der Münzen [[McConnell u. a. 2018]]."
   ],
   k: [
     ["Die Römer waren dekadent und verfielen moralisch.", "Diese Deutung stammt aus der antiken Moralkritik und wurde lange übernommen; heute erklärt die Forschung Krisen mit Militär, Finanzen, Seuchen, Klima und Grenzdruck."]
   ],
-  q: ["McCormick 2012", "Zonneveld 2024"] },
+  q: ["McCormick 2012", "Zonneveld 2024", "Garnsey & Saller 2014", "Webster 2001", "McConnell u. a. 2018"] },
 { id: "spaetantike", ue: "antike", n: "Spätantike und Völkerwanderung", d: "284 – ca. 600",
   t: [
     "Diokletian und Konstantin stabilisierten das Reich durch Reformen: mehr Kaiser zugleich, eine größere Verwaltung, neue Steuern, ein neues Hauptstadtzentrum in Konstantinopel. Das Christentum wurde vom verfolgten Glauben zur Staatsreligion.",
     "Ab 375 drangen Goten, Vandalen, Franken und andere Gruppen ins Reich ein, oft als Verbündete, die Land und Sold verlangten. 410 plünderten Westgoten Rom, 476 setzte der Heerführer Odoaker den letzten weströmischen Kaiser ab. Im Osten bestand das Reich als Byzanz fast tausend Jahre weiter.",
-    "Ob Westrom „unterging“ oder sich in eine neue Welt germanischer Königreiche „verwandelte“, ist eine der großen Debatten der Geschichtswissenschaft. Neuere Forschung nimmt Klima und Seuchen hinzu, warnt aber davor, sie als alleinige Ursache zu sehen."
+    "Ob Westrom „unterging“ oder sich in eine neue Welt germanischer Königreiche „verwandelte“, ist eine der großen Debatten der Geschichtswissenschaft. Neuere Forschung nimmt Klima und Seuchen hinzu, warnt aber davor, sie als alleinige Ursache zu sehen.",
+    "Wie Rom unterging, ist eine der großen Forschungsdebatten. Walter Pohl unterscheidet drei Positionen: Das Paradigma der „Transformation der römischen Welt“ betont die lange Integration der Barbaren in Heer und Provinzen; eine „hyper-romanistische“ Sicht, vertreten von Walter Goffart, bestreitet die Bedeutung barbarischer Ethnizität; Peter Heather und Bryan Ward-Perkins vertreten dagegen eine neue Katastrophenthese, nach der barbarische Siege das „Ende der Zivilisation“ brachten [[Pohl 2008]]. Guy Halsall verbindet historische und archäologische Quellen und zeigt, dass das Reich und seine Nachbarn untrennbar verflochten waren; neue Königreiche konnten nur mit der aktiven Beteiligung lokaler Gemeinschaften entstehen [[Halsall 2007]].",
+    "Auch die Justinianische Pest (ca. 541–750) gilt oft als Wendepunkt mit zig Millionen Toten. Eine interdisziplinäre Prüfung von Gesetzen, Münzen, Papyri, Pollen, alter DNA und Gräbern findet dafür jedoch keine klaren Belege; die Daten deuten eher auf Kontinuität über die Pestzeit hinweg [[Mordechai u. a. 2019]]."
   ],
   k: [
     ["Rom fiel 476 plötzlich.", "476 ist ein symbolisches Datum. Für die Zeitgenossen änderte sich wenig; der Wandel vollzog sich über Generationen, und römische Verwaltung, Recht und Kirche bestanden fort."],
     ["Klima und Pest haben Rom zu Fall gebracht.", "Klimaveränderungen und Seuchen waren wichtige Faktoren, doch Kritiker betonen, dass Quellen und Klimadaten oft überinterpretiert werden; politische und militärische Ursachen bleiben zentral."]
   ],
-  q: ["Haldon 2018", "McCormick 2012"] },
+  q: ["Haldon 2018", "McCormick 2012", "Pohl 2008", "Halsall 2007", "Mordechai u. a. 2019"] },
 // ---------- Frühmittelalter ----------
 { id: "frankenreich", ue: "fruehmittelalter", n: "Merowinger und Karolinger", d: "ca. 480 – 911",
   t: [
     "Unter den Merowingern, allen voran Chlodwig, wurden die Franken zur stärksten Macht im westlichen Europa. Mit seiner Taufe auf den katholischen Glauben gewann Chlodwig die Unterstützung der romanischen Bevölkerung und der Bischöfe. Später lag die tatsächliche Macht bei den Hausmeiern; einer von ihnen, Pippin, ließ sich 751 mit päpstlicher Zustimmung zum König erheben.",
     "Sein Sohn Karl der Große dehnte das Reich durch Kriege gegen Sachsen, Langobarden und Awaren aus und wurde 800 in Rom zum Kaiser gekrönt. Er regierte über Grafen und Königsboten, förderte Kirche und Klosterschulen und ließ Texte sammeln und abschreiben – die neue Schrift, die karolingische Minuskel, liegt unseren heutigen Kleinbuchstaben zugrunde.",
-    "Unter Karls Enkeln zerfiel das Reich. Aus dem Westteil entstand Frankreich, aus dem Ostteil das spätere Heilige Römische Reich."
+    "Unter Karls Enkeln zerfiel das Reich. Aus dem Westteil entstand Frankreich, aus dem Ostteil das spätere Heilige Römische Reich.",
+    "Das Bild der „barbarischen“ Merowinger ist überholt. Yitzhak Hen zeigt, dass das merowingische Gallien eine eindeutig christliche Gesellschaft war, die in Normen und Kultur die römische Zivilisation fortsetzte [[Hen 1995]]. Das negative Bild stammt von Autoren am karolingischen Hof, die die Vorgänger bewusst als unfähig darstellten, um die eigene Dynastie zu verherrlichen [[Bouchard 2006]].",
+    "Karl der Große zwang den eroberten Gebieten kein fertiges Herrschaftsmodell auf, sondern lernte von ihnen; die Grundprobleme seines Reiches waren die Delegation von Macht und der Umgang mit Vielfalt [[Davis 2015]]."
   ],
   k: [
     ["Karl der Große war der „Vater Europas“ mit einem Plan für Europa.", "Das Bild ist eine spätere, oft politische Deutung. Karls Reich war ein christliches Herrschaftsgebiet, das aus Eroberungen erwuchs und flexibel, nach den Verhältnissen der einzelnen Regionen, regiert wurde."],
     ["Im Frühmittelalter ging das antike Wissen verloren.", "Klöster und Hofschulen bewahrten und kopierten viele antike Texte; die meisten erhaltenen Werke lateinischer Klassiker verdanken wir karolingischen Abschriften."]
   ],
-  q: ["McKitterick 2008", "Davis 2015", "Fried 2013"] },
+  q: ["McKitterick 2008", "Davis 2015", "Fried 2013", "Hen 1995", "Bouchard 2006"] },
 { id: "islam-expansion", ue: "fruehmittelalter", n: "Aufstieg des Islam und der Kalifate", d: "622 – ca. 1050",
   t: [
     "Nach Mohammeds Tod 632 eroberten arabische Heere in wenigen Jahrzehnten Syrien, Ägypten, Mesopotamien und das Perserreich, bis 711 auch Nordafrika und große Teile Spaniens. Die Kalifen der Umayyaden regierten von Damaskus aus, ab 750 die Abbasiden von Bagdad.",
@@ -147,13 +157,15 @@ var KAPITEL = [
     "Mit dem Überfall auf das Kloster Lindisfarne 793 beginnt die Wikingerzeit. Skandinavische Seefahrer plünderten Küsten und Flusstäler, sie handelten aber ebenso mit Pelzen, Sklaven und Silber, gründeten Städte wie Dublin und siedelten in England, der Normandie, auf Island und Grönland. Um das Jahr 1000 erreichten sie Nordamerika (L’Anse aux Meadows).",
     "Im Osten befuhren Waräger die russischen Flüsse bis Byzanz und Bagdad und trugen zur Entstehung der Kiewer Rus bei. Mit der Christianisierung Skandinaviens und der Bildung von Königreichen in Dänemark, Norwegen und Schweden endete die Wikingerzeit.",
     "Grundlage der Fahrten war das Langschiff: schmal, mit geringem Tiefgang, unter Segel und Rudern schnell und fähig, sowohl das offene Meer zu überqueren als auch Flüsse hinaufzufahren. 845 plünderten Wikinger Paris und Hamburg; in England eroberte das „Große Heer“ ab 865 weite Teile des Landes, in denen später das Danelag mit skandinavischem Recht galt. 911 überließ der westfränkische König dem Anführer Rollo das Gebiet um Rouen – der Ursprung der Normandie.",
-    "Die skandinavische Gesellschaft kannte freie Bauern, Häuptlinge und Unfreie. Auf dem Thing, der Versammlung freier Männer, wurde Recht gesprochen; Island richtete 930 mit dem Althing eine landesweite Versammlung ein. Runensteine, Schatzfunde mit arabischen Silbermünzen und Handelsorte wie Haithabu bei Schleswig oder Birka in Schweden zeigen weite Handelsnetze."
+    "Die skandinavische Gesellschaft kannte freie Bauern, Häuptlinge und Unfreie. Auf dem Thing, der Versammlung freier Männer, wurde Recht gesprochen; Island richtete 930 mit dem Althing eine landesweite Versammlung ein. Runensteine, Schatzfunde mit arabischen Silbermünzen und Handelsorte wie Haithabu bei Schleswig oder Birka in Schweden zeigen weite Handelsnetze.",
+    "Warum begann die Wikingerzeit? James Barrett hält keine der gängigen Einzelursachen für ausreichend und vermutet einen Überschuss junger Männer, die durch Beute ihre Heiratschancen verbessern wollten [[Barrett 2008]]. Wetzsteine aus Ribe zeigen, dass schon im 8. Jahrhundert ein Fernhandel mit Waren aus dem hohen Norden bestand; Bündnisse und Konflikte zwischen Händlern, Königen und Wikingern erklären, wo die Raubzüge stattfanden [[Baug u. a. 2018]].",
+    "Auch die ersten Städte Skandinaviens entstanden durch Kaufleute: Fernhändler förderten Proto-Städte eigener Art, sogenannte Knotenpunkte, weitgehend aus eigenem Antrieb [[Sindbæk 2007]]."
   ],
   k: [
     ["Wikinger trugen Hörnerhelme.", "Kein einziger Wikingerhelm mit Hörnern ist gefunden worden. Das Bild stammt aus dem 19. Jahrhundert, besonders aus Kostümen für Wagners „Ring des Nibelungen“ (1876)."],
     ["Die Wikinger waren ein einheitliches Volk von Kriegern.", "„Wiking“ bezeichnete eher eine Tätigkeit – die Fahrt auf Raub oder Handel – als ein Volk. Die meisten Skandinavier blieben Bauern, und neuere DNA-Studien zeigen, dass auch Menschen anderer Herkunft zu Wikingergruppen gehörten."]
   ],
-  q: [] },
+  q: ["Barrett 2008", "Baug u. a. 2018", "Sindbæk 2007"] },
 // ---------- Hochmittelalter ----------
 { id: "kaiser-papst", ue: "hochmittelalter", n: "Kaiser und Papst: Der Investiturstreit", d: "1075 – 1122",
   t: [
@@ -331,13 +343,15 @@ var KAPITEL = [
   t: [
     "Innerhalb weniger Monate nach 1933 beseitigten die Nationalsozialisten Grundrechte, Parteien, Gewerkschaften und freie Presse. Politische Gegner kamen in Konzentrationslager. Jüdinnen und Juden wurden durch Gesetze wie die Nürnberger Gesetze 1935 schrittweise entrechtet, ausgeplündert und bei den Novemberpogromen 1938 offen angegriffen.",
     "Mit dem Krieg im Osten ging das Regime zum Massenmord über. Einsatzgruppen erschossen ab 1941 Hunderttausende Juden; in Vernichtungslagern wie Auschwitz-Birkenau, Treblinka und Sobibor wurden Menschen industriell ermordet. Rund sechs Millionen europäische Juden fielen dem Holocaust zum Opfer, dazu Hunderttausende Sinti und Roma, Menschen mit Behinderungen, sowjetische Kriegsgefangene und viele andere.",
-    "Widerstand kam aus verschiedenen Richtungen – von Arbeitern, Kirchenleuten, Studierenden wie der Weißen Rose und Offizieren des 20. Juli 1944 –, blieb aber eine Minderheit."
+    "Widerstand kam aus verschiedenen Richtungen – von Arbeitern, Kirchenleuten, Studierenden wie der Weißen Rose und Offizieren des 20. Juli 1944 –, blieb aber eine Minderheit.",
+    "Was befähigte Millionen Deutsche, den Mord an den Juden zu begehen oder hinzunehmen? Thomas Kühne nennt neben Judenhass und Zwang den Wunsch nach einer geeinten „Volksgemeinschaft“: Die Nationalsozialisten nutzten Bedürfnisse nach Zugehörigkeit und Solidarität, um eine Täternation zu formen [[Kühne 2010]]. Das Bild einer sich vollständig „selbst überwachenden“ Gesellschaft relativiert Katrina Hubbard-Hall: Neben Denunzianten arbeitete die Gestapo regelmäßig mit bezahlten Informanten [[Hubbard-Hall 2009]].",
+    "Täter waren nicht nur Deutsche. Im Sommer 1941 ermordeten Einwohner des polnischen Städtchens Jedwabne 1.600 jüdische Nachbarn, bis auf sieben alle Juden des Ortes. Die deutsche Armee erzwang das Massaker nicht, und die Täter kannten ihre Opfer persönlich als Schulkameraden, Händler und Nachbarn [[Gross 2001]]."
   ],
   k: [
     ["Die Wannseekonferenz beschloss den Holocaust.", "Der Massenmord hatte 1942 längst begonnen. Die Konferenz diente der Koordination zwischen den Behörden; die Forschung verbindet sie mit einer Grundsatzentscheidung Hitlers im Dezember 1941."],
     ["Die Wehrmacht blieb „sauber“, nur SS und Polizei begingen die Verbrechen.", "Die Forschung hat die Beteiligung der Wehrmacht an Massenmorden, am Hungertod sowjetischer Kriegsgefangener und am Vernichtungskrieg umfassend belegt."]
   ],
-  q: ["Gerlach 1998", "Wolf 2015", "Kershaw 1998", "Longerich 2015"] },
+  q: ["Gerlach 1998", "Wolf 2015", "Kershaw 1998", "Longerich 2015", "Kühne 2010", "Hubbard-Hall 2009", "Gross 2001"] },
 { id: "zweiter-weltkrieg", ue: "weltkriege", n: "Der Zweite Weltkrieg", d: "1939 – 1945",
   t: [
     "Mit dem Überfall auf Polen am 1. September 1939 begann Deutschland den Zweiten Weltkrieg; die Sowjetunion besetzte nach dem Hitler-Stalin-Pakt Ostpolen. Nach schnellen Siegen über Polen, Dänemark, Norwegen, die Benelux-Staaten und Frankreich scheiterte Deutschland 1940 in der Luftschlacht um England.",
@@ -367,13 +381,15 @@ var KAPITEL = [
     "Die neuen Staaten suchten auf der Konferenz von Bandung 1955 einen eigenen Weg zwischen den Blöcken. Zugleich verflocht sich der Ost-West-Konflikt mit dem Nord-Süd-Gegensatz: Beide Supermächte umwarben die „Dritte Welt“ mit Hilfe und Waffen.",
     "In Asien hatte der Zweite Weltkrieg die Kolonialherrschaft erschüttert: Japan hatte Briten, Franzosen und Niederländer zeitweise vertrieben, und nach 1945 ließ sich die alte Ordnung nicht wiederherstellen. Die Teilung Britisch-Indiens 1947 in Indien und Pakistan war von Gewalt und Vertreibungen begleitet, bei denen Hunderttausende starben und Millionen Menschen flohen. In Vietnam besiegte die Viet Minh die französische Armee 1954 bei Điện Biên Phủ.",
     "In Afrika wurde Ghana 1957 unter Kwame Nkrumah als erste Kolonie südlich der Sahara unabhängig. Im Kongo führte der überstürzte Abzug Belgiens 1960 in eine Krise, in der Ministerpräsident Patrice Lumumba ermordet wurde. Portugal hielt seine Kolonien Angola und Mosambik in langen Kriegen bis 1974/75; erst die Nelkenrevolution in Lissabon beendete diese Herrschaft.",
-    "Die Grenzen der neuen Staaten folgten oft kolonialen Verwaltungsgrenzen. Wirtschaftlich blieben viele Länder von Rohstoffexporten abhängig – Kritiker sprachen von „Neokolonialismus“. 1960 erklärte die UN-Generalversammlung das Recht aller Völker auf Unabhängigkeit; mit den neuen Mitgliedern veränderten sich die Mehrheiten in den Vereinten Nationen grundlegend."
+    "Die Grenzen der neuen Staaten folgten oft kolonialen Verwaltungsgrenzen. Wirtschaftlich blieben viele Länder von Rohstoffexporten abhängig – Kritiker sprachen von „Neokolonialismus“. 1960 erklärte die UN-Generalversammlung das Recht aller Völker auf Unabhängigkeit; mit den neuen Mitgliedern veränderten sich die Mehrheiten in den Vereinten Nationen grundlegend.",
+    "Das Ende der Imperien war kein zwangsläufiger Übergang zu Nationalstaaten. Antikoloniale Politiker wie Nkrumah, Williams und Nyerere entwarfen Alternativen zur internationalen Hierarchie, etwa regionale Föderationen und eine Neue Weltwirtschaftsordnung [[Getachew 2019]]. Martin Thomas verknüpft die Dekolonisation mit der Beschleunigung der Globalisierung, mit Migration und neuen Bündnissen, aber auch mit Teilungen und Kriegen [[Thomas 2024]].",
+    "Eine Folge blieb lange verborgen: Weiße Siedler und Geschäftsleute zogen ihr Kapital in Steueroasen ab, die in den 1950er- und 1960er-Jahren expandierten und später Entwicklungsländern Steuereinnahmen entzogen [[Ogle 2020]]."
   ],
   k: [
     ["Die Kolonialmächte gaben ihre Kolonien freiwillig auf.", "Unabhängigkeit wurde meist durch Bewegungen in den Kolonien erkämpft, mal gewaltfrei wie in Indien, mal in langen Kriegen."],
     ["Die Grenzen Afrikas wurden 1884/85 auf der Berliner Konferenz gezogen.", "Die Konferenz regelte vor allem Verfahrensregeln für Gebietsansprüche und den Kongo; die meisten Grenzen entstanden erst in späteren Verträgen zwischen den Kolonialmächten und durch Eroberung vor Ort."]
   ],
-  q: ["Parker 2006", "Jansen 2013"] },
+  q: ["Parker 2006", "Jansen 2013", "Getachew 2019", "Thomas 2024", "Ogle 2020"] },
 { id: "zwei-deutsche-staaten", ue: "kalter-krieg", n: "Zwei deutsche Staaten", d: "1949 – 1990",
   t: [
     "1949 entstanden aus den Besatzungszonen die Bundesrepublik und die DDR. Die Bundesrepublik wurde unter Adenauer eine parlamentarische Demokratie mit sozialer Marktwirtschaft und band sich an den Westen; das „Wirtschaftswunder“ brachte breiten Wohlstand. Die DDR war eine Diktatur der SED mit Planwirtschaft und Staatssicherheit.",
@@ -431,13 +447,15 @@ var KAPITEL = [
     "Die Anschläge vom 11. September 2001 führten zu Kriegen in Afghanistan und im Irak. Der Arabische Frühling 2011 brachte Hoffnungen auf Demokratie, mündete aber vielerorts in Bürgerkriege wie in Syrien.",
     "Mit der Annexion der Krim 2014 und dem umfassenden Angriff auf die Ukraine 2022 kehrte der Eroberungskrieg nach Europa zurück. In Deutschland rief Bundeskanzler Scholz eine „Zeitenwende“ in der Sicherheitspolitik aus. Die Rivalität zwischen den USA und China prägt eine Weltordnung, in der mehrere Mächte um Einfluss ringen.",
     "Der „Krieg gegen den Terror“ veränderte die internationale Politik: Die Intervention in Afghanistan stürzte 2001 die Taliban, doch nach zwanzig Jahren zogen die USA und ihre Verbündeten 2021 ab, und die Taliban übernahmen erneut die Macht. Der Irakkrieg 2003 wurde mit angeblichen Massenvernichtungswaffen begründet, die nie gefunden wurden; im Chaos danach entstand unter anderem der „Islamische Staat“, der 2014 große Teile Iraks und Syriens beherrschte.",
-    "Neben Kriegen zwischen Staaten prägen Bürgerkriege, Cyberangriffe, Desinformation und der Kampf um Rohstoffe und Lieferketten die Konflikte der Gegenwart. Die Politikwissenschaftlerin Mary Kaldor und in Deutschland Herfried Münkler beschrieben als „neue Kriege“ Konflikte, in denen nichtstaatliche Akteure, Warlords und Kriegsökonomien die Grenze zwischen Krieg und Kriminalität verwischen. Der Angriff der Hamas auf Israel am 7. Oktober 2023 und der folgende Krieg in Gaza zeigten zudem, wie regionale Konflikte die Weltpolitik erschüttern."
+    "Neben Kriegen zwischen Staaten prägen Bürgerkriege, Cyberangriffe, Desinformation und der Kampf um Rohstoffe und Lieferketten die Konflikte der Gegenwart. Die Politikwissenschaftlerin Mary Kaldor und in Deutschland Herfried Münkler beschrieben als „neue Kriege“ Konflikte, in denen nichtstaatliche Akteure, Warlords und Kriegsökonomien die Grenze zwischen Krieg und Kriminalität verwischen. Der Angriff der Hamas auf Israel am 7. Oktober 2023 und der folgende Krieg in Gaza zeigten zudem, wie regionale Konflikte die Weltpolitik erschüttern.",
+    "Mary Kaldor beschreibt „neue Kriege“, in denen Krieg und Kriminalität verschwimmen und die eher gemeinsames Unternehmen der Kriegsparteien als Kräftemessen sind [[Kaldor 2013]]. Nach der Annexion der Krim 2014 wurde „hybride Kriegführung“ zum Schlagwort; Bettina Renz hält den Ansatz für nicht neu und das Konzept für irreführend in Bezug auf russische Fähigkeiten [[Renz 2016]].",
+    "John Mearsheimer sieht die liberale internationale Ordnung nach dem Kalten Krieg als zum Scheitern verurteilt: Nationalismus, Souveränitätsansprüche und die Folgen der Hyperglobalisierung untergruben sie, und sie beschleunigte den Aufstieg Chinas zu einer multipolaren Welt [[Mearsheimer 2019]]."
   ],
   k: [
     ["Nach 1991 war die Geschichte „zu Ende“.", "Francis Fukuyamas These vom Sieg der liberalen Demokratie wurde vielfach missverstanden und von den Entwicklungen seit 2001 deutlich in Frage gestellt."],
     ["Die „neuen Kriege“ sind etwas völlig Neues.", "Der Politikwissenschaftler Stathis Kalyvas (2001) wies darauf hin, dass Plünderung, Kriegsökonomien und Gewalt gegen Zivilisten auch frühere Bürgerkriege prägten; neu sei vor allem die Wahrnehmung nach dem Ende des Kalten Krieges."]
   ],
-  q: ["Mello 2024"] },
+  q: ["Mello 2024", "Kaldor 2013", "Renz 2016", "Mearsheimer 2019"] },
 // ---------- Unterkapitel (zweite Ebene) ----------
 { id: "hanse", ue: "stadt-landesausbau", n: "Die Hanse", d: "ca. 1150 – 1669",
   t: [
@@ -453,12 +471,14 @@ var KAPITEL = [
   t: [
     "Ab 1643 verhandelten Gesandte fast aller europäischen Mächte in zwei westfälischen Städten: in Münster der Kaiser mit Frankreich, in Osnabrück mit Schweden und den protestantischen Reichsständen. Der Krieg ging während der Verhandlungen weiter. Am 24. Oktober 1648 wurden die Verträge unterzeichnet; schon im Januar 1648 hatten Spanien und die Niederlande in Münster einen eigenen Frieden geschlossen, der die Unabhängigkeit der Niederlande anerkannte.",
     "Der Frieden bestätigte den Augsburger Religionsfrieden und bezog nun auch die Reformierten ein. Für den Besitzstand der Konfessionen galt 1624 als Stichjahr. Die Reichsstände erhielten das Recht, Bündnisse untereinander und mit auswärtigen Mächten zu schließen, sofern sie sich nicht gegen Kaiser und Reich richteten. Frankreich gewann Rechte im Elsass, Schweden Vorpommern sowie Bremen und Verden; die Eidgenossenschaft schied faktisch aus dem Reich aus.",
-    "Frankreich und Schweden wurden Garantiemächte des Friedens. Für das Heilige Römische Reich bedeutete der Frieden keine Auflösung: Es blieb bis 1806 ein Rechts- und Friedensverband, in dem Konflikte zunehmend vor den Reichsgerichten und auf dem Reichstag ausgetragen wurden."
+    "Frankreich und Schweden wurden Garantiemächte des Friedens. Für das Heilige Römische Reich bedeutete der Frieden keine Auflösung: Es blieb bis 1806 ein Rechts- und Friedensverband, in dem Konflikte zunehmend vor den Reichsgerichten und auf dem Reichstag ausgetragen wurden.",
+    "Die Internationalen Beziehungen sehen in 1648 den Beginn des souveränen Staatensystems. Andreas Osiander hält das für einen Mythos aus der Souveränitätsfixierung des 19. und 20. Jahrhunderts [[Osiander 2001]]. Benjamin Straumann liest die Verträge stattdessen als weltliche Verfassung des Reiches: Sie verpflichteten die Reichsstände zu proto-liberalen Religionsfreiheiten und hielten religiöse Argumente aus den Gerichten fern [[Straumann 2008]].",
+    "Die Toleranz hatte Grenzen. Indem der Frieden die konfessionellen Rechte von Herrschern und Untertanen festschrieb, verfestigte er die konfessionelle Spaltung des Reiches [[Asch 2000]]."
   ],
   k: [
     ["Der Westfälische Frieden schuf das moderne System souveräner Staaten.", "Diese „Westfälische Ordnung“ ist vor allem eine Deutung der Politikwissenschaft des 20. Jahrhunderts; die Verträge selbst sprechen kaum von Souveränität, und das Reich blieb ein übergeordneter Verband (so etwa Andreas Osiander 2001)."]
   ],
-  q: [] },
+  q: ["Osiander 2001", "Straumann 2008", "Asch 2000"] },
 { id: "wiener-kongress", ue: "nationalstaaten", n: "Der Wiener Kongress", d: "1814 – 1815",
   t: [
     "Nach dem Sieg über Napoleon berieten Monarchen und Diplomaten von September 1814 bis Juni 1815 in Wien über die Neuordnung Europas. Den Ton gaben die Großmächte Österreich, Russland, Preußen und Großbritannien an; der französische Außenminister Talleyrand erreichte, dass auch das besiegte Frankreich mitverhandeln konnte. Leiter war der österreichische Außenminister Klemens von Metternich.",
@@ -521,13 +541,15 @@ var KAPITEL = [
     "Russland machte mobil, um Serbien beizustehen; Deutschland erklärte Russland und Frankreich den Krieg und marschierte nach dem Schlieffen-Plan durch das neutrale Belgien – woraufhin Großbritannien am 4. August in den Krieg eintrat. Innerhalb von fünf Wochen war aus einem regionalen Konflikt ein europäischer Krieg geworden.",
     "Am 23. Juli übergab Österreich-Ungarn sein Ultimatum mit 48 Stunden Frist. Serbien nahm die meisten Forderungen an und lehnte vor allem die Mitwirkung österreichischer Beamter an Ermittlungen auf serbischem Boden ab – Kaiser Wilhelm II. meinte zunächst, damit entfalle jeder Kriegsgrund. Wien brach dennoch die Beziehungen ab. Britische Vorschläge für eine Vermittlungskonferenz scheiterten.",
     "Entscheidend wurden die Zwänge der Militärplanung: Der deutsche Schlieffen-Plan sah vor, zuerst Frankreich über Belgien schnell zu schlagen und dann gegen Russland zu ziehen. Eine russische Mobilmachung ließ den deutschen Generalstab deshalb auf sofortiges Handeln drängen. Am 1. August erklärte Deutschland Russland, am 3. August Frankreich den Krieg.",
-    "Die Frage nach der Verantwortung ist eine der großen Debatten der Geschichtswissenschaft. Der Versailler Vertrag wies Deutschland und seinen Verbündeten die Verantwortung zu. 1961 löste Fritz Fischer mit „Griff nach der Weltmacht“ eine heftige Kontroverse aus, weil er der deutschen Führung weitreichende Kriegsziele und die Hauptverantwortung zuschrieb. Christopher Clark betonte 2012 in „Die Schlafwandler“ dagegen die geteilte Verantwortung aller Großmächte; auch diese Deutung blieb nicht unwidersprochen."
+    "Die Frage nach der Verantwortung ist eine der großen Debatten der Geschichtswissenschaft. Der Versailler Vertrag wies Deutschland und seinen Verbündeten die Verantwortung zu. 1961 löste Fritz Fischer mit „Griff nach der Weltmacht“ eine heftige Kontroverse aus, weil er der deutschen Führung weitreichende Kriegsziele und die Hauptverantwortung zuschrieb. Christopher Clark betonte 2012 in „Die Schlafwandler“ dagegen die geteilte Verantwortung aller Großmächte; auch diese Deutung blieb nicht unwidersprochen.",
+    "Neben Berlin rücken Wien und St. Petersburg in den Blick. Für Österreich-Ungarn überzeugten die Balkankriege und der Tod Franz Ferdinands die Elite, dass nur ein Krieg gegen Serbien die südslawische Bedrohung beenden könne [[Williamson 1990]]. Sean McMeekin sieht russische Staatsmänner als treibende Kraft, die wegen ihrer Ziele im Osmanischen Reich und an den Meerengen einen allgemeinen Krieg wollten [[McMeekin 2011]].",
+    "Auf deutscher Seite spielte Generalstabschef Helmuth von Moltke eine zentrale Rolle. Er war kein schwacher, widerwilliger Militär, sondern wünschte den Krieg „je eher, desto besser“ [[Mombauer 2001]]."
   ],
   k: [
     ["Der Krieg war unvermeidlich.", "Viele Historiker betonen, dass in der Julikrise bewusste Entscheidungen fielen und es Alternativen gab; umstritten bleibt, wie die Verantwortung zwischen den Mächten zu gewichten ist."],
     ["Deutschland trug die alleinige Schuld am Krieg.", "Artikel 231 des Versailler Vertrags wurde so gelesen; die Forschung sieht heute eine besondere Verantwortung Berlins und Wiens, ohne die Rolle Russlands, Frankreichs und Serbiens auszublenden."]
   ],
-  q: ["Neilson 2014"] },
+  q: ["Neilson 2014", "Williamson 1990", "McMeekin 2011", "Mombauer 2001"] },
 { id: "widerstand", ue: "ns-holocaust", n: "Widerstand gegen den Nationalsozialismus", d: "1933 – 1945",
   t: [
     "Widerstand gegen das NS-Regime kam aus vielen Richtungen: von Kommunisten und Sozialdemokraten, die früh verfolgt wurden, von Christen wie Dietrich Bonhoeffer, von Einzelnen wie Georg Elser, der 1939 ein Bombenattentat auf Hitler verübte, und von Studierenden der Weißen Rose um Hans und Sophie Scholl.",
