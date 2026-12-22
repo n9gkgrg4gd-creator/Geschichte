@@ -12,6 +12,10 @@ Die Organe der EU verbinden zwischenstaatliche und überstaatliche Elemente: Im 
 
 Der Schengen-Raum ohne Grenzkontrollen und der Binnenmarkt mit freiem Verkehr von Waren, Dienstleistungen, Kapital und Personen gehören zu den greifbarsten Ergebnissen. Zugleich wuchs die Kritik an einem „Demokratiedefizit“ und an der Ferne Brüssels; in vielen Ländern gewannen europaskeptische Parteien an Zuspruch. Ob die EU eher ein Bund von Staaten oder ein werdender Bundesstaat sein soll, ist bis heute offen.
 
+Seit Maastricht ist die europäische Integration politisiert: Wahlen und Referenden machten die Präferenzen der Bürger und die Frage der Identität entscheidend ([Hooghe & Marks 2009](https://doi.org/10.1017/s0007123408000409 "A Postfunctionalist Theory of European Integration: From Permissive Consensus to Constraining Dissensus")). Zugleich wuchs die Tätigkeit der EU ohne neue supranationale Institutionen, ein Muster, das als „neuer Intergouvernementalismus“ beschrieben wird ([Bickerton u. a. 2014](https://doi.org/10.1111/jcms.12212 "The New Intergovernmentalism: E uropean Integration in the Post‐Maastricht Era")).
+
+Die Eurokrise war auch eine Legitimitätskrise: Die Politik, ab 2010 „nach Regeln zu regieren und nach Zahlen zu herrschen“, schwächte die Wirtschaft und erhöhte die politische Volatilität ([Schmidt 2020](https://doi.org/10.1093/oso/9780198797050.001.0001 "Europe's Crisis of Legitimacy: Governing by Rules and Ruling by Numbers in the Eurozone")).
+
 ## Widerlegt & umstritten
 
 - ~~EU-Gesetze werden von nicht gewählten Brüsseler Beamten gemacht.~~  
@@ -21,7 +25,7 @@ Der Schengen-Raum ohne Grenzkontrollen und der Binnenmarkt mit freiem Verkehr vo
 
 ## Belege
 
-[Genini 2025](https://consensus.app/papers/details/w:e098e49e-cf08-43d6-b93f-48e637ace528/ "How the war in Ukraine has transformed the EU’s Common Foreign and Security Policy")
+[Genini 2025](https://consensus.app/papers/details/w:e098e49e-cf08-43d6-b93f-48e637ace528/ "How the war in Ukraine has transformed the EU’s Common Foreign and Security Policy") · [Hooghe & Marks 2009](https://doi.org/10.1017/s0007123408000409 "A Postfunctionalist Theory of European Integration: From Permissive Consensus to Constraining Dissensus") · [Bickerton u. a. 2014](https://doi.org/10.1111/jcms.12212 "The New Intergovernmentalism: E uropean Integration in the Post‐Maastricht Era") · [Schmidt 2020](https://doi.org/10.1093/oso/9780198797050.001.0001 "Europe's Crisis of Legitimacy: Governing by Rules and Ruling by Numbers in the Eurozone")
 
 ---
 

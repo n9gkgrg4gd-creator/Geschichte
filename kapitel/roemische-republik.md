@@ -8,6 +8,10 @@ Rom unterwarf Italien und besiegte in den Punischen Kriegen Karthago. Bis 133 v.
 
 Die Republik hinterließ Begriffe und Institutionen, die bis heute fortwirken: Senat, Veto, Diktatur, Republik selbst, und ein Rechtsdenken, auf dem das europäische Recht aufbaut.
 
+War die Römische Republik eine Demokratie? Seit den 1980er-Jahren wurde die Rolle des souveränen Volkes stark betont. Karl-Joachim Hölkeskamp hält dagegen an einer überwiegend aristokratischen Ordnung fest, geprägt von Senatsadel, Wettbewerb und symbolischer Politik ([Hölkeskamp 2010](https://consensus.app/papers/details/w:6d4ae62c-50bf-4de2-b543-78ac865a1dfc/ "Reconstructing the Roman Republic: An Ancient Political Culture and Modern Research")). Henrik Mouritsen untersucht, wie die Volksversammlungen tatsächlich funktionierten und wie das System schließlich der Monarchie wich ([Mouritsen 2017](https://consensus.app/papers/details/w:34a46f9b-e437-43a7-8723-5b03f65f3ad6/ "Politics in the Roman Republic")).
+
+Die verbreitete Annahme, die freie Bevölkerung Italiens sei im letzten Jahrhundert der Republik geschrumpft, hält Luuk de Ligt für unhaltbar; das frühkaiserzeitliche Italien hatte wohl etwa sechs Millionen Einwohner ([de Ligt 2012](https://doi.org/10.1017/cbo9781139003834 "Peasants, Citizens and Soldiers: Studies in the Demographic History of Roman Italy 225 BC–AD 100")).
+
 ## Widerlegt & umstritten
 
 - ~~Die Republik war eine Demokratie.~~  
@@ -15,7 +19,7 @@ Die Republik hinterließ Begriffe und Institutionen, die bis heute fortwirken: S
 
 ## Belege
 
-[Hölkeskamp 2010](https://consensus.app/papers/details/w:6d4ae62c-50bf-4de2-b543-78ac865a1dfc/ "Reconstructing the Roman Republic: An Ancient Political Culture and Modern Research") · [Mouritsen 2017](https://consensus.app/papers/details/w:34a46f9b-e437-43a7-8723-5b03f65f3ad6/ "Politics in the Roman Republic")
+[Hölkeskamp 2010](https://consensus.app/papers/details/w:6d4ae62c-50bf-4de2-b543-78ac865a1dfc/ "Reconstructing the Roman Republic: An Ancient Political Culture and Modern Research") · [Mouritsen 2017](https://consensus.app/papers/details/w:34a46f9b-e437-43a7-8723-5b03f65f3ad6/ "Politics in the Roman Republic") · [Hölkeskamp 2010](https://consensus.app/papers/details/w:6d4ae62c-50bf-4de2-b543-78ac865a1dfc/ "Reconstructing the Roman Republic: An Ancient Political Culture and Modern Research") · [de Ligt 2012](https://doi.org/10.1017/cbo9781139003834 "Peasants, Citizens and Soldiers: Studies in the Demographic History of Roman Italy 225 BC–AD 100")
 
 ## Unterkapitel
 

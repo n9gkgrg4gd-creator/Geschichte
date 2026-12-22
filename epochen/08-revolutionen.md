@@ -97,6 +97,9 @@ Im Zeitalter des Imperialismus teilten europäische Mächte Afrika in rund 20 Ja
 - [Macroeconomic Features of the French Revolution](https://doi.org/10.1086/261992) – Sargent & Velde, 1995, *Journal of Political Economy*. Die Finanzkrise des Ancien Régime und ihre Folgen prägten den Verlauf der Revolution bis zur Hyperinflation.
 - [Inventing the French Revolution: Essays on French Political Culture in the Eighteenth Century](https://doi.org/10.1017/cbo9780511625527) – Baker, 1990, *Cambridge University Press*. Die Revolution wurde durch einen Wandel der politischen Kultur und neuer Begriffe wie öffentliche Meinung möglich.
 - [The French Revolution: A Very Short Introduction](https://doi.org/10.1093/actrade/9780192853967.001.0001) – Doyle, 2001, *Oxford University Press*. Die Französische Revolution zerstörte die alte Ordnung und hinterließ bleibende Errungenschaften wie die Idee der Menschenrechte.
+- [Choosing Terror: Virtue, Friendship, and Authenticity in the French Revolution](https://doi.org/10.1093/acprof:oso/9780199576302.001.0001) – Linton, 2013, *Oxford University Press*. Der Terror unter den Revolutionsführern entsprang dem Zwang, persönliche Tugend und Authentizität zu beweisen, was in Kriegszeiten zur Selbstzerstörung der Jakobiner führte.
+- [The Terror of Natural Right: Republicanism, the Cult of Nature, and the French Revolution](https://doi.org/10.7208/chicago/9780226184401.001.0001) – Edelstein, 2009, *University of Chicago Press*. Der Terror wurde wesentlich durch einen naturrechtlich begründeten Republikanismus legitimiert, der Gegner zu rechtlosen ‚Feinden der Menschheit‘ erklärte.
+- [The Coming of the Terror in the French Revolution](https://doi.org/10.2307/j.ctt1c84dzt) – Tackett, 2015, *Harvard University Press*. Der Terror entstand weniger aus einer vorgefassten Ideologie als aus einer sich steigernden Atmosphäre von Misstrauen und Angst unter den Revolutionseliten.
 
 ---
 

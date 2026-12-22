@@ -2,7 +2,7 @@
 title: "The Dynamics of Informational Cascades: The Monday Demonstrations in Leipzig, East Germany, 1989–91"
 slug: "lohmann-1994-the-dynamics-of-informational-cascades-the"
 type: "source"
-date_ingested: "2026-12-21"
+date_ingested: "2026-12-22"
 original_file: "daten.js (FORSCHUNG.kalter-krieg)"
 authors: ["Lohmann"]
 year: 1994
@@ -42,6 +42,15 @@ Fachstudie von Lohmann aus dem Jahr 1994, erschienen in *World Politics*. Sie is
 - Weitere Studie zur Epoche: [The Global Cold War: Third World Interventions and the Making of Our Times](./westad-2005-the-global-cold-war-third-world.md)
 - Weitere Studie zur Epoche: [Human Rights Activism and the End of the Cold War: A Transnational History of the Helsinki Network](./snyder-2011-human-rights-activism-and-the-end.md)
 - Weitere Studie zur Epoche: [Collapse: The Fall of the Soviet Union](./zubok-2021-collapse-the-fall-of-the-soviet.md)
+- Weitere Studie zur Epoche: [Worldmaking after Empire](./getachew-2019-worldmaking-after-empire.md)
+- Weitere Studie zur Epoche: [‘Funk Money’: The End of Empires, The Expansion of Tax Havens, and Decolonization as an Economic and Financial Event](./ogle-2020-funk-money-the-end-of-empires.md)
+- Weitere Studie zur Epoche: [The End of Empires and a World Remade: A Global History of Decolonization](./thomas-2024-the-end-of-empires-and-a.md)
+- Weitere Studie zur Epoche: [France and the Algerian War: strategy, operations and diplomacy](./alexander-2002-france-and-the-algerian-war-strategy.md)
+- Weitere Studie zur Epoche: [Torture of terrorists? Use of torture in a “war against terrorism”: justifications, methods and effects: the case of France in Algeria, 1954–1962](./branche-2007-torture-of-terrorists-use-of-torture.md)
+- Weitere Studie zur Epoche: [From Empire to Exile: History and Memory Within the Pied-Noir and Harki Communities, 1962-2012](./eldridge-2016-from-empire-to-exile-history-and.md)
+- Weitere Studie zur Epoche: [1989: A Global History of Eastern Europe](./mark-2019-1989-a-global-history-of-eastern.md)
+- Weitere Studie zur Epoche: [The Collapse: The Accidental Opening of the Berlin Wall](./sarotte-2014-the-collapse-the-accidental-opening-of.md)
+- Weitere Studie zur Epoche: [Europe since 1989: A History](./ther-2016-europe-since-1989-a-history.md)
 
 ## Offene Fragen
 

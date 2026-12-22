@@ -2,7 +2,7 @@
 title: "Myths of the Archaic State: Evolution of the Earliest Cities, States, and Civilizations"
 slug: "yoffee-2005-myths-of-the-archaic-state-evolution"
 type: "source"
-date_ingested: "2026-12-21"
+date_ingested: "2026-12-22"
 original_file: "daten.js (FORSCHUNG.hochkulturen)"
 authors: ["Yoffee"]
 year: 2005
@@ -38,6 +38,13 @@ Fachstudie von Yoffee aus dem Jahr 2005, erschienen in *Cambridge University Pre
 - Weitere Studie zur Epoche: [From counting to cuneiform](./schmandt-besserat-1992-from-counting-to-cuneiform.md)
 - Weitere Studie zur Epoche: [Erlitou and the Formation of Chinese Civilization: Toward a New Paradigm](./allan-2007-erlitou-and-the-formation-of-chinese.md)
 - Weitere Studie zur Epoche: [Abrupt weakening of the summer monsoon in northwest India 4100 yr ago](./dixit-2014-abrupt-weakening-of-the-summer-monsoon.md)
+- Weitere Studie zur Epoche: [The Egyptian Predynastic and State Formation](./stevenson-2016-the-egyptian-predynastic-and-state-formation.md)
+- Weitere Studie zur Epoche: [Radiocarbon-Based Chronology for Dynastic Egypt](./bronk-2010-radiocarbon-based-chronology-for-dynastic-egypt.md)
+- Weitere Studie zur Epoche: [The State in Ancient Egypt: Power, Challenges and Dynamics](./moreno-2020-the-state-in-ancient-egypt-power.md)
+- Weitere Studie zur Epoche: [Early State Formation in Southern Mesopotamia: Sea Levels, Shorelines, and Climate Change](./kennett-2006-early-state-formation-in-southern-mesopotamia.md)
+- Weitere Studie zur Epoche: [Writing, Law, and Kingship in Old Babylonian Mesopotamia](./charpin-2010-writing-law-and-kingship-in-old.md)
+- Weitere Studie zur Epoche: [The Laws of Hammurabi: At the Confluence of Royal and Scribal Traditions](./barmash-2020-the-laws-of-hammurabi-at-the.md)
+- Weitere Studie zur Epoche: [1177 B.C.: The Year Civilization Collapsed](./cline-2014-1177-b-c-the-year-civilization-collapsed.md)
 
 ## Offene Fragen
 

@@ -2,7 +2,7 @@
 title: "Bohemia After the Thirty Years' War: Some Theses on Population Structure, Marriage and Family"
 slug: "cerman-1994-bohemia-after-the-thirty-years-war"
 type: "source"
-date_ingested: "2026-12-21"
+date_ingested: "2026-12-22"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Cerman"]
 year: 1994
@@ -42,6 +42,8 @@ Fachstudie von Cerman aus dem Jahr 1994, erschienen in *Journal of Family Histor
 - Weitere Studie zur Epoche: [Absolutism and Society in Seventeenth-Century France: State Power and Provincial Aristocracy in Languedoc](./beik-1985-absolutism-and-society-in-seventeenth-century-france.md)
 - Weitere Studie zur Epoche: [The Rise of the Public in Enlightenment Europe](./melton-2001-the-rise-of-the-public-in.md)
 - Weitere Studie zur Epoche: [Enlightenment Salons: The Convergence of Female and Philosophic Ambitions](./goodman-1989-enlightenment-salons-the-convergence-of-female.md)
+- Weitere Studie zur Epoche: [The Peace of Westphalia as a Secular Constitution](./straumann-2008-the-peace-of-westphalia-as-a.md)
+- Weitere Studie zur Epoche: [Religious toleration, the Peace of Westphalia and the German territorial estates](./asch-2000-religious-toleration-the-peace-of-westphalia.md)
 
 ## Offene Fragen
 

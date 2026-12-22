@@ -26,6 +26,8 @@ Schon Thukydides urteilte zwiespältig. In seiner Erzählung ist aggressive mili
 
 Seine Wirkung reicht bis in die Gegenwart: Lincolns Gettysburg Address lässt sich auf die Gefallenenrede des Perikles zurückführen ([Stow 2007](https://doi.org/10.1017/s0003055407070189 "Pericles at Gettysburg and Ground Zero: Tragedy, Patriotism, and Public Mourning")). Und schon die Komödien des Aristophanes spiegeln nach einer Deutung den Kampf um seine politische Nachfolge nach seinem Tod 429 v. Chr. ([Vickers 1996](https://doi.org/10.7560/787278 "Pericles on Stage: Political Comedy in Aristophanes' Early Plays")).
 
+Schon Platon kritisierte im „Menexenos“ die Verehrung des Perikles durch seine Zeitgenossen und setzte dessen Bürgerschaftsideal ein auf Familie gegründetes Modell entgegen ([Monoson 1998](https://doi.org/10.1177/0090591798026004003 "Remembering Pericles: The Political and Theoretical Import of Plato's Menexenus")).
+
 ## Forschung
 
 - [Pericles of Athens](https://consensus.app/papers/details/w:68489776-0811-49a7-834a-9c278df467a1/) – Azoulay, 2014, *Princeton University Press*. Kritische Biografie, die Perikles' Verhältnis zur Demokratie, seine Familie, Kunstförderung und antike wie moderne Rezeption ausgewogen neu bewertet.
@@ -37,6 +39,7 @@ Seine Wirkung reicht bis in die Gegenwart: Lincolns Gettysburg Address lässt si
 - [Pericles the Younger and the Citizenship Law](https://doi.org/10.1353/tcj.2008.0027) – Carawan, 2008, *The Classical Journal*. Perikles’ gleichnamiger Sohn erhielt das Bürgerrecht nicht durch ein Sonderdekret, sondern durch eine allgemeine Änderung des Bürgerrechtsgesetzes.
 - [Pericles on Stage: Political Comedy in Aristophanes' Early Plays](https://doi.org/10.7560/787278) – Vickers, 1996, *University of Texas Press*. Aristophanes’ frühe Komödien sind politische Allegorien, in denen Perikles und Alkibiades auf der Bühne verhandelt werden.
 - [Pericles at Gettysburg and Ground Zero: Tragedy, Patriotism, and Public Mourning](https://doi.org/10.1017/s0003055407070189) – Stow, 2007, *American Political Science Review*. Die Rezeption der perikleischen Gefallenenrede prägt bis heute Formen öffentlicher Trauer und Patriotismus, mit unterschiedlichen politischen Folgen.
+- [Remembering Pericles: The Political and Theoretical Import of Plato's Menexenus](https://doi.org/10.1177/0090591798026004003) – Monoson, 1998, *Political Theory*. Platons ‚Menexenos‘ ist eine kritische Auseinandersetzung mit dem Perikles-Bild und der perikleischen Grabrede als Form demokratischer Selbstdarstellung.
 
 ---
 

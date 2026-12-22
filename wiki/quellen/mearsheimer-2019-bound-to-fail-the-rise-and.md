@@ -1,0 +1,57 @@
+---
+title: "Bound to Fail: The Rise and Fall of the Liberal International Order"
+slug: "mearsheimer-2019-bound-to-fail-the-rise-and"
+type: "source"
+date_ingested: "2026-12-22"
+original_file: "daten.js (FORSCHUNG.gegenwart)"
+authors: ["Mearsheimer"]
+year: 2019
+journal: "International Security"
+url: "https://doi.org/10.1162/isec_a_00342"
+epoche: "epochen/gegenwart"
+tags: ["gegenwart", "forschung", "consensus"]
+related_concepts: []
+related_entities: []
+---
+
+# Bound to Fail: The Rise and Fall of the Liberal International Order
+
+**Studie** · Mearsheimer (2019) · *International Security* · Epoche: [Zeitgeschichte seit 1991](../epochen/gegenwart.md)
+
+## Zusammenfassung
+
+Fachstudie von Mearsheimer aus dem Jahr 2019, erschienen in *International Security*. Sie ist in der Wissensdatenbank der Epoche [Zeitgeschichte seit 1991](../epochen/gegenwart.md) zugeordnet und wurde über Consensus gefunden. Die Wissensdatenbank fasst ihre Kernaussage so zusammen: Eine liberale Weltordnung ist nur unter Unipolarität möglich; die neue multipolare Welt wird von realistischen Ordnungen und der Sicherheitskonkurrenz zwischen China und den USA geprägt.
+
+## Kernaussagen
+
+- Eine liberale Weltordnung ist nur unter Unipolarität möglich; die neue multipolare Welt wird von realistischen Ordnungen und der Sicherheitskonkurrenz zwischen China und den USA geprägt.
+
+## Verbindungen zum Wiki
+
+- Epoche: [Zeitgeschichte seit 1991](../epochen/gegenwart.md)
+- Weitere Studie zur Epoche: [The China Shock: Learning from Labor-Market Adjustment to Large Changes in Trade](./autor-2016-the-china-shock-learning-from-labor-market.md)
+- Weitere Studie zur Epoche: [The Trade Origins of Economic Nationalism: Import Competition and Voting Behavior in Western Europe](./colantone-2018-the-trade-origins-of-economic-nationalism.md)
+- Weitere Studie zur Epoche: [Zeitenwende: German Foreign Policy Change in the Wake of Russia's War Against Ukraine](./mello-2024-zeitenwende-german-foreign-policy-change-in.md)
+- Weitere Studie zur Epoche: [How the war in Ukraine has transformed the EU’s Common Foreign and Security Policy](./genini-2025-how-the-war-in-ukraine-has.md)
+- Weitere Studie zur Epoche: [A systematic review of worldwide causal and correlational evidence on digital media and democracy](./lorenz-spreen-2022-a-systematic-review-of-worldwide-causal.md)
+- Weitere Studie zur Epoche: [A Postfunctionalist Theory of European Integration: From Permissive Consensus to Constraining Dissensus](./hooghe-2009-a-postfunctionalist-theory-of-european-integration.md)
+- Weitere Studie zur Epoche: [Deciphering the Liquidity and Credit Crunch 2007–2008](./brunnermeier-2009-deciphering-the-liquidity-and-credit-crunch.md)
+- Weitere Studie zur Epoche: [Why Does Globalization Fuel Populism? Economics, Culture, and the Rise of Right-Wing Populism](./rodrik-2021-why-does-globalization-fuel-populism-economics.md)
+- Weitere Studie zur Epoche: [The trajectory of the Anthropocene: The Great Acceleration](./steffen-2015-the-trajectory-of-the-anthropocene-the.md)
+- Weitere Studie zur Epoche: [Social Implications of the Internet](./dimaggio-2001-social-implications-of-the-internet.md)
+- Weitere Studie zur Epoche: [In Defence of New Wars](./kaldor-2013-in-defence-of-new-wars.md)
+- Weitere Studie zur Epoche: [Russia and ‘hybrid warfare’](./renz-2016-russia-and-hybrid-warfare.md)
+- Weitere Studie zur Epoche: [The New Intergovernmentalism: E uropean Integration in the Post‐Maastricht Era](./bickerton-2014-the-new-intergovernmentalism-e-uropean-integration.md)
+- Weitere Studie zur Epoche: [Europe's Crisis of Legitimacy: Governing by Rules and Ruling by Numbers in the Eurozone](./schmidt-2020-europes-crisis-of-legitimacy-governing-by.md)
+
+## Offene Fragen
+
+- Die Wissensdatenbank enthält nur die Kernaussage. Methode, Datengrundlage und Einschränkungen der Studie sind im Original nachzulesen.
+
+## Original
+
+- [Bound to Fail: The Rise and Fall of the Liberal International Order](https://doi.org/10.1162/isec_a_00342) (Consensus)
+
+---
+
+[Startseite](../index.md) · [Zeitgeschichte seit 1991](../epochen/gegenwart.md)

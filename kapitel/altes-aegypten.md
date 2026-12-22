@@ -8,6 +8,10 @@ Im Alten Reich entstanden die Pyramiden von Gizeh, im Neuen Reich herrschten Pha
 
 Nach Perserherrschaft und der Eroberung durch Alexander regierten die griechischen Ptolemäer. Mit dem Tod Kleopatras VII. wurde Ägypten 30 v. Chr. römisch. Die Hieroglyphen konnten erst 1822 durch Jean-François Champollion mithilfe des Steins von Rosette wieder entziffert werden.
 
+Die Entstehung des ägyptischen Staates verlief nicht geradlinig. Neue Grabungen im Sudan und im Nildelta zeigen eine „synkopierte“ Entwicklung mit Phasen politischen Experimentierens zwischen etwa 4500 und 3000 v. Chr. ([Stevenson 2016](https://doi.org/10.1007/s10814-016-9094-7 "The Egyptian Predynastic and State Formation")). Eine Radiokarbon-Chronologie aus 211 Messungen datiert den Beginn des Neuen Reiches auf 1570 bis 1544 v. Chr. und die Regierung Djosers auf 2691 bis 2625 v. Chr., früher als manche historischen Schätzungen ([Bronk Ramsey u. a. 2010](https://doi.org/10.1126/science.1189395 "Radiocarbon-Based Chronology for Dynastic Egypt")).
+
+Juan Carlos Moreno García widerspricht dem Bild eines stabilen, konservativen und einzigartigen Pharaonenstaates: Ägypten glich anderen Gesellschaften der Bronze- und Eisenzeit, und die Macht des Königs war durch Provinzpotentaten und wohlhabende Nicht-Eliten begrenzt ([Moreno García 2020](https://doi.org/10.5040/9781350075023 "The State in Ancient Egypt: Power, Challenges and Dynamics")).
+
 ## Widerlegt & umstritten
 
 - ~~Die Pyramiden wurden von Sklaven gebaut.~~  
@@ -17,7 +21,7 @@ Nach Perserherrschaft und der Eroberung durch Alexander regierten die griechisch
 
 ## Belege
 
-[Moreno García 2023](https://consensus.app/papers/details/w:d23a16b3-1350-471c-95b5-71d3e0d58bb4/ "Pharaonic Egypt: a Singular Pathway to Statehood in the Early Bronze Age")
+[Moreno García 2023](https://consensus.app/papers/details/w:d23a16b3-1350-471c-95b5-71d3e0d58bb4/ "Pharaonic Egypt: a Singular Pathway to Statehood in the Early Bronze Age") · [Stevenson 2016](https://doi.org/10.1007/s10814-016-9094-7 "The Egyptian Predynastic and State Formation") · [Bronk Ramsey u. a. 2010](https://doi.org/10.1126/science.1189395 "Radiocarbon-Based Chronology for Dynastic Egypt") · [Moreno García 2020](https://doi.org/10.5040/9781350075023 "The State in Ancient Egypt: Power, Challenges and Dynamics")
 
 ---
 

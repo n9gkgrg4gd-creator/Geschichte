@@ -2,7 +2,7 @@
 title: "Crusading and the Crusader States"
 slug: "jotischky-2017-crusading-and-the-crusader-states"
 type: "source"
-date_ingested: "2026-12-21"
+date_ingested: "2026-12-22"
 original_file: "daten.js (FORSCHUNG.hochmittelalter)"
 authors: ["Jotischky"]
 year: 2017
@@ -41,6 +41,8 @@ Fachstudie von Jotischky aus dem Jahr 2017, erschienen in *Routledge*. Sie ist i
 - Weitere Studie zur Epoche: [The Rise of Cities in North-West Europe](./verhulst-1999-the-rise-of-cities-in-north-west.md)
 - Weitere Studie zur Epoche: [Winter air temperature variations in western Europe during the Early and High Middle Ages (AD 750–1300)](./pfister-1998-winter-air-temperature-variations-in-western.md)
 - Weitere Studie zur Epoche: [Christians and Jews in the Twelfth-Century Renaissance](./abulafia-2013-christians-and-jews-in-the-twelfth-century.md)
+- Weitere Studie zur Epoche: [Investiturverbot or definition of the canonical procedure for promoting bishops? The Gregorian turn of February 1075 and its consequences until 1122-3](./ronzani-2026-investiturverbot-or-definition-of-the-canonical.md)
+- Weitere Studie zur Epoche: [Women at Canossa. The role of royal and aristocratic women in the reconciliation between Pope Gregory VII and Henry IV of Germany](./creber-2018-women-at-canossa-the-role-of.md)
 
 ## Offene Fragen
 

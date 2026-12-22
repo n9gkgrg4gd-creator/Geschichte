@@ -2,7 +2,7 @@
 title: "Pessimism Perpetuated: Real Wages and the Standard of Living in Britain during and after the Industrial Revolution"
 slug: "feinstein-1998-pessimism-perpetuated-real-wages-and-the"
 type: "source"
-date_ingested: "2026-12-21"
+date_ingested: "2026-12-22"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Feinstein"]
 year: 1998
@@ -46,6 +46,9 @@ Fachstudie von Feinstein aus dem Jahr 1998, erschienen in *The Journal of Econom
 - Weitere Studie zur Epoche: [Macroeconomic Features of the French Revolution](./sargent-1995-macroeconomic-features-of-the-french-revolution.md)
 - Weitere Studie zur Epoche: [Inventing the French Revolution: Essays on French Political Culture in the Eighteenth Century](./baker-1990-inventing-the-french-revolution-essays-on.md)
 - Weitere Studie zur Epoche: [The French Revolution: A Very Short Introduction](./doyle-2001-the-french-revolution-a-very-short.md)
+- Weitere Studie zur Epoche: [Choosing Terror: Virtue, Friendship, and Authenticity in the French Revolution](./linton-2013-choosing-terror-virtue-friendship-and-authenticity.md)
+- Weitere Studie zur Epoche: [The Terror of Natural Right: Republicanism, the Cult of Nature, and the French Revolution](./edelstein-2009-the-terror-of-natural-right-republicanism.md)
+- Weitere Studie zur Epoche: [The Coming of the Terror in the French Revolution](./tackett-2015-the-coming-of-the-terror-in.md)
 
 ## Offene Fragen
 

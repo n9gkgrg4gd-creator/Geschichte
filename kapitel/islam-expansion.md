@@ -10,6 +10,10 @@ Mohammed, um 570 in Mekka geboren, verkündete dort ab etwa 610 Offenbarungen, d
 
 Die rasche Expansion erklärt sich auch durch die Erschöpfung der beiden Großmächte Byzanz und Persien nach jahrzehntelangen Kriegen gegeneinander. 732 stoppte ein fränkisches Heer unter Karl Martell einen arabischen Vorstoß bei Tours und Poitiers; im Osten scheiterten die Araber 717/18 vor Konstantinopel. Im Osten reichte das Kalifat bis an den Indus und nach Zentralasien.
 
+Die arabische Identität ist jünger als oft angenommen. Peter Webb zeigt, dass das Bild der Araber als uralte Beduinen irreführt: Erst Muslime der ersten Jahrhunderte schufen den Kern dieser Identität, um ihre Gemeinschaft und den Aufstieg des Islam zu erklären ([Webb 2016](https://doi.org/10.3366/edinburgh/9781474408264.001.0001 "Imagining the Arabs: Arab Identity and the Rise of Islam")).
+
+Christen wurden unter den frühen Kalifen nie systematisch verfolgt und blieben jahrhundertelang die größte Bevölkerungsgruppe des Nahen Ostens; einzelne Gewaltausbrüche trugen dennoch zur Ausbreitung des Islam bei ([Sahner 2018](https://doi.org/10.23943/princeton/9780691179100.001.0001 "Christian Martyrs under Islam: Religious Violence and the Making of the Muslim World")). Die Begriffe „goldenes Zeitalter“ und „Niedergang“ für die Abbasiden bedürfen einer neuen Lesart, getrennt von den Mythen aus Tausendundeiner Nacht ([El-Hibri 2021](https://doi.org/10.1017/9781316869567 "The Abbasid Caliphate: A History")).
+
 ## Widerlegt & umstritten
 
 - ~~Der Islam wurde mit dem Schwert verbreitet.~~  
@@ -19,7 +23,7 @@ Die rasche Expansion erklärt sich auch durch die Erschöpfung der beiden Großm
 
 ## Belege
 
-[Kennedy 2022](https://consensus.app/papers/details/w:b3da39de-f240-4756-99d0-1f04bc1f2ca2/ "The Prophet and the Age of the Caliphates: The Islamic Near East from the Sixth to the Eleventh Century")
+[Kennedy 2022](https://consensus.app/papers/details/w:b3da39de-f240-4756-99d0-1f04bc1f2ca2/ "The Prophet and the Age of the Caliphates: The Islamic Near East from the Sixth to the Eleventh Century") · [Webb 2016](https://doi.org/10.3366/edinburgh/9781474408264.001.0001 "Imagining the Arabs: Arab Identity and the Rise of Islam") · [Sahner 2018](https://doi.org/10.23943/princeton/9780691179100.001.0001 "Christian Martyrs under Islam: Religious Violence and the Making of the Muslim World") · [El-Hibri 2021](https://doi.org/10.1017/9781316869567 "The Abbasid Caliphate: A History")
 
 ---
 

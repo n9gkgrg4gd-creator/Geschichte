@@ -2,7 +2,7 @@
 title: "Humanism and the Culture of Renaissance Europe"
 slug: "nauert-2006-humanism-and-the-culture-of-renaissance"
 type: "source"
-date_ingested: "2026-12-21"
+date_ingested: "2026-12-22"
 original_file: "daten.js (FORSCHUNG.spaetmittelalter)"
 authors: ["Nauert"]
 year: 2006

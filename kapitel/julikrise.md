@@ -12,6 +12,10 @@ Entscheidend wurden die Zwänge der Militärplanung: Der deutsche Schlieffen-Pla
 
 Die Frage nach der Verantwortung ist eine der großen Debatten der Geschichtswissenschaft. Der Versailler Vertrag wies Deutschland und seinen Verbündeten die Verantwortung zu. 1961 löste Fritz Fischer mit „Griff nach der Weltmacht“ eine heftige Kontroverse aus, weil er der deutschen Führung weitreichende Kriegsziele und die Hauptverantwortung zuschrieb. Christopher Clark betonte 2012 in „Die Schlafwandler“ dagegen die geteilte Verantwortung aller Großmächte; auch diese Deutung blieb nicht unwidersprochen.
 
+Neben Berlin rücken Wien und St. Petersburg in den Blick. Für Österreich-Ungarn überzeugten die Balkankriege und der Tod Franz Ferdinands die Elite, dass nur ein Krieg gegen Serbien die südslawische Bedrohung beenden könne ([Williamson 1990](https://doi.org/10.1007/978-1-349-21163-0 "Austria-Hungary and the Origins of the First World War")). Sean McMeekin sieht russische Staatsmänner als treibende Kraft, die wegen ihrer Ziele im Osmanischen Reich und an den Meerengen einen allgemeinen Krieg wollten ([McMeekin 2011](https://doi.org/10.2307/j.ctt2jbwt2 "The Russian Origins of the First World War")).
+
+Auf deutscher Seite spielte Generalstabschef Helmuth von Moltke eine zentrale Rolle. Er war kein schwacher, widerwilliger Militär, sondern wünschte den Krieg „je eher, desto besser“ ([Mombauer 2001](https://doi.org/10.1017/cbo9781316257050 "Helmuth von Moltke and the Origins of the First World War")).
+
 ## Widerlegt & umstritten
 
 - ~~Der Krieg war unvermeidlich.~~  
@@ -21,7 +25,7 @@ Die Frage nach der Verantwortung ist eine der großen Debatten der Geschichtswis
 
 ## Belege
 
-[Neilson 2014](https://consensus.app/papers/details/w:43bb7701-9061-4179-adb6-6fa1b786212b/ "1914: The German War?")
+[Neilson 2014](https://consensus.app/papers/details/w:43bb7701-9061-4179-adb6-6fa1b786212b/ "1914: The German War?") · [Williamson 1990](https://doi.org/10.1007/978-1-349-21163-0 "Austria-Hungary and the Origins of the First World War") · [McMeekin 2011](https://doi.org/10.2307/j.ctt2jbwt2 "The Russian Origins of the First World War") · [Mombauer 2001](https://doi.org/10.1017/cbo9781316257050 "Helmuth von Moltke and the Origins of the First World War")
 
 ---
 

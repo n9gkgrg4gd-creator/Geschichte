@@ -91,6 +91,8 @@ Die Kreuzzüge werden heute aus mehreren Perspektiven betrachtet. Viele Teilnehm
 - [The Rise of Cities in North-West Europe](https://doi.org/10.1017/cbo9780511612275) – Verhulst, 1999, *Cambridge University Press*. Die Städte Nordwesteuropas entwickelten sich bis zum 12. Jahrhundert aus regionalen Märkten zu Zentren von Gewerbe und Fernhandel.
 - [Winter air temperature variations in western Europe during the Early and High Middle Ages (AD 750–1300)](https://doi.org/10.1191/095968398675289943) – Pfister u. a., 1998, *The Holocene*. Das hochmittelalterliche Klimaoptimum brachte besonders im 13. Jahrhundert milde Winter, bevor um 1300 die Abkühlung zur Kleinen Eiszeit einsetzte.
 - [Christians and Jews in the Twelfth-Century Renaissance](https://doi.org/10.4324/9780203202333) – Abulafia & Abulafia, 2013, *Routledge*. Die geistige Erneuerung des 12. Jahrhunderts förderte zugleich die ideologische Ausgrenzung der Juden aus der christlichen Gesellschaft.
+- [Investiturverbot or definition of the canonical procedure for promoting bishops? The Gregorian turn of February 1075 and its consequences until 1122-3](https://doi.org/10.36253/979-12-215-1076-8.05) – Ronzani, 2026, *Reti medievali e-book*. Der Investiturstreit war vor allem ein Streit um das kanonische Verfahren der Bischofserhebung, nicht die Folge eines förmlichen Investiturverbots von 1075.
+- [Women at Canossa. The role of royal and aristocratic women in the reconciliation between Pope Gregory VII and Henry IV of Germany](https://doi.org/10.12977/stor681) – Creber, 2018, *Storicamente*. Königliche und adlige Frauen waren als Vermittlerinnen zentral für die Versöhnung von Canossa und für die Politik des 11. Jahrhunderts.
 
 ---
 

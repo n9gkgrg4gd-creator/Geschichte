@@ -148,3 +148,4 @@ Hänge das Repository n9gkgrg4gd-creator/geschichte an (push), lies .claude/comm
 | 2026-12-21 | Biografien (Ramses II., Jeanne d’Arc, Gutenberg, Kolumbus) und Politik (Staatsformen, Imperien): Vertiefungstexte und OpenAlex-Literatur. Werke dürfen jetzt in mehreren Bereichen stehen. |
 | 2026-12-21 | Politik: Vertiefungstexte für alle 8 Themen; 139 Werke aus OpenAlex (18–20 je Thema). |
 | 2026-12-21 | Biografien: Vertiefungstexte für alle 30 Personen; 230 neue OpenAlex-Werke (26 Personen mit 10, 4 mit 9 Werken). Politik-Nachtrag: alle 8 Themen mit 20 Werken. Belege können ein Titelstichwort tragen, z. B. `[[Pflanze 1990 (Consolidation)]]`. |
+| 2026-12-22 | Kapitel: 22 weitere Kapitel mit je zwei OpenAlex-belegten Absätzen (66 Werke), Biografien: alle 30 Personen mit mindestens 10 Werken. |

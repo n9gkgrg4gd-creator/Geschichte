@@ -10,6 +10,10 @@ Der „Krieg gegen den Terror“ veränderte die internationale Politik: Die Int
 
 Neben Kriegen zwischen Staaten prägen Bürgerkriege, Cyberangriffe, Desinformation und der Kampf um Rohstoffe und Lieferketten die Konflikte der Gegenwart. Die Politikwissenschaftlerin Mary Kaldor und in Deutschland Herfried Münkler beschrieben als „neue Kriege“ Konflikte, in denen nichtstaatliche Akteure, Warlords und Kriegsökonomien die Grenze zwischen Krieg und Kriminalität verwischen. Der Angriff der Hamas auf Israel am 7. Oktober 2023 und der folgende Krieg in Gaza zeigten zudem, wie regionale Konflikte die Weltpolitik erschüttern.
 
+Mary Kaldor beschreibt „neue Kriege“, in denen Krieg und Kriminalität verschwimmen und die eher gemeinsames Unternehmen der Kriegsparteien als Kräftemessen sind ([Kaldor 2013](https://doi.org/10.5334/sta.at "In Defence of New Wars")). Nach der Annexion der Krim 2014 wurde „hybride Kriegführung“ zum Schlagwort; Bettina Renz hält den Ansatz für nicht neu und das Konzept für irreführend in Bezug auf russische Fähigkeiten ([Renz 2016](https://doi.org/10.1080/13569775.2016.1201316 "Russia and ‘hybrid warfare’")).
+
+John Mearsheimer sieht die liberale internationale Ordnung nach dem Kalten Krieg als zum Scheitern verurteilt: Nationalismus, Souveränitätsansprüche und die Folgen der Hyperglobalisierung untergruben sie, und sie beschleunigte den Aufstieg Chinas zu einer multipolaren Welt ([Mearsheimer 2019](https://doi.org/10.1162/isec_a_00342 "Bound to Fail: The Rise and Fall of the Liberal International Order")).
+
 ## Widerlegt & umstritten
 
 - ~~Nach 1991 war die Geschichte „zu Ende“.~~  
@@ -19,7 +23,7 @@ Neben Kriegen zwischen Staaten prägen Bürgerkriege, Cyberangriffe, Desinformat
 
 ## Belege
 
-[Mello 2024](https://consensus.app/papers/details/w:a037ffc4-2f70-4d3c-a8c6-ca6ead82e710/ "Zeitenwende: German Foreign Policy Change in the Wake of Russia's War Against Ukraine")
+[Mello 2024](https://consensus.app/papers/details/w:a037ffc4-2f70-4d3c-a8c6-ca6ead82e710/ "Zeitenwende: German Foreign Policy Change in the Wake of Russia's War Against Ukraine") · [Kaldor 2013](https://doi.org/10.5334/sta.at "In Defence of New Wars") · [Renz 2016](https://doi.org/10.1080/13569775.2016.1201316 "Russia and ‘hybrid warfare’") · [Mearsheimer 2019](https://doi.org/10.1162/isec_a_00342 "Bound to Fail: The Rise and Fall of the Liberal International Order")
 
 ---
 

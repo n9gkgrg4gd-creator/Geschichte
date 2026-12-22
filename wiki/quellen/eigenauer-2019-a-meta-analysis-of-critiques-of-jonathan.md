@@ -2,7 +2,7 @@
 title: "A Meta-Analysis Of Critiques Of Jonathan Israel's Radical Enlightenment"
 slug: "eigenauer-2019-a-meta-analysis-of-critiques-of-jonathan"
 type: "source"
-date_ingested: "2026-12-21"
+date_ingested: "2026-12-22"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Eigenauer"]
 year: 2019
@@ -43,6 +43,8 @@ Fachstudie von Eigenauer aus dem Jahr 2019, erschienen in *The Historian*. Sie i
 - Weitere Studie zur Epoche: [Absolutism and Society in Seventeenth-Century France: State Power and Provincial Aristocracy in Languedoc](./beik-1985-absolutism-and-society-in-seventeenth-century-france.md)
 - Weitere Studie zur Epoche: [The Rise of the Public in Enlightenment Europe](./melton-2001-the-rise-of-the-public-in.md)
 - Weitere Studie zur Epoche: [Enlightenment Salons: The Convergence of Female and Philosophic Ambitions](./goodman-1989-enlightenment-salons-the-convergence-of-female.md)
+- Weitere Studie zur Epoche: [The Peace of Westphalia as a Secular Constitution](./straumann-2008-the-peace-of-westphalia-as-a.md)
+- Weitere Studie zur Epoche: [Religious toleration, the Peace of Westphalia and the German territorial estates](./asch-2000-religious-toleration-the-peace-of-westphalia.md)
 
 ## Offene Fragen
 

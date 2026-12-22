@@ -95,6 +95,8 @@ Der Absolutismus beruhte weniger auf Unterwerfung als auf Zusammenarbeit von Kro
 - [Absolutism and Society in Seventeenth-Century France: State Power and Provincial Aristocracy in Languedoc](https://doi.org/10.1017/cbo9780511583797) – Beik, 1985, *Cambridge University Press*. Der Absolutismus Ludwigs XIV. beruhte auf einem Zusammenwirken von Krone und regionaler Aristokratie, nicht auf deren bloßer Unterwerfung.
 - [The Rise of the Public in Enlightenment Europe](https://doi.org/10.1017/cbo9780511819421) – Melton, 2001, *Cambridge University Press*. In der Aufklärung entstand eine neue Öffentlichkeit, deren Meinung zu einer politischen Macht wurde.
 - [Enlightenment Salons: The Convergence of Female and Philosophic Ambitions](https://doi.org/10.2307/2738891) – Goodman, 1989, *Eighteenth-Century Studies*. Die von Frauen geführten Salons waren eine zentrale Institution der französischen Aufklärung.
+- [The Peace of Westphalia as a Secular Constitution](https://doi.org/10.1111/j.1467-8675.2008.00483.x) – Straumann, 2008, *Constellations*. Der Westfälische Frieden war ein erfolgreiches Verfassungsexperiment, das religiöse Konflikte durch eine säkulare Rechtsordnung im Reich entschärfte.
+- [Religious toleration, the Peace of Westphalia and the German territorial estates](https://doi.org/10.1080/02606755.2000.9522099) – Asch, 2000, *Parliaments Estates and Representation*. Der Westfälische Frieden schuf keine moderne Religionsfreiheit, sondern behinderte durch die Festschreibung konfessioneller Rechte die Privatisierung religiöser Unterschiede.
 
 ---
 

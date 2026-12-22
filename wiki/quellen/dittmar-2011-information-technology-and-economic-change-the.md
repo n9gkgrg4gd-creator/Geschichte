@@ -2,7 +2,7 @@
 title: "Information Technology and Economic Change: The Impact of The Printing Press"
 slug: "dittmar-2011-information-technology-and-economic-change-the"
 type: "source"
-date_ingested: "2026-12-21"
+date_ingested: "2026-12-22"
 original_file: "daten.js (FORSCHUNG.spaetmittelalter)"
 authors: ["Dittmar"]
 year: 2011

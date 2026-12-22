@@ -1,6 +1,6 @@
 # Index – Wissensdatenbank Geschichte
 
-_288 Seiten – 11 Epochen, 73 Köpfe & Funde, 65 Begriffe, 139 Quellen. Zuletzt aktualisiert: 2026-12-21._
+_345 Seiten – 11 Epochen, 73 Köpfe & Funde, 65 Begriffe, 196 Quellen. Zuletzt aktualisiert: 2026-12-22._
 
 Verlinktes Wiki zur Weltgeschichte, gespeist aus [`daten.js`](../daten.js). Synthese: [Überblick](overview.md) · Aktivität: [Log](log.md) · Konventionen: [Schema](SCHEMA.md)
 
@@ -8,17 +8,17 @@ Verlinktes Wiki zur Weltgeschichte, gespeist aus [`daten.js`](../daten.js). Synt
 
 | # | Epoche | Zeitraum | Köpfe & Funde | Begriffe | Quellen |
 | --- | --- | --- | --- | --- | --- |
-| 1 | [Ur- und Frühgeschichte](./epochen/urgeschichte.md) | ca. 2,6 Mio. – ca. 3200 v. Chr. | 5 | 5 | 11 |
-| 2 | [Frühe Hochkulturen](./epochen/hochkulturen.md) | ca. 3200 – ca. 800 v. Chr. | 6 | 6 | 10 |
-| 3 | [Antike](./epochen/antike.md) | ca. 800 v. Chr. – ca. 500 n. Chr. | 7 | 6 | 13 |
-| 4 | [Frühmittelalter](./epochen/fruehmittelalter.md) | ca. 500 – 1050 | 6 | 6 | 11 |
-| 5 | [Hochmittelalter](./epochen/hochmittelalter.md) | ca. 1050 – 1250 | 7 | 6 | 13 |
+| 1 | [Ur- und Frühgeschichte](./epochen/urgeschichte.md) | ca. 2,6 Mio. – ca. 3200 v. Chr. | 5 | 5 | 17 |
+| 2 | [Frühe Hochkulturen](./epochen/hochkulturen.md) | ca. 3200 – ca. 800 v. Chr. | 6 | 6 | 17 |
+| 3 | [Antike](./epochen/antike.md) | ca. 800 v. Chr. – ca. 500 n. Chr. | 7 | 6 | 19 |
+| 4 | [Frühmittelalter](./epochen/fruehmittelalter.md) | ca. 500 – 1050 | 6 | 6 | 19 |
+| 5 | [Hochmittelalter](./epochen/hochmittelalter.md) | ca. 1050 – 1250 | 7 | 6 | 15 |
 | 6 | [Spätmittelalter](./epochen/spaetmittelalter.md) | ca. 1250 – 1500 | 6 | 6 | 13 |
-| 7 | [Frühe Neuzeit](./epochen/fruehe-neuzeit.md) | ca. 1500 – 1789 | 8 | 6 | 14 |
-| 8 | [Zeitalter der Revolutionen](./epochen/revolutionen.md) | 1789 – 1914 | 7 | 6 | 18 |
-| 9 | [Zeitalter der Weltkriege](./epochen/weltkriege.md) | 1914 – 1945 | 8 | 6 | 13 |
-| 10 | [Kalter Krieg](./epochen/kalter-krieg.md) | 1945 – 1991 | 7 | 6 | 13 |
-| 11 | [Zeitgeschichte seit 1991](./epochen/gegenwart.md) | 1991 – heute | 6 | 6 | 10 |
+| 7 | [Frühe Neuzeit](./epochen/fruehe-neuzeit.md) | ca. 1500 – 1789 | 8 | 6 | 16 |
+| 8 | [Zeitalter der Revolutionen](./epochen/revolutionen.md) | 1789 – 1914 | 7 | 6 | 21 |
+| 9 | [Zeitalter der Weltkriege](./epochen/weltkriege.md) | 1914 – 1945 | 8 | 6 | 22 |
+| 10 | [Kalter Krieg](./epochen/kalter-krieg.md) | 1945 – 1991 | 7 | 6 | 22 |
+| 11 | [Zeitgeschichte seit 1991](./epochen/gegenwart.md) | 1991 – heute | 6 | 6 | 15 |
 
 ## Register: Köpfe & Funde
 
@@ -119,6 +119,12 @@ Verlinktes Wiki zur Weltgeschichte, gespeist aus [`daten.js`](../daten.js). Synt
 - [A high-precision chronological model for the decorated Upper Paleolithic cave of Chauvet-Pont d’Arc, Ardèche, France](./quellen/quiles-2016-a-high-precision-chronological-model-for-the.md) – Quilès u. a. (2016). Die Höhlenkunst von Chauvet gehört zu den ältesten Zeugnissen figürlicher Kunst und lässt sich zwei klar getrennten Nutzungsphasen im Jungpaläolithikum zuordnen.
 - [The first horse herders and the impact of early Bronze Age steppe expansions into Asia](./quellen/damgaard-2018-the-first-horse-herders-and-the.md) – Damgaard u. a. (2018). Anders als in Europa hatten die frühbronzezeitlichen Yamnaya-Migrationen in Asien nur geringe direkte genetische Auswirkungen.
 - [The Political Economy and Metal Trade in Bronze Age Europe: Understanding Regional Variability in Terms of Comparative Advantages and Articulations](./quellen/earle-2015-the-political-economy-and-metal-trade.md) – Earle u. a. (2015). Der Metallhandel der Bronzezeit veränderte die Art, wie aufstrebende Eliten Ressourcen für politische Zwecke mobilisierten.
+- [The Origins of Agriculture in the Near East](./quellen/zeder-2011-the-origins-of-agriculture-in-the.md) – Zeder (2011). Die Landwirtschaft entstand nicht schlagartig in einem Kerngebiet, sondern in einem langen, über den ganzen Fruchtbaren Halbmond verteilten Prozess der Umweltgestaltung.
+- [Early farmers from across Europe directly descended from Neolithic Aegeans](./quellen/hofmanova-2016-early-farmers-from-across-europe-directly.md) – Hofmanová u. a. (2016). Die frühen Bauern Mittel- und Südeuropas stammen direkt von Bauern aus Griechenland und Anatolien ab, die Neolithisierung Europas beruhte also wesentlich auf Einwanderung.
+- [Regional population collapse followed initial agriculture booms in mid-Holocene Europe](./quellen/shennan-2013-regional-population-collapse-followed-initial-agriculture.md) – Shennan u. a. (2013). Die frühe Landwirtschaft brachte keinen stetigen Bevölkerungsanstieg, sondern regionale Booms mit anschließenden Einbrüchen, die vermutlich innergesellschaftliche Ursachen hatten.
+- [Neandertals revised](./quellen/roebroeks-2016-neandertals-revised.md) – Roebroeks & Soressi (2016). Das Bild vom kognitiv unterlegenen Neandertaler ist überholt; die Unterschiede zum modernen Menschen waren geringer als lange angenommen.
+- [Initial Upper Palaeolithic humans in Europe had recent Neanderthal ancestry](./quellen/hajdinjak-2021-initial-upper-palaeolithic-humans-in-europe.md) – Hajdinjak u. a. (2021). Alte Genome aus Bulgarien zeigen, dass die ersten modernen Menschen in Europa sich regelmäßig mit Neandertalern vermischten.
+- [Ahead of the Game: Middle and Upper Palaeolithic Hunting Behaviors in the Southern Caucasus](./quellen/adler-2006-ahead-of-the-game-middle-and.md) – Adler u. a. (2006). Neandertaler und frühe moderne Menschen jagten gleich effizient; der Vorteil des modernen Menschen lag eher in sozialen Strukturen.
 
 **Frühe Hochkulturen**
 
@@ -132,6 +138,13 @@ Verlinktes Wiki zur Weltgeschichte, gespeist aus [`daten.js`](../daten.js). Synt
 - [From counting to cuneiform](./quellen/schmandt-besserat-1992-from-counting-to-cuneiform.md) – Schmandt-Besserat & Hallo (1992). Die Keilschrift entwickelte sich schrittweise aus einem jahrtausendealten Buchführungssystem mit Tonmarken.
 - [Erlitou and the Formation of Chinese Civilization: Toward a New Paradigm](./quellen/allan-2007-erlitou-and-the-formation-of-chinese.md) – Allan (2007). Die chinesische Zivilisation entstand als kulturelle Hegemonie einer rituellen Bronzekultur, die von Erlitou ausging.
 - [Abrupt weakening of the summer monsoon in northwest India 4100 yr ago](./quellen/dixit-2014-abrupt-weakening-of-the-summer-monsoon.md) – Dixit u. a. (2014). Eine abrupte Monsunschwäche vor rund 4100 Jahren könnte zum Niedergang der städtischen Induskultur beigetragen haben.
+- [The Egyptian Predynastic and State Formation](./quellen/stevenson-2016-the-egyptian-predynastic-and-state-formation.md) – Stevenson (2016). Die Entstehung des ägyptischen Staates war kein stetiger, vorgezeichneter Aufstieg, sondern ein uneinheitlicher Prozess mit Experimenten und Brüchen.
+- [Radiocarbon-Based Chronology for Dynastic Egypt](./quellen/bronk-2010-radiocarbon-based-chronology-for-dynastic-egypt.md) – Bronk Ramsey u. a. (2010). Radiokarbondaten liefern eine unabhängige absolute Chronologie Ägyptens, die einige Epochenanfänge früher ansetzt als herkömmliche Schätzungen.
+- [The State in Ancient Egypt: Power, Challenges and Dynamics](./quellen/moreno-2020-the-state-in-ancient-egypt-power.md) – Moreno García (2020). Der pharaonische Staat war weder unveränderlich noch einzigartig, sondern ein wandelbares Machtgefüge, in dem lokale Akteure die Königsmacht begrenzten.
+- [Early State Formation in Southern Mesopotamia: Sea Levels, Shorelines, and Climate Change](./quellen/kennett-2006-early-state-formation-in-southern-mesopotamia.md) – Kennett & Kennett (2006). Die Entstehung der ersten Städte und Staaten in Südmesopotamien lässt sich nur im Zusammenhang mit holozänen Meeresspiegel- und Klimaveränderungen erklären.
+- [Writing, Law, and Kingship in Old Babylonian Mesopotamia](./quellen/charpin-2010-writing-law-and-kingship-in-old.md) – Charpin & Todd (2010). In altbabylonischer Zeit entwickelten sich Schriftkultur, Recht und Königsherrschaft wechselseitig und schufen Grundlagen von Verwaltung und Rechtsdokumentation.
+- [The Laws of Hammurabi: At the Confluence of Royal and Scribal Traditions](./quellen/barmash-2020-the-laws-of-hammurabi-at-the.md) – Barmash (2020). Der Codex Hammurabi ist weniger ein angewandtes Gesetzbuch als ein Produkt gelehrter Schreibertradition, das in eine Königsinschrift zur Legitimation des Herrschers eingebettet wurde.
+- [1177 B.C.: The Year Civilization Collapsed](./quellen/cline-2014-1177-b-c-the-year-civilization-collapsed.md) – Cline (2014). Der Kollaps um 1200 v. Chr. war ein Systemzusammenbruch eng vernetzter Gesellschaften, ausgelöst durch das Zusammenwirken mehrerer Krisenfaktoren statt durch eine einzige Ursache.
 
 **Antike**
 
@@ -148,6 +161,12 @@ Verlinktes Wiki zur Weltgeschichte, gespeist aus [`daten.js`](../daten.js). Synt
 - [The Making of the Ancient Greek Economy: Institutions, Markets, and Growth in the City-States](./quellen/bresson-2015-the-making-of-the-ancient-greek.md) – Bresson & Rendall (2015). Die griechischen Stadtstaaten bildeten eine eigenständige, mit ökonomischen Methoden analysierbare Wirtschaft mit Märkten und Wachstum.
 - [The Early Roman Empire: Consumption](./quellen/jongman-2007-the-early-roman-empire-consumption.md) – Jongman (2007). Das frühe Römische Reich verband beispiellosen Wohlstand und öffentlichen Konsum mit verbreiteter Armut der breiten Bevölkerung.
 - [The New Environmental Fall of Rome: A Methodological Consideration](./quellen/sessa-2019-the-new-environmental-fall-of-rome.md) – Sessa (2019). Umweltgeschichtliche Erklärungen für den Fall Roms brauchen mehr methodische Vorsicht gegenüber Determinismus und einfachen Kausalketten.
+- [Barbarian Migrations and the Roman West, 376–568](./quellen/halsall-2007-barbarian-migrations-and-the-roman-west.md) – Halsall (2007). Entgegen der verbreiteten Meinung verursachte der Untergang des Weströmischen Reiches die Barbarenwanderungen und nicht umgekehrt.
+- [Rome and the Barbarians in the 5th century](./quellen/pohl-2008-rome-and-the-barbarians-in-the.md) – Pohl (2008). Pohl verteidigt das Transformationsparadigma, weil militärische Katastrophen allein den jahrhundertelangen und regional unterschiedlichen Wandel der antiken Welt nicht erklären.
+- [The Roman Empire: Economy, Society and Culture](./quellen/garnsey-2014-the-roman-empire-economy-society-and.md) – Garnsey & Saller (2014). Die Herrschaft der Kaiser veränderte Regierung, Führungsschichten, Wirtschaft und Religion des Reiches tiefgreifend, und die Gesamtdarstellung verbindet diese Bereiche zu einem Bild der Gesellschaft des Prinzipats.
+- [Creolizing the Roman Provinces](./quellen/webster-2001-creolizing-the-roman-provinces.md) – Webster (2001). Statt einseitiger Romanisierung prägte eine Kreolisierung, also eine wechselseitige Vermischung der Kulturen, das Leben der breiten Bevölkerung in den römischen Provinzen.
+- [Lead pollution recorded in Greenland ice indicates European emissions tracked plagues, wars, and imperial expansion during antiquity](./quellen/mcconnell-2018-lead-pollution-recorded-in-greenland-ice.md) – McConnell u. a. (2018). Die Eisbohrkerne belegen ein anhaltendes Wirtschaftswachstum in den ersten beiden Jahrhunderten der Kaiserzeit, das durch die Antoninische Pest beendet wurde.
+- [Peasants, Citizens and Soldiers: Studies in the Demographic History of Roman Italy 225 BC–AD 100](./quellen/de-2012-peasants-citizens-and-soldiers-studies-in.md) – de Ligt (2012). Die Annahme eines Niedergangs der freien Bauernschaft in der späten Republik ist demografisch nicht haltbar.
 
 **Frühmittelalter**
 
@@ -162,6 +181,14 @@ Verlinktes Wiki zur Weltgeschichte, gespeist aus [`daten.js`](../daten.js). Synt
 - [The Carolingian Economy](./quellen/verhulst-2002-the-carolingian-economy.md) – Verhulst (2002). Die Karolingerzeit war trotz regionaler Unterschiede eine Phase wirtschaftlichen Wachstums, das eng mit politischer Herrschaft verbunden war.
 - [Byzantium in the Seventh Century: The Transformation of a Culture](./quellen/haldon-1990-byzantium-in-the-seventh-century-the.md) – Haldon (1990). Im 7. Jahrhundert wandelte sich das spätrömische Ostreich unter dem Druck des aufsteigenden Islam zum mittelalterlichen byzantinischen Staat.
 - [Ancient Yersinia pestis genomes from across Western Europe reveal early diversification during the First Pandemic (541–750)](./quellen/keller-2019-ancient-yersinia-pestis-genomes-from-across.md) – Keller u. a. (2019). Die Justinianische Pest verbreitete sich in mehreren Erregerstämmen weit über Westeuropa bis nach Britannien.
+- [Culture and Religion in Merovingian Gaul, A.D. 481-751](./quellen/hen-1995-culture-and-religion-in-merovingian-gaul.md) – Hen (1995). Das Merowingerreich war keine barbarische Zwischenzeit, sondern eine christliche Gesellschaft in direkter Kontinuität zur römischen Kultur.
+- [Images of the Merovingians and Carolingians](./quellen/bouchard-2006-images-of-the-merovingians-and-carolingians.md) – Bouchard (2006). Das negative Bild der „faulen“ Merowinger ist vor allem ein Produkt karolingischer Propaganda und wird von der neueren Forschung korrigiert.
+- [What caused the Viking Age?](./quellen/barrett-2008-what-caused-the-viking-age.md) – Barrett (2008). Die Wikingerzüge lassen sich vor allem als Strategie junger Männer erklären, durch Beute die Voraussetzungen für Heirat und eigenen Haushalt zu schaffen.
+- [Networks and nodal points: the emergence of towns in early Viking Age Scandinavia](./quellen/sindb-k-2007-networks-and-nodal-points-the-emergence.md) – Sindbæk (2007). Die ersten Städte Skandinaviens in der Wikingerzeit gingen wesentlich auf die Netzwerke selbständiger Fernhändler zurück und nicht allein auf königliche Initiative.
+- [The Beginning of the Viking Age in the West](./quellen/baug-2018-the-beginning-of-the-viking-age.md) – Baug u. a. (2018). Der arktische Fernhandel begann früher als angenommen, und seine Interessenkonflikte zwischen Händlern, Königen und Kriegern sind ein Schlüssel zum Beginn der Wikingerzüge.
+- [Imagining the Arabs: Arab Identity and the Rise of Islam](./quellen/webb-2016-imagining-the-arabs-arab-identity-and.md) – Webb (2016). Arabische Identität ging dem Islam nicht voraus, sondern wurde im frühen Kalifat von Muslimen erst entworfen.
+- [Christian Martyrs under Islam: Religious Violence and the Making of the Muslim World](./quellen/sahner-2018-christian-martyrs-under-islam-religious-violence.md) – Sahner (2018). Die Islamisierung des Nahen Ostens verlief langsam und ohne systematische Verfolgung, doch punktuelle Gewalt verhärtete die religiösen Grenzen.
+- [The Abbasid Caliphate: A History](./quellen/el-hibri-2021-the-abbasid-caliphate-a-history.md) – El-Hibri (2021). Das Abbasidenkalifat war weniger durch Blüte und Verfall als durch die lange Beständigkeit des Kalifats als Legitimationsinstanz geprägt.
 
 **Hochmittelalter**
 
@@ -178,6 +205,8 @@ Verlinktes Wiki zur Weltgeschichte, gespeist aus [`daten.js`](../daten.js). Synt
 - [The Rise of Cities in North-West Europe](./quellen/verhulst-1999-the-rise-of-cities-in-north-west.md) – Verhulst (1999). Die Städte Nordwesteuropas entwickelten sich bis zum 12. Jahrhundert aus regionalen Märkten zu Zentren von Gewerbe und Fernhandel.
 - [Winter air temperature variations in western Europe during the Early and High Middle Ages (AD 750–1300)](./quellen/pfister-1998-winter-air-temperature-variations-in-western.md) – Pfister u. a. (1998). Das hochmittelalterliche Klimaoptimum brachte besonders im 13. Jahrhundert milde Winter, bevor um 1300 die Abkühlung zur Kleinen Eiszeit einsetzte.
 - [Christians and Jews in the Twelfth-Century Renaissance](./quellen/abulafia-2013-christians-and-jews-in-the-twelfth-century.md) – Abulafia & Abulafia (2013). Die geistige Erneuerung des 12. Jahrhunderts förderte zugleich die ideologische Ausgrenzung der Juden aus der christlichen Gesellschaft.
+- [Investiturverbot or definition of the canonical procedure for promoting bishops? The Gregorian turn of February 1075 and its consequences until 1122-3](./quellen/ronzani-2026-investiturverbot-or-definition-of-the-canonical.md) – Ronzani (2026). Der Investiturstreit war vor allem ein Streit um das kanonische Verfahren der Bischofserhebung, nicht die Folge eines förmlichen Investiturverbots von 1075.
+- [Women at Canossa. The role of royal and aristocratic women in the reconciliation between Pope Gregory VII and Henry IV of Germany](./quellen/creber-2018-women-at-canossa-the-role-of.md) – Creber (2018). Königliche und adlige Frauen waren als Vermittlerinnen zentral für die Versöhnung von Canossa und für die Politik des 11. Jahrhunderts.
 
 **Spätmittelalter**
 
@@ -211,6 +240,8 @@ Verlinktes Wiki zur Weltgeschichte, gespeist aus [`daten.js`](../daten.js). Synt
 - [Absolutism and Society in Seventeenth-Century France: State Power and Provincial Aristocracy in Languedoc](./quellen/beik-1985-absolutism-and-society-in-seventeenth-century-france.md) – Beik (1985). Der Absolutismus Ludwigs XIV. beruhte auf einem Zusammenwirken von Krone und regionaler Aristokratie, nicht auf deren bloßer Unterwerfung.
 - [The Rise of the Public in Enlightenment Europe](./quellen/melton-2001-the-rise-of-the-public-in.md) – Melton (2001). In der Aufklärung entstand eine neue Öffentlichkeit, deren Meinung zu einer politischen Macht wurde.
 - [Enlightenment Salons: The Convergence of Female and Philosophic Ambitions](./quellen/goodman-1989-enlightenment-salons-the-convergence-of-female.md) – Goodman (1989). Die von Frauen geführten Salons waren eine zentrale Institution der französischen Aufklärung.
+- [The Peace of Westphalia as a Secular Constitution](./quellen/straumann-2008-the-peace-of-westphalia-as-a.md) – Straumann (2008). Der Westfälische Frieden war ein erfolgreiches Verfassungsexperiment, das religiöse Konflikte durch eine säkulare Rechtsordnung im Reich entschärfte.
+- [Religious toleration, the Peace of Westphalia and the German territorial estates](./quellen/asch-2000-religious-toleration-the-peace-of-westphalia.md) – Asch (2000). Der Westfälische Frieden schuf keine moderne Religionsfreiheit, sondern behinderte durch die Festschreibung konfessioneller Rechte die Privatisierung religiöser Unterschiede.
 
 **Zeitalter der Revolutionen**
 
@@ -232,6 +263,9 @@ Verlinktes Wiki zur Weltgeschichte, gespeist aus [`daten.js`](../daten.js). Synt
 - [Macroeconomic Features of the French Revolution](./quellen/sargent-1995-macroeconomic-features-of-the-french-revolution.md) – Sargent & Velde (1995). Die Finanzkrise des Ancien Régime und ihre Folgen prägten den Verlauf der Revolution bis zur Hyperinflation.
 - [Inventing the French Revolution: Essays on French Political Culture in the Eighteenth Century](./quellen/baker-1990-inventing-the-french-revolution-essays-on.md) – Baker (1990). Die Revolution wurde durch einen Wandel der politischen Kultur und neuer Begriffe wie öffentliche Meinung möglich.
 - [The French Revolution: A Very Short Introduction](./quellen/doyle-2001-the-french-revolution-a-very-short.md) – Doyle (2001). Die Französische Revolution zerstörte die alte Ordnung und hinterließ bleibende Errungenschaften wie die Idee der Menschenrechte.
+- [Choosing Terror: Virtue, Friendship, and Authenticity in the French Revolution](./quellen/linton-2013-choosing-terror-virtue-friendship-and-authenticity.md) – Linton (2013). Der Terror unter den Revolutionsführern entsprang dem Zwang, persönliche Tugend und Authentizität zu beweisen, was in Kriegszeiten zur Selbstzerstörung der Jakobiner führte.
+- [The Terror of Natural Right: Republicanism, the Cult of Nature, and the French Revolution](./quellen/edelstein-2009-the-terror-of-natural-right-republicanism.md) – Edelstein (2009). Der Terror wurde wesentlich durch einen naturrechtlich begründeten Republikanismus legitimiert, der Gegner zu rechtlosen ‚Feinden der Menschheit‘ erklärte.
+- [The Coming of the Terror in the French Revolution](./quellen/tackett-2015-the-coming-of-the-terror-in.md) – Tackett (2015). Der Terror entstand weniger aus einer vorgefassten Ideologie als aus einer sich steigernden Atmosphäre von Misstrauen und Angst unter den Revolutionseliten.
 
 **Zeitalter der Weltkriege**
 
@@ -248,6 +282,15 @@ Verlinktes Wiki zur Weltgeschichte, gespeist aus [`daten.js`](../daten.js). Synt
 - [Great War, Total War: Combat and Mobilization on the Western Front, 1914–1918](./quellen/chickering-2000-great-war-total-war-combat-and.md) – Chickering & Förster (2000). Der Stillstand an der Westfront machte den Ersten Weltkrieg zum totalen Krieg, der Front und Heimat verschmelzen ließ.
 - [Paths of Infection: The First World War and the Origins of the 1918 Influenza Pandemic](./quellen/humphries-2014-paths-of-infection-the-first-world.md) – Humphries (2014). Der Erste Weltkrieg schuf die Wege, auf denen sich die Grippepandemie von 1918 weltweit ausbreitete.
 - [Updating the Accounts: Global Mortality of the 1918-1920 "Spanish" Influenza Pandemic](./quellen/johnson-2002-updating-the-accounts-global-mortality-of.md) – Johnson & Mueller (2002). Die Spanische Grippe forderte weltweit rund 50 Millionen Tote, möglicherweise sogar deutlich mehr.
+- [Belonging and Genocide: Hitler's Community, 1918-1945](./quellen/kuehne-2010-belonging-and-genocide-hitlers-community-1918-1945.md) – Kühne (2010). Das Gemeinschaftserlebnis der „Volksgemeinschaft“ war eine zentrale Triebkraft, die Deutsche zur Teilnahme am Völkermord zusammenschweißte.
+- [Neighbors: The Destruction of the Jewish Community in Jedwabne, Poland](./quellen/gross-2001-neighbors-the-destruction-of-the-jewish.md) – Gross (2001). Das Schicksal von Polen und Juden im Zweiten Weltkrieg ist nur gemeinsam zu verstehen, denn auch nichtdeutsche Nachbarn wurden zu Tätern des Holocaust.
+- [An Army of Spies? The Gestapo Spy Network 1933—45](./quellen/hubbard-hall-2009-an-army-of-spies-the-gestapo.md) – Hubbard-Hall (2009). Die Gestapo unterdrückte Opposition aktiver, als es die Denunziationsforschung annahm, weil sie neben freiwilligen Anzeigen auf ein Netz bezahlter Spitzel setzte.
+- [Helmuth von Moltke and the Origins of the First World War](./quellen/mombauer-2001-helmuth-von-moltke-and-the-origins.md) – Mombauer (2001). Der deutsche Generalstabschef Moltke drängte aktiv auf einen baldigen Krieg und trug damit maßgeblich zum Ausbruch des Ersten Weltkriegs bei.
+- [Austria-Hungary and the Origins of the First World War](./quellen/williamson-1990-austria-hungary-and-the-origins-of-the.md) – Williamson (1990). Nicht Deutschland, sondern Österreich-Ungarn traf im Sommer 1914 die entscheidenden Beschlüsse für den Krieg.
+- [The Russian Origins of the First World War](./quellen/mcmeekin-2011-the-russian-origins-of-the-first.md) – McMeekin (2011). Der Schlüssel zum Kriegsausbruch 1914 lag in St. Petersburg, dessen Führung den Krieg bewusst zur Verwirklichung imperialer Ziele am Bosporus suchte.
+- [Globalizing the Second World War](./quellen/buchanan-2022-globalizing-the-second-world-war.md) – Buchanan (2022). Der Zweite Weltkrieg sollte nicht als europäischer Krieg von 1939–1945, sondern als globaler Kriegszyklus von 1931 bis 1953 verstanden werden, aus dem die amerikanische Hegemonie hervorging.
+- [Operation Barbarossa and Germany's Defeat in the East](./quellen/stahel-2009-operation-barbarossa-and-germanys-defeat-in.md) – Stahel (2009). Entgegen dem Bild spektakulärer Siege war der deutsche Ostfeldzug bereits im Sommer 1941 durch den Zusammenbruch der Panzerkräfte zum Scheitern verurteilt.
+- [War and Economy in the Third Reich](./quellen/overy-1994-war-and-economy-in-the-third.md) – Overy (1994). Overy widerlegt die These einer bewusst begrenzten ‚Blitzkriegswirtschaft‘: Das Regime strebte von Beginn an die totale Mobilisierung an, scheiterte aber an Organisationsmängeln.
 
 **Kalter Krieg**
 
@@ -264,6 +307,15 @@ Verlinktes Wiki zur Weltgeschichte, gespeist aus [`daten.js`](../daten.js). Synt
 - [The Global Cold War: Third World Interventions and the Making of Our Times](./quellen/westad-2005-the-global-cold-war-third-world.md) – Westad (2005). Die Interventionen der Supermächte in der Dritten Welt machten den Kalten Krieg zu einem globalen Konflikt, dessen Folgen die Gegenwart prägen.
 - [Human Rights Activism and the End of the Cold War: A Transnational History of the Helsinki Network](./quellen/snyder-2011-human-rights-activism-and-the-end.md) – Snyder (2011). Das aus der KSZE hervorgegangene Menschenrechtsnetzwerk verband Entspannungspolitik und Dissidenz und trug zum Ende des Kalten Krieges bei.
 - [Collapse: The Fall of the Soviet Union](./quellen/zubok-2021-collapse-the-fall-of-the-soviet.md) – Zubok (2021). Der Zerfall der Sowjetunion war nicht unvermeidlich, sondern wurde durch Gorbatschows fehlgeleitete Reformen ausgelöst.
+- [Worldmaking after Empire](./quellen/getachew-2019-worldmaking-after-empire.md) – Getachew (2019). Die Dekolonisation war radikaler als oft dargestellt, weil antikoloniale Denker nicht nur Nationen, sondern eine egalitäre postimperiale Weltordnung schaffen wollten.
+- [‘Funk Money’: The End of Empires, The Expansion of Tax Havens, and Decolonization as an Economic and Financial Event](./quellen/ogle-2020-funk-money-the-end-of-empires.md) – Ogle (2020). Die Dekolonisation war auch ein wirtschaftliches und finanzielles Ereignis, das den Aufstieg der Steueroasen förderte und die neuen Staaten benachteiligte.
+- [The End of Empires and a World Remade: A Global History of Decolonization](./quellen/thomas-2024-the-end-of-empires-and-a.md) – Thomas (2024). Dekolonisation und Globalisierung waren eng verflochten, und diese Verflechtung erklärt, warum die Ausgangslage der neuen unabhängigen Staaten so ungünstig war.
+- [France and the Algerian War: strategy, operations and diplomacy](./quellen/alexander-2002-france-and-the-algerian-war-strategy.md) – Alexander & Keiger (2002). Frankreich gewann den Algerienkrieg militärisch, verlor ihn aber auf der internationalen diplomatischen Bühne gegen die FLN.
+- [Torture of terrorists? Use of torture in a “war against terrorism”: justifications, methods and effects: the case of France in Algeria, 1954–1962](./quellen/branche-2007-torture-of-terrorists-use-of-torture.md) – Branche (2007). Die Folter im Algerienkrieg diente nicht primär der Terrorabwehr, wie behauptet, sondern der Kontrolle der Bevölkerung im Kolonialkrieg.
+- [From Empire to Exile: History and Memory Within the Pied-Noir and Harki Communities, 1962-2012](./quellen/eldridge-2016-from-empire-to-exile-history-and.md) – Eldridge (2016). Der Algerienkrieg war in Frankreich nie ‚vergessen‘: Pieds-noirs und harkis hielten seine Erinnerung seit 1962 durch eigene Mobilisierung lebendig.
+- [1989: A Global History of Eastern Europe](./quellen/mark-2019-1989-a-global-history-of-eastern.md) – Mark u. a. (2019). 1989 war kein Eintritt Osteuropas in die Welt, sondern eine Weichenstellung lokaler Eliten innerhalb einer längst globalisierten Geschichte.
+- [The Collapse: The Accidental Opening of the Berlin Wall](./quellen/sarotte-2014-the-collapse-the-accidental-opening-of.md) – Sarotte (2014). Der Mauerfall war das Ergebnis von Pannen und Zufällen im SED-Apparat, zusammen mit dem Mut der Bevölkerung, nicht einer geplanten Entscheidung.
+- [Europe since 1989: A History](./quellen/ther-2016-europe-since-1989-a-history.md) – Ther & Hughes-Kreutzmüller (2016). Die neoliberale Transformation nach 1989 prägte ganz Europa; ihr Erfolg im Osten beruhte nicht auf der Schocktherapie, sondern auf Kräften von unten.
 
 **Zeitgeschichte seit 1991**
 
@@ -277,6 +329,11 @@ Verlinktes Wiki zur Weltgeschichte, gespeist aus [`daten.js`](../daten.js). Synt
 - [Why Does Globalization Fuel Populism? Economics, Culture, and the Rise of Right-Wing Populism](./quellen/rodrik-2021-why-does-globalization-fuel-populism-economics.md) – Rodrik (2021). Globalisierung befördert über wirtschaftliche und kulturelle Kanäle den Aufstieg des Rechtspopulismus.
 - [The trajectory of the Anthropocene: The Great Acceleration](./quellen/steffen-2015-the-trajectory-of-the-anthropocene-the.md) – Steffen u. a. (2015). Die Große Beschleunigung seit 1950 ist der überzeugendste Beginn des Anthropozäns, mit anhaltend steigendem Druck auf das Erdsystem.
 - [Social Implications of the Internet](./quellen/dimaggio-2001-social-implications-of-the-internet.md) – DiMaggio u. a. (2001). Die gesellschaftlichen Wirkungen der Digitalisierung ergeben sich weniger aus der Technik selbst als aus ihrer Einbettung in bestehende Strukturen und politische Entscheidungen.
+- [In Defence of New Wars](./quellen/kaldor-2013-in-defence-of-new-wars.md) – Kaldor (2013). Das Konzept der „neuen Kriege“ bleibt trotz Kritik nützlich, weil es die Logik heutiger Konflikte als Verflechtung von Gewalt, Politik und Kriminalität erklärt.
+- [Russia and ‘hybrid warfare’](./quellen/renz-2016-russia-and-hybrid-warfare.md) – Renz (2016). „Hybride Kriegführung“ ist als Analysebegriff für Russland irreführend, weil er die konventionelle Modernisierung der russischen Streitkräfte verdeckt.
+- [Bound to Fail: The Rise and Fall of the Liberal International Order](./quellen/mearsheimer-2019-bound-to-fail-the-rise-and.md) – Mearsheimer (2019). Eine liberale Weltordnung ist nur unter Unipolarität möglich; die neue multipolare Welt wird von realistischen Ordnungen und der Sicherheitskonkurrenz zwischen China und den USA geprägt.
+- [The New Intergovernmentalism: E uropean Integration in the Post‐Maastricht Era](./quellen/bickerton-2014-the-new-intergovernmentalism-e-uropean-integration.md) – Bickerton u. a. (2014). Seit Maastricht vertiefen die Mitgliedstaaten die Integration vor allem über zwischenstaatliche Koordination statt über neue supranationale Kompetenzen.
+- [Europe's Crisis of Legitimacy: Governing by Rules and Ruling by Numbers in the Eurozone](./quellen/schmidt-2020-europes-crisis-of-legitimacy-governing-by.md) – Schmidt (2020). Die regelgebundene Krisenpolitik in der Eurozone untergrub die Legitimität der EU, weil sie weder wirksam noch demokratisch noch transparent war.
 
 ## Sonstige Seiten
 

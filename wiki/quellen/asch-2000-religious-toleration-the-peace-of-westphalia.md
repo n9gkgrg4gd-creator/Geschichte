@@ -1,0 +1,58 @@
+---
+title: "Religious toleration, the Peace of Westphalia and the German territorial estates"
+slug: "asch-2000-religious-toleration-the-peace-of-westphalia"
+type: "source"
+date_ingested: "2026-12-22"
+original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
+authors: ["Asch"]
+year: 2000
+journal: "Parliaments Estates and Representation"
+url: "https://doi.org/10.1080/02606755.2000.9522099"
+epoche: "epochen/fruehe-neuzeit"
+tags: ["fruehe-neuzeit", "forschung", "consensus"]
+related_concepts: []
+related_entities: []
+---
+
+# Religious toleration, the Peace of Westphalia and the German territorial estates
+
+**Studie** · Asch (2000) · *Parliaments Estates and Representation* · Epoche: [Frühe Neuzeit](../epochen/fruehe-neuzeit.md)
+
+## Zusammenfassung
+
+Fachstudie von Asch aus dem Jahr 2000, erschienen in *Parliaments Estates and Representation*. Sie ist in der Wissensdatenbank der Epoche [Frühe Neuzeit](../epochen/fruehe-neuzeit.md) zugeordnet und wurde über Consensus gefunden. Die Wissensdatenbank fasst ihre Kernaussage so zusammen: Der Westfälische Frieden schuf keine moderne Religionsfreiheit, sondern behinderte durch die Festschreibung konfessioneller Rechte die Privatisierung religiöser Unterschiede.
+
+## Kernaussagen
+
+- Der Westfälische Frieden schuf keine moderne Religionsfreiheit, sondern behinderte durch die Festschreibung konfessioneller Rechte die Privatisierung religiöser Unterschiede.
+
+## Verbindungen zum Wiki
+
+- Epoche: [Frühe Neuzeit](../epochen/fruehe-neuzeit.md)
+- Weitere Studie zur Epoche: [Printing and Protestants: An Empirical Test of the Role of Printing in the Reformation](./rubin-2014-printing-and-protestants-an-empirical-test.md)
+- Weitere Studie zur Epoche: [A time to print, a time to reform](./boerner-2021-a-time-to-print-a-time.md)
+- Weitere Studie zur Epoche: [Der Westfälische Frieden 1648](./westphal-2020-der-westfaelische-frieden-1648.md)
+- Weitere Studie zur Epoche: [Sovereignty, International Relations, and the Westphalian Myth](./osiander-2001-sovereignty-international-relations-and-the-westphalian.md)
+- Weitere Studie zur Epoche: [A Meta-Analysis Of Critiques Of Jonathan Israel's Radical Enlightenment](./eigenauer-2019-a-meta-analysis-of-critiques-of-jonathan.md)
+- Weitere Studie zur Epoche: [Europe's tragedy : a history of the Thirty Years War](./wilson-2009-europes-tragedy-a-history-of.md)
+- Weitere Studie zur Epoche: [Crisis and Catastrophe: The Global Crisis of the Seventeenth Century Reconsidered](./parker-2008-crisis-and-catastrophe-the-global-crisis.md)
+- Weitere Studie zur Epoche: [Bohemia After the Thirty Years' War: Some Theses on Population Structure, Marriage and Family](./cerman-1994-bohemia-after-the-thirty-years-war.md)
+- Weitere Studie zur Epoche: [The German Peasants’ War of 1525: A Conflict Powered by Print](./kaufmann-2026-the-german-peasants-war-of-1525.md)
+- Weitere Studie zur Epoche: [The German Peasants' War and Anabaptist Community of Goods](./stayer-1991-the-german-peasants-war-and-anabaptist.md)
+- Weitere Studie zur Epoche: [Beyond the Heroic Narrative: Towards the Quincentenary of the German Peasants’ War, 1525](./schwerhoff-2023-beyond-the-heroic-narrative-towards-the.md)
+- Weitere Studie zur Epoche: [Absolutism and Society in Seventeenth-Century France: State Power and Provincial Aristocracy in Languedoc](./beik-1985-absolutism-and-society-in-seventeenth-century-france.md)
+- Weitere Studie zur Epoche: [The Rise of the Public in Enlightenment Europe](./melton-2001-the-rise-of-the-public-in.md)
+- Weitere Studie zur Epoche: [Enlightenment Salons: The Convergence of Female and Philosophic Ambitions](./goodman-1989-enlightenment-salons-the-convergence-of-female.md)
+- Weitere Studie zur Epoche: [The Peace of Westphalia as a Secular Constitution](./straumann-2008-the-peace-of-westphalia-as-a.md)
+
+## Offene Fragen
+
+- Die Wissensdatenbank enthält nur die Kernaussage. Methode, Datengrundlage und Einschränkungen der Studie sind im Original nachzulesen.
+
+## Original
+
+- [Religious toleration, the Peace of Westphalia and the German territorial estates](https://doi.org/10.1080/02606755.2000.9522099) (Consensus)
+
+---
+
+[Startseite](../index.md) · [Frühe Neuzeit](../epochen/fruehe-neuzeit.md)

@@ -2,7 +2,7 @@
 title: "Politics in the Roman Republic"
 slug: "mouritsen-2017-politics-in-the-roman-republic"
 type: "source"
-date_ingested: "2026-12-21"
+date_ingested: "2026-12-22"
 original_file: "daten.js (FORSCHUNG.antike)"
 authors: ["Mouritsen"]
 year: 2017
@@ -42,6 +42,12 @@ Fachstudie von Mouritsen aus dem Jahr 2017, erschienen in *Cambridge University 
 - Weitere Studie zur Epoche: [The Making of the Ancient Greek Economy: Institutions, Markets, and Growth in the City-States](./bresson-2015-the-making-of-the-ancient-greek.md)
 - Weitere Studie zur Epoche: [The Early Roman Empire: Consumption](./jongman-2007-the-early-roman-empire-consumption.md)
 - Weitere Studie zur Epoche: [The New Environmental Fall of Rome: A Methodological Consideration](./sessa-2019-the-new-environmental-fall-of-rome.md)
+- Weitere Studie zur Epoche: [Barbarian Migrations and the Roman West, 376–568](./halsall-2007-barbarian-migrations-and-the-roman-west.md)
+- Weitere Studie zur Epoche: [Rome and the Barbarians in the 5th century](./pohl-2008-rome-and-the-barbarians-in-the.md)
+- Weitere Studie zur Epoche: [The Roman Empire: Economy, Society and Culture](./garnsey-2014-the-roman-empire-economy-society-and.md)
+- Weitere Studie zur Epoche: [Creolizing the Roman Provinces](./webster-2001-creolizing-the-roman-provinces.md)
+- Weitere Studie zur Epoche: [Lead pollution recorded in Greenland ice indicates European emissions tracked plagues, wars, and imperial expansion during antiquity](./mcconnell-2018-lead-pollution-recorded-in-greenland-ice.md)
+- Weitere Studie zur Epoche: [Peasants, Citizens and Soldiers: Studies in the Demographic History of Roman Italy 225 BC–AD 100](./de-2012-peasants-citizens-and-soldiers-studies-in.md)
 
 ## Offene Fragen
 

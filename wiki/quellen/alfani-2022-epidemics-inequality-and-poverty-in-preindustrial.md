@@ -2,7 +2,7 @@
 title: "Epidemics, Inequality, and Poverty in Preindustrial and Early Industrial Times"
 slug: "alfani-2022-epidemics-inequality-and-poverty-in-preindustrial"
 type: "source"
-date_ingested: "2026-12-21"
+date_ingested: "2026-12-22"
 original_file: "daten.js (FORSCHUNG.spaetmittelalter)"
 authors: ["Alfani"]
 year: 2022

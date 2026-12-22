@@ -2,7 +2,7 @@
 title: "The European Revolutions, 1848-1851"
 slug: "sperber-2005-the-european-revolutions-1848-1851"
 type: "source"
-date_ingested: "2026-12-21"
+date_ingested: "2026-12-22"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Sperber"]
 year: 2005
@@ -46,6 +46,9 @@ Fachstudie von Sperber aus dem Jahr 2005, erschienen in *Cambridge University Pr
 - Weitere Studie zur Epoche: [Macroeconomic Features of the French Revolution](./sargent-1995-macroeconomic-features-of-the-french-revolution.md)
 - Weitere Studie zur Epoche: [Inventing the French Revolution: Essays on French Political Culture in the Eighteenth Century](./baker-1990-inventing-the-french-revolution-essays-on.md)
 - Weitere Studie zur Epoche: [The French Revolution: A Very Short Introduction](./doyle-2001-the-french-revolution-a-very-short.md)
+- Weitere Studie zur Epoche: [Choosing Terror: Virtue, Friendship, and Authenticity in the French Revolution](./linton-2013-choosing-terror-virtue-friendship-and-authenticity.md)
+- Weitere Studie zur Epoche: [The Terror of Natural Right: Republicanism, the Cult of Nature, and the French Revolution](./edelstein-2009-the-terror-of-natural-right-republicanism.md)
+- Weitere Studie zur Epoche: [The Coming of the Terror in the French Revolution](./tackett-2015-the-coming-of-the-terror-in.md)
 
 ## Offene Fragen
 

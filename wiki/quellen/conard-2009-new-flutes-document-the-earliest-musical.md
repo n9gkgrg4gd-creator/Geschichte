@@ -2,7 +2,7 @@
 title: "New flutes document the earliest musical tradition in southwestern Germany"
 slug: "conard-2009-new-flutes-document-the-earliest-musical"
 type: "source"
-date_ingested: "2026-12-21"
+date_ingested: "2026-12-22"
 original_file: "daten.js (FORSCHUNG.urgeschichte)"
 authors: ["Conard u. a."]
 year: 2009
@@ -40,6 +40,12 @@ Fachstudie von Conard u. a. aus dem Jahr 2009, erschienen in *Nature*. Sie ist i
 - Weitere Studie zur Epoche: [A high-precision chronological model for the decorated Upper Paleolithic cave of Chauvet-Pont d’Arc, Ardèche, France](./quiles-2016-a-high-precision-chronological-model-for-the.md)
 - Weitere Studie zur Epoche: [The first horse herders and the impact of early Bronze Age steppe expansions into Asia](./damgaard-2018-the-first-horse-herders-and-the.md)
 - Weitere Studie zur Epoche: [The Political Economy and Metal Trade in Bronze Age Europe: Understanding Regional Variability in Terms of Comparative Advantages and Articulations](./earle-2015-the-political-economy-and-metal-trade.md)
+- Weitere Studie zur Epoche: [The Origins of Agriculture in the Near East](./zeder-2011-the-origins-of-agriculture-in-the.md)
+- Weitere Studie zur Epoche: [Early farmers from across Europe directly descended from Neolithic Aegeans](./hofmanova-2016-early-farmers-from-across-europe-directly.md)
+- Weitere Studie zur Epoche: [Regional population collapse followed initial agriculture booms in mid-Holocene Europe](./shennan-2013-regional-population-collapse-followed-initial-agriculture.md)
+- Weitere Studie zur Epoche: [Neandertals revised](./roebroeks-2016-neandertals-revised.md)
+- Weitere Studie zur Epoche: [Initial Upper Palaeolithic humans in Europe had recent Neanderthal ancestry](./hajdinjak-2021-initial-upper-palaeolithic-humans-in-europe.md)
+- Weitere Studie zur Epoche: [Ahead of the Game: Middle and Upper Palaeolithic Hunting Behaviors in the Southern Caucasus](./adler-2006-ahead-of-the-game-middle-and.md)
 
 ## Offene Fragen
 

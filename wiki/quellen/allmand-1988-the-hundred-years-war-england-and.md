@@ -2,7 +2,7 @@
 title: "The Hundred Years War: England and France at War c.1300–c.1450"
 slug: "allmand-1988-the-hundred-years-war-england-and"
 type: "source"
-date_ingested: "2026-12-21"
+date_ingested: "2026-12-22"
 original_file: "daten.js (FORSCHUNG.spaetmittelalter)"
 authors: ["Allmand"]
 year: 1988

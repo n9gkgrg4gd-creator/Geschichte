@@ -2,7 +2,7 @@
 title: "The Rule of Law in Cities of the Medieval Low Countries: Community-Building in Context"
 slug: "de-2023-the-rule-of-law-in-cities"
 type: "source"
-date_ingested: "2026-12-21"
+date_ingested: "2026-12-22"
 original_file: "daten.js (FORSCHUNG.hochmittelalter)"
 authors: ["De ruysscher"]
 year: 2023
@@ -41,6 +41,8 @@ Fachstudie von De ruysscher aus dem Jahr 2023, erschienen in *Hague Journal on t
 - Weitere Studie zur Epoche: [The Rise of Cities in North-West Europe](./verhulst-1999-the-rise-of-cities-in-north-west.md)
 - Weitere Studie zur Epoche: [Winter air temperature variations in western Europe during the Early and High Middle Ages (AD 750–1300)](./pfister-1998-winter-air-temperature-variations-in-western.md)
 - Weitere Studie zur Epoche: [Christians and Jews in the Twelfth-Century Renaissance](./abulafia-2013-christians-and-jews-in-the-twelfth-century.md)
+- Weitere Studie zur Epoche: [Investiturverbot or definition of the canonical procedure for promoting bishops? The Gregorian turn of February 1075 and its consequences until 1122-3](./ronzani-2026-investiturverbot-or-definition-of-the-canonical.md)
+- Weitere Studie zur Epoche: [Women at Canossa. The role of royal and aristocratic women in the reconciliation between Pope Gregory VII and Henry IV of Germany](./creber-2018-women-at-canossa-the-role-of.md)
 
 ## Offene Fragen
 

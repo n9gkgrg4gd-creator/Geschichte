@@ -2,7 +2,7 @@
 title: "Paths of Infection: The First World War and the Origins of the 1918 Influenza Pandemic"
 slug: "humphries-2014-paths-of-infection-the-first-world"
 type: "source"
-date_ingested: "2026-12-21"
+date_ingested: "2026-12-22"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Humphries"]
 year: 2014
@@ -41,6 +41,15 @@ Fachstudie von Humphries aus dem Jahr 2014, erschienen in *War in History*. Sie 
 - Weitere Studie zur Epoche: [Bowling for Fascism: Social Capital and the Rise of the Nazi Party](./satyanath-2017-bowling-for-fascism-social-capital-and.md)
 - Weitere Studie zur Epoche: [Great War, Total War: Combat and Mobilization on the Western Front, 1914–1918](./chickering-2000-great-war-total-war-combat-and.md)
 - Weitere Studie zur Epoche: [Updating the Accounts: Global Mortality of the 1918-1920 "Spanish" Influenza Pandemic](./johnson-2002-updating-the-accounts-global-mortality-of.md)
+- Weitere Studie zur Epoche: [Belonging and Genocide: Hitler's Community, 1918-1945](./kuehne-2010-belonging-and-genocide-hitlers-community-1918-1945.md)
+- Weitere Studie zur Epoche: [Neighbors: The Destruction of the Jewish Community in Jedwabne, Poland](./gross-2001-neighbors-the-destruction-of-the-jewish.md)
+- Weitere Studie zur Epoche: [An Army of Spies? The Gestapo Spy Network 1933—45](./hubbard-hall-2009-an-army-of-spies-the-gestapo.md)
+- Weitere Studie zur Epoche: [Helmuth von Moltke and the Origins of the First World War](./mombauer-2001-helmuth-von-moltke-and-the-origins.md)
+- Weitere Studie zur Epoche: [Austria-Hungary and the Origins of the First World War](./williamson-1990-austria-hungary-and-the-origins-of-the.md)
+- Weitere Studie zur Epoche: [The Russian Origins of the First World War](./mcmeekin-2011-the-russian-origins-of-the-first.md)
+- Weitere Studie zur Epoche: [Globalizing the Second World War](./buchanan-2022-globalizing-the-second-world-war.md)
+- Weitere Studie zur Epoche: [Operation Barbarossa and Germany's Defeat in the East](./stahel-2009-operation-barbarossa-and-germanys-defeat-in.md)
+- Weitere Studie zur Epoche: [War and Economy in the Third Reich](./overy-1994-war-and-economy-in-the-third.md)
 
 ## Offene Fragen
 

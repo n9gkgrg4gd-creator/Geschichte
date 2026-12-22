@@ -12,6 +12,10 @@ Die Revolutionen von 1989 verliefen meist friedlich: In der Tschechoslowakei bra
 
 Die deutsche Einheit wurde 1990 außenpolitisch im Zwei-plus-Vier-Vertrag mit den vier Siegermächten abgesichert; das vereinte Deutschland blieb in der NATO und erkannte die Oder-Neiße-Grenze zu Polen endgültig an. Nach einem gescheiterten Putsch kommunistischer Hardliner im August 1991 lösten Russland, die Ukraine und Belarus im Dezember die Sowjetunion auf.
 
+Die Öffnung der Berliner Mauer am 9. November 1989 war kein geplantes Zugeständnis, sondern ein Versehen: ein nachlässig formuliertes Papier und eine missglückte Pressekonferenz, verbunden mit dem Mut gewöhnlicher Menschen ([Sarotte 2014](https://openalex.org/W648763047 "The Collapse: The Accidental Opening of the Berlin Wall")). Osteuropa war schon vorher kein isolierter Raum; „1989“ markierte eine Entscheidung lokaler Eliten darüber, welche Form die Globalisierung annehmen sollte ([Mark u. a. 2019](https://doi.org/10.1017/9781108576703 "1989: A Global History of Eastern Europe")).
+
+Philipp Ther widerspricht der Annahme, die „Schocktherapie“ sei Grundlage des späteren Wachstums gewesen; entscheidend seien Humankapital und eine „Transformation von unten“. Die neoliberalen Reformen veränderten auch Westeuropa, besonders das vereinte Deutschland ([Ther & Hughes-Kreutzmüller 2016](https://doi.org/10.2307/j.ctt1wf4db8 "Europe since 1989: A History")).
+
 ## Widerlegt & umstritten
 
 - ~~Der Mauerfall war geplant.~~  
@@ -23,7 +27,7 @@ Die deutsche Einheit wurde 1990 außenpolitisch im Zwei-plus-Vier-Vertrag mit de
 
 ## Belege
 
-[Lohmann 1994](https://consensus.app/papers/details/w:379bfbd0-5acb-4a79-88df-82e9143570ba/ "The Dynamics of Informational Cascades: The Monday Demonstrations in Leipzig, East Germany, 1989–91") · [Kowalczuk 2022](https://consensus.app/papers/details/w:82854b29-b32f-43f4-b972-4ea739df9069/ "End Game: The 1989 Revolution in East Germany") · [Taubman 2017](https://libcat.library.tamu.edu/Record/in00003963724 "Gorbachev: His Life and Times")
+[Lohmann 1994](https://consensus.app/papers/details/w:379bfbd0-5acb-4a79-88df-82e9143570ba/ "The Dynamics of Informational Cascades: The Monday Demonstrations in Leipzig, East Germany, 1989–91") · [Kowalczuk 2022](https://consensus.app/papers/details/w:82854b29-b32f-43f4-b972-4ea739df9069/ "End Game: The 1989 Revolution in East Germany") · [Taubman 2017](https://libcat.library.tamu.edu/Record/in00003963724 "Gorbachev: His Life and Times") · [Sarotte 2014](https://openalex.org/W648763047 "The Collapse: The Accidental Opening of the Berlin Wall") · [Mark u. a. 2019](https://doi.org/10.1017/9781108576703 "1989: A Global History of Eastern Europe") · [Ther & Hughes-Kreutzmüller 2016](https://doi.org/10.2307/j.ctt1wf4db8 "Europe since 1989: A History")
 
 ---
 

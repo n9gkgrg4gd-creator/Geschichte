@@ -2,7 +2,7 @@
 title: "Why Does Globalization Fuel Populism? Economics, Culture, and the Rise of Right-Wing Populism"
 slug: "rodrik-2021-why-does-globalization-fuel-populism-economics"
 type: "source"
-date_ingested: "2026-12-21"
+date_ingested: "2026-12-22"
 original_file: "daten.js (FORSCHUNG.gegenwart)"
 authors: ["Rodrik"]
 year: 2021
@@ -38,6 +38,11 @@ Fachstudie von Rodrik aus dem Jahr 2021, erschienen in *Annual Review of Economi
 - Weitere Studie zur Epoche: [Deciphering the Liquidity and Credit Crunch 2007–2008](./brunnermeier-2009-deciphering-the-liquidity-and-credit-crunch.md)
 - Weitere Studie zur Epoche: [The trajectory of the Anthropocene: The Great Acceleration](./steffen-2015-the-trajectory-of-the-anthropocene-the.md)
 - Weitere Studie zur Epoche: [Social Implications of the Internet](./dimaggio-2001-social-implications-of-the-internet.md)
+- Weitere Studie zur Epoche: [In Defence of New Wars](./kaldor-2013-in-defence-of-new-wars.md)
+- Weitere Studie zur Epoche: [Russia and ‘hybrid warfare’](./renz-2016-russia-and-hybrid-warfare.md)
+- Weitere Studie zur Epoche: [Bound to Fail: The Rise and Fall of the Liberal International Order](./mearsheimer-2019-bound-to-fail-the-rise-and.md)
+- Weitere Studie zur Epoche: [The New Intergovernmentalism: E uropean Integration in the Post‐Maastricht Era](./bickerton-2014-the-new-intergovernmentalism-e-uropean-integration.md)
+- Weitere Studie zur Epoche: [Europe's Crisis of Legitimacy: Governing by Rules and Ruling by Numbers in the Eurozone](./schmidt-2020-europes-crisis-of-legitimacy-governing-by.md)
 
 ## Offene Fragen
 

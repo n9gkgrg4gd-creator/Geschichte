@@ -8,13 +8,15 @@ var KAPITEL = [
   t: [
     "Die Altsteinzeit umfasst mehr als 99 Prozent der Menschheitsgeschichte. Mehrere Menschenarten lebten in dieser Zeit nebeneinander und nacheinander: Homo erectus verließ als erste Afrika, in Europa entwickelten sich die Neandertaler, und vor rund 300.000 Jahren erscheint in Afrika der anatomisch moderne Mensch, Homo sapiens. Gemeinsam ist allen die Lebensweise in kleinen, beweglichen Gruppen, die sich von der Jagd, vom Fischfang und vom Sammeln wilder Pflanzen ernährten.",
     "Werkzeuge sind die wichtigste Quelle dieser Zeit. Aus einfachen Geröllgeräten wurden Faustkeile und später fein retuschierte Klingen. Feuer, Kleidung aus Fellen und Zelte ermöglichten das Überleben auch in den Kaltzeiten, in denen weite Teile Nordeuropas vergletschert waren.",
-    "Mit dem Homo sapiens in Europa beginnt vor gut 40.000 Jahren eine Blüte von Kunst und Musik. Auf der Schwäbischen Alb fanden Archäologen Elfenbeinfiguren und Flöten aus Vogelknochen und Mammutelfenbein, die zu den ältesten Musikinstrumenten der Welt gehören. Höhlenbilder wie in Chauvet und Lascaux zeigen Tiere mit großer Beobachtungsgabe."
+    "Mit dem Homo sapiens in Europa beginnt vor gut 40.000 Jahren eine Blüte von Kunst und Musik. Auf der Schwäbischen Alb fanden Archäologen Elfenbeinfiguren und Flöten aus Vogelknochen und Mammutelfenbein, die zu den ältesten Musikinstrumenten der Welt gehören. Höhlenbilder wie in Chauvet und Lascaux zeigen Tiere mit großer Beobachtungsgabe.",
+    "Das Bild der Neandertaler hat sich grundlegend gewandelt. Neue genetische und archäologische Befunde zeigen, dass sie im Verhalten kaum weniger komplex waren als ihre Zeitgenossen in Afrika [[Roebroeks & Soressi 2016]]. In Georgien jagten Neandertaler und moderne Menschen mit weitgehend gleichen Taktiken [[Adler u. a. 2006]].",
+    "Die frühesten bekannten modernen Menschen Europas, gefunden in der Bacho-Kiro-Höhle in Bulgarien und rund 45.000 Jahre alt, hatten wenige Generationen zuvor Neandertaler unter ihren Vorfahren; Vermischung war wohl häufig [[Hajdinjak u. a. 2021]]."
   ],
   k: [
     ["Steinzeitmenschen waren primitive Höhlenbewohner.", "Höhlen dienten vor allem als Rast- und Kultplätze; gewohnt wurde oft in Zelten und Hütten im Freien. Kunst, Musik und Bestattungen zeigen ein reiches geistiges Leben."],
     ["Neandertaler und moderne Menschen hatten nichts miteinander zu tun.", "Genetische Studien zeigen, dass sich beide Gruppen vermischt haben: Menschen außerhalb Afrikas tragen etwa ein bis zwei Prozent Neandertaler-Erbgut."]
   ],
-  q: ["Conard 2009", "Praxmarer 2019"] },
+  q: ["Conard 2009", "Praxmarer 2019", "Roebroeks & Soressi 2016", "Adler u. a. 2006", "Hajdinjak u. a. 2021"] },
 { id: "jungsteinzeit", ue: "urgeschichte", n: "Jungsteinzeit: Die ersten Bauern", d: "ca. 9500 – 2200 v. Chr.",
   t: [
     "Nach dem Ende der letzten Eiszeit begannen Menschen im Fruchtbaren Halbmond, wilde Getreide wie Emmer und Gerste anzubauen und Schafe, Ziegen und Rinder zu halten. Diese Neolithische Revolution vollzog sich nicht über Nacht, sondern über Jahrtausende, und sie geschah unabhängig voneinander an mehreren Orten der Welt, etwa auch in China, Mittelamerika und Neuguinea.",
@@ -42,13 +44,15 @@ var KAPITEL = [
   t: [
     "Im „Zweistromland“ zwischen Euphrat und Tigris entstanden die ersten Städte der Welt. Uruk zählte um 3000 v. Chr. wohl mehrere zehntausend Einwohner. Bewässerungskanäle machten die trockene Ebene fruchtbar und erforderten Organisation: Tempel und Paläste verwalteten Felder, Vorräte und Arbeitskräfte.",
     "Aus dieser Verwaltung entstand die Schrift. Zunächst waren es Zählmarken und Bildzeichen auf Tontafeln, aus denen sich die Keilschrift entwickelte. Sie wurde für Sumerisch, Akkadisch und viele weitere Sprachen genutzt und hielt Wirtschaftsnotizen ebenso fest wie Briefe, Gebete und Dichtung wie das Gilgamesch-Epos.",
-    "Politisch wechselten sich Stadtstaaten und Großreiche ab: das Reich von Akkad, Babylon unter Hammurapi, dessen Gesetzesstele heute im Louvre steht, später die Assyrer und das Neubabylonische Reich. 539 v. Chr. eroberte der Perserkönig Kyros Babylon."
+    "Politisch wechselten sich Stadtstaaten und Großreiche ab: das Reich von Akkad, Babylon unter Hammurapi, dessen Gesetzesstele heute im Louvre steht, später die Assyrer und das Neubabylonische Reich. 539 v. Chr. eroberte der Perserkönig Kyros Babylon.",
+    "Die ersten Städte entstanden in einer sich wandelnden Umwelt. Als sich der nacheiszeitliche Meeresspiegelanstieg verlangsamte, entstanden am Persischen Golf reiche Feuchtgebiete; hohe Grundwasserstände förderten frühe Bewässerung, und mit zunehmender Trockenheit wuchs der Druck zur Zentralisierung [[Kennett & Kennett 2006]].",
+    "Der Codex Hammurabi war nur ein Teil einer reichen Rechtskultur. Schrift und Recht entwickelten sich gemeinsam und schufen Prinzipien von Autorität, Präzedenz und Dokumentation [[Charpin & Todd 2010]]. Der Codex stand in einer Tradition von Schreibern, die ihr juristisches Können an überlieferten Fällen zeigten, und wirkte bis ins biblische und hethitische Recht [[Barmash 2020]]."
   ],
   k: [
     ["Die Schrift wurde erfunden, um Literatur aufzuschreiben.", "Die frühesten Texte sind fast ausschließlich Verwaltungsaufzeichnungen über Getreide, Vieh und Arbeitskräfte; Literatur kam erst Jahrhunderte später hinzu."],
     ["Der Codex Hammurapi war ein Gesetzbuch, nach dem Richter urteilten.", "Ob die Stele als geltendes Recht angewandt wurde, ist umstritten; viele Forscher sehen in ihr eher eine Darstellung des gerechten Königs."]
   ],
-  q: ["Kelley 2024", "Matthews 2018"] },
+  q: ["Kelley 2024", "Matthews 2018", "Kennett & Kennett 2006", "Charpin & Todd 2010", "Barmash 2020"] },
 { id: "altes-aegypten", ue: "hochkulturen", n: "Das Alte Ägypten", d: "ca. 3100 – 30 v. Chr.",
   t: [
     "Die jährliche Nilflut brachte fruchtbaren Schlamm und machte Ägypten zum Getreidespeicher der Antike. Um 3100 v. Chr. wurde das Land unter einem König geeint; der Pharao galt als Garant der göttlichen Weltordnung (Maat). Die Geschichte gliedert man in das Alte, Mittlere und Neue Reich, getrennt von Zwischenzeiten mit zerfallender Zentralmacht.",
@@ -65,12 +69,14 @@ var KAPITEL = [
 { id: "bronzezeit-kollaps", ue: "hochkulturen", n: "Der Zusammenbruch um 1200 v. Chr.", d: "ca. 1250 – 1100 v. Chr.",
   t: [
     "In der späten Bronzezeit war der östliche Mittelmeerraum eng vernetzt: Ägypten, das Hethiterreich, Babylon, Assyrien, die mykenischen Paläste Griechenlands und Handelsstädte wie Ugarit tauschten Gesandte, Geschenke, Kupfer und Zinn. Innerhalb weniger Jahrzehnte um 1200 v. Chr. brach dieses System weitgehend zusammen. Das Hethiterreich verschwand, Ugarit wurde zerstört, die mykenischen Paläste gingen unter, Ägypten wehrte sich nur mühsam gegen die „Seevölker“.",
-    "Die Ursachen sind bis heute umstritten. Pollen aus dem See Genezareth und Daten aus Zypern belegen eine lange Dürrephase; Texte berichten von Hungersnöten. Dazu kamen wohl Erdbeben, innere Konflikte, Wanderbewegungen und der Zerfall der Handelsnetze. Netzwerkmodelle legen nahe, dass erst das Zusammentreffen mehrerer Störungen das ganze System kippen ließ. Aus den Trümmern entstanden in der Eisenzeit neue Ordnungen – Phönizier, Israel, später die griechische Polis."
+    "Die Ursachen sind bis heute umstritten. Pollen aus dem See Genezareth und Daten aus Zypern belegen eine lange Dürrephase; Texte berichten von Hungersnöten. Dazu kamen wohl Erdbeben, innere Konflikte, Wanderbewegungen und der Zerfall der Handelsnetze. Netzwerkmodelle legen nahe, dass erst das Zusammentreffen mehrerer Störungen das ganze System kippen ließ. Aus den Trümmern entstanden in der Eisenzeit neue Ordnungen – Phönizier, Israel, später die griechische Polis.",
+    "Binnen weniger Jahrzehnte verschwanden Mykener, Hethiter und andere Reiche samt Schrift und Monumentalarchitektur. Eric Cline sieht dahinter mehrere verknüpfte Ausfälle, von Invasionen über Erdbeben und Dürre bis zum Abreißen der Handelswege; gerade die gegenseitige Abhängigkeit der „globalisierten“ Reiche beschleunigte den Zusammenbruch [[Cline 2014]].",
+    "Pollen aus dem See Genezareth zeigen um 1250 bis 1100 v. Chr. die trockenste Phase der gesamten Bronze- und Eisenzeit [[Langgut u. a. 2013]]. Bernard Knapp und Sturt Manning warnen dennoch vor einfachen Klimaerklärungen und überpräzisen Chronologien; eine einzige Ursache für alle Veränderungen gibt es nicht [[Knapp & Manning 2015]]."
   ],
   k: [
     ["Die Seevölker haben die Reiche zerstört.", "Die Seevölker waren eher Symptom als alleinige Ursache. Die Forschung sieht ein Bündel von Faktoren aus Klima, Hunger, Erdbeben, Krieg und Systemzusammenbruch; ein einzelner Auslöser ist nicht nachweisbar."]
   ],
-  q: ["Knapp 2015", "Kaniewski 2013", "Langgut 2013"] },
+  q: ["Knapp 2015", "Kaniewski 2013", "Langgut 2013", "Cline 2014", "Langgut u. a. 2013", "Knapp & Manning 2015"] },
 // ---------- Antike ----------
 { id: "griechenland-klassik", ue: "antike", n: "Griechenland: Polis, Demokratie und Philosophie", d: "ca. 800 – 338 v. Chr.",
   t: [
@@ -96,12 +102,14 @@ var KAPITEL = [
   t: [
     "Nach der Vertreibung der Könige regierten in Rom jährlich gewählte Beamte, allen voran zwei Konsuln, beraten vom Senat, in dem die erfahrenen Amtsträger saßen. Die Volksversammlungen wählten Beamte und beschlossen Gesetze, doch die Stimmen der Wohlhabenden zählten mehr. In den Ständekämpfen erstritten die Plebejer Zugang zu Ämtern und eigene Volkstribune.",
     "Rom unterwarf Italien und besiegte in den Punischen Kriegen Karthago. Bis 133 v. Chr. beherrschte es den ganzen Mittelmeerraum. Der Reichtum aus den Provinzen verschärfte die sozialen Gegensätze; die Reformversuche der Gracchen endeten in Gewalt. Ehrgeizige Feldherren wie Marius, Sulla, Pompeius und Caesar stützten sich auf ihre Heere. In den Bürgerkriegen zerbrach die Republik; Caesars Adoptivsohn Octavian beendete sie als Augustus.",
-    "Die Republik hinterließ Begriffe und Institutionen, die bis heute fortwirken: Senat, Veto, Diktatur, Republik selbst, und ein Rechtsdenken, auf dem das europäische Recht aufbaut."
+    "Die Republik hinterließ Begriffe und Institutionen, die bis heute fortwirken: Senat, Veto, Diktatur, Republik selbst, und ein Rechtsdenken, auf dem das europäische Recht aufbaut.",
+    "War die Römische Republik eine Demokratie? Seit den 1980er-Jahren wurde die Rolle des souveränen Volkes stark betont. Karl-Joachim Hölkeskamp hält dagegen an einer überwiegend aristokratischen Ordnung fest, geprägt von Senatsadel, Wettbewerb und symbolischer Politik [[Hölkeskamp 2010]]. Henrik Mouritsen untersucht, wie die Volksversammlungen tatsächlich funktionierten und wie das System schließlich der Monarchie wich [[Mouritsen 2017]].",
+    "Die verbreitete Annahme, die freie Bevölkerung Italiens sei im letzten Jahrhundert der Republik geschrumpft, hält Luuk de Ligt für unhaltbar; das frühkaiserzeitliche Italien hatte wohl etwa sechs Millionen Einwohner [[de Ligt 2012]]."
   ],
   k: [
     ["Die Republik war eine Demokratie.", "Die Forschung streitet darüber. Eine Richtung betont die Macht der Volksversammlungen, die herrschende Lehre sieht eine von der Nobilität, einer kleinen Elite von Familien, dominierte politische Kultur."]
   ],
-  q: ["Hölkeskamp 2010", "Mouritsen 2017"] },
+  q: ["Hölkeskamp 2010", "Mouritsen 2017", "Hölkeskamp 2010", "de Ligt 2012"] },
 { id: "kaiserzeit", ue: "antike", n: "Die Römische Kaiserzeit", d: "27 v. Chr. – 284 n. Chr.",
   t: [
     "Augustus wahrte die Formen der Republik, hielt aber die entscheidende Macht über Heer, Provinzen und Finanzen in seiner Hand. Unter ihm und seinen Nachfolgern erlebte das Reich rund zwei Jahrhunderte relativen Friedens, die Pax Romana. Straßen, Städte mit Bädern, Amphitheatern und Wasserleitungen, ein einheitliches Münz- und Rechtssystem verbanden Britannien und Syrien, Nordafrika und den Rhein.",
@@ -145,13 +153,15 @@ var KAPITEL = [
     "Nach Mohammeds Tod 632 eroberten arabische Heere in wenigen Jahrzehnten Syrien, Ägypten, Mesopotamien und das Perserreich, bis 711 auch Nordafrika und große Teile Spaniens. Die Kalifen der Umayyaden regierten von Damaskus aus, ab 750 die Abbasiden von Bagdad.",
     "Bagdad wurde zu einem Zentrum der Gelehrsamkeit. Griechische, persische und indische Werke wurden ins Arabische übersetzt und weiterentwickelt: Algebra, Astronomie, Medizin und Philosophie. Von dort gelangte manches später über Spanien und Sizilien nach Europa. Ab dem 10. Jahrhundert zerfiel die politische Einheit; rivalisierende Kalifate in Córdoba und Kairo entstanden.",
     "Mohammed, um 570 in Mekka geboren, verkündete dort ab etwa 610 Offenbarungen, die später im Koran gesammelt wurden. 622 wanderte er mit seinen Anhängern nach Medina aus – die Hidschra, mit der die islamische Zeitrechnung beginnt. Bis zu seinem Tod 632 vereinte er große Teile Arabiens. Unter seinen Nachfolgern, den Kalifen, kam es bald zum Streit über die rechtmäßige Führung, aus dem die Spaltung in Sunniten und Schiiten hervorging.",
-    "Die rasche Expansion erklärt sich auch durch die Erschöpfung der beiden Großmächte Byzanz und Persien nach jahrzehntelangen Kriegen gegeneinander. 732 stoppte ein fränkisches Heer unter Karl Martell einen arabischen Vorstoß bei Tours und Poitiers; im Osten scheiterten die Araber 717/18 vor Konstantinopel. Im Osten reichte das Kalifat bis an den Indus und nach Zentralasien."
+    "Die rasche Expansion erklärt sich auch durch die Erschöpfung der beiden Großmächte Byzanz und Persien nach jahrzehntelangen Kriegen gegeneinander. 732 stoppte ein fränkisches Heer unter Karl Martell einen arabischen Vorstoß bei Tours und Poitiers; im Osten scheiterten die Araber 717/18 vor Konstantinopel. Im Osten reichte das Kalifat bis an den Indus und nach Zentralasien.",
+    "Die arabische Identität ist jünger als oft angenommen. Peter Webb zeigt, dass das Bild der Araber als uralte Beduinen irreführt: Erst Muslime der ersten Jahrhunderte schufen den Kern dieser Identität, um ihre Gemeinschaft und den Aufstieg des Islam zu erklären [[Webb 2016]].",
+    "Christen wurden unter den frühen Kalifen nie systematisch verfolgt und blieben jahrhundertelang die größte Bevölkerungsgruppe des Nahen Ostens; einzelne Gewaltausbrüche trugen dennoch zur Ausbreitung des Islam bei [[Sahner 2018]]. Die Begriffe „goldenes Zeitalter“ und „Niedergang“ für die Abbasiden bedürfen einer neuen Lesart, getrennt von den Mythen aus Tausendundeiner Nacht [[El-Hibri 2021]]."
   ],
   k: [
     ["Der Islam wurde mit dem Schwert verbreitet.", "Die Eroberungen waren militärisch, doch Übertritte zum Islam erfolgten in den eroberten Gebieten meist allmählich über Jahrhunderte; Christen und Juden lebten als Schutzbefohlene mit eigenen Abgaben weiter."],
     ["Die Schlacht bei Tours und Poitiers 732 rettete das christliche Abendland.", "Diese Deutung wurde besonders im 18. und 19. Jahrhundert gepflegt. Viele Historiker sehen in dem Zug eher einen großen Beutezug; interne Konflikte und Aufstände bremsten die Expansion mindestens ebenso."]
   ],
-  q: ["Kennedy 2022"] },
+  q: ["Kennedy 2022", "Webb 2016", "Sahner 2018", "El-Hibri 2021"] },
 { id: "wikinger", ue: "fruehmittelalter", n: "Die Wikinger", d: "ca. 793 – 1066",
   t: [
     "Mit dem Überfall auf das Kloster Lindisfarne 793 beginnt die Wikingerzeit. Skandinavische Seefahrer plünderten Küsten und Flusstäler, sie handelten aber ebenso mit Pelzen, Sklaven und Silber, gründeten Städte wie Dublin und siedelten in England, der Normandie, auf Island und Grönland. Um das Jahr 1000 erreichten sie Nordamerika (L’Anse aux Meadows).",
@@ -170,12 +180,14 @@ var KAPITEL = [
 { id: "kaiser-papst", ue: "hochmittelalter", n: "Kaiser und Papst: Der Investiturstreit", d: "1075 – 1122",
   t: [
     "Im 11. Jahrhundert wollte eine Reformbewegung die Kirche von weltlichem Einfluss befreien. Papst Gregor VII. bestritt dem König das Recht, Bischöfe einzusetzen, und beanspruchte sogar, Kaiser absetzen zu können. König Heinrich IV. erklärte den Papst daraufhin für abgesetzt, Gregor bannte den König.",
-    "1077 zog Heinrich nach Canossa und erreichte durch Buße die Lösung vom Bann – ein Ereignis, dessen Bedeutung bis heute verschieden gedeutet wird. Erst das Wormser Konkordat von 1122 brachte einen Kompromiss: Der Kaiser verzichtete auf die Investitur mit Ring und Stab, behielt aber Einfluss auf die weltlichen Güter der Bischöfe. Der Konflikt trug dazu bei, geistliche und weltliche Sphäre zu unterscheiden – eine Wurzel der westlichen Trennung von Kirche und Staat."
+    "1077 zog Heinrich nach Canossa und erreichte durch Buße die Lösung vom Bann – ein Ereignis, dessen Bedeutung bis heute verschieden gedeutet wird. Erst das Wormser Konkordat von 1122 brachte einen Kompromiss: Der Kaiser verzichtete auf die Investitur mit Ring und Stab, behielt aber Einfluss auf die weltlichen Güter der Bischöfe. Der Konflikt trug dazu bei, geistliche und weltliche Sphäre zu unterscheiden – eine Wurzel der westlichen Trennung von Kirche und Staat.",
+    "Ein „Investiturverbot“ Gregors VII. von 1075 hat es nach neuerer Forschung so nicht gegeben: Die Lateransynode legte fest, dass Wahl, Bestätigung und Weihe nicht durch äußere Eingriffe unterbrochen werden dürften, und Gregor war bereit, Heinrich IV. Aufsichtsrechte zu lassen. Der Konflikt entzündete sich an der Weigerung des Königs, auf die freie Auswahl der Bischöfe zu verzichten [[Ronzani 2026]].",
+    "Gregors Glaube an die Gerechtigkeit (iustitia) bereitete das Zeitalter einer starken päpstlichen Monarchie vor [[Cowdrey 1998]]. In Canossa 1077 spielten Frauen eine wichtige Vermittlerrolle, darunter Mathilde von Tuszien, Adelheid von Turin und Kaiserin Agnes; die moderne Forschung hat sie lange übersehen [[Creber 2018]]."
   ],
   k: [
     ["Der Gang nach Canossa war eine Demütigung des Königs.", "Neuere Forschung betont, dass Heinrich mit der Buße politisch geschickt handelte und seine Lage verbesserte; zudem wird bezweifelt, dass Canossa vor allem um die Laieninvestitur ging."]
   ],
-  q: ["Miller 2009"] },
+  q: ["Miller 2009", "Ronzani 2026", "Cowdrey 1998", "Creber 2018"] },
 { id: "kreuzzuege", ue: "hochmittelalter", n: "Die Kreuzzüge", d: "1095 – 1291",
   t: [
     "1095 rief Papst Urban II. in Clermont zur Befreiung Jerusalems auf. Der Erste Kreuzzug eroberte 1099 die Stadt unter einem Massaker an Muslimen und Juden; auf dem Weg dorthin hatten Kreuzfahrer bereits jüdische Gemeinden im Rheinland ermordet. Es entstanden Kreuzfahrerstaaten in Syrien und Palästina.",
@@ -355,12 +367,14 @@ var KAPITEL = [
 { id: "zweiter-weltkrieg", ue: "weltkriege", n: "Der Zweite Weltkrieg", d: "1939 – 1945",
   t: [
     "Mit dem Überfall auf Polen am 1. September 1939 begann Deutschland den Zweiten Weltkrieg; die Sowjetunion besetzte nach dem Hitler-Stalin-Pakt Ostpolen. Nach schnellen Siegen über Polen, Dänemark, Norwegen, die Benelux-Staaten und Frankreich scheiterte Deutschland 1940 in der Luftschlacht um England.",
-    "Der Angriff auf die Sowjetunion im Juni 1941 war als Vernichtungskrieg geplant. Japan griff im Dezember 1941 Pearl Harbor an und machte den Krieg global. Nach den Wendepunkten von Stalingrad, El Alamein und Midway drängten die Alliierten die Achsenmächte zurück. Am 8. Mai 1945 kapitulierte die Wehrmacht bedingungslos, im August nach den Atombombenabwürfen auf Hiroshima und Nagasaki auch Japan. Über 60 Millionen Menschen starben, die Mehrheit von ihnen Zivilisten."
+    "Der Angriff auf die Sowjetunion im Juni 1941 war als Vernichtungskrieg geplant. Japan griff im Dezember 1941 Pearl Harbor an und machte den Krieg global. Nach den Wendepunkten von Stalingrad, El Alamein und Midway drängten die Alliierten die Achsenmächte zurück. Am 8. Mai 1945 kapitulierte die Wehrmacht bedingungslos, im August nach den Atombombenabwürfen auf Hiroshima und Nagasaki auch Japan. Über 60 Millionen Menschen starben, die Mehrheit von ihnen Zivilisten.",
+    "Die globale Geschichtsschreibung fasst den Krieg weiter: Andrew Buchanan deutet den eigentlichen Weltkrieg von 1941 bis 1945 als Höhepunkt eines Zyklus regionaler Kriege und Revolutionen von der japanischen Invasion der Mandschurei 1931 bis zum Koreakrieg 1953; sein wichtigstes Ergebnis sei die amerikanische Hegemonie gewesen [[Buchanan 2022]].",
+    "Der Überfall auf die Sowjetunion war der größte und verlustreichste Feldzug der Militärgeschichte. David Stahel zeigt, dass der Verschleiß der Panzergruppen schon im Sommer 1941 die gesamte Invasion untergrub [[Stahel 2009]]. Die deutsche Wirtschaft war 1939 weniger krisenhaft, als ihre Gegner annahmen; Hitler wollte sie früh für den „totalen Krieg“ mobilisieren, scheiterte aber an der schlechten Organisation des NS-Staates [[Overy 1994]]."
   ],
   k: [
     ["Die Bombardierung deutscher Städte entschied den Krieg.", "Ihre militärische Wirkung ist bis heute umstritten. Entscheidend waren die Kämpfe an der Ostfront, wo der Großteil der deutschen Verluste entstand, sowie die alliierte Überlegenheit an Material."]
   ],
-  q: [] },
+  q: ["Buchanan 2022", "Stahel 2009", "Overy 1994"] },
 // ---------- Kalter Krieg ----------
 { id: "blockbildung", ue: "kalter-krieg", n: "Die Teilung der Welt", d: "1945 – 1962",
   t: [
@@ -407,14 +421,16 @@ var KAPITEL = [
     "In der DDR flohen Tausende über Ungarn und die Prager Botschaft; zugleich wuchsen die Montagsdemonstrationen in Leipzig, am 9. Oktober auf rund 70.000 Menschen. Am 9. November 1989 öffnete sich die Mauer. Am 3. Oktober 1990 trat die DDR der Bundesrepublik bei, und Ende 1991 löste sich die Sowjetunion auf.",
     "Gorbatschows Reformen hießen Glasnost (Offenheit) und Perestroika (Umbau). Mit dem Abzug aus Afghanistan, Abrüstungsverträgen wie dem INF-Vertrag 1987 und der Absage an die Breschnew-Doktrin, die das Eingreifen in sozialistische Bruderstaaten erlaubt hatte, veränderte er die Weltpolitik. Im eigenen Land verschärfte sich aber die Wirtschaftskrise, und die Nationalitäten der Sowjetunion – zuerst die baltischen Staaten – forderten Unabhängigkeit.",
     "Die Revolutionen von 1989 verliefen meist friedlich: In der Tschechoslowakei brachte die „Samtene Revolution“ den Dissidenten Václav Havel ins Präsidentenamt, in Bulgarien trat die Parteiführung zurück. Nur in Rumänien endete der Umbruch blutig; Diktator Nicolae Ceaușescu wurde im Dezember 1989 hingerichtet.",
-    "Die deutsche Einheit wurde 1990 außenpolitisch im Zwei-plus-Vier-Vertrag mit den vier Siegermächten abgesichert; das vereinte Deutschland blieb in der NATO und erkannte die Oder-Neiße-Grenze zu Polen endgültig an. Nach einem gescheiterten Putsch kommunistischer Hardliner im August 1991 lösten Russland, die Ukraine und Belarus im Dezember die Sowjetunion auf."
+    "Die deutsche Einheit wurde 1990 außenpolitisch im Zwei-plus-Vier-Vertrag mit den vier Siegermächten abgesichert; das vereinte Deutschland blieb in der NATO und erkannte die Oder-Neiße-Grenze zu Polen endgültig an. Nach einem gescheiterten Putsch kommunistischer Hardliner im August 1991 lösten Russland, die Ukraine und Belarus im Dezember die Sowjetunion auf.",
+    "Die Öffnung der Berliner Mauer am 9. November 1989 war kein geplantes Zugeständnis, sondern ein Versehen: ein nachlässig formuliertes Papier und eine missglückte Pressekonferenz, verbunden mit dem Mut gewöhnlicher Menschen [[Sarotte 2014]]. Osteuropa war schon vorher kein isolierter Raum; „1989“ markierte eine Entscheidung lokaler Eliten darüber, welche Form die Globalisierung annehmen sollte [[Mark u. a. 2019]].",
+    "Philipp Ther widerspricht der Annahme, die „Schocktherapie“ sei Grundlage des späteren Wachstums gewesen; entscheidend seien Humankapital und eine „Transformation von unten“. Die neoliberalen Reformen veränderten auch Westeuropa, besonders das vereinte Deutschland [[Ther & Hughes-Kreutzmüller 2016]]."
   ],
   k: [
     ["Der Mauerfall war geplant.", "Die Öffnung am 9. November geschah ungeplant: Günter Schabowski verlas eine neue Reiseregelung missverständlich als sofort gültig, worauf Tausende an die Grenzübergänge strömten."],
     ["Die DDR brach vor allem wirtschaftlich zusammen.", "Wirtschaftlicher Niedergang spielte eine Rolle, doch entscheidend war der Massenprotest, der die Angst überwand und die Legitimität des Regimes zerstörte."],
     ["Dem Westen wurde 1990 vertraglich zugesagt, die NATO nicht nach Osten zu erweitern.", "Ein solches Versprechen steht in keinem Vertrag. Akten belegen aber mündliche Äußerungen westlicher Politiker in diese Richtung während der Verhandlungen 1990; wie verbindlich sie waren und worauf sie sich bezogen, ist in der Forschung umstritten."]
   ],
-  q: ["Lohmann 1994", "Kowalczuk 2022", "Taubman 2017"] },
+  q: ["Lohmann 1994", "Kowalczuk 2022", "Taubman 2017", "Sarotte 2014", "Mark u. a. 2019", "Ther & Hughes-Kreutzmüller 2016"] },
 // ---------- Zeitgeschichte seit 1991 ----------
 { id: "globalisierung", ue: "gegenwart", n: "Globalisierung und digitale Revolution", d: "seit 1991",
   t: [
@@ -435,13 +451,15 @@ var KAPITEL = [
     "Krisen prüften den Zusammenhalt: die Eurokrise ab 2010, die Fluchtbewegung 2015, der Austritt Großbritanniens 2020. Der russische Angriff auf die Ukraine 2022 zwang die EU zu einer gemeinsamen Sicherheits- und Rüstungspolitik in bislang unbekanntem Ausmaß.",
     "Die Wurzeln reichen weiter zurück: 1951 gründeten Frankreich, die Bundesrepublik, Italien und die Benelux-Staaten die Europäische Gemeinschaft für Kohle und Stahl (Montanunion), 1957 folgten mit den Römischen Verträgen die Europäische Wirtschaftsgemeinschaft und Euratom. Der Gedanke dahinter: Wer Kohle und Stahl gemeinsam verwaltet, kann gegeneinander keinen Krieg mehr führen. Durch die Beitritte Dänemarks, Irlands und Großbritanniens (1973), Griechenlands (1981) sowie Spaniens und Portugals (1986) wuchs die Gemeinschaft auf zwölf Mitglieder.",
     "Die Organe der EU verbinden zwischenstaatliche und überstaatliche Elemente: Im Europäischen Rat und im Rat der EU verhandeln die Regierungen, die Kommission schlägt Gesetze vor und überwacht ihre Umsetzung, das seit 1979 direkt gewählte Europäische Parlament entscheidet in den meisten Bereichen gleichberechtigt mit, und der Europäische Gerichtshof sichert die einheitliche Auslegung des Rechts. Der Vertrag von Lissabon (in Kraft seit 2009) stärkte das Parlament und schuf das Amt eines Hohen Vertreters für die Außen- und Sicherheitspolitik.",
-    "Der Schengen-Raum ohne Grenzkontrollen und der Binnenmarkt mit freiem Verkehr von Waren, Dienstleistungen, Kapital und Personen gehören zu den greifbarsten Ergebnissen. Zugleich wuchs die Kritik an einem „Demokratiedefizit“ und an der Ferne Brüssels; in vielen Ländern gewannen europaskeptische Parteien an Zuspruch. Ob die EU eher ein Bund von Staaten oder ein werdender Bundesstaat sein soll, ist bis heute offen."
+    "Der Schengen-Raum ohne Grenzkontrollen und der Binnenmarkt mit freiem Verkehr von Waren, Dienstleistungen, Kapital und Personen gehören zu den greifbarsten Ergebnissen. Zugleich wuchs die Kritik an einem „Demokratiedefizit“ und an der Ferne Brüssels; in vielen Ländern gewannen europaskeptische Parteien an Zuspruch. Ob die EU eher ein Bund von Staaten oder ein werdender Bundesstaat sein soll, ist bis heute offen.",
+    "Seit Maastricht ist die europäische Integration politisiert: Wahlen und Referenden machten die Präferenzen der Bürger und die Frage der Identität entscheidend [[Hooghe & Marks 2009]]. Zugleich wuchs die Tätigkeit der EU ohne neue supranationale Institutionen, ein Muster, das als „neuer Intergouvernementalismus“ beschrieben wird [[Bickerton u. a. 2014]].",
+    "Die Eurokrise war auch eine Legitimitätskrise: Die Politik, ab 2010 „nach Regeln zu regieren und nach Zahlen zu herrschen“, schwächte die Wirtschaft und erhöhte die politische Volatilität [[Schmidt 2020]]."
   ],
   k: [
     ["EU-Gesetze werden von nicht gewählten Brüsseler Beamten gemacht.", "Die Kommission hat das Vorschlagsrecht; beschlossen werden Gesetze in der Regel gemeinsam vom direkt gewählten Europäischen Parlament und vom Rat, in dem die gewählten Regierungen der Mitgliedstaaten vertreten sind."],
     ["Die europäische Einigung war vor allem ein Friedensprojekt.", "Frieden war ein zentrales Motiv, doch der Historiker Alan Milward betonte, dass die Integration vor allem den wirtschaftlichen Interessen der Nationalstaaten diente und diese eher stärkte als schwächte („The European Rescue of the Nation-State“, 1992)."]
   ],
-  q: ["Genini 2025"] },
+  q: ["Genini 2025", "Hooghe & Marks 2009", "Bickerton u. a. 2014", "Schmidt 2020"] },
 { id: "neue-konflikte", ue: "gegenwart", n: "Neue Kriege und die Rückkehr der Großmächte", d: "seit 2001",
   t: [
     "Die Anschläge vom 11. September 2001 führten zu Kriegen in Afghanistan und im Irak. Der Arabische Frühling 2011 brachte Hoffnungen auf Demokratie, mündete aber vielerorts in Bürgerkriege wie in Syrien.",
@@ -493,12 +511,14 @@ var KAPITEL = [
   t: [
     "Algerien war seit 1830 von Frankreich erobert worden und galt seit 1848 als Teil des französischen Staatsgebiets. Rund eine Million europäischstämmiger Siedler, die „Pieds-noirs“, lebten neben etwa neun Millionen muslimischen Algeriern, die politisch weitgehend benachteiligt waren. Am 1. November 1954 begann die Nationale Befreiungsfront (FLN) den bewaffneten Aufstand.",
     "Frankreich schickte Hunderttausende Soldaten; in der „Schlacht von Algier“ 1957 setzte die Armee systematisch Folter ein. Auch die FLN verübte Anschläge auf Zivilisten und ging gewaltsam gegen rivalisierende Algerier vor. Die Krise brachte 1958 Charles de Gaulle an die Macht und führte zur Fünften Republik. De Gaulle steuerte schließlich auf die Unabhängigkeit zu; Generäle putschten 1961 vergeblich, und die Untergrundorganisation OAS kämpfte mit Terror dagegen.",
-    "Nach den Verträgen von Évian im März 1962 und einem Referendum wurde Algerien am 5. Juli 1962 unabhängig. Fast alle Pieds-noirs verließen das Land; Tausende Harkis – Algerier, die auf französischer Seite gekämpft hatten – wurden nach Kriegsende getötet. Die Zahl der Toten ist umstritten: Schätzungen reichen von rund 300.000 bis zu der in Algerien offiziell genannten Zahl von 1,5 Millionen."
+    "Nach den Verträgen von Évian im März 1962 und einem Referendum wurde Algerien am 5. Juli 1962 unabhängig. Fast alle Pieds-noirs verließen das Land; Tausende Harkis – Algerier, die auf französischer Seite gekämpft hatten – wurden nach Kriegsende getötet. Die Zahl der Toten ist umstritten: Schätzungen reichen von rund 300.000 bis zu der in Algerien offiziell genannten Zahl von 1,5 Millionen.",
+    "Frankreich erkannte erst 1999 offiziell an, dass es in Algerien einen Krieg geführt hatte. Militärisch waren die französischen Streitkräfte erfolgreich, doch auf der diplomatischen Bühne der Vereinten Nationen manövrierte die FLN Frankreich aus [[Alexander & Keiger 2002]]. Folter wurde in großem Umfang eingesetzt und mit dem Terrorismus der FLN gerechtfertigt, obwohl Terror weder die Hauptkampfform der Nationalisten noch das eigentliche Ziel der Armee war [[Branche 2007]].",
+    "Nach 1962 kamen fast eine Million pieds-noirs und Zehntausende harkis nach Frankreich. Ihre Erinnerungsarbeit widerlegt die Vorstellung, der Algerienkrieg sei bis in die 1990er-Jahre „vergessen“ gewesen [[Eldridge 2016]]."
   ],
   k: [
     ["Frankreich führte in Algerien keinen Krieg, sondern nur „Ordnungsmaßnahmen“.", "Erst 1999 erkannte die französische Nationalversammlung offiziell an, dass es ein Krieg war; der Einsatz der Folter ist durch Zeugnisse und Forschung umfassend belegt."]
   ],
-  q: [] },
+  q: ["Alexander & Keiger 2002", "Branche 2007", "Eldridge 2016"] },
 { id: "punische-kriege", ue: "roemische-republik", n: "Die Punischen Kriege", d: "264 – 146 v. Chr.",
   t: [
     "Drei Kriege entschieden den Kampf zwischen Rom und der phönizischen Handelsmacht Karthago um das westliche Mittelmeer. Im Ersten Punischen Krieg (264–241 v. Chr.) baute Rom erstmals eine große Flotte und gewann Sizilien, seine erste Provinz.",
@@ -516,14 +536,16 @@ var KAPITEL = [
     "Rund 17.000 Menschen wurden offiziell hingerichtet, viele weitere starben in Gefängnissen oder bei der Niederschlagung von Aufständen. Im Juli 1794 (9. Thermidor) stürzten Abgeordnete, die selbst um ihr Leben fürchteten, Robespierre und ließen ihn hinrichten.",
     "Rechtliche Grundlage war das Gesetz über die Verdächtigen vom September 1793, das die Verhaftung aller erlaubte, die als Feinde der Revolution galten. Im Juni 1794 beschnitt das Gesetz vom 22. Prairial die Rechte der Angeklagten weiter; in den folgenden Wochen stieg die Zahl der Todesurteile in Paris stark an.",
     "Auch innerhalb der Revolution wurden Gegner beseitigt: Im Oktober 1793 wurden die Girondisten hingerichtet, im März 1794 die radikalen Hébertisten, im April Georges Danton und seine Anhänger, die eine Mäßigung gefordert hatten. Zugleich führte der Konvent die allgemeine Aushebung (levée en masse) ein, legte Höchstpreise fest und schaffte im Februar 1794 die Sklaverei in den Kolonien ab. Der Aufstand in der Vendée wurde in einem Bürgerkrieg mit Zehntausenden Toten niedergeschlagen.",
-    "Nach dem Sturz Robespierres folgte die thermidorianische Reaktion: Der Jakobinerclub wurde geschlossen, und 1795 übernahm das Direktorium die Regierung. Seit dem 19. Jahrhundert streitet die Geschichtsschreibung darüber, ob der Terror vor allem eine Antwort auf Krieg und Bürgerkrieg war oder aus der politischen Kultur der Revolution selbst hervorging."
+    "Nach dem Sturz Robespierres folgte die thermidorianische Reaktion: Der Jakobinerclub wurde geschlossen, und 1795 übernahm das Direktorium die Regierung. Seit dem 19. Jahrhundert streitet die Geschichtsschreibung darüber, ob der Terror vor allem eine Antwort auf Krieg und Bürgerkrieg war oder aus der politischen Kultur der Revolution selbst hervorging.",
+    "Wie konnten die Ideale der Revolution in Terror umschlagen? Timothy Tackett zeigt, wie Misstrauen und Argwohn unter den Revolutionären eskalierten [[Tackett 2015]]. Marisa Linton betont Emotionen und Loyalitäten: Die Jakobiner mussten als „Männer der Tugend“ gelten, und im Jahr II bewiesen sie ihre Authentizität, indem sie Freunde denunzierten [[Linton 2013]].",
+    "Auch das Naturrecht diente der Rechtfertigung: Mit dem Begriff des „Feindes des Menschengeschlechts“, der ohne gerichtliche Formalitäten hingerichtet werden durfte, wurden drei Viertel der Todesfälle legitimiert [[Edelstein 2009]]."
   ],
   k: [
     ["Die Guillotine wurde erfunden, um grausam zu töten.", "Sie wurde als vermeintlich schneller und für alle Stände gleicher Tod eingeführt – ein Gedanke der Gleichheit, der in der Schreckensherrschaft in Massenhinrichtungen umschlug."],
     ["Die Opfer der Schreckensherrschaft waren vor allem Adlige.", "Nach der klassischen Auswertung von Donald Greer (1935) stammte die große Mehrheit der Hingerichteten aus dem Dritten Stand, darunter viele Bauern und Handwerker; Adlige und Geistliche stellten zusammen nur etwa ein Siebtel."],
     ["Der Terror war nur eine Reaktion auf die äußeren Umstände.", "Diese „Umstände-These“ (etwa bei Albert Soboul) steht der Deutung von François Furet gegenüber, der den Terror aus der Logik der revolutionären Ideologie erklärte; die heutige Forschung verbindet meist beide Faktoren."]
   ],
-  q: [] },
+  q: ["Tackett 2015", "Linton 2013", "Edelstein 2009"] },
 { id: "bauernkrieg", ue: "reformation", n: "Der Bauernkrieg", d: "1524 – 1525",
   t: [
     "In Süd- und Mitteldeutschland erhoben sich 1524/25 Bauern, Bergleute und Stadtbewohner gegen Abgaben, Frondienste und die Einschränkung alter Rechte. In den Zwölf Artikeln von Memmingen beriefen sie sich auf das Evangelium und forderten unter anderem die Abschaffung der Leibeigenschaft und die freie Wahl der Pfarrer.",

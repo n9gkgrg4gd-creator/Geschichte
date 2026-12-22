@@ -2,7 +2,7 @@
 title: "Absolutism and Society in Seventeenth-Century France: State Power and Provincial Aristocracy in Languedoc"
 slug: "beik-1985-absolutism-and-society-in-seventeenth-century-france"
 type: "source"
-date_ingested: "2026-12-21"
+date_ingested: "2026-12-22"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Beik"]
 year: 1985
@@ -42,6 +42,8 @@ Fachstudie von Beik aus dem Jahr 1985, erschienen in *Cambridge University Press
 - Weitere Studie zur Epoche: [Beyond the Heroic Narrative: Towards the Quincentenary of the German Peasants’ War, 1525](./schwerhoff-2023-beyond-the-heroic-narrative-towards-the.md)
 - Weitere Studie zur Epoche: [The Rise of the Public in Enlightenment Europe](./melton-2001-the-rise-of-the-public-in.md)
 - Weitere Studie zur Epoche: [Enlightenment Salons: The Convergence of Female and Philosophic Ambitions](./goodman-1989-enlightenment-salons-the-convergence-of-female.md)
+- Weitere Studie zur Epoche: [The Peace of Westphalia as a Secular Constitution](./straumann-2008-the-peace-of-westphalia-as-a.md)
+- Weitere Studie zur Epoche: [Religious toleration, the Peace of Westphalia and the German territorial estates](./asch-2000-religious-toleration-the-peace-of-westphalia.md)
 
 ## Offene Fragen
 

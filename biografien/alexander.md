@@ -28,6 +28,8 @@ Krieg war die profitabelste Wirtschaftstätigkeit der Antike. Alexanders Plünde
 
 Zeitgenössische Geschichtswerke sind nicht erhalten; die späten Autoren sahen Alexander durch Jahrhunderte von Rhetorik, Cicero und Seneca als Typus zügelloser Willkür, Arrian als Muster der Mäßigung ([Bosworth 1986](https://doi.org/10.2307/629639 "Alexander the Great and the decline of Macedon")). Der Alexanderroman erreichte alle Sprachen des mittelalterlichen Europa, hatte aber im Persischen wohl seine größte Wirkung, wo Alexander so zentral wurde wie jeder andere Held ([Manteghi 2018](https://doi.org/10.5040/9781350985230 "Alexander the Great in the Persian Tradition: History, Myth and Legend in Medieval Iran")).
 
+Wie sich ein antikes Heer tatsächlich bewegte, rekonstruierte Donald Engels aus Gelände, Klima und Versorgungsbedarf; Alexanders strategische Entscheidungen erklären sich vielfach aus der Logistik ([Engels 1978](https://doi.org/10.1525/9780520352162 "Alexander the Great and the Logistics of the Macedonian Army")).
+
 ## Forschung
 
 - [The Conquests of Alexander the Great](https://www.cambridge.org/core/product/F7B1E54A69F7DC1FF01AF9A17D72407B) – Heckel, 2008, *Cambridge University Press*. Revisionistischer Überblick über Alexanders Eroberungen, von Aufstieg bis Niedergang eines der erfolgreichsten Feldherren der Geschichte.
@@ -39,6 +41,7 @@ Zeitgenössische Geschichtswerke sind nicht erhalten; die späten Autoren sahen 
 - [Cities of Alexander the Great](https://doi.org/10.1093/oso/9780198150060.001.0001) – Fraser, 1996, *OpenAlex*. Die Zahl der in antiken Quellen Alexander zugeschriebenen Stadtgründungen muss erheblich reduziert werden.
 - [Alexander the Great and the decline of Macedon](https://doi.org/10.2307/629639) – Bosworth, 1986, *The Journal of Hellenic Studies*. Weil die Quellen ganz auf den König fixiert sind und nur unvereinbare Zerrbilder bieten, ergibt sich kein einheitliches, kohärentes Bild Alexanders und seines Reiches.
 - [Alexander the Great in the Persian Tradition: History, Myth and Legend in Medieval Iran](https://doi.org/10.5040/9781350985230) – Manteghi, 2018, *I.B.Tauris*. Alexander wurde im mittelalterlichen Iran vom Eroberer zu einer zentralen, überwiegend positiv gezeichneten Gestalt der persischen Überlieferung.
+- [Alexander the Great and the Logistics of the Macedonian Army](https://doi.org/10.1525/9780520352162) – Engels, 1978, *University of California Press*. Alexanders Feldzüge und strategische Entscheidungen lassen sich wesentlich aus den logistischen Zwängen der Heeresversorgung erklären.
 
 ---
 
