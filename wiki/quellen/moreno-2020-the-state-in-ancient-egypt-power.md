@@ -2,7 +2,7 @@
 title: "The State in Ancient Egypt: Power, Challenges and Dynamics"
 slug: "moreno-2020-the-state-in-ancient-egypt-power"
 type: "source"
-date_ingested: "2026-12-22"
+date_ingested: "2026-12-30"
 original_file: "daten.js (FORSCHUNG.hochkulturen)"
 authors: ["Moreno García"]
 year: 2020

@@ -2,7 +2,7 @@
 title: "Urban Life in the Middle Ages 1000-1450"
 slug: "lilley-2002-urban-life-in-the-middle-ages"
 type: "source"
-date_ingested: "2026-12-22"
+date_ingested: "2026-12-30"
 original_file: "daten.js (FORSCHUNG.hochmittelalter)"
 authors: ["Lilley"]
 year: 2002

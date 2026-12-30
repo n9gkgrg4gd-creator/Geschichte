@@ -2,7 +2,7 @@
 title: "Human Rights Activism and the End of the Cold War: A Transnational History of the Helsinki Network"
 slug: "snyder-2011-human-rights-activism-and-the-end"
 type: "source"
-date_ingested: "2026-12-22"
+date_ingested: "2026-12-30"
 original_file: "daten.js (FORSCHUNG.kalter-krieg)"
 authors: ["Snyder"]
 year: 2011

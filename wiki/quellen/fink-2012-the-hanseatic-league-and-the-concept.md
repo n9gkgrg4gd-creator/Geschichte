@@ -2,7 +2,7 @@
 title: "The Hanseatic League and the Concept of Functional Overlapping Competing Jurisdictions"
 slug: "fink-2012-the-hanseatic-league-and-the-concept"
 type: "source"
-date_ingested: "2026-12-22"
+date_ingested: "2026-12-30"
 original_file: "daten.js (FORSCHUNG.hochmittelalter)"
 authors: ["Fink"]
 year: 2012

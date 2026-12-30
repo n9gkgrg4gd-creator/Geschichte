@@ -2,7 +2,7 @@
 title: "Rethinking the Korean War: A New Diplomatic and Strategic History"
 slug: "stueck-2002-rethinking-the-korean-war-a-new"
 type: "source"
-date_ingested: "2026-12-22"
+date_ingested: "2026-12-30"
 original_file: "daten.js (FORSCHUNG.kalter-krieg)"
 authors: ["Stueck"]
 year: 2002

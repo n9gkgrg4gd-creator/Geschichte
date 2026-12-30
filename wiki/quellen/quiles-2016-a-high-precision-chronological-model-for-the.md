@@ -2,7 +2,7 @@
 title: "A high-precision chronological model for the decorated Upper Paleolithic cave of Chauvet-Pont d’Arc, Ardèche, France"
 slug: "quiles-2016-a-high-precision-chronological-model-for-the"
 type: "source"
-date_ingested: "2026-12-22"
+date_ingested: "2026-12-30"
 original_file: "daten.js (FORSCHUNG.urgeschichte)"
 authors: ["Quilès u. a."]
 year: 2016

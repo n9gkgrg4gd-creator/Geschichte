@@ -2,7 +2,7 @@
 title: "The Digital Divide as a Complex and Dynamic Phenomenon"
 slug: "van-2003-the-digital-divide-as-a-complex"
 type: "source"
-date_ingested: "2026-12-22"
+date_ingested: "2026-12-30"
 original_file: "daten.js (FORSCHUNG.gegenwart)"
 authors: ["van Dijk & Hacker"]
 year: 2003

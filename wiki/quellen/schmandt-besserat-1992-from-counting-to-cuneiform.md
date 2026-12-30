@@ -2,7 +2,7 @@
 title: "From counting to cuneiform"
 slug: "schmandt-besserat-1992-from-counting-to-cuneiform"
 type: "source"
-date_ingested: "2026-12-22"
+date_ingested: "2026-12-30"
 original_file: "daten.js (FORSCHUNG.hochkulturen)"
 authors: ["Schmandt-Besserat & Hallo"]
 year: 1992

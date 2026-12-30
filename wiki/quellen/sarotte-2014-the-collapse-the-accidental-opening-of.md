@@ -2,7 +2,7 @@
 title: "The Collapse: The Accidental Opening of the Berlin Wall"
 slug: "sarotte-2014-the-collapse-the-accidental-opening-of"
 type: "source"
-date_ingested: "2026-12-22"
+date_ingested: "2026-12-30"
 original_file: "daten.js (FORSCHUNG.kalter-krieg)"
 authors: ["Sarotte"]
 year: 2014

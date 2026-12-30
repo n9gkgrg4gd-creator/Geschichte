@@ -2,7 +2,7 @@
 title: "The trajectory of the Anthropocene: The Great Acceleration"
 slug: "steffen-2015-the-trajectory-of-the-anthropocene-the"
 type: "source"
-date_ingested: "2026-12-22"
+date_ingested: "2026-12-30"
 original_file: "daten.js (FORSCHUNG.gegenwart)"
 authors: ["Steffen u. a."]
 year: 2015

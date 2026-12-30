@@ -1,0 +1,96 @@
+---
+title: "The Industrial Revolution and the Industrious Revolution"
+slug: "de-1994-the-industrial-revolution-and-the-industrious"
+type: "source"
+date_ingested: "2026-12-30"
+original_file: "daten.js (FORSCHUNG.revolutionen)"
+authors: ["de Vries"]
+year: 1994
+journal: "The Journal of Economic History"
+url: "https://doi.org/10.1017/s0022050700014467"
+epoche: "epochen/revolutionen"
+tags: ["revolutionen", "forschung", "consensus"]
+related_concepts: []
+related_entities: []
+---
+
+# The Industrial Revolution and the Industrious Revolution
+
+**Studie** · de Vries (1994) · *The Journal of Economic History* · Epoche: [Zeitalter der Revolutionen](../epochen/revolutionen.md)
+
+## Zusammenfassung
+
+Fachstudie von de Vries aus dem Jahr 1994, erschienen in *The Journal of Economic History*. Sie ist in der Wissensdatenbank der Epoche [Zeitalter der Revolutionen](../epochen/revolutionen.md) zugeordnet und wurde über Consensus gefunden. Die Wissensdatenbank fasst ihre Kernaussage so zusammen: Der Industriellen Revolution ging eine von Haushalten getragene „Fleißrevolution“ voraus, die Marktarbeit und Konsumnachfrage erhöhte.
+
+## Kernaussagen
+
+- Der Industriellen Revolution ging eine von Haushalten getragene „Fleißrevolution“ voraus, die Marktarbeit und Konsumnachfrage erhöhte.
+
+## Verbindungen zum Wiki
+
+- Epoche: [Zeitalter der Revolutionen](../epochen/revolutionen.md)
+- Weitere Studie zur Epoche: [The Mechanics of the Industrial Revolution](./kelly-2022-the-mechanics-of-the-industrial-revolution.md)
+- Weitere Studie zur Epoche: [Dating the Great Divergence](./goldstone-2021-dating-the-great-divergence.md)
+- Weitere Studie zur Epoche: [The Industrial Revolution and the Great Divergence: recent findings from historical national accounting](./broadberry-2021-the-industrial-revolution-and-the-great.md)
+- Weitere Studie zur Epoche: [Origins of the French Revolution](./bossenga-2007-origins-of-the-french-revolution.md)
+- Weitere Studie zur Epoche: [Politische Rhetorik des März und Vormärz](./burkhardt-2019-politische-rhetorik-des-maerz-und-vormaerz.md)
+- Weitere Studie zur Epoche: [The Herero Genocide](./haeussler-2021-the-herero-genocide.md)
+- Weitere Studie zur Epoche: [The Scramble for Africa](./chamberlain-2014-the-scramble-for-africa.md)
+- Weitere Studie zur Epoche: [Concessions, Violence, and Indirect Rule: Evidence from the Congo Free State](./lowes-2021-concessions-violence-and-indirect-rule-evidence.md)
+- Weitere Studie zur Epoche: [From the herero to the Holocaust? Some remarks on the current debate](./kundrus-2005-from-the-herero-to-the-holocaust.md)
+- Weitere Studie zur Epoche: [Pessimism Perpetuated: Real Wages and the Standard of Living in Britain during and after the Industrial Revolution](./feinstein-1998-pessimism-perpetuated-real-wages-and-the.md)
+- Weitere Studie zur Epoche: [Some Dimensions of the ‘Quality of Life’ During the British Industrial Revolution](./crafts-1997-some-dimensions-of-the-quality-of.md)
+- Weitere Studie zur Epoche: [Coal and the European Industrial Revolution](./fernihough-2020-coal-and-the-european-industrial-revolution.md)
+- Weitere Studie zur Epoche: [ECONOMIC CRISES AND THE EUROPEAN REVOLUTIONS OF 1848](./berger-2001-economic-crises-and-the-european-revolutions.md)
+- Weitere Studie zur Epoche: [The European Revolutions, 1848-1851](./sperber-2005-the-european-revolutions-1848-1851.md)
+- Weitere Studie zur Epoche: [The Italian Risorgimento: State, Society and National Unification](./riall-2002-the-italian-risorgimento-state-society-and.md)
+- Weitere Studie zur Epoche: [Macroeconomic Features of the French Revolution](./sargent-1995-macroeconomic-features-of-the-french-revolution.md)
+- Weitere Studie zur Epoche: [Inventing the French Revolution: Essays on French Political Culture in the Eighteenth Century](./baker-1990-inventing-the-french-revolution-essays-on.md)
+- Weitere Studie zur Epoche: [The French Revolution: A Very Short Introduction](./doyle-2001-the-french-revolution-a-very-short.md)
+- Weitere Studie zur Epoche: [Choosing Terror: Virtue, Friendship, and Authenticity in the French Revolution](./linton-2013-choosing-terror-virtue-friendship-and-authenticity.md)
+- Weitere Studie zur Epoche: [The Terror of Natural Right: Republicanism, the Cult of Nature, and the French Revolution](./edelstein-2009-the-terror-of-natural-right-republicanism.md)
+- Weitere Studie zur Epoche: [The Coming of the Terror in the French Revolution](./tackett-2015-the-coming-of-the-terror-in.md)
+- Weitere Studie zur Epoche: [The Congress of Vienna and its Legacy: War and Great Power Diplomacy after Napoleon](./jarrett-2013-the-congress-of-vienna-and-its.md)
+- Weitere Studie zur Epoche: [A Priceless Grace? The Congress of Vienna of 1815, the Ottoman Empire and Historicising the Eastern Question](./ozavci-2021-a-priceless-grace-the-congress-of.md)
+- Weitere Studie zur Epoche: [Power, Humanitarianism and the Global Liberal Order: Abolition and the Barbary Corsairs in the Vienna Congress System](./vick-2017-power-humanitarianism-and-the-global-liberal.md)
+- Weitere Studie zur Epoche: [The high wage economy and the industrial revolution: a restatement](./allen-2014-the-high-wage-economy-and-the.md)
+- Weitere Studie zur Epoche: [Childhood and child labour in the British industrial revolution](./humphries-2012-childhood-and-child-labour-in-the.md)
+- Weitere Studie zur Epoche: [Gender, Work and Wages in Industrial Revolution Britain](./burnette-2008-gender-work-and-wages-in-industrial.md)
+- Weitere Studie zur Epoche: [Consumption, Social Capital, and the “Industrious Revolution” in Early Modern Germany](./ogilvie-2010-consumption-social-capital-and-the-industrious.md)
+- Weitere Studie zur Epoche: [The Origins of Fossil Capital: From Water to Steam in the British Cotton Industry](./malm-2013-the-origins-of-fossil-capital-from.md)
+- Weitere Studie zur Epoche: [Slavery and the Revolution in Cotton Textile Production in England](./inikori-1989-slavery-and-the-revolution-in-cotton.md)
+- Weitere Studie zur Epoche: [Coal Smoke, City Growth, and the Costs of the Industrial Revolution](./hanlon-2019-coal-smoke-city-growth-and-the.md)
+- Weitere Studie zur Epoche: [Top Incomes in Germany, 1871–2014](./bartels-2019-top-incomes-in-germany-1871-2014.md)
+- Weitere Studie zur Epoche: [Was Weber Wrong? A Human Capital Theory of Protestant Economic History](./becker-2009-was-weber-wrong-a-human-capital.md)
+- Weitere Studie zur Epoche: [Education and Catch-up in the Industrial Revolution](./becker-2011-education-and-catch-up-in-the-industrial.md)
+- Weitere Studie zur Epoche: [RAILROADS AND GROWTH IN PRUSSIA](./hornung-2015-railroads-and-growth-in-prussia.md)
+- Weitere Studie zur Epoche: [Petitions and the Social Context of Political Mobilization in the Revolution of 1848/49: A Microhistorical Actor-Centred Network Analysis](./lipp-2001-petitions-and-the-social-context-of.md)
+- Weitere Studie zur Epoche: [The Diffusion of Revolution: ‘1848’ in Europe and Latin America](./weyland-2009-the-diffusion-of-revolution-1848-in.md)
+- Weitere Studie zur Epoche: [The Franco-Prussian War: The German Conquest of France in 1870–1871](./wawro-2003-the-franco-prussian-war-the-german-conquest.md)
+- Weitere Studie zur Epoche: [Secularism and Religion in Nineteenth-Century Germany: The Rise of the Fourth Confession](./weir-2014-secularism-and-religion-in-nineteenth-century-germany.md)
+- Weitere Studie zur Epoche: [Enlightened Nationalism: The Transformation of Prussian Political Culture, 1806–1848](./levinger-2000-enlightened-nationalism-the-transformation-of-prussian.md)
+- Weitere Studie zur Epoche: [Imperialism, Race, and Genocide at the Paulskirche: Origins, Meanings, Trajectories](./vick-2010-imperialism-race-and-genocide-at-the.md)
+- Weitere Studie zur Epoche: [„Ich gehe täglich in die Sitzungen und kann die Politik nicht lassen“: Frauen als Parlamentszuschauerinnen und ihre Wahrnehmung in der politischen Öffentlichkeit der Märzrevolution 1848/49](./tuerk-2017-ich-gehe-taeglich-in-die-sitzungen.md)
+- Weitere Studie zur Epoche: [Cultivating Music: The Aspirations, Interests, and Limits of German Musical Culture, 1770-1848](./gramit-2002-cultivating-music-the-aspirations-interests-and.md)
+- Weitere Studie zur Epoche: [The Consequences of Radical Reform: The French Revolution](./acemoglu-2011-the-consequences-of-radical-reform-the.md)
+- Weitere Studie zur Epoche: [The French revolution and German industrialization: dubious models and doubtful causality](./kopsidis-2015-the-french-revolution-and-german-industrialization.md)
+- Weitere Studie zur Epoche: [Reclaiming the Sacred: Lay Religion and Popular Politics in Revolutionary France](./desan-2020-reclaiming-the-sacred-lay-religion-and.md)
+- Weitere Studie zur Epoche: [PEASANTS, LORDS, AND LEVIATHAN: WINNERS AND LOSERS FROM THE ABOLITION OF FRENCH FEUDALISM, 1780–1820](./sutherland-2002-peasants-lords-and-leviathan-winners-and.md)
+- Weitere Studie zur Epoche: [“Let them eat cake”: drought, peasant uprisings, and demand for institutional change in the French Revolution](./waldinger-2023-let-them-eat-cake-drought-peasant.md)
+- Weitere Studie zur Epoche: [The Effects of Land Redistribution: Evidence from the French Revolution](./finley-2021-the-effects-of-land-redistribution-evidence.md)
+- Weitere Studie zur Epoche: [Recent Historiography on the French Revolution and Gender](./desan-2018-recent-historiography-on-the-french-revolution.md)
+- Weitere Studie zur Epoche: [A Colonial Media Revolution:The Press in Saint-Domingue, 1789–1793](./popkin-2017-a-colonial-media-revolution-the-press-in.md)
+- Weitere Studie zur Epoche: [The French Revolution and the Jews: Assessing the Cultural Impact](./berkovitz-1995-the-french-revolution-and-the-jews.md)
+- Weitere Studie zur Epoche: [Peasants Help Destroy an Old Regime and Defy a New One: Some Lessons from (and for) the Study of Social Movements](./markoff-1997-peasants-help-destroy-an-old-regime.md)
+
+## Offene Fragen
+
+- Die Wissensdatenbank enthält nur die Kernaussage. Methode, Datengrundlage und Einschränkungen der Studie sind im Original nachzulesen.
+
+## Original
+
+- [The Industrial Revolution and the Industrious Revolution](https://doi.org/10.1017/s0022050700014467) (Consensus)
+
+---
+
+[Startseite](../index.md) · [Zeitalter der Revolutionen](../epochen/revolutionen.md)

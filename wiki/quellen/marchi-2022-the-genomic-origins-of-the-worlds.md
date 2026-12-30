@@ -2,7 +2,7 @@
 title: "The genomic origins of the world’s first farmers"
 slug: "marchi-2022-the-genomic-origins-of-the-worlds"
 type: "source"
-date_ingested: "2026-12-22"
+date_ingested: "2026-12-30"
 original_file: "daten.js (FORSCHUNG.urgeschichte)"
 authors: ["Marchi u. a."]
 year: 2022

@@ -2,7 +2,7 @@
 title: "Writing, Law, and Kingship in Old Babylonian Mesopotamia"
 slug: "charpin-2010-writing-law-and-kingship-in-old"
 type: "source"
-date_ingested: "2026-12-22"
+date_ingested: "2026-12-30"
 original_file: "daten.js (FORSCHUNG.hochkulturen)"
 authors: ["Charpin & Todd"]
 year: 2010

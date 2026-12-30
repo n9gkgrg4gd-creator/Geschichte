@@ -2,7 +2,7 @@
 title: "The Tragedy of American Diplomacy? Rethinking the Marshall Plan"
 slug: "cox-2005-the-tragedy-of-american-diplomacy-rethinking"
 type: "source"
-date_ingested: "2026-12-22"
+date_ingested: "2026-12-30"
 original_file: "daten.js (FORSCHUNG.kalter-krieg)"
 authors: ["Cox & Kennedy-Pipe"]
 year: 2005

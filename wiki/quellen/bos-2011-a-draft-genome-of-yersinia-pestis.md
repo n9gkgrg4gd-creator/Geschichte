@@ -2,7 +2,7 @@
 title: "A draft genome of Yersinia pestis from victims of the Black Death"
 slug: "bos-2011-a-draft-genome-of-yersinia-pestis"
 type: "source"
-date_ingested: "2026-12-22"
+date_ingested: "2026-12-30"
 original_file: "daten.js (FORSCHUNG.spaetmittelalter)"
 authors: ["Bos u. a."]
 year: 2011
@@ -45,6 +45,16 @@ Fachstudie von Bos u. a. aus dem Jahr 2011, erschienen in *Nature*. Sie ist in d
 - Weitere Studie zur Epoche: [The source of the Black Death in fourteenth-century central Eurasia](./spyrou-2022-the-source-of-the-black-death.md)
 - Weitere Studie zur Epoche: [The Economic Impact of the Black Death](./jedwab-2022-the-economic-impact-of-the-black.md)
 - Weitere Studie zur Epoche: [After the Black Death: labour legislation and attitudes towards labour in late‐medieval western Europe](./cohn-2006-after-the-black-death-labour-legislation.md)
+- Weitere Studie zur Epoche: [The Printing Press as an Agent of Change](./eisenstein-1980-the-printing-press-as-an-agent.md)
+- Weitere Studie zur Epoche: [Charting the “Rise of the West”: Manuscripts and Printed Books in Europe, A Long-Term Perspective from the Sixth through Eighteenth Centuries](./buringh-2009-charting-the-rise-of-the-west.md)
+- Weitere Studie zur Epoche: [Medieval Universities, Legal Institutions, and the Commercial Revolution](./cantoni-2014-medieval-universities-legal-institutions-and-the.md)
+- Weitere Studie zur Epoche: [Robust Action and the Rise of the Medici, 1400-1434](./padgett-1993-robust-action-and-the-rise-of.md)
+- Weitere Studie zur Epoche: [Humanism and Education in Medieval and Renaissance Italy: Tradition and Innovation in Latin Schools from the Twelfth to the Fifteenth Century](./black-2001-humanism-and-education-in-medieval-and.md)
+- Weitere Studie zur Epoche: [Forbidden Friendships: Homosexuality and Male Culture in Renaissance Florence](./rocke-1996-forbidden-friendships-homosexuality-and-male-culture.md)
+- Weitere Studie zur Epoche: [Renaissance Feminism: Literary Texts and Political Models](./jordan-1990-renaissance-feminism-literary-texts-and-political.md)
+- Weitere Studie zur Epoche: [Print Culture in Renaissance Italy: The Editor and the Vernacular Text, 1470–1600](./richardson-1994-print-culture-in-renaissance-italy-the.md)
+- Weitere Studie zur Epoche: [The Foundations of Modern Political Thought](./skinner-1978-the-foundations-of-modern-political-thought.md)
+- Weitere Studie zur Epoche: [War against the Idols: The Reformation of Worship from Erasmus to Calvin](./eire-1986-war-against-the-idols-the-reformation.md)
 
 ## Offene Fragen
 

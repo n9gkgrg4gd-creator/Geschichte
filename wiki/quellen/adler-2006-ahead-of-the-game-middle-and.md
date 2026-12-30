@@ -2,7 +2,7 @@
 title: "Ahead of the Game: Middle and Upper Palaeolithic Hunting Behaviors in the Southern Caucasus"
 slug: "adler-2006-ahead-of-the-game-middle-and"
 type: "source"
-date_ingested: "2026-12-22"
+date_ingested: "2026-12-30"
 original_file: "daten.js (FORSCHUNG.urgeschichte)"
 authors: ["Adler u. a."]
 year: 2006

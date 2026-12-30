@@ -2,7 +2,7 @@
 title: "‘Funk Money’: The End of Empires, The Expansion of Tax Havens, and Decolonization as an Economic and Financial Event"
 slug: "ogle-2020-funk-money-the-end-of-empires"
 type: "source"
-date_ingested: "2026-12-22"
+date_ingested: "2026-12-30"
 original_file: "daten.js (FORSCHUNG.kalter-krieg)"
 authors: ["Ogle"]
 year: 2020

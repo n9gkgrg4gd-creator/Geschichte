@@ -2,7 +2,7 @@
 title: "The Impact of Holy Land Crusades on State Formation: War Mobilization, Trade Integration, and Political Development in Medieval Europe"
 slug: "blaydes-2016-the-impact-of-holy-land-crusades"
 type: "source"
-date_ingested: "2026-12-22"
+date_ingested: "2026-12-30"
 original_file: "daten.js (FORSCHUNG.hochmittelalter)"
 authors: ["Blaydes & Paik"]
 year: 2016

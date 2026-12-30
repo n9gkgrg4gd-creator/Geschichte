@@ -2,7 +2,7 @@
 title: "From Empire to Exile: History and Memory Within the Pied-Noir and Harki Communities, 1962-2012"
 slug: "eldridge-2016-from-empire-to-exile-history-and"
 type: "source"
-date_ingested: "2026-12-22"
+date_ingested: "2026-12-30"
 original_file: "daten.js (FORSCHUNG.kalter-krieg)"
 authors: ["Eldridge"]
 year: 2016

@@ -2,7 +2,7 @@
 title: "Early farmers from across Europe directly descended from Neolithic Aegeans"
 slug: "hofmanova-2016-early-farmers-from-across-europe-directly"
 type: "source"
-date_ingested: "2026-12-22"
+date_ingested: "2026-12-30"
 original_file: "daten.js (FORSCHUNG.urgeschichte)"
 authors: ["Hofmanová u. a."]
 year: 2016

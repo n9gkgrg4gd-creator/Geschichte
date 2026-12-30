@@ -2,7 +2,7 @@
 title: "Worldmaking after Empire"
 slug: "getachew-2019-worldmaking-after-empire"
 type: "source"
-date_ingested: "2026-12-22"
+date_ingested: "2026-12-30"
 original_file: "daten.js (FORSCHUNG.kalter-krieg)"
 authors: ["Getachew"]
 year: 2019

@@ -2,7 +2,7 @@
 title: "1177 B.C.: The Year Civilization Collapsed"
 slug: "cline-2014-1177-b-c-the-year-civilization-collapsed"
 type: "source"
-date_ingested: "2026-12-22"
+date_ingested: "2026-12-30"
 original_file: "daten.js (FORSCHUNG.hochkulturen)"
 authors: ["Cline"]
 year: 2014

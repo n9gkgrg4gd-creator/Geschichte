@@ -2,7 +2,7 @@
 title: "Abrupt weakening of the summer monsoon in northwest India 4100 yr ago"
 slug: "dixit-2014-abrupt-weakening-of-the-summer-monsoon"
 type: "source"
-date_ingested: "2026-12-22"
+date_ingested: "2026-12-30"
 original_file: "daten.js (FORSCHUNG.hochkulturen)"
 authors: ["Dixit u. a."]
 year: 2014

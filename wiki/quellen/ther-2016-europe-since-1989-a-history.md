@@ -2,7 +2,7 @@
 title: "Europe since 1989: A History"
 slug: "ther-2016-europe-since-1989-a-history"
 type: "source"
-date_ingested: "2026-12-22"
+date_ingested: "2026-12-30"
 original_file: "daten.js (FORSCHUNG.kalter-krieg)"
 authors: ["Ther & Hughes-Kreutzmüller"]
 year: 2016

@@ -2,7 +2,7 @@
 title: "Myths of the Archaic State: Evolution of the Earliest Cities, States, and Civilizations"
 slug: "yoffee-2005-myths-of-the-archaic-state-evolution"
 type: "source"
-date_ingested: "2026-12-22"
+date_ingested: "2026-12-30"
 original_file: "daten.js (FORSCHUNG.hochkulturen)"
 authors: ["Yoffee"]
 year: 2005

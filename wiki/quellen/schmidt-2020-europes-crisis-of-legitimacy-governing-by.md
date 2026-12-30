@@ -2,7 +2,7 @@
 title: "Europe's Crisis of Legitimacy: Governing by Rules and Ruling by Numbers in the Eurozone"
 slug: "schmidt-2020-europes-crisis-of-legitimacy-governing-by"
 type: "source"
-date_ingested: "2026-12-22"
+date_ingested: "2026-12-30"
 original_file: "daten.js (FORSCHUNG.gegenwart)"
 authors: ["Schmidt"]
 year: 2020

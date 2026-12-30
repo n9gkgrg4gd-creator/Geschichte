@@ -2,7 +2,7 @@
 title: "Environmental Roots of the Late Bronze Age Crisis"
 slug: "kaniewski-2013-environmental-roots-of-the-late-bronze"
 type: "source"
-date_ingested: "2026-12-22"
+date_ingested: "2026-12-30"
 original_file: "daten.js (FORSCHUNG.hochkulturen)"
 authors: ["Kaniewski u. a."]
 year: 2013

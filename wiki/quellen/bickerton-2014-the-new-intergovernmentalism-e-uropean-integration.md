@@ -2,7 +2,7 @@
 title: "The New Intergovernmentalism: E uropean Integration in the Post‐Maastricht Era"
 slug: "bickerton-2014-the-new-intergovernmentalism-e-uropean-integration"
 type: "source"
-date_ingested: "2026-12-22"
+date_ingested: "2026-12-30"
 original_file: "daten.js (FORSCHUNG.gegenwart)"
 authors: ["Bickerton u. a."]
 year: 2014

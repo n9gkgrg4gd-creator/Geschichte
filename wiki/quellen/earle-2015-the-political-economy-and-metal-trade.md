@@ -2,7 +2,7 @@
 title: "The Political Economy and Metal Trade in Bronze Age Europe: Understanding Regional Variability in Terms of Comparative Advantages and Articulations"
 slug: "earle-2015-the-political-economy-and-metal-trade"
 type: "source"
-date_ingested: "2026-12-22"
+date_ingested: "2026-12-30"
 original_file: "daten.js (FORSCHUNG.urgeschichte)"
 authors: ["Earle u. a."]
 year: 2015

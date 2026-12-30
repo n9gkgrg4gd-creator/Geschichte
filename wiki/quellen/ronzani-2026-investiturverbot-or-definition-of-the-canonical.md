@@ -2,7 +2,7 @@
 title: "Investiturverbot or definition of the canonical procedure for promoting bishops? The Gregorian turn of February 1075 and its consequences until 1122-3"
 slug: "ronzani-2026-investiturverbot-or-definition-of-the-canonical"
 type: "source"
-date_ingested: "2026-12-22"
+date_ingested: "2026-12-30"
 original_file: "daten.js (FORSCHUNG.hochmittelalter)"
 authors: ["Ronzani"]
 year: 2026

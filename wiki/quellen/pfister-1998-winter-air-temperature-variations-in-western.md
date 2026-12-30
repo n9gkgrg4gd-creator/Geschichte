@@ -2,7 +2,7 @@
 title: "Winter air temperature variations in western Europe during the Early and High Middle Ages (AD 750–1300)"
 slug: "pfister-1998-winter-air-temperature-variations-in-western"
 type: "source"
-date_ingested: "2026-12-22"
+date_ingested: "2026-12-30"
 original_file: "daten.js (FORSCHUNG.hochmittelalter)"
 authors: ["Pfister u. a."]
 year: 1998

@@ -2,7 +2,7 @@
 title: "The Agricultural Revolution in Prehistory: Why did Foragers become Farmers?"
 slug: "barker-2006-the-agricultural-revolution-in-prehistory-why"
 type: "source"
-date_ingested: "2026-12-22"
+date_ingested: "2026-12-30"
 original_file: "daten.js (FORSCHUNG.urgeschichte)"
 authors: ["Barker"]
 year: 2006

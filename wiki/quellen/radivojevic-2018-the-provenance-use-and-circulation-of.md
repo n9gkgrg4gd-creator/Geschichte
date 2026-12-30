@@ -2,7 +2,7 @@
 title: "The Provenance, Use, and Circulation of Metals in the European Bronze Age: The State of Debate"
 slug: "radivojevic-2018-the-provenance-use-and-circulation-of"
 type: "source"
-date_ingested: "2026-12-22"
+date_ingested: "2026-12-30"
 original_file: "daten.js (FORSCHUNG.urgeschichte)"
 authors: ["Radivojević u. a."]
 year: 2018

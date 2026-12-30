@@ -2,7 +2,7 @@
 title: "Why Does Globalization Fuel Populism? Economics, Culture, and the Rise of Right-Wing Populism"
 slug: "rodrik-2021-why-does-globalization-fuel-populism-economics"
 type: "source"
-date_ingested: "2026-12-22"
+date_ingested: "2026-12-30"
 original_file: "daten.js (FORSCHUNG.gegenwart)"
 authors: ["Rodrik"]
 year: 2021

@@ -2,7 +2,7 @@
 title: "Regional population collapse followed initial agriculture booms in mid-Holocene Europe"
 slug: "shennan-2013-regional-population-collapse-followed-initial-agriculture"
 type: "source"
-date_ingested: "2026-12-22"
+date_ingested: "2026-12-30"
 original_file: "daten.js (FORSCHUNG.urgeschichte)"
 authors: ["Shennan u. a."]
 year: 2013

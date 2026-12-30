@@ -2,7 +2,7 @@
 title: "Social Implications of the Internet"
 slug: "dimaggio-2001-social-implications-of-the-internet"
 type: "source"
-date_ingested: "2026-12-22"
+date_ingested: "2026-12-30"
 original_file: "daten.js (FORSCHUNG.gegenwart)"
 authors: ["DiMaggio u. a."]
 year: 2001

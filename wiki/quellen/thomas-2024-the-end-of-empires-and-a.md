@@ -2,7 +2,7 @@
 title: "The End of Empires and a World Remade: A Global History of Decolonization"
 slug: "thomas-2024-the-end-of-empires-and-a"
 type: "source"
-date_ingested: "2026-12-22"
+date_ingested: "2026-12-30"
 original_file: "daten.js (FORSCHUNG.kalter-krieg)"
 authors: ["Thomas"]
 year: 2024

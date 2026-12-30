@@ -2,7 +2,7 @@
 title: "Deciphering the Liquidity and Credit Crunch 2007–2008"
 slug: "brunnermeier-2009-deciphering-the-liquidity-and-credit-crunch"
 type: "source"
-date_ingested: "2026-12-22"
+date_ingested: "2026-12-30"
 original_file: "daten.js (FORSCHUNG.gegenwart)"
 authors: ["Brunnermeier"]
 year: 2009

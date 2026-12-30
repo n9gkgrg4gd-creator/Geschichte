@@ -2,7 +2,7 @@
 title: "Pope Gregory VII, 1073–1085"
 slug: "cowdrey-1998-pope-gregory-vii-1073-1085"
 type: "source"
-date_ingested: "2026-12-22"
+date_ingested: "2026-12-30"
 original_file: "daten.js (FORSCHUNG.hochmittelalter)"
 authors: ["Cowdrey"]
 year: 1998

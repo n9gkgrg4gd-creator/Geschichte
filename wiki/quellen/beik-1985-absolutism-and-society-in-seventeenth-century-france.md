@@ -2,7 +2,7 @@
 title: "Absolutism and Society in Seventeenth-Century France: State Power and Provincial Aristocracy in Languedoc"
 slug: "beik-1985-absolutism-and-society-in-seventeenth-century-france"
 type: "source"
-date_ingested: "2026-12-22"
+date_ingested: "2026-12-30"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Beik"]
 year: 1985
@@ -49,6 +49,26 @@ Fachstudie von Beik aus dem Jahr 1985, erschienen in *Cambridge University Press
 - Weitere Studie zur Epoche: [Earth system impacts of the European arrival and Great Dying in the Americas after 1492](./koch-2019-earth-system-impacts-of-the-european.md)
 - Weitere Studie zur Epoche: [The Rise of Europe: Atlantic Trade, Institutional Change, and Economic Growth](./acemoglu-2005-the-rise-of-europe-atlantic-trade.md)
 - Weitere Studie zur Epoche: [The Long-Term Effects of Africa's Slave Trades](./nunn-2008-the-long-term-effects-of-africas-slave.md)
+- Weitere Studie zur Epoche: [Adopting a New Religion: The Case of Protestantism in 16th Century Germany](./cantoni-2012-adopting-a-new-religion-the-case.md)
+- Weitere Studie zur Epoche: [Media, markets and institutional change: evidence from the Protestant Reformation](./dittmar-2015-media-markets-and-institutional-change-evidence.md)
+- Weitere Studie zur Epoche: [Structure and Dynamics of Religious Insurgency: Students and the Spread of the Reformation](./kim-2012-structure-and-dynamics-of-religious-insurgency.md)
+- Weitere Studie zur Epoche: [Religious Competition and Reallocation: the Political Economy of Secularization in the Protestant Reformation](./cantoni-2018-religious-competition-and-reallocation-the-political.md)
+- Weitere Studie zur Epoche: [From Priest's Whore to Pastor's Wife: Clerical Marriage and the Process of Reform in the Early German Reformation](./plummer-2012-from-priests-whore-to-pastors-wife.md)
+- Weitere Studie zur Epoche: [Luther’s Ninety-Five Theses and the Origins of the Reformation Narrative](./dixon-2017-luthers-ninety-five-theses-and-the-origins.md)
+- Weitere Studie zur Epoche: [Precursors of the peasant war: ‘Bundschuh’ and ‘Armer Konrad‘—popular movements at the eve of the reformation](./laube-1975-precursors-of-the-peasant-war-bundschuh.md)
+- Weitere Studie zur Epoche: [‘The common man’, ‘the common good’, ‘common women’: Gender and meaning in the German Reformation commune∗](./roper-1987-the-common-man-the-common-good.md)
+- Weitere Studie zur Epoche: [THE REFORMATION AND THE BOOK: A RECONSIDERATION](./pettegree-2004-the-reformation-and-the-book-a.md)
+- Weitere Studie zur Epoche: [The Negotiated Reformation: Imperial Cities and the Politics of Urban Reform, 1525–1550](./close-2009-the-negotiated-reformation-imperial-cities-and.md)
+- Weitere Studie zur Epoche: [The Politics of Military Recruitment in Eighteenth-Century Germany](./wilson-2002-the-politics-of-military-recruitment-in.md)
+- Weitere Studie zur Epoche: [The Debate about Foundling Hospitals in Enlightenment Germany: Infanticide, Illegitimacy, and Infant Mortality Rates](./ulbricht-1985-the-debate-about-foundling-hospitals-in.md)
+- Weitere Studie zur Epoche: [4 Spinning and Weaving for the Slave Trade: Proto-Industry in Eighteenth-Century Silesia](./steffen-2016-4-spinning-and-weaving-for-the.md)
+- Weitere Studie zur Epoche: [Visions of the Enlightenment: The Edict on Religion of 1788 and the Politics of the Public Sphere in Eighteenth-Century Prussia](./sauter-2009-visions-of-the-enlightenment-the-edict.md)
+- Weitere Studie zur Epoche: [The Early Eighteenth-Century German Confessional Crisis: The Juridification of Religious Conflict in the Reconfessionalized Politics of the Holy Roman Empire](./milton-2016-the-early-eighteenth-century-german-confessional-crisis.md)
+- Weitere Studie zur Epoche: [Borders and Freedom of Movement in the Holy Roman Empire](./scholz-2020-borders-and-freedom-of-movement-in.md)
+- Weitere Studie zur Epoche: [From Freemasons to Industrious Patriots. Organizing and Disciplining in 18th Century Germany](./kieser-1998-from-freemasons-to-industrious-patriots-organizing.md)
+- Weitere Studie zur Epoche: [Freedom's Price: Serfdom, Subjection, and Reform in Prussia, 1648-1848](./eddie-2013-freedoms-price-serfdom-subjection-and-reform.md)
+- Weitere Studie zur Epoche: [The Disordered Police State: German Cameralism as Science and Practice](./wakefield-2009-the-disordered-police-state-german-cameralism.md)
+- Weitere Studie zur Epoche: [Jewish Women in Enlightenment Berlin](./naimark-goldberg-2013-jewish-women-in-enlightenment-berlin.md)
 
 ## Offene Fragen
 

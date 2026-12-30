@@ -2,7 +2,7 @@
 title: "Religious Minorities and Resistance to Genocide: The Collective Rescue of Jews in the Netherlands during the Holocaust"
 slug: "braun-2016-religious-minorities-and-resistance-to-genocide"
 type: "source"
-date_ingested: "2026-12-22"
+date_ingested: "2026-12-30"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Braun"]
 year: 2016
@@ -50,6 +50,16 @@ Fachstudie von Braun aus dem Jahr 2016, erschienen in *American Political Scienc
 - Weitere Studie zur Epoche: [Globalizing the Second World War](./buchanan-2022-globalizing-the-second-world-war.md)
 - Weitere Studie zur Epoche: [Operation Barbarossa and Germany's Defeat in the East](./stahel-2009-operation-barbarossa-and-germanys-defeat-in.md)
 - Weitere Studie zur Epoche: [War and Economy in the Third Reich](./overy-1994-war-and-economy-in-the-third.md)
+- Weitere Studie zur Epoche: [War, food rationing, and socioeconomic inequality in Germany during the First World War](./blum-2013-war-food-rationing-and-socioeconomic-inequality.md)
+- Weitere Studie zur Epoche: [Hunger games: or how the Allied blockade in the First World War deprived German children of nutrition, and Allied food aid subsequently saved them](./cox-2014-hunger-games-or-how-the-allied.md)
+- Weitere Studie zur Epoche: [Catholicism and the Great War: Religion and Everyday Life in Germany and Austria-Hungary, 1914–1922](./houlihan-2015-catholicism-and-the-great-war-religion.md)
+- Weitere Studie zur Epoche: [Soldatische Angst im Ersten Weltkrieg: Die Karriere eines Gefühls in der Kriegspsychiatrie Deutschlands, Frankreichs und Russlands](./michl-2009-soldatische-angst-im-ersten-weltkrieg-die.md)
+- Weitere Studie zur Epoche: [Recycling the disabled: Army, Medicine, and Modernity in WWI Germany](./perry-2014-recycling-the-disabled-army-medicine-and.md)
+- Weitere Studie zur Epoche: [The mortality of Allied prisoners of war and Belgian civilian deportees in German custody during the First World War: A reappraisal of the effects of forced labour](./spoerer-2006-the-mortality-of-allied-prisoners-of.md)
+- Weitere Studie zur Epoche: [War Land on the Eastern Front: Culture, National Identity, and German Occupation in World War I](./liulevicius-2000-war-land-on-the-eastern-front.md)
+- Weitere Studie zur Epoche: [The First World War as a global war](./strachan-2010-the-first-world-war-as-a.md)
+- Weitere Studie zur Epoche: [End of a Paradigm? The Cultural History of the Great War](./horne-2019-end-of-a-paradigm-the-cultural.md)
+- Weitere Studie zur Epoche: [Contested Commemorations: Republican War Veterans and Weimar Political Culture](./ziemann-2012-contested-commemorations-republican-war-veterans-and.md)
 
 ## Offene Fragen
 

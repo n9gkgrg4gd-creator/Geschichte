@@ -2,7 +2,7 @@
 title: "Early State Formation in Southern Mesopotamia: Sea Levels, Shorelines, and Climate Change"
 slug: "kennett-2006-early-state-formation-in-southern-mesopotamia"
 type: "source"
-date_ingested: "2026-12-22"
+date_ingested: "2026-12-30"
 original_file: "daten.js (FORSCHUNG.hochkulturen)"
 authors: ["Kennett & Kennett"]
 year: 2006

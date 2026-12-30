@@ -2,7 +2,7 @@
 title: "The First Crusade and the Persecution of the Jews"
 slug: "riley-smith-1984-the-first-crusade-and-the-persecution"
 type: "source"
-date_ingested: "2026-12-22"
+date_ingested: "2026-12-30"
 original_file: "daten.js (FORSCHUNG.hochmittelalter)"
 authors: ["Riley-Smith"]
 year: 1984

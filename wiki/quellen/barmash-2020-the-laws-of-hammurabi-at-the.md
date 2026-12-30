@@ -2,7 +2,7 @@
 title: "The Laws of Hammurabi: At the Confluence of Royal and Scribal Traditions"
 slug: "barmash-2020-the-laws-of-hammurabi-at-the"
 type: "source"
-date_ingested: "2026-12-22"
+date_ingested: "2026-12-30"
 original_file: "daten.js (FORSCHUNG.hochkulturen)"
 authors: ["Barmash"]
 year: 2020

@@ -2,7 +2,7 @@
 title: "Radiocarbon-Based Chronology for Dynastic Egypt"
 slug: "bronk-2010-radiocarbon-based-chronology-for-dynastic-egypt"
 type: "source"
-date_ingested: "2026-12-22"
+date_ingested: "2026-12-30"
 original_file: "daten.js (FORSCHUNG.hochkulturen)"
 authors: ["Bronk Ramsey u. a."]
 year: 2010
