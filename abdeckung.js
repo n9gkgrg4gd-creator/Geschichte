@@ -13,8 +13,12 @@ const ids = new Set(E.map(x => x.id)), ep = k => ids.has(k.ue) ? k.ue : ep(K.fin
 const w = k => k.t.join(" ").split(/\s+/).length;
 console.log("\nKapitel je Epoche (Anzahl, Wörter):");
 E.forEach(e => { const ks = K.filter(k => ep(k) === e.id); console.log(" ", e.id.padEnd(18), String(ks.length).padStart(2), String(ks.reduce((t, k) => t + w(k), 0)).padStart(6)); });
-console.log("\nKürzeste Kapitel (zuerst ausbauen):");
-[...K].sort((a, b) => w(a) - w(b)).slice(0, n).forEach(k => console.log(" ", String(w(k)).padStart(4), "Wörter ", k.id, "–", k.n, k.k.length ? "" : "(noch keine Kontroversen)"));
+// Warteschlange für /ausbauen: zuerst nie ausgebaute Kapitel, dann das am längsten nicht ausgebaute; bei Gleichstand das kürzere
+let ST = {}; try { ST = require("./ausbau-stand.json"); } catch (e) {}
+const stand = k => (ST[k.id] || {}).datum || "";
+console.log("\nWarteschlange /ausbauen (je Kapitel 600–1000 Wörter und 10 neue Quellen):");
+[...K].sort((a, b) => stand(a).localeCompare(stand(b)) || w(a) - w(b)).slice(0, n).forEach(k => console.log(" ", String(w(k)).padStart(5), "Wörter ", (stand(k) || "nie").padEnd(10), k.id, "–", k.n, k.k.length ? "" : "(noch keine Kontroversen)"));
+console.log(`  Ausgebaut nach neuer Regel: ${K.filter(stand).length} von ${K.length} Kapiteln.`);
 let BN = {}; try { BN = require("./bilder/nachweis.js"); } catch (e) {}
 const ohneBild = K.filter(k => !BN[k.id]).length;
 console.log(`\nBilder: ${Object.keys(BN).length} geladen; ${ohneBild} Kapitel ohne Bild.`);

@@ -57,6 +57,28 @@ Querverweise:
    `index.html` im Browser öffnen; es darf keine Skriptfehler geben.
 6. **Festhalten:** im Protokoll unten eine Zeile ergänzen, dann committen und auf `main` pushen.
 
+## Feste Regel für jede Aktualisierung (seit 30.12.2026)
+
+Jedes Kapitel und Unterkapitel, das bearbeitet wird, bekommt **600–1000 Wörter neuen Text** und **10 neue Quellen**, die im Kapitel noch nicht verwendet wurden und im neuen Text zitiert werden. Die Reihenfolge zeigt `node abdeckung.js 20` (Warteschlange); erledigte Kapitel stehen mit Datum in `ausbau-stand.json`. Ein Durchgang schafft etwa 8–12 Kapitel vollständig; nach rund fünf Durchgängen sind alle Kapitel einmal dran, danach beginnt die Runde von vorn.
+
+### Auftrag für die Recherche-Agenten (OpenAlex)
+
+Je Agent zwei Kapitel. Dem Auftrag die Kapitel-ids und die schon vorhandenen Werke (Autor Jahr) mitgeben, damit keine Doppelungen kommen.
+
+```text
+Du recherchierst mit den OpenAlex-MCP-Werkzeugen (mcp__OpenAlex__search_works, mcp__OpenAlex__get_work u. a.; lade sie bei Bedarf per ToolSearch mit "OpenAlex"). Benutze NUR OpenAlex, keine Websuche, nichts aus dem Gedächtnis. Ist die semantische Suche überlastet, nutze die Stichwortsuche.
+
+Ausgabeformat (JSON-Datei, Pfad unten):
+{ "<id>": [ { "titel": "...", "autoren": "Nachname, Vorname; ... (max. 3, sonst 'u. a.' anhängen)", "jahr": 2010, "ort": "Zeitschrift oder Verlag (leer, falls in OpenAlex nicht vorhanden)", "link": "https://doi.org/... (sonst https://openalex.org/W...)", "openalex": "W...", "zitiert": 123, "befunde": ["3–5 konkrete inhaltliche Befunde aus dem Abstract, auf Deutsch, je ein vollständiger Satz; Zahlen nur, wenn sie im Abstract stehen"], "kernaussage": "ein deutscher Satz, die Hauptthese" } ] }
+Autorennamen immer in lateinischer Schrift.
+Regeln: Titel, Autoren, Jahr, Ort und Link exakt aus OpenAlex. Für jedes Werk get_work aufrufen und das Abstract lesen; Befunde nur daraus. Keine Werke ohne aussagekräftiges Abstract (kein Inhaltsverzeichnis, kein Katalogtext), keine Rezensionen (Book Review), keine Editorials. Bevorzugt viel zitierte Werke der Geschichtswissenschaft; verschiedene Aspekte abdecken. Lieber weniger als unpassende Werke. Schreibe die Datei nach jedem Eintrag neu, damit nichts verloren geht.
+Antworte am Ende nur kurz: Anzahl Werke pro id und Probleme.
+
+FORTSETZUNG: Existiert die Ausgabedatei schon, lies sie zuerst ein und BEHALTE alle vorhandenen Einträge. Ergänze nur die fehlenden ids bzw. fülle ids mit zu wenigen Werken auf die Zielzahl auf (keine Dubletten). Schreibe die Datei nach jeder id neu.
+
+ZIELZAHL DIESER RUNDE: genau 10 neue Werke je Kapitel-id (verschiedene Aspekte: Politik, Wirtschaft, Gesellschaft, Kultur, Religion, Alltag, Geschlecht, globale Bezüge, Erinnerung/Rezeption, neuere Revisionen). Je Werk 4–6 Befunde, möglichst konkret (Orte, Daten, Zahlen aus dem Abstract), damit daraus 600–1000 Wörter Text entstehen können.
+```
+
 ## Kurzbefehl `/ausbauen` – der tägliche Ausbau
 
 In Claude Code (Sitzung mit diesem Repository) einfach eingeben:

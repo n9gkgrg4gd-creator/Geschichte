@@ -12,30 +12,27 @@ Führe einen vollständigen Ausbau-Durchgang für diese Datenbank durch. Schwerp
 - `git pull` auf `main`.
 - `node abdeckung.js 10` ausführen und den Ausgangsstand notieren: Kapitel, Wörter, Studien, Bilder.
 
-## 1. Text ausbauen (Schwerpunkt des Durchgangs)
+## 1. Feste Regel je Kapitel und Unterkapitel
 
-- **Bestehende Kapitel vertiefen:** Die 3–4 kürzesten Kapitel in `kapitel.js`, oder die des Schwerpunkts, um je 1–3 Absätze erweitern, mit Ursachen, Abläufen, Folgen, Alltag, Wirtschaft und Kultur. Ziel sind mindestens 250 Wörter je Kapitel.
-- **Neue Verzweigungen:** 2–3 neue Unterkapitel anlegen. Feld `ue` = Kapitel-id, damit der Baum tiefer wird; oder `ue` = Epochen-id für einen fehlenden Teilabschnitt. Jedes neue Kapitel bekommt `id`, `n`, `d`, `t` (mindestens 2 Absätze), `k` und `q`.
-- **Widerlegt & umstritten:** In jedem bearbeiteten Kapitel mindestens einen Eintrag `[Verbreitete Annahme, Forschungsbefund]` ergänzen. Mythen, die die Forschung widerlegt hat, und offene Debatten mit beiden Positionen. Nur Befunde, die gesichert sind oder in der Literatur der Datenbank stehen.
-- **Vorhandene Quellen nutzen:** Passende Werke aus den `FORSCHUNG`-Blöcken im Text auswerten und als `q: ["Autor Jahr"]` verknüpfen. Der Beleg muss eindeutig auf genau ein Werk passen. Prüfen mit:
+Jedes Kapitel und Unterkapitel, das in einem Durchgang bearbeitet wird, bekommt **immer**:
 
-  ```bash
-  node -e 'require("./generiere-markdown.js")'
-  ```
+- **600–1000 Wörter neuen Text**, aufgeteilt auf mehrere Absätze, zu Ursachen, Abläufen, Folgen, Alltag, Wirtschaft, Kultur, Geschlecht, globalen Bezügen und Erinnerung.
+- **10 neue Quellen**, die in diesem Kapitel noch nicht verwendet wurden. Jede wird im neuen Text mindestens einmal als `[[Autor Jahr]]` zitiert und in `q` des Kapitels eingetragen.
+- Mindestens einen neuen Eintrag unter **Widerlegt & umstritten**, wenn die neuen Quellen eine verbreitete Annahme korrigieren.
 
-  Danach in der Webseite prüfen, ob der Link erscheint.
-- Bei Bedarf auch Länder (`laender.js`), Politik (`politik.js`) und Biografien (`biografien.js`) um Stationen, Begriffe und Lebensstationen erweitern.
+**Reihenfolge:** `node abdeckung.js 20` zeigt die Warteschlange. Zuerst kommen Kapitel, die nach dieser Regel noch nie ausgebaut wurden, danach das am längsten nicht ausgebaute. So kommen nach und nach alle Kapitel und Unterkapitel dran. Nach dem Ausbau trägt man das Kapitel in `ausbau-stand.json` ein: `{"<id>": {"datum": "JJJJ-MM-TT", "woerter": <neu>, "quellen": 10}}`.
 
-## 2. Neue Quellen einbeziehen
+**Umfang eines Durchgangs:** So viele Kapitel aus der Warteschlange, wie sich vollständig nach der Regel ausbauen lassen, in der Regel 8–12. Kein Kapitel wird nur halb ausgebaut. Alle 47 Kapitel in einem Durchgang wären rund 470 Quellen und 40.000 Wörter; dafür sind mehrere Durchgänge nötig. Ist ein Schwerpunkt angegeben (`/ausbauen Antike`), nimmt man die Kapitel dieses Schwerpunkts.
 
-- Für die bearbeiteten Kapitel und die Einträge mit der wenigsten Literatur 5–10 neue wissenschaftliche Werke suchen. Bevorzugt deutschsprachige; Fachartikel, Monographien, wissenschaftliche Biografien.
-- Werkzeuge: Consensus (falls Kontingent), die Websuche (Verlage, Bibliothekskataloge, DNB, H-Soz-Kult, Perlentaucher), die Plugins research-superpowers (literature-scout) und research-desk (Prüfung), falls erreichbar.
-- **Nichts erfinden:** Titel, Autor, Jahr und Verlag oder Zeitschrift müssen in einem Suchergebnis gesehen worden sein. Keine Rezension statt des Buches, keine selbst gebildeten DOIs. Kernaussage auf Deutsch in einem Satz, nur aus Abstract oder Verlagstext.
-- Einsortieren je Bereich:
+**Neue Verzweigungen:** Pro Durchgang 1–2 neue Unterkapitel anlegen (`ue` = Kapitel- oder Epochen-id). Für sie gilt dieselbe Regel: 600–1000 Wörter, 10 Quellen.
 
-  ```bash
-  node ergaenze-literatur.js <epochen|laender|politik|biografien> datei.json
-  ```
+## 2. Quellen suchen
+
+- **Werkzeug:** OpenAlex über Hilfsagenten (je Agent 2 Kapitel × 10 Werke), Vorlage für den Auftrag: Regeln wie in `PFLEGE.md`. Daneben Consensus, falls Kontingent, und research-desk zur Prüfung, falls erreichbar.
+- **Nichts erfinden:** Titel, Autor, Jahr und Ort exakt aus der Datenbank. Befunde und Kernaussage nur aus dem Abstract. Keine Rezensionen, keine Werke ohne aussagekräftiges Abstract.
+- Verschiedene Aspekte abdecken, neuere Forschung und Revisionen bevorzugen.
+- Einsortieren mit `node oa-literatur.js <oa.json> <aus.json> kapitel` und dann `node ergaenze-literatur.js epochen <aus.json>`.
+- `node pruefe-belege.js` muss „Alle Belege eindeutig“ melden.
 
 ## 3. Bilder
 
@@ -72,7 +69,7 @@ node pruefe-wiki.js wiki
 
 Kurz auf Deutsch, höchstens 8 Zeilen:
 - Vorher und nachher: Wörter, Kapitel, Studien, Bilder.
-- Welche Kapitel vertieft wurden und welche neu sind.
+- Welche Kapitel ausgebaut wurden (je Wörter und Quellen) und wie viele noch in der Warteschlange stehen.
 - Neue Quellen.
 - Neu widerlegte Annahmen.
 - Probleme, z. B. gesperrte Quellen oder unsichere Angaben.
