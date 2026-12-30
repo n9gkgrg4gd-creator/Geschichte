@@ -15,10 +15,6 @@ Nach der Niederlage suchten einige der entschiedensten Anhänger sozialer und re
 - ~~Der Bauernkrieg war ein reiner Aufstand armer Bauern.~~  
   Beteiligt waren auch wohlhabende Bauern, Handwerker, Bergleute und Städte; es ging um Rechte, Gemeindeautonomie und Glauben, nicht nur um Armut.
 
-## Belege
-
-[Kaufmann 2026](https://doi.org/10.5040/9781350468979 "The German Peasants’ War of 1525: A Conflict Powered by Print") · [Stayer 1991](https://doi.org/10.1515/9780773562950 "The German Peasants' War and Anabaptist Community of Goods") · [Schwerhoff 2023](https://doi.org/10.1093/gerhis/ghac085 "Beyond the Heroic Narrative: Towards the Quincentenary of the German Peasants’ War, 1525")
-
 ---
 
 [Zurück zur Epoche](../epochen/07-fruehe-neuzeit.md)

@@ -15,10 +15,6 @@ Gregors Glaube an die Gerechtigkeit (iustitia) bereitete das Zeitalter einer sta
 - ~~Der Gang nach Canossa war eine Demütigung des Königs.~~  
   Neuere Forschung betont, dass Heinrich mit der Buße politisch geschickt handelte und seine Lage verbesserte; zudem wird bezweifelt, dass Canossa vor allem um die Laieninvestitur ging.
 
-## Belege
-
-[Miller 2009](https://consensus.app/papers/details/w:8b8a93c0-7441-4441-97fd-d766167e486f/ "The Crisis in the Investiture Crisis Narrative") · [Ronzani 2026](https://doi.org/10.36253/979-12-215-1076-8.05 "Investiturverbot or definition of the canonical procedure for promoting bishops? The Gregorian turn of February 1075 and its consequences until 1122-3") · [Cowdrey 1998](https://doi.org/10.1093/acprof:oso/9780198206460.001.0001 "Pope Gregory VII, 1073–1085") · [Creber 2018](https://doi.org/10.12977/stor681 "Women at Canossa. The role of royal and aristocratic women in the reconciliation between Pope Gregory VII and Henry IV of Germany")
-
 ---
 
 [Zurück zur Epoche](../epochen/05-hochmittelalter.md)

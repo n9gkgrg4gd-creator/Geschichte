@@ -17,10 +17,6 @@ Nach 1962 kamen fast eine Million pieds-noirs und Zehntausende harkis nach Frank
 - ~~Frankreich führte in Algerien keinen Krieg, sondern nur „Ordnungsmaßnahmen“.~~  
   Erst 1999 erkannte die französische Nationalversammlung offiziell an, dass es ein Krieg war; der Einsatz der Folter ist durch Zeugnisse und Forschung umfassend belegt.
 
-## Belege
-
-[Alexander & Keiger 2002](https://doi.org/10.1080/01402390412331302635 "France and the Algerian War: strategy, operations and diplomacy") · [Branche 2007](https://doi.org/10.1017/s181638310700121x "Torture of terrorists? Use of torture in a “war against terrorism”: justifications, methods and effects: the case of France in Algeria, 1954–1962") · [Eldridge 2016](https://doi.org/10.7765/9781526100856 "From Empire to Exile: History and Memory Within the Pied-Noir and Harki Communities, 1962-2012")
-
 ---
 
 [Zurück zur Epoche](../epochen/10-kalter-krieg.md)

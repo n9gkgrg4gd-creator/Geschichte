@@ -28,20 +28,6 @@ Luther verwarf Bilder und Musik nicht. Im Gottesdienst behielten Bilder wie Luca
 
 Zu den dunklen Seiten gehört sein Verhältnis zu den Juden. Es war theologisch begründet und wandelte sich dramatisch: In den frühen 1520er-Jahren gab er der Papstkirche die Schuld am Scheitern der Judenbekehrung, in den 1540er-Jahren forderte er ihre Unterwerfung und Vertreibung ([Kaufmann 2019](https://doi.org/10.2979/antistud.3.1.03 "Luther and the Jews")). Wie wandelbar das Lutherbild blieb, zeigt die DDR: Sie gab 1983 ihre zuvor negative Deutung auf und beging den 500. Geburtstag mit aufwendigen Feiern ([Goeckel 1984](https://doi.org/10.2307/2010308 "The Luther Anniversary in East Germany")).
 
-## Forschung
-
-- [Martin Luther: Rebell in einer Zeit des Umbruchs](https://search.ub.tum.de/vufind/Record/DE-604.BV041274215) – Schilling, 2012, *C.H. Beck*. Biografie, die Luther nicht als einsamen Helden, sondern als Akteur in den Umbrüchen seiner Epoche verortet.
-- [Martin Luther: Renegade and Prophet](https://findit.library.nd.edu/Record/004442005) – Roper, 2016, *The Bodley Head*. Historische Biografie, die vor allem Luthers Innenleben und Beweggründe zu erklären sucht.
-- [Luther and the Girls: Religious Denomination and the Female Education Gap in Nineteenth‐century Prussia](https://doi.org/10.1111/j.1467-9442.2008.00561.x) – Becker & Woessmann, 2008, *Scandinavian Journal of Economics*. Luthers Forderung nach Mädchenbildung wirkte langfristig nach: Protestantische Gebiete Preußens wiesen im 19. Jahrhundert eine geringere Bildungslücke zwischen den Geschlechtern auf.
-- [Adopting a New Religion: The Case of Protestantism in 16th Century Germany](https://doi.org/10.1111/j.1468-0297.2012.02495.x) – Cantoni, 2012, *The Economic Journal*. Die Ausbreitung der lutherischen Reformation folgte strategischen Nachbarschaftsbeziehungen der Landesherren und der Nähe zu Wittenberg.
-- [The Reformation of the Image](https://openalex.org/W1502560674) – Koerner, 2004, *OpenAlex*. Die lutherische Reformation verwarf Bilder nicht einfach, sondern formte sie im Zusammenspiel mit dem Wort zu einem Instrument des neuen, staatlich gestützten Glaubens.
-- [Luther's Liturgical Music: Principles and Implications](https://openalex.org/W656578500) – Leaver, 2007, *OpenAlex*. Luthers liturgische Musik war ein zentraler, lange unterschätzter Bestandteil seines Reformwerks mit dauerhafter Wirkung auf das Kirchenlied.
-- [The Cambridge Companion to Martin Luther](https://doi.org/10.1017/ccol0521816483) – McKim, 2003, *Cambridge University Press*. Luthers Leben, Denken und Wirkung lassen sich nur im Zusammenspiel historischer und theologischer Perspektiven angemessen erfassen.
-- [The Industry of Evangelism: Printing for the Reformation in Martin Luther’s Wittenberg](https://doi.org/10.1163/9789004462427) – Thomas, 2021, *BRILL*. Die Reformation machte das unbedeutende Wittenberg durch Luthers Schriften zu einem der führenden Druckzentren des Reiches.
-- [The Luther Anniversary in East Germany](https://doi.org/10.2307/2010308) – Goeckel, 1984, *World Politics*. Das Lutherjahr 1983 zeigt, wie die DDR Luther politisch umdeutete und für ein neues Arrangement mit der Kirche nutzte.
-- [Luther and the Jews](https://doi.org/10.2979/antistud.3.1.03) – Kaufmann, 2019, *Antisemitism Studies*. Luthers späte judenfeindliche Schriften entfalteten im Deutschland des späten 19. und frühen 20. Jahrhunderts eine verhängnisvolle antisemitische Rezeption.
-- [Nailing the Reformation: Luther and the Wittenberg Door in English Historical Memory](https://doi.org/10.1017/9781108900157.004) – Marshall, 2020, *Cambridge University Press*. Der Thesenanschlag ist vor allem ein Erinnerungsmythos, dessen zurückhaltende Rezeption in England die ungelöste Spannung zwischen Kontinuität und Bruch in der anglikanischen Identität spiegelt.
-
 ---
 
 [Alle Biografien](../README.md#biografien)

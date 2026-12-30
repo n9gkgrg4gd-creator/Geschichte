@@ -59,7 +59,7 @@ Querverweise:
 
 ## Feste Regel für jede Aktualisierung (seit 30.12.2026)
 
-Jedes Kapitel und Unterkapitel, das bearbeitet wird, bekommt **600–1000 Wörter neuen Text** und **10 neue Quellen**, die im Kapitel noch nicht verwendet wurden und im neuen Text zitiert werden. Die Reihenfolge zeigt `node abdeckung.js 20` (Warteschlange); erledigte Kapitel stehen mit Datum in `ausbau-stand.json`. Ein Durchgang schafft etwa 8–12 Kapitel vollständig; nach rund fünf Durchgängen sind alle Kapitel einmal dran, danach beginnt die Runde von vorn.
+Jedes Kapitel und Unterkapitel, das bearbeitet wird, bekommt **600–1000 Wörter neuen Text** und **10 neue Quellen**, die im Kapitel noch nicht verwendet wurden und im neuen Text zitiert werden. Die Reihenfolge zeigt `node abdeckung.js 20` (Warteschlange); erledigte Kapitel stehen mit Datum in `ausbau-stand.js`. Ein Durchgang schafft etwa 8–12 Kapitel vollständig; nach rund fünf Durchgängen sind alle Kapitel einmal dran, danach beginnt die Runde von vorn.
 
 ### Auftrag für die Recherche-Agenten (OpenAlex)
 
@@ -173,3 +173,4 @@ Hänge das Repository n9gkgrg4gd-creator/geschichte an (push), lies .claude/comm
 | 2026-12-22 | Kapitel: 22 weitere Kapitel mit je zwei OpenAlex-belegten Absätzen (66 Werke), Biografien: alle 30 Personen mit mindestens 10 Werken. |
 | 2026-12-22 | Kapitel: letzte 11 Kapitel mit OpenAlex-belegten Absätzen (33 Werke) – alle 47 Kapitel haben jetzt Forschungsabsätze mit Belegen. |
 | 2026-12-30 | Neue Regel, erster Durchgang: 10 Kapitel (1848, Renaissance, Französische Revolution, Erster Weltkrieg, Industrialisierung, Punische Kriege, Absolutismus/Aufklärung, Reformation, Hellenismus, Frankenreich) mit je 600–650 neuen Wörtern und je 10 neuen OpenAlex-Quellen (100 Werke), 16 neue Einträge unter „Widerlegt & umstritten“. 37 Kapitel in der Warteschlange. |
+| 2026-12-30 | Literaturlisten („Forschung“, „Belege“) aus den Kapitel- und Eintragsseiten entfernt – Belege bleiben im Text anklickbar. Neues Dashboard `dashboard.html` mit Zeitstrahl, Sinnbildern, Statistiken und Texten je Epoche; Ausbau-Stand jetzt in `ausbau-stand.js`. |

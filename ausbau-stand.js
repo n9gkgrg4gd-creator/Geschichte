@@ -1,4 +1,5 @@
-{
+// Ausbau-Stand je Kapitel (Regel: 600–1000 Wörter und 10 neue Quellen je Durchgang)
+const AUSBAU_STAND = {
  "nationalstaaten": {
   "datum": "2026-12-30",
   "woerter": 629,
@@ -49,4 +50,5 @@
   "woerter": 642,
   "quellen": 10
  }
-}
+};
+if (typeof module !== "undefined") module.exports = AUSBAU_STAND;

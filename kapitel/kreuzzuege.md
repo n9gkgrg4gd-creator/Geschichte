@@ -17,10 +17,6 @@ Die Kreuzzüge gehörten zu den größten militärischen Mobilisierungen des Mit
 - ~~Die Kreuzzüge brachten den Orient nach Europa.~~  
   Der kulturelle Austausch lief vor allem über Spanien, Sizilien und den Handel italienischer Städte; die Kreuzzüge waren dafür nicht der Hauptweg.
 
-## Belege
-
-[Kjær 2019](https://consensus.app/papers/details/w:72522d59-4646-4263-a603-943aa46828bd/ "Conquests, family traditions and the First Crusade") · [Riley-Smith 1984](https://doi.org/10.1017/s0424208400007531 "The First Crusade and the Persecution of the Jews") · [Blaydes 2016](https://doi.org/10.1017/s0020818316000096 "The Impact of Holy Land Crusades on State Formation: War Mobilization, Trade Integration, and Political Development in Medieval Europe") · [Jotischky 2017](https://doi.org/10.4324/9781315271057 "Crusading and the Crusader States")
-
 ---
 
 [Zurück zur Epoche](../epochen/05-hochmittelalter.md)

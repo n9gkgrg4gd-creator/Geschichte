@@ -31,19 +31,6 @@ Die Kolonialherrschaft hatte lange Folgen: Im 19. Jahrhundert verlor Indien Indu
 
 Die Teilung von 1947 war von enormer Gewalt begleitet, deren Erinnerung bis heute umkämpft ist ([Pandey 2001](https://doi.org/10.1017/cbo9780511613173 "Remembering Partition: Violence, Nationalism and History in India")). In Bengalen löste sie gewaltige Bevölkerungsverschiebungen aus und veränderte die politische Landschaft unerwartet ([Chatterji 2007](https://doi.org/10.1017/cbo9780511497384 "The Spoils of Partition: Bengal and India, 1947–1967")).
 
-## Forschung
-
-- [Indische Geschichte bis 1750](https://doi.org/10.1524/9783486701197) – Kulke, 2005, *Oldenbourg (Oldenbourg Grundriss der Geschichte)*. Darstellung der indischen Geschichte vom frühen Indien (ca. 7000 v. Chr.) über Altertum und Delhi-Sultanat bis zum Zeitalter der Mogulherrschaft.
-- [Das moderne Indien 1498 bis 2004](https://doi.org/10.1524/9783486715118) – Lütt, 2012, *Oldenbourg (Oldenbourg Grundriss der Geschichte 40)*. Wie Indien zur britischen Kolonie wurde und sich durch die Unabhängigkeitsbewegung unter Gandhi befreite – bis in die Gegenwart.
-- [Fluvial landscapes of the Harappan civilization](https://doi.org/10.1073/pnas.1112743109) – Giosan u. a., 2012, *Proceedings of the National Academy of Sciences*. Der Niedergang der Harappa-Städte lässt sich durch nachlassende Monsunniederschläge und hydroklimatischen Stress auf die Landwirtschaft erklären.
-- [The Trading World of Asia and the English East India Company 1660–1760](https://doi.org/10.1017/cbo9780511563263) – Chaudhuri, 1978, *Cambridge University Press*. Die Ostindien-Kompanie war vor der Kolonialherrschaft ein in die asiatische Handelswelt eingebettetes Unternehmen, dessen Geschäftspraxis sich quantitativ rekonstruieren lässt.
-- [An Economic History of Early Modern India](https://doi.org/10.4324/9780203380918) – Roy, 2013, *Routledge*. Indiens 18. Jahrhundert ist vor allem als Zeit wirtschaftlicher Umbrüche durch Europahandel und Zerfall des Mogulreichs zu verstehen, nicht nur als Vorgeschichte der Kolonialzeit.
-- [De-industrialization in India in the nineteenth century: Some theoretical implications](https://doi.org/10.1080/00220387608421565) – Bagchi, 1976, *The Journal of Development Studies*. Die Einbindung Indiens in den Weltmarkt unter Kolonialherrschaft führte im 19. Jahrhundert zu realer Deindustrialisierung.
-- [History, Institutions, and Economic Performance: The Legacy of Colonial Land Tenure Systems in India](https://doi.org/10.1257/0002828054825574) – Banerjee & Iyer, 2005, *American Economic Review*. Die koloniale Bodenordnung prägt die wirtschaftliche Leistungsfähigkeit indischer Regionen bis in die Gegenwart.
-- [colonialism, nationalism, and colonialized women: the contest in India](https://doi.org/10.1525/ae.1989.16.4.02a00020) – Chatterjee, 1989, *American Ethnologist*. Der indische Nationalismus beantwortete die koloniale Kritik mit einem neuen Patriarchat, das Frauen zum Symbol der modernen Nation machte.
-- [Remembering Partition: Violence, Nationalism and History in India](https://doi.org/10.1017/cbo9780511613173) – Pandey, 2001, *Cambridge University Press*. Die Erinnerung an die Gewalt der Teilung wurde im Dienst nationaler Einheit geformt und verdrängt, was eine kritische Geschichtsschreibung offenlegen muss.
-- [The Spoils of Partition: Bengal and India, 1947–1967](https://doi.org/10.1017/cbo9780511497384) – Chatterji, 2007, *Cambridge University Press*. Die Teilung Bengalens brachte statt erhoffter Vorteile Massenflucht und eine unerwartete Umgestaltung der Politik Bengalens und Indiens.
-
 ---
 
 [Alle Länder](../README.md#länder)

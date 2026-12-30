@@ -28,19 +28,6 @@ Am Ende seiner Regierung plante er 337 einen Feldzug gegen Persien als selbsterk
 
 Um ihn rankten sich Legenden. Seine Mutter Helena wurde zur Hauptfigur der Erzählungen von der Auffindung des Wahren Kreuzes ([Drijvers 1992](https://doi.org/10.1163/9789004246768 "Helena Augusta: The mother of Constantine the Great and the legend of her finding of the true cross")). Die Konstantinische Schenkung, die wirkmächtigste Fälschung der Geschichte, entstand nach Johannes Fried in der fränkischen Opposition gegen Ludwig den Frommen ([Fried 2007](https://doi.org/10.1515/9783110902235 "'Donation of Constantine' and 'Constitutum Constantini': The Misinterpretation of a Fiction and its Original Meaning. With a contribution by Wolfram Brandes: 'The Satraps of Constantine'")).
 
-## Forschung
-
-- [Constantine the Emperor](https://search.worldcat.org/oclc/780288988) – Potter, 2013, *Oxford University Press*. Biografie, die sich mit einseitigen und verzerrten antiken Berichten über Konstantins Leben kritisch auseinandersetzt.
-- [The Roman Revolution of Constantine](https://doi.org/10.1017/cbo9780511819476) – Van Dam, 2007, *Cambridge University Press*. Konstantins Herrschaft bedeutete eine ideologische und kulturelle Revolution, die den Übergang zur nachrömischen Welt einleitete.
-- [From Usurper to Emperor: The Politics of Legitimation in the Age of Constantine](https://doi.org/10.1353/jla.0.0009) – Humphries, 2008, *Journal of late antiquity*. Konstantin trug wesentlich zur Ausformung der Vorstellungen kaiserlicher Legitimität im 4. Jahrhundert bei.
-- [The Justice of Constantine: Law, Communication, and Control](https://doi.org/10.3998/mpub.4348433) – Dillon, 2012, *University of Michigan Press*. Konstantins Gesetzgebung zeigt einen Herrscher, der Recht und Kommunikation gezielt zur Kontrolle seines riesigen Reiches einsetzte.
-- [Constantine and the Christians of Persia](https://doi.org/10.2307/300656) – Barnes, 1985, *The Journal of Roman Studies*. Konstantins geplanter Perserkrieg als Schutzmacht der Christen löste unbeabsichtigt die Christenverfolgung im Sasanidenreich aus.
-- [The Last Days of Constantine: Oppositional Versions and their Influence](https://doi.org/10.2307/300874) – Fowden, 1994, *The Journal of Roman Studies*. Die gängigen Erzählungen über Konstantins Ende sind auch aus Gegenversionen entstanden, die in die orthodoxe Überlieferung einflossen.
-- [From the culture of spolia to the cult of relics: the Arch of Constantine and the genesis of late antique forms](https://doi.org/10.1017/s0068246200003901) – Elsner, 2000, *Papers of the British School at Rome*. Der Konstantinsbogen ist ein Schlüsselmonument einer neuen konstantinischen Ästhetik, in der das Alte in das Neue eingefügt und dabei verwandelt wird.
-- [Remembering Constantine at the Milvian Bridge](https://doi.org/10.1017/cbo9780511973048) – Van Dam, 2011, *Cambridge University Press*. Die Legenden um die Schlacht an der Milvischen Brücke formten über Jahrhunderte das Modell christlicher Herrschaft.
-- [Helena Augusta: The mother of Constantine the Great and the legend of her finding of the true cross](https://doi.org/10.1163/9789004246768) – Drijvers, 1992, *BRILL*. Die historische Helena und die Legende von der Kreuzauffindung müssen klar voneinander geschieden werden.
-- ["Donation of Constantine" and "Constitutum Constantini": The Misinterpretation of a Fiction and its Original Meaning. With a contribution by Wolfram Brandes: "The Satraps of Constantine"](https://doi.org/10.1515/9783110902235) – Fried, 2007, *De Gruyter*. Die Konstantinische Schenkung entstand im karolingischen Umfeld und wurde erst später zum päpstlichen Machtinstrument umgedeutet.
-
 ---
 
 [Alle Biografien](../README.md#biografien)

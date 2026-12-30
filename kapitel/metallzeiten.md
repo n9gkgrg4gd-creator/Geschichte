@@ -15,10 +15,6 @@ Reiche Frauengräber der Eisenzeit wurden lange von männlich geprägten Vorurte
 - ~~Die Kelten waren ein einheitliches Volk.~~  
   „Kelten“ ist eine Sammelbezeichnung antiker Autoren und moderner Forschung für viele Gruppen mit ähnlicher Kultur und verwandten Sprachen, nicht für ein Volk oder einen Staat.
 
-## Belege
-
-[Radivojević u. a. 2013](https://doi.org/10.1017/s0003598x0004984x "Tainted ores and the rise of tin bronzes in Eurasia,c. 6500 years ago") · [Radivojević u. a. 2018](https://doi.org/10.1007/s10814-018-9123-9 "The Provenance, Use, and Circulation of Metals in the European Bronze Age: The State of Debate") · [Arnold 1995](https://doi.org/10.1179/096576695800703757 "'Honorary Males' or Women of Substance? Gender, Status, and Power in Iron-Age Europe")
-
 ---
 
 [Zurück zur Epoche](../epochen/01-urgeschichte.md)

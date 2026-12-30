@@ -15,10 +15,6 @@ In Europa stärkte der Atlantikhandel dort, wo die Monarchie schon begrenzt war,
 - ~~Kolumbus wollte beweisen, dass die Erde rund ist.~~  
   Die Kugelgestalt war unter Gebildeten unbestritten. Strittig war die Größe der Erde – Kolumbus unterschätzte sie erheblich und hätte Asien ohne den unbekannten Kontinent nie erreicht.
 
-## Belege
-
-[Koch u. a. 2019](https://doi.org/10.1016/j.quascirev.2018.12.004 "Earth system impacts of the European arrival and Great Dying in the Americas after 1492") · [Acemoğlu u. a. 2005](https://doi.org/10.1257/0002828054201305 "The Rise of Europe: Atlantic Trade, Institutional Change, and Economic Growth") · [Nunn 2008](https://doi.org/10.1162/qjec.2008.123.1.139 "The Long-Term Effects of Africa's Slave Trades")
-
 ---
 
 [Zurück zur Epoche](../epochen/07-fruehe-neuzeit.md)

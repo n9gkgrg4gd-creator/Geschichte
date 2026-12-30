@@ -23,10 +23,6 @@ Die digitale Revolution schuf neue Ungleichheiten. Die Kluft beim Besitz von Ger
 - ~~Die Globalisierung ist ein Phänomen erst seit 1990.~~  
   Wirtschaftshistoriker sprechen von einer „ersten Globalisierung“ vor 1914, als Handel, Kapitalverkehr und Auswanderung schon ähnlich groß waren; der Erste Weltkrieg und die Weltwirtschaftskrise kehrten diesen Trend für Jahrzehnte um.
 
-## Belege
-
-[Autor 2016](https://consensus.app/papers/details/w:259a8962-e8ba-40db-99b7-ac9349c7567b/ "The China Shock: Learning from Labor-Market Adjustment to Large Changes in Trade") · [Colantone 2018](https://consensus.app/papers/details/w:65b97586-9a66-4920-9c00-a994ade8d547/ "The Trade Origins of Economic Nationalism: Import Competition and Voting Behavior in Western Europe") · [Lorenz-Spreen 2022](https://consensus.app/papers/details/w:f5e627f3-a238-4b91-ae85-86463186803b/ "A systematic review of worldwide causal and correlational evidence on digital media and democracy") · [Lakner & Milanovic 2015](https://doi.org/10.1093/wber/lhv039 "Global Income Distribution: From the Fall of the Berlin Wall to the Great Recession") · [Autor u. a. 2013](https://doi.org/10.1257/aer.103.6.2121 "The China Syndrome: Local Labor Market Effects of Import Competition in the United States") · [van Dijk & Hacker 2003](https://doi.org/10.1080/01972240309487 "The Digital Divide as a Complex and Dynamic Phenomenon")
-
 ---
 
 [Zurück zur Epoche](../epochen/11-gegenwart.md)

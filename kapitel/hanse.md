@@ -17,10 +17,6 @@ Verständigung gelang oft ohne Übersetzung: Kaufleute sprachen ihre eigene Spra
 - ~~Die Hanse war ein Städtebund mit fester Verfassung, Flotte und Mitgliederliste.~~  
   Die Hanse besaß weder Gründungsurkunde noch stehendes Heer oder feste Mitgliedschaft; sie war ein lockeres, wandelbares Netzwerk von Kaufleuten und Städten, das nur zeitweise gemeinsam handelte.
 
-## Belege
-
-[Ewert & Selzer 2016](https://doi.org/10.3726/978-3-653-05851-2 "Institutions of Hanseatic Trade") · [Fink 2012](https://doi.org/10.1111/j.1467-6435.2012.00534.x "The Hanseatic League and the Concept of Functional Overlapping Competing Jurisdictions") · [Braunmüller 1997](https://doi.org/10.1515/mult.1997.16.4.365 "Communication strategies in the area of the Hanseatic League: The approach by semi-communication")
-
 ---
 
 [Zurück zur Epoche](../epochen/05-hochmittelalter.md)

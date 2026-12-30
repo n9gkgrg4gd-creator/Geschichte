@@ -19,10 +19,6 @@ Die frühesten bekannten modernen Menschen Europas, gefunden in der Bacho-Kiro-H
 - ~~Neandertaler und moderne Menschen hatten nichts miteinander zu tun.~~  
   Genetische Studien zeigen, dass sich beide Gruppen vermischt haben: Menschen außerhalb Afrikas tragen etwa ein bis zwei Prozent Neandertaler-Erbgut.
 
-## Belege
-
-[Conard 2009](https://consensus.app/papers/details/w:64f817df-8c03-411f-88cc-92909f64f769/ "New flutes document the earliest musical tradition in southwestern Germany") · [Praxmarer 2019](https://consensus.app/papers/details/w:24060edf-3f4f-4742-984c-cc274ff2edbd/ "Blasinstrumente aus dem europäischen Jungpaläolithikum. Fundmaterial, Interpretation und musikwissenschaftliche Aspekte") · [Roebroeks & Soressi 2016](https://doi.org/10.1073/pnas.1521269113 "Neandertals revised") · [Adler u. a. 2006](https://doi.org/10.1086/432455 "Ahead of the Game: Middle and Upper Palaeolithic Hunting Behaviors in the Southern Caucasus") · [Hajdinjak u. a. 2021](https://doi.org/10.1038/s41586-021-03335-3 "Initial Upper Palaeolithic humans in Europe had recent Neanderthal ancestry")
-
 ---
 
 [Zurück zur Epoche](../epochen/01-urgeschichte.md)

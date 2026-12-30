@@ -28,19 +28,6 @@ Seine Wirkung reicht bis in die Gegenwart: Lincolns Gettysburg Address lässt si
 
 Schon Platon kritisierte im „Menexenos“ die Verehrung des Perikles durch seine Zeitgenossen und setzte dessen Bürgerschaftsideal ein auf Familie gegründetes Modell entgegen ([Monoson 1998](https://doi.org/10.1177/0090591798026004003 "Remembering Pericles: The Political and Theoretical Import of Plato's Menexenus")).
 
-## Forschung
-
-- [Pericles of Athens](https://consensus.app/papers/details/w:68489776-0811-49a7-834a-9c278df467a1/) – Azoulay, 2014, *Princeton University Press*. Kritische Biografie, die Perikles' Verhältnis zur Demokratie, seine Familie, Kunstförderung und antike wie moderne Rezeption ausgewogen neu bewertet.
-- [Pericles: A Biography in Context](https://consensus.app/papers/details/w:374ea83b-47d4-47bd-ba02-e41ddbfb27db/) – Martin, 2016, *Cambridge University Press*. Betont Familiengeschichte, Flüchtlingserfahrung und Bildung des Perikles; seine Rationalität konnte Athen nicht vor der Katastrophe des Krieges bewahren.
-- [Pericles and the Conquest of History: A Political Biography](https://doi.org/10.1017/cbo9781316274217) – Samons, 2015, *Cambridge University Press*. Perikles’ Politik war vor allem auf Machtgewinn und kollektiven Ruhm Athens ausgerichtet, nicht auf liberale Ideale.
-- [The Cambridge Companion to the Age of Pericles](https://doi.org/10.1017/ccol9780521807937) – Samons, 2007, *Cambridge University Press*. Auch wenn das perikleische Athen nicht mehr als Ideal gilt, bleibt seine Untersuchung zentral für das Verständnis der griechischen Geschichte.
-- [Thucydides, Pericles, and the Idea of Athens in the Peloponnesian War](https://doi.org/10.1017/cbo9780511642326) – Taylor, 2009, *Cambridge University Press*. Thukydides kritisiert subtil Perikles’ Vision eines von Attika gelösten, maritimen Athen als Wurzel späterer Katastrophen.
-- [Thucydides, Pericles, and Periclean Imperialism](https://doi.org/10.1017/cbo9780511750960) – Foster, 2010, *Cambridge University Press*. Perikles spricht nicht für Thukydides, und der Historiker darf nicht mit dem unnachgiebigen Imperialismus des Perikles gleichgesetzt werden.
-- [Pericles the Younger and the Citizenship Law](https://doi.org/10.1353/tcj.2008.0027) – Carawan, 2008, *The Classical Journal*. Perikles’ gleichnamiger Sohn erhielt das Bürgerrecht nicht durch ein Sonderdekret, sondern durch eine allgemeine Änderung des Bürgerrechtsgesetzes.
-- [Pericles on Stage: Political Comedy in Aristophanes' Early Plays](https://doi.org/10.7560/787278) – Vickers, 1996, *University of Texas Press*. Aristophanes’ frühe Komödien sind politische Allegorien, in denen Perikles und Alkibiades auf der Bühne verhandelt werden.
-- [Pericles at Gettysburg and Ground Zero: Tragedy, Patriotism, and Public Mourning](https://doi.org/10.1017/s0003055407070189) – Stow, 2007, *American Political Science Review*. Die Rezeption der perikleischen Gefallenenrede prägt bis heute Formen öffentlicher Trauer und Patriotismus, mit unterschiedlichen politischen Folgen.
-- [Remembering Pericles: The Political and Theoretical Import of Plato's Menexenus](https://doi.org/10.1177/0090591798026004003) – Monoson, 1998, *Political Theory*. Platons ‚Menexenos‘ ist eine kritische Auseinandersetzung mit dem Perikles-Bild und der perikleischen Grabrede als Form demokratischer Selbstdarstellung.
-
 ---
 
 [Alle Biografien](../README.md#biografien)

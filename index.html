@@ -94,6 +94,7 @@ footer p{max-width:52em;margin:0 0 8px}
     <div>
       <h1>Wissensdatenbank Geschichte</h1>
       <p class="lead">Ein wachsendes Gedächtnis der Weltgeschichte, gegliedert nach Epochen mit ausführlichen Kapiteln, Ländern, politischer Geschichte und Biografien – alles miteinander verknüpft und belegt mit Fachliteratur.</p>
+      <p style="margin:-10px 0 20px"><a href="dashboard.html" style="color:#ffd8c2;font-weight:600">Zum Dashboard: Zeitstrahl, Statistiken und Texte je Epoche →</a></p>
       <ul class="stats" id="stats"></ul>
       <label class="s" for="q">Suchen</label>
       <div class="sbox"><input id="q" type="search" placeholder="z. B. Reformation, Polen, Bismarck, 1648 …" autocomplete="off"></div>
@@ -104,7 +105,6 @@ footer p{max-width:52em;margin:0 0 8px}
         <button type="button" data-k="be" aria-pressed="false">Begriffe</button>
         <button type="button" data-k="tx" aria-pressed="false">Kapiteltexte</button>
         <button type="button" data-k="ko" aria-pressed="false">Widerlegt &amp; umstritten</button>
-        <button type="button" data-k="fo" aria-pressed="false">Forschung</button>
       </div>
     </div>
     <div>
@@ -130,7 +130,7 @@ footer p{max-width:52em;margin:0 0 8px}
   <div class="wrap">
     <h3>Über die Einteilung</h3>
     <p>Die Datenbank ist vierfach gegliedert: nach Epochen, nach Ländern, nach Themen der politischen Geschichte und nach Biografien. Alle Bereiche sind miteinander verknüpft. Epochengrenzen sind Hilfskonstruktionen: Übergänge verliefen fließend und regional verschieden. Die Gliederung folgt der in Deutschland üblichen, europäisch geprägten Periodisierung. Frühe Daten sind Näherungswerte und werden mit „ca.“ angegeben.</p>
-    <p>Die Studien im Abschnitt „Forschung“ wurden mit der Literatursuchmaschine <a href="https://consensus.app" style="color:#fff">Consensus</a> gefunden; die deutschen Kernaussagen fassen die jeweiligen Zusammenfassungen (Abstracts) knapp zusammen. Die Datenbank wächst laufend um neue Einträge und Fachliteratur.</p>
+    <p>Die Belege im Text (z. B. „Autor 2010“) sind anklickbar und führen direkt zum jeweiligen Fachwerk; die Fachliteratur stammt aus OpenAlex und Consensus, die Aussagen beruhen auf den Zusammenfassungen (Abstracts) der Werke. Die Datenbank wächst laufend um neue Kapitel und Fachliteratur.</p>
     <p>Die Inhalte stehen in <code>daten.js</code>, <code>laender.js</code>, <code>politik.js</code> und <code>biografien.js</code>.</p>
   </div>
 </footer>
@@ -199,7 +199,7 @@ const V = {
     ${col("ev", "Ereignisse", x.e.map(evItem))}
     ${col("pe", "Köpfe &amp; Funde", x.p.map(([n, d, t]) => li(n + " " + d + " " + t, `<b class="x">${esc(n)}</b><span class="d">${esc(d)}</span><div class="x">${esc(t)}</div>`)))}
     ${col("be", "Begriffe", x.b.map(termItem))}
-  </div>${vt("epochen", x)}${fo(x.f)}</section>`; } },
+  </div>${vt("epochen", x)}</section>`; } },
   kapitel: { n: "Kapitel", list: kOrder.map(([k]) => k), html: (x) => {
     const lvl = kOrder.find(([k]) => k === x)[1], ep = kEp(x), up = x.ue !== ep ? K.find(k => k.id === x.ue) : null;
     return `<section class="ep kap" id="kap-${x.id}" style="--c:${cols[epI[ep]]};${lvl ? `margin-left:${Math.min(lvl, 3) * 24}px` : ""}">
@@ -209,7 +209,6 @@ const V = {
     <div class="col tx"><ul>${x.t.map(p => li(x.n + " " + p, `<p class="x">${mitBeleg(p)}</p>`)).join("")}</ul></div>
     <div>${figur(x.id)}
       ${x.k.length ? `<div class="col ko"><h3>Widerlegt &amp; umstritten</h3><ul>${x.k.map(([a, b]) => li(a + " " + b, `<span class="an x">${esc(a)}</span><span class="be x">${esc(b)}</span>`)).join("")}</ul></div>` : ""}
-      ${x.q.length ? `<p class="tags"><b>Belege</b>${x.q.map(beleg).join("")}</p>` : ""}
       ${kids(x.id).length ? tags("Unterkapitel", kids(x.id).map(k => `<a href="#kap-${k.id}">${esc(k.n)}</a>`).join("")) : ""}
     </div>
   </div></section>`; } },
@@ -219,17 +218,17 @@ const V = {
   </div><div>
     ${tags("Epochen", [...new Set(x.e.map(e => e[2]))].sort((a, b) => epI[a] - epI[b]).map(epTag).join(""))}
   </div></div>
-  <div class="cols">${col("ev wide", "Stationen", x.e.map(evItem))}${col("pe", "Personen", bioLand(x.id).map(bioItem))}</div>${vt("laender", x)}${fo(x.f)}</section>` },
+  <div class="cols">${col("ev wide", "Stationen", x.e.map(evItem))}${col("pe", "Personen", bioLand(x.id).map(bioItem))}</div>${vt("laender", x)}</section>` },
   politik: { n: "Politik", list: P, html: x => `<section class="ep" id="pol-${x.id}" style="--c:var(--acc)">
   <div class="eh"><div><h2>${esc(x.n)}</h2><p>${esc(x.ov)}</p></div>
   <div>${tags("Personen", bioPol(x.id).map(b => link("biografien", b)).join(""))}</div></div>
-  <div class="cols">${col("ev", "Meilensteine", x.e.map(evItem))}${col("be", "Kernbegriffe", x.k.map(termItem))}</div>${vt("politik", x)}${fo(x.f)}</section>` },
+  <div class="cols">${col("ev", "Meilensteine", x.e.map(evItem))}${col("be", "Kernbegriffe", x.k.map(termItem))}</div>${vt("politik", x)}</section>` },
   biografien: { n: "Biografien", list: B, html: x => `<section class="ep bio" id="bio-${x.id}" style="--c:${cols[epI[x.ep]]}">
   <div class="eh"><div>
     <h2>${esc(x.n)}</h2><p class="dt">${esc(x.d)} · ${esc(x.r)}</p>
     <div class="col pe"><ul>${li(x.n + " " + x.r + " " + x.t, `<span class="x">${esc(x.t)}</span>`)}</ul></div>
     ${tags("Epoche", epTag(x.ep))}${tags("Länder", x.l.map(id => link("laender", byId(L, id))).join(""))}${tags("Themen", x.po.map(id => link("politik", byId(P, id))).join(""))}
-  </div><div>${col("ev", "Lebensstationen", x.s.map(evItem))}</div></div>${vt("biografien", x)}${fo(x.f)}</section>` }
+  </div><div>${col("ev", "Lebensstationen", x.s.map(evItem))}</div></div>${vt("biografien", x)}</section>` }
 };
 B.sort((a, b) => epI[a.ep] - epI[b.ep]);
 Object.entries(V).forEach(([v, o]) => document.getElementById("v-" + v).innerHTML = o.list.map(o.html).join(""));

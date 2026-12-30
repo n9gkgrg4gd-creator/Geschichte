@@ -19,10 +19,6 @@ Kurzfristig wirkte die Pest zerstörerisch, danach stiegen Löhne und Einkommen;
 - ~~Ob es wirklich die Pest war, ist ungeklärt.~~  
   Diese These wurde lange vertreten, ist aber durch alte DNA aus Pestgräbern in ganz Europa widerlegt.
 
-## Belege
-
-[Bos 2011](https://consensus.app/papers/details/w:0bbfcc6e-acf8-4094-90e6-cecefb083040/ "A draft genome of Yersinia pestis from victims of the Black Death") · [Spyrou 2016](https://consensus.app/papers/details/w:fbcb7e0c-cda2-4615-9daf-5013e392eb72/ "Historical Y. pestis Genomes Reveal the European Black Death as the Source of Ancient and Modern Plague Pandemics") · [Bauch 2025](https://consensus.app/papers/details/w:42d5416c-d619-4722-b050-f13edd79f1af/ "Climate-driven changes in Mediterranean grain trade … introduced the Black Death to medieval Europe") · [Bergdolt 2019](https://consensus.app/papers/details/w:ac935db0-f4b5-4264-a5e9-d596ce9f65da/ "Die Pest und die Juden – Mythen, Fakten, Topoi") · [Finley 2018](https://consensus.app/papers/details/w:f01b44f2-c45c-4d76-adad-e8eb4abeeb8d/ "Plague, Politics, and Pogroms: The Black Death, the Rule of Law, and the Persecution of Jews in the Holy Roman Empire") · [Spyrou u. a. 2022](https://doi.org/10.1038/s41586-022-04800-3 "The source of the Black Death in fourteenth-century central Eurasia") · [Jedwab u. a. 2022](https://doi.org/10.1257/jel.20201639 "The Economic Impact of the Black Death") · [Cohn 2006](https://doi.org/10.1111/j.1468-0289.2006.00368.x "After the Black Death: labour legislation and attitudes towards labour in late‐medieval western Europe")
-
 ---
 
 [Zurück zur Epoche](../epochen/06-spaetmittelalter.md)

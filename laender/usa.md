@@ -32,19 +32,6 @@ Erfindungen nahmen in der frühen Industrialisierung dort zu, wo Märkte über W
 
 Seit 1970 wurden in den USA mehr Menschen inhaftiert als in jedem anderen Land; Afroamerikaner sind dabei weit überproportional betroffen ([Thompson 2010](https://doi.org/10.1093/jahist/97.3.703 "Why Mass Incarceration Matters: Rethinking Crisis, Decline, and Transformation in Postwar American History")).
 
-## Forschung
-
-- [Geschichte der USA](https://doi.org/10.1524/9783486737417) – Berg, 2013, *Oldenbourg (Oldenbourg Grundriss der Geschichte)*. Knapper Überblick über die klassischen Themen der US-Geschichte: Indigene, Westexpansion, Sklaverei, Einwanderung und Aufstieg zur Weltmacht.
-- [Die USA im 20. Jahrhundert](https://doi.org/10.1524/9783486701111) – Adams & Berg, 2008, *Oldenbourg (Oldenbourg Grundriss der Geschichte)*. Entwicklung von Politik, Wirtschaft und Gesellschaft der USA im 20. Jahrhundert in fünf chronologischen Kapiteln bis in die Zeit nach 1960.
-- [The Rise and Fall of Indentured Servitude in the Americas: An Economic Analysis](https://doi.org/10.1017/s002205070003134x) – Galenson, 1984, *The Journal of Economic History*. Aufstieg, Niedergang und Wiederkehr der Schuldknechtschaft in Amerika lassen sich aus wechselnden ökonomischen Bedingungen der Arbeitsmigration erklären, insbesondere aus der Konkurrenz zur Sklavenarbeit.
-- [Inventive Activity in Early Industrial America: Evidence From Patent Records, 1790–1846](https://doi.org/10.1017/s002205070000663x) – Sokoloff, 1988, *The Journal of Economic History*. Die Erfindertätigkeit im frühindustriellen Amerika wurde maßgeblich durch die Ausweitung der Märkte angetrieben.
-- [A Peculiar Population: The Nutrition, Health, and Mortality of American Slaves from Childhood to Maturity](https://doi.org/10.1017/s0022050700046842) – Steckel, 1986, *The Journal of Economic History*. Die Ernährung Versklavter in den USA war stark altersabhängig: extrem schlecht in der Kindheit, gut im arbeitsfähigen Alter.
-- [One Kind of Freedom: The Economic Consequences of Emancipation](https://doi.org/10.1017/cbo9780511812385) – Ransom & Sutch, 2001, *Cambridge University Press*. Die nach der Emanzipation entstandenen Institutionen des Südens brachten Schwarzen begrenzte Gewinne, verhinderten aber weiteren Aufstieg und hemmten die Entwicklung der Region.
-- [Empires, Exceptions, and Anglo-Saxons: Race and Rule between the British and United States Empires, 1880-1910](https://doi.org/10.2307/2700600) – Kramer, 2002, *Journal of American History*. Der US-Imperialismus um 1900 war keine amerikanische Ausnahme, sondern eng mit britischem Imperialdenken und angelsächsischen Rassenvorstellungen verflochten.
-- [America's Graduation from High School: The Evolution and Spread of Secondary Schooling in the Twentieth Century](https://doi.org/10.1017/s0022050700020544) – Goldin, 1998, *The Journal of Economic History*. Die „High-School-Bewegung“ machte die USA im frühen 20. Jahrhundert zum Vorreiter der Massenbildung, getragen von hohen Bildungserträgen und lokaler Staatlichkeit.
-- [New Deal Policies and the Persistence of the Great Depression: A General Equilibrium Analysis](https://doi.org/10.1086/421169) – Cole & Ohanian, 2004, *Journal of Political Economy*. Die wettbewerbsbeschränkende Politik des New Deal trug wesentlich dazu bei, die Große Depression zu verlängern.
-- [Why Mass Incarceration Matters: Rethinking Crisis, Decline, and Transformation in Postwar American History](https://doi.org/10.1093/jahist/97.3.703) – Thompson, 2010, *Journal of American History*. Die Masseninhaftierung ist ein zentraler, rassistisch geprägter Faktor der US-Nachkriegsgeschichte, der Wirtschaft, Gesellschaft und Politik umgeformt hat.
-
 ---
 
 [Alle Länder](../README.md#länder)

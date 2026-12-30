@@ -25,10 +25,6 @@ Philipp Ther widerspricht der Annahme, die „Schocktherapie“ sei Grundlage de
 - ~~Dem Westen wurde 1990 vertraglich zugesagt, die NATO nicht nach Osten zu erweitern.~~  
   Ein solches Versprechen steht in keinem Vertrag. Akten belegen aber mündliche Äußerungen westlicher Politiker in diese Richtung während der Verhandlungen 1990; wie verbindlich sie waren und worauf sie sich bezogen, ist in der Forschung umstritten.
 
-## Belege
-
-[Lohmann 1994](https://consensus.app/papers/details/w:379bfbd0-5acb-4a79-88df-82e9143570ba/ "The Dynamics of Informational Cascades: The Monday Demonstrations in Leipzig, East Germany, 1989–91") · [Kowalczuk 2022](https://consensus.app/papers/details/w:82854b29-b32f-43f4-b972-4ea739df9069/ "End Game: The 1989 Revolution in East Germany") · [Taubman 2017](https://libcat.library.tamu.edu/Record/in00003963724 "Gorbachev: His Life and Times") · [Sarotte 2014](https://openalex.org/W648763047 "The Collapse: The Accidental Opening of the Berlin Wall") · [Mark u. a. 2019](https://doi.org/10.1017/9781108576703 "1989: A Global History of Eastern Europe") · [Ther & Hughes-Kreutzmüller 2016](https://doi.org/10.2307/j.ctt1wf4db8 "Europe since 1989: A History")
-
 ---
 
 [Zurück zur Epoche](../epochen/10-kalter-krieg.md)

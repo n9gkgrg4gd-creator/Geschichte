@@ -17,10 +17,6 @@ Die Toleranz hatte Grenzen. Indem der Frieden die konfessionellen Rechte von Her
 - ~~Der Westfälische Frieden schuf das moderne System souveräner Staaten.~~  
   Diese „Westfälische Ordnung“ ist vor allem eine Deutung der Politikwissenschaft des 20. Jahrhunderts; die Verträge selbst sprechen kaum von Souveränität, und das Reich blieb ein übergeordneter Verband (so etwa Andreas Osiander 2001).
 
-## Belege
-
-[Osiander 2001](https://consensus.app/papers/details/w:4f187922-cddf-4b0d-9411-5f345086c4f2/ "Sovereignty, International Relations, and the Westphalian Myth") · [Straumann 2008](https://doi.org/10.1111/j.1467-8675.2008.00483.x "The Peace of Westphalia as a Secular Constitution") · [Asch 2000](https://doi.org/10.1080/02606755.2000.9522099 "Religious toleration, the Peace of Westphalia and the German territorial estates")
-
 ---
 
 [Zurück zur Epoche](../epochen/07-fruehe-neuzeit.md)

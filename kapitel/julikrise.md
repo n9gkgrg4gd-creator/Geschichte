@@ -23,10 +23,6 @@ Auf deutscher Seite spielte Generalstabschef Helmuth von Moltke eine zentrale Ro
 - ~~Deutschland trug die alleinige Schuld am Krieg.~~  
   Artikel 231 des Versailler Vertrags wurde so gelesen; die Forschung sieht heute eine besondere Verantwortung Berlins und Wiens, ohne die Rolle Russlands, Frankreichs und Serbiens auszublenden.
 
-## Belege
-
-[Neilson 2014](https://consensus.app/papers/details/w:43bb7701-9061-4179-adb6-6fa1b786212b/ "1914: The German War?") · [Williamson 1990](https://doi.org/10.1007/978-1-349-21163-0 "Austria-Hungary and the Origins of the First World War") · [McMeekin 2011](https://doi.org/10.2307/j.ctt2jbwt2 "The Russian Origins of the First World War") · [Mombauer 2001](https://doi.org/10.1017/cbo9781316257050 "Helmuth von Moltke and the Origins of the First World War")
-
 ---
 
 [Zurück zur Epoche](../epochen/09-weltkriege.md)

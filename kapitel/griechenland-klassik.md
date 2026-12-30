@@ -19,10 +19,6 @@ Die klare Dreiteilung in Bürger, Metöken und Sklaven ist zu einfach: Deborah K
 - ~~Die antiken Statuen waren weiß.~~  
   Farbreste und naturwissenschaftliche Analysen zeigen, dass Skulpturen und Tempel ursprünglich bunt bemalt waren.
 
-## Belege
-
-[Tridimas 2011](https://consensus.app/papers/details/w:109c5247-f449-4089-9ece-d0bd99e2d90f/ "Cleisthenes’ Choice: The Emergence of Direct Democracy in Ancient Athens") · [Ober 2008](https://doi.org/10.2307/j.ctt7s4b6 "Democracy and Knowledge: Innovation and Learning in Classical Athens") · [Bresson & Rendall 2015](https://doi.org/10.1515/9781400852451 "The Making of the Ancient Greek Economy: Institutions, Markets, and Growth in the City-States") · [Kamen 2013](https://doi.org/10.23943/princeton/9780691138138.001.0001 "Status in Classical Athens")
-
 ---
 
 [Zurück zur Epoche](../epochen/03-antike.md)

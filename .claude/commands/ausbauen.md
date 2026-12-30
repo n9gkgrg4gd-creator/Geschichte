@@ -20,7 +20,7 @@ Jedes Kapitel und Unterkapitel, das in einem Durchgang bearbeitet wird, bekommt 
 - **10 neue Quellen**, die in diesem Kapitel noch nicht verwendet wurden. Jede wird im neuen Text mindestens einmal als `[[Autor Jahr]]` zitiert und in `q` des Kapitels eingetragen.
 - Mindestens einen neuen Eintrag unter **Widerlegt & umstritten**, wenn die neuen Quellen eine verbreitete Annahme korrigieren.
 
-**Reihenfolge:** `node abdeckung.js 20` zeigt die Warteschlange. Zuerst kommen Kapitel, die nach dieser Regel noch nie ausgebaut wurden, danach das am längsten nicht ausgebaute. So kommen nach und nach alle Kapitel und Unterkapitel dran. Nach dem Ausbau trägt man das Kapitel in `ausbau-stand.json` ein: `{"<id>": {"datum": "JJJJ-MM-TT", "woerter": <neu>, "quellen": 10}}`.
+**Reihenfolge:** `node abdeckung.js 20` zeigt die Warteschlange. Zuerst kommen Kapitel, die nach dieser Regel noch nie ausgebaut wurden, danach das am längsten nicht ausgebaute. So kommen nach und nach alle Kapitel und Unterkapitel dran. Nach dem Ausbau trägt man das Kapitel in `ausbau-stand.js` ein: `{"<id>": {"datum": "JJJJ-MM-TT", "woerter": <neu>, "quellen": 10}}`.
 
 **Umfang eines Durchgangs:** So viele Kapitel aus der Warteschlange, wie sich vollständig nach der Regel ausbauen lassen, in der Regel 8–12. Kein Kapitel wird nur halb ausgebaut. Alle 47 Kapitel in einem Durchgang wären rund 470 Quellen und 40.000 Wörter; dafür sind mehrere Durchgänge nötig. Ist ein Schwerpunkt angegeben (`/ausbauen Antike`), nimmt man die Kapitel dieses Schwerpunkts.
 

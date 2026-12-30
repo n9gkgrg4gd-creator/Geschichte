@@ -19,10 +19,6 @@ Juan Carlos Moreno García widerspricht dem Bild eines stabilen, konservativen u
 - ~~Ägypten war ein Jahrtausende lang unveränderter Staat.~~  
   Staatlichkeit schwankte stark zwischen Zentralreich, Teilreichen und Fremdherrschaft; Kontrolle über Handel und Güterströme war entscheidend.
 
-## Belege
-
-[Moreno García 2023](https://consensus.app/papers/details/w:d23a16b3-1350-471c-95b5-71d3e0d58bb4/ "Pharaonic Egypt: a Singular Pathway to Statehood in the Early Bronze Age") · [Stevenson 2016](https://doi.org/10.1007/s10814-016-9094-7 "The Egyptian Predynastic and State Formation") · [Bronk Ramsey u. a. 2010](https://doi.org/10.1126/science.1189395 "Radiocarbon-Based Chronology for Dynastic Egypt") · [Moreno García 2020](https://doi.org/10.5040/9781350075023 "The State in Ancient Egypt: Power, Challenges and Dynamics")
-
 ---
 
 [Zurück zur Epoche](../epochen/02-hochkulturen.md)

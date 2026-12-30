@@ -21,10 +21,6 @@ Christen wurden unter den frühen Kalifen nie systematisch verfolgt und blieben 
 - ~~Die Schlacht bei Tours und Poitiers 732 rettete das christliche Abendland.~~  
   Diese Deutung wurde besonders im 18. und 19. Jahrhundert gepflegt. Viele Historiker sehen in dem Zug eher einen großen Beutezug; interne Konflikte und Aufstände bremsten die Expansion mindestens ebenso.
 
-## Belege
-
-[Kennedy 2022](https://consensus.app/papers/details/w:b3da39de-f240-4756-99d0-1f04bc1f2ca2/ "The Prophet and the Age of the Caliphates: The Islamic Near East from the Sixth to the Eleventh Century") · [Webb 2016](https://doi.org/10.3366/edinburgh/9781474408264.001.0001 "Imagining the Arabs: Arab Identity and the Rise of Islam") · [Sahner 2018](https://doi.org/10.23943/princeton/9780691179100.001.0001 "Christian Martyrs under Islam: Religious Violence and the Making of the Muslim World") · [El-Hibri 2021](https://doi.org/10.1017/9781316869567 "The Abbasid Caliphate: A History")
-
 ---
 
 [Zurück zur Epoche](../epochen/04-fruehmittelalter.md)

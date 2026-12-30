@@ -21,10 +21,6 @@ John Mearsheimer sieht die liberale internationale Ordnung nach dem Kalten Krieg
 - ~~Die „neuen Kriege“ sind etwas völlig Neues.~~  
   Der Politikwissenschaftler Stathis Kalyvas (2001) wies darauf hin, dass Plünderung, Kriegsökonomien und Gewalt gegen Zivilisten auch frühere Bürgerkriege prägten; neu sei vor allem die Wahrnehmung nach dem Ende des Kalten Krieges.
 
-## Belege
-
-[Mello 2024](https://consensus.app/papers/details/w:a037ffc4-2f70-4d3c-a8c6-ca6ead82e710/ "Zeitenwende: German Foreign Policy Change in the Wake of Russia's War Against Ukraine") · [Kaldor 2013](https://doi.org/10.5334/sta.at "In Defence of New Wars") · [Renz 2016](https://doi.org/10.1080/13569775.2016.1201316 "Russia and ‘hybrid warfare’") · [Mearsheimer 2019](https://doi.org/10.1162/isec_a_00342 "Bound to Fail: The Rise and Fall of the Liberal International Order")
-
 ---
 
 [Zurück zur Epoche](../epochen/11-gegenwart.md)

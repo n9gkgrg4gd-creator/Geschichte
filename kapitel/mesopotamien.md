@@ -19,10 +19,6 @@ Der Codex Hammurabi war nur ein Teil einer reichen Rechtskultur. Schrift und Rec
 - ~~Der Codex Hammurapi war ein Gesetzbuch, nach dem Richter urteilten.~~  
   Ob die Stele als geltendes Recht angewandt wurde, ist umstritten; viele Forscher sehen in ihr eher eine Darstellung des gerechten Königs.
 
-## Belege
-
-[Kelley 2024](https://consensus.app/papers/details/w:a5ae54d6-19f5-4b00-a7ff-32c0ba3ae4ba/ "Seals and signs: tracing the origins of writing in ancient South-west Asia") · [Matthews 2018](https://consensus.app/papers/details/w:f0609c3a-930c-4383-8ce7-eebfe054f4d3/ "Cultic resilience and inter-city engagement at the dawn of urban history: protohistoric Mesopotamia and the ‘city seals’, 3200–2750 BC") · [Kennett & Kennett 2006](https://doi.org/10.1080/15564890600586283 "Early State Formation in Southern Mesopotamia: Sea Levels, Shorelines, and Climate Change") · [Charpin & Todd 2010](https://doi.org/10.7208/chicago/9780226101590.001.0001 "Writing, Law, and Kingship in Old Babylonian Mesopotamia") · [Barmash 2020](https://doi.org/10.1093/oso/9780197525401.001.0001 "The Laws of Hammurabi: At the Confluence of Royal and Scribal Traditions")
-
 ---
 
 [Zurück zur Epoche](../epochen/02-hochkulturen.md)

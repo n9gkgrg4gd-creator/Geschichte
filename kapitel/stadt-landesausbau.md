@@ -21,10 +21,6 @@ Das Rückgrat der Landwirtschaft bildeten offene Flursysteme, die sich unter seh
 - ~~Im Mittelalter wurde kaum gewaschen und die Städte versanken im Schmutz.~~  
   Städte erließen Ordnungen gegen Unrat, unterhielten Brunnen und Badestuben; Badehäuser waren verbreitete Treffpunkte. Hygieneprobleme gab es, doch das Bild des durchweg schmutzigen Mittelalters ist überzeichnet.
 
-## Belege
-
-[De ruysscher 2023](https://consensus.app/papers/details/w:540583c5-4dcd-4acc-9222-efbdb522d5a2/ "The Rule of Law in Cities of the Medieval Low Countries: Community-Building in Context") · [Buringh 2021](https://consensus.app/papers/details/w:68377887-3030-4c14-b25a-72b3c1419a29/ "The Population of European Cities from 700 to 2000") · [Ljungqvist 2020](https://consensus.app/papers/details/w:6527973c-9cc3-4cd9-b08d-b511676aaae5/ "Climate and society in European history") · [Lopez 1976](https://doi.org/10.1017/cbo9780511583933 "The Commercial Revolution of the Middle Ages, 950–1350") · [Lilley 2002](https://doi.org/10.5040/9781350392113 "Urban Life in the Middle Ages 1000-1450") · [Renes 2010](https://doi.org/10.1080/01433768.2010.10594621 "Grainlands. The landscape of open fields in a European perspective")
-
 ## Unterkapitel
 
 - [Die Hanse](../kapitel/hanse.md) (ca. 1150 – 1669)

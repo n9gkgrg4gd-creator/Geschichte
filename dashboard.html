@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard – Wissensdatenbank Geschichte</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#15110f);--ink:light-dark(#1c1613,#efe8e2);--mut:light-dark(#5e534c,#b3a79e);--line:light-dark(#e6ddd6,#3a302a);--card:light-dark(#faf6f3,#1f1916);--head:#4a1420;--acc:light-dark(#8a2a1c,#f0a487);--ok:light-dark(#2f6b3a,#8fd19e)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Spectral,Georgia,serif;line-height:1.1;margin:0}
+a{color:var(--acc)}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header{background:var(--head);color:#f6ece6}
+header a{color:#ffd8c2}
+.top{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:baseline;margin-bottom:18px;font-size:15px}
+h1{font-size:clamp(34px,5vw,54px)}
+.lead{font-size:18.5px;max-width:46em;color:#ecdcd3;margin:16px 0 26px}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(108px,1fr));gap:12px;margin:0;padding:0;list-style:none}
+.kpi li{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:10px;padding:12px 14px}
+.kpi b{display:block;font:700 30px/1.05 Spectral,serif;color:#fff}
+.kpi span{font-size:14px;color:#dcc6bb}
+h2.sec{font-size:clamp(28px,3.6vw,40px);margin-bottom:8px}
+.intro{color:var(--mut);max-width:52em;margin:0 0 22px;font-size:17px}
+section+section{border-top:1px solid var(--line)}
+/* Zeitstrahl */
+.tl{width:100%;height:auto;display:block}
+.tl rect{cursor:pointer}
+.tl rect:hover,.tl rect.on{stroke:var(--ink);stroke-width:2}
+.tl text{font:600 12px "Source Sans 3",sans-serif;fill:var(--ink)}
+.tl .ax{fill:var(--mut);font-weight:400}
+.note{font-size:14px;color:var(--mut);margin:8px 0 0}
+/* Epochen-Karten */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:16px}
+.card{all:unset;box-sizing:border-box;display:flex;flex-direction:column;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;cursor:pointer;border-top:6px solid var(--c)}
+.card:hover{transform:translateY(-2px)}
+.card:focus-visible{outline:3px solid #e0a800;outline-offset:2px}
+.card[aria-pressed=true]{box-shadow:0 0 0 3px var(--c)}
+.card .emb{width:100%;height:110px;border-radius:8px;display:grid;place-items:center;background:var(--c);color:var(--fgc)}
+.card .emb svg{width:78px;height:78px}
+.card h3{font-size:22px}
+.card .d{font-size:14px;color:var(--mut);font-weight:600}
+.card p{margin:0;font-size:15px}
+.card .m{display:flex;gap:12px;flex-wrap:wrap;font-size:13.5px;color:var(--mut)}
+.card .m b{color:var(--ink)}
+/* Detail */
+.detail{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(20px,3vw,44px)}
+.dhead{display:flex;gap:18px;align-items:center;margin-bottom:14px}
+.dhead .emb{width:84px;height:84px;flex:none;border-radius:12px;display:grid;place-items:center;background:var(--c);color:var(--fgc)}
+.dhead .emb svg{width:60px;height:60px}
+.dhead h3{font-size:clamp(28px,3.4vw,38px)}
+.dhead .d{color:var(--mut);font-weight:600}
+.txt{overflow-wrap:anywhere}.txt p{margin:0 0 14px;max-width:44em}
+.txt h4{font-size:22px;margin:24px 0 10px}
+
+.side{display:flex;flex-direction:column;gap:18px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.box h4{font-size:19px;margin-bottom:10px}
+.box ul{margin:0;padding-left:1.1em}
+.box li{margin-bottom:6px}
+details.kap{border-top:1px solid var(--line);padding:10px 0}
+details.kap summary{cursor:pointer;font-weight:600;list-style:none;display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px}
+details.kap summary::-webkit-details-marker{display:none}
+details.kap summary::before{content:"▸";color:var(--acc);margin-right:6px}
+details.kap[open] summary::before{content:"▾"}
+details.kap summary small{color:var(--mut);font-weight:400}
+.st{font-size:12.5px;border-radius:999px;padding:1px 8px;margin-left:6px;border:1px solid var(--line);white-space:nowrap}
+.st.ok{color:var(--ok);border-color:currentColor}
+/* Balken */
+.charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:22px}
+.chart{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.chart h3{font-size:21px;margin-bottom:4px}
+.chart .sub{font-size:14px;color:var(--mut);margin:0 0 12px}
+.bars{display:grid;gap:6px}
+.bar{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 4.2em;gap:10px;align-items:center;font-size:14.5px}
+.bar .lab{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bar .tr{background:light-dark(#efe7e1,#2b231f);border-radius:4px;height:18px;overflow:hidden}
+.bar .fi{height:100%;border-radius:4px;background:var(--c,#8a5a33);transition:width .4s}
+.bar .v{text-align:right;font-variant-numeric:tabular-nums;color:var(--mut)}
+.bar.dim{opacity:.35}
+.hist{display:flex;align-items:flex-end;gap:3px;height:190px;padding-top:8px;border-bottom:1px solid var(--line)}
+.hist div{flex:1;background:#a0672e;border-radius:3px 3px 0 0;position:relative;min-height:2px}
+.hist div:hover{background:var(--acc)}
+.hax{display:flex;justify-content:space-between;font-size:12.5px;color:var(--mut);margin-top:4px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;margin-bottom:12px}
+.seg button{font:inherit;font-size:14px;border:0;background:transparent;color:var(--ink);padding:8px 14px;min-height:40px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--head);color:#fff}
+/* Lebenslinien */
+.life{position:relative;display:grid;gap:4px}
+.lrow{display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr);gap:10px;align-items:center;font-size:14px}
+.lrow .tr{position:relative;height:14px;background:light-dark(#f4eee9,#241d19);border-radius:3px}
+.lrow .sp{position:absolute;top:0;bottom:0;border-radius:3px;background:var(--c)}
+.lax{display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr);gap:10px;font-size:12.5px;color:var(--mut)}
+.lax div:last-child{position:relative;height:18px}
+.lax span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+/* Widerlegt */
+.kfilter{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.kfilter select,.kfilter input{font:inherit;font-size:15px;padding:9px 12px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-height:44px}
+.kfilter input{flex:1 1 220px}
+.klist{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:14px}
+.ko{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--c);border-radius:10px;padding:14px 16px}
+.ko .a{font-weight:600;text-decoration:line-through;text-decoration-color:light-dark(#b9473a,#f0a487);text-decoration-thickness:2px}
+.ko .b{margin:6px 0 8px}
+.ko .w{font-size:13.5px;color:var(--mut)}
+.prose{columns:2 22em;column-gap:40px}
+.prose p{margin:0 0 14px;break-inside:avoid}
+footer{background:var(--card);color:var(--mut);font-size:14px}
+@media(max-width:820px){.detail{grid-template-columns:1fr}.bar{grid-template-columns:minmax(0,8em) minmax(0,1fr) 3.6em}.lrow,.lax{grid-template-columns:minmax(0,7em) minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="wrap">
+    <div class="top"><a href="index.html">← Zur Wissensdatenbank</a><span id="stand"></span></div>
+    <h1>Dashboard: Weltgeschichte in Zahlen, Bildern und Texten</h1>
+    <p class="lead">Dieses Dashboard zeigt, was in der Wissensdatenbank steckt: elf Epochen von den ersten Steinwerkzeugen bis zur Gegenwart, ausführliche Kapitel mit Belegen aus der Fachliteratur, Länder, politische Themen und Biografien. Wähle eine Epoche im Zeitstrahl oder auf einer Karte, um ihre Texte, Kapitel und Forschungsbefunde zu lesen; die Statistiken weiter unten zeigen, wie die Datenbank aufgebaut ist und wie sie wächst.</p>
+    <ul class="kpi" id="kpi"></ul>
+  </div>
+</header>
+
+<main>
+<section class="band"><div class="wrap">
+  <h2 class="sec">Zeitstrahl der Epochen</h2>
+  <p class="intro">Die Menschheitsgeschichte ist sehr ungleich verteilt: Die Ur- und Frühgeschichte umfasst über 99 Prozent der Zeit, die letzten 500 Jahre füllen den größten Teil der Bibliotheken. Der Zeitstrahl ist deshalb gestaucht: Jede Epoche bekommt einen Abschnitt, dessen Breite zwischen ihrer tatsächlichen Dauer und einem gleichen Anteil vermittelt. Ein Klick wählt die Epoche aus.</p>
+  <svg class="tl" id="tl" viewBox="0 0 1200 150" role="img" aria-label="Zeitstrahl der elf Epochen"></svg>
+  <p class="note">Die Grenzen zwischen Epochen sind Konventionen der europäischen Geschichtsschreibung; weltweit verliefen Übergänge zu sehr unterschiedlichen Zeiten.</p>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2 class="sec">Epochen im Bild</h2>
+  <p class="intro">Jede Epoche hat ein Sinnbild, das für ein prägendes Merkmal steht: der Faustkeil für die Altsteinzeit, die Pyramide für die frühen Hochkulturen, der Tempel für die Antike, das Buch für Buchdruck und Humanismus, die Fabrik für die Industrialisierung, die Mauer für den Kalten Krieg. Die Zahlen auf jeder Karte zeigen Kapitel, Wörter Kapiteltext und Fachwerke.</p>
+  <div class="cards" id="cards"></div>
+</div></section>
+
+<section class="band" id="epoche"><div class="wrap">
+  <div class="detail">
+    <div class="txt" id="dtext"></div>
+    <aside class="side" id="dside"></aside>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2 class="sec">Statistiken</h2>
+  <p class="intro">Die Datenbank wächst in Durchgängen: Jedes bearbeitete Kapitel bekommt 600–1000 Wörter neuen Text und zehn neue Quellen. Die Diagramme zeigen den aktuellen Stand. Die ausgewählte Epoche wird in den Diagrammen hervorgehoben.</p>
+  <div class="charts">
+    <div class="chart">
+      <h3>Umfang je Epoche</h3>
+      <p class="sub">Umschalten zwischen Kapiteltext, Fachliteratur und Kapitelzahl.</p>
+      <div class="seg" id="segEp" role="group" aria-label="Kennzahl"><button type="button" data-m="w" aria-pressed="true">Wörter</button><button type="button" data-m="f" aria-pressed="false">Fachwerke</button><button type="button" data-m="k" aria-pressed="false">Kapitel</button><button type="button" data-m="ko" aria-pressed="false">Widerlegt</button></div>
+      <div class="bars" id="cEp"></div>
+    </div>
+    <div class="chart">
+      <h3>Erscheinungsjahre der Fachliteratur</h3>
+      <p class="sub" id="histSub"></p>
+      <div class="hist" id="hist"></div>
+      <div class="hax" id="hax"></div>
+    </div>
+    <div class="chart">
+      <h3>Kapitel und Ausbau-Stand</h3>
+      <p class="sub" id="queueSub"></p>
+      <div class="seg" id="segQ" role="group" aria-label="Sortierung"><button type="button" data-s="w" aria-pressed="true">Nach Länge</button><button type="button" data-s="z" aria-pressed="false">Chronologisch</button></div>
+      <div class="bars" id="cQ"></div>
+    </div>
+    <div class="chart">
+      <h3>Länder und Themen</h3>
+      <p class="sub">Fachwerke je Land und je politischem Thema.</p>
+      <div class="seg" id="segLP" role="group" aria-label="Bereich"><button type="button" data-b="l" aria-pressed="true">Länder</button><button type="button" data-b="p" aria-pressed="false">Politik</button></div>
+      <div class="bars" id="cLP"></div>
+    </div>
+    <div class="chart" style="grid-column:1/-1">
+      <h3>Lebenslinien der 30 Biografien</h3>
+      <p class="sub">Die Achse ist gestaucht: vor Christi Geburt ein Viertel, bis 1500 ein Viertel, danach die Hälfte. Farbe = Epoche. Ein Klick öffnet die Biografie.</p>
+      <div class="life" id="life"></div>
+    </div>
+    <div class="chart">
+      <h3>Wo die Literatur erschien</h3>
+      <p class="sub">Die zwölf häufigsten Verlage und Zeitschriften.</p>
+      <div class="bars" id="cVen"></div>
+    </div>
+    <div class="chart">
+      <h3>Meistbelegte Biografien</h3>
+      <p class="sub">Fachwerke je Person.</p>
+      <div class="bars" id="cBio"></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2 class="sec">Widerlegt &amp; umstritten</h2>
+  <p class="intro">Viele Vorstellungen über die Vergangenheit halten der Forschung nicht stand: Die Wikinger trugen keine Hörnerhelme, im Mittelalter hielt man die Erde nicht für eine Scheibe, und Luthers Thesenanschlag war 1517 kein Paukenschlag. Hier stehen alle Einträge aus den Kapiteln, filterbar nach Epoche und Stichwort.</p>
+  <div class="kfilter"><select id="kEp" aria-label="Epoche"><option value="">Alle Epochen</option></select><input id="kQ" type="search" placeholder="Stichwort, z. B. Napoleon, Pest, Rom" aria-label="Stichwort"></div>
+  <p class="note" id="kInfo" style="margin:0 0 12px"></p>
+  <div class="klist" id="klist"></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2 class="sec">Wie die Datenbank entsteht</h2>
+  <div class="prose" id="prose">
+    <p><b>Aufbau.</b> Die Datenbank gliedert die Geschichte in vier Bereiche. Die <b>Epochen</b> bilden das Gerüst: Jede hat einen Überblick, typische Merkmale, einen Blick auf die Welt außerhalb Europas, Ereignisse, Personen, Begriffe und eine „Vertiefung aus der Forschung“. Darunter verzweigen sich <b>Kapitel und Unterkapitel</b>, etwa „Die Römische Republik“ mit dem Unterkapitel „Die Punischen Kriege“. Dazu kommen <b>Länder</b> mit ihren Stationen, <b>politische Themen</b> wie Demokratie, Verfassungen oder Imperien und <b>Biografien</b> von Ramses II. bis Angela Merkel.</p>
+    <p><b>Quellen.</b> Alle Aussagen in den Forschungsabschnitten beruhen auf wissenschaftlicher Literatur. Die Werke stammen überwiegend aus OpenAlex, einem offenen Verzeichnis von über 250 Millionen wissenschaftlichen Arbeiten, ergänzt um Consensus. Für jedes Werk wurde der Datensatz abgerufen und die Zusammenfassung gelesen; Befunde werden nur übernommen, wenn sie dort stehen. Rezensionen, Inhaltsverzeichnisse und Werke ohne aussagekräftige Zusammenfassung bleiben draußen.</p>
+    <p><b>Belege im Text.</b> Jeder Forschungsabsatz nennt seine Quellen als „Autor Jahr“. Diese Belege sind anklickbar und führen direkt zum Werk, meist über die DOI. Ein Prüfskript stellt bei jeder Änderung sicher, dass jeder Beleg genau ein Werk trifft; mehrdeutige Fälle bekommen ein Titelstichwort.</p>
+    <p><b>Wachstum.</b> Mit dem Kurzbefehl <code>/ausbauen</code> startet ein neuer Durchgang. Feste Regel: Jedes Kapitel, das drankommt, erhält 600–1000 Wörter neuen Text und zehn neue Quellen, die es dort noch nicht gab, dazu neue Einträge unter „Widerlegt &amp; umstritten“. Eine Warteschlange sorgt dafür, dass nach und nach alle Kapitel an die Reihe kommen.</p>
+    <p><b>Grenzen.</b> Viele Zusammenfassungen beschreiben Bücher nur knapp; dort bleiben die Aussagen allgemein. Einige Themen sind in englischsprachiger Wirtschafts- und Sozialgeschichte besser erschlossen als andere, was die Auswahl prägt. Historische Fotos und Gemälde aus Wikimedia Commons sind vorbereitet, können in der derzeitigen Arbeitsumgebung aber nicht geladen werden; die Sinnbilder in diesem Dashboard sind eigene Zeichnungen.</p>
+    <p><b>Weiterlesen.</b> Die vollständigen Texte stehen in der <a href="index.html">durchsuchbaren Wissensdatenbank</a>, als Markdown-Dateien im Repository und im verlinkten Wiki. Neue Kapitel, Länder und Biografien kommen mit jedem Durchgang hinzu.</p>
+  </div>
+</div></section>
+</main>
+<footer class="band"><div class="wrap">Wissensdatenbank Geschichte · Dashboard · Daten: daten.js, kapitel.js, laender.js, politik.js, biografien.js, vertiefung.js · Fachliteratur über OpenAlex und Consensus</div></footer>
+
+<script src="daten.js"></script>
+<script src="laender.js"></script>
+<script src="politik.js"></script>
+<script src="biografien.js"></script>
+<script src="kapitel.js"></script>
+<script src="vertiefung.js"></script>
+<script src="ausbau-stand.js"></script>
+<script>
+"use strict";
+const E = EPOCHEN, L = LAENDER, P = POLITIK, B = BIOGRAFIEN, K = KAPITEL, VT = typeof VERTIEFUNG === "object" ? VERTIEFUNG : {};
+const cols = ["#3b2a20","#58391f","#764826","#8b5629","#a0672e","#b27a37","#c38f47","#d0a35c","#dbb672","#e5c78c","#eed9ad"];
+const fg = i => i < 6 ? "#f8efe8" : "#2a1a10";
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const norm = s => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+const fmt = n => n.toLocaleString("de-DE");
+const $ = id => document.getElementById(id);
+const epI = Object.fromEntries(E.map((e, i) => [e.id, i]));
+const kEp = k => epI[k.ue] !== undefined ? k.ue : kEp(K.find(x => x.id === k.ue));
+const words = t => t.join(" ").replace(/\[\[.+?\]\]/g, "").split(/\s+/).filter(Boolean).length;
+
+// Belege auflösen wie in index.html
+const allF = [E, L, P, B].flat().flatMap(x => x.f);
+const beleg = q => { const m = q.match(/^(.*?) (\d{4})(?: \((.+)\))?$/); if (!m) return esc(q); const hint = r => !m[3] || norm(r[0]).includes(norm(m[3]));
+  const r = allF.find(r => norm(r[1]) === norm(m[1]) && r[2] == +m[2] && hint(r)) || allF.find(r => norm(r[1]).startsWith(norm(m[1])) && r[2] == +m[2] && hint(r));
+  return r ? `<a href="${esc(r[4])}" target="_blank" rel="noopener" title="${esc(r[0])}">${esc(m[1] + " " + m[2])}</a>` : esc(q); };
+const mitBeleg = p => esc(p).replace(/\[\[(.+?)\]\]/g, (_, q) => `<span class="bl">(${beleg(q)})</span>`);
+
+// Sinnbilder (eigene Zeichnungen)
+const ICON = {
+  urgeschichte: '<path d="M32 5C45 18 49 35 42 49c-4 8-16 8-20 0C15 35 19 18 32 5z"/><path d="M29 17l7 6M26 28l10 5M25 39l12 4"/><path d="M8 58h48"/>',
+  hochkulturen: '<path d="M6 54L32 14l26 40z"/><path d="M32 14l7 40M19 34h26"/><circle cx="51" cy="12" r="5"/><path d="M2 58h60"/>',
+  antike: '<path d="M8 22L32 8l24 14z"/><path d="M8 24h48M8 54h48M6 58h52"/><path d="M15 26v26M25 26v26M39 26v26M49 26v26"/>',
+  fruehmittelalter: '<path d="M10 46l4-26 10 12 8-16 8 16 10-12 4 26z"/><path d="M10 52h44"/><circle cx="14" cy="18" r="2.5"/><circle cx="32" cy="13" r="2.5"/><circle cx="50" cy="18" r="2.5"/>',
+  hochmittelalter: '<path d="M16 58V30Q16 11 32 6q16 5 16 24v28"/><path d="M32 6v52M16 58h32"/><circle cx="32" cy="26" r="7"/><path d="M25 26h14M32 19v14"/>',
+  spaetmittelalter: '<path d="M6 16q13-5 26 2 13-7 26-2v34q-13-5-26 2-13-7-26-2z"/><path d="M32 18v34M12 24q8-2 15 1M12 32q8-2 15 1M37 25q7-3 15-1M37 33q7-3 15-1"/>',
+  "fruehe-neuzeit": '<circle cx="32" cy="32" r="23"/><path d="M32 9l5 23-5 23-5-23z"/><path d="M9 32l23-4 23 4-23 4z"/><circle cx="32" cy="32" r="3"/>',
+  revolutionen: '<path d="M5 56V32l12 7v-7l12 7v-7l12 7V18h8v38z"/><path d="M5 56h50"/><circle cx="45" cy="11" r="3"/><circle cx="51" cy="6" r="2"/><path d="M12 46h5M24 46h5M36 46h5"/>',
+  weltkriege: '<path d="M10 40q2-25 22-26 20 1 22 26z"/><path d="M5 40h54M20 40v6M44 40v6"/><path d="M4 54l6-4 6 4 6-4 6 4 6-4 6 4 6-4 6 4 6-4"/>',
+  "kalter-krieg": '<path d="M5 24h54v30H5z"/><path d="M5 34h54M5 44h54M18 24v10M36 24v10M50 24v10M11 34v10M27 34v10M44 34v10M20 44v10M38 44v10"/><path d="M5 18l6-4 6 4 6-4 6 4 6-4 6 4 6-4 6 4"/>',
+  gegenwart: '<circle cx="32" cy="32" r="23"/><ellipse cx="32" cy="32" rx="10" ry="23"/><path d="M10 25h44M10 39h44"/><circle cx="18" cy="16" r="3"/><circle cx="48" cy="44" r="3"/><circle cx="46" cy="18" r="3"/><path d="M18 16l28 2M46 18l2 26"/>'
+};
+const icon = id => `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[id] || ""}</svg>`;
+
+// Kennzahlen je Epoche
+const EP = E.map((e, i) => {
+  const ks = K.filter(k => kEp(k) === e.id);
+  return { e, i, ks, w: ks.reduce((a, k) => a + words(k.t), 0), f: e.f.length, k: ks.length, ko: ks.reduce((a, k) => a + k.k.length, 0), vt: (VT.epochen || {})[e.id] || [] };
+});
+const studies = [E, L, P, B].flat().reduce((a, x) => a + x.f.length, 0);
+const kapW = K.reduce((a, k) => a + words(k.t), 0);
+const vtW = Object.values(VT).flatMap(o => Object.values(o)).reduce((a, t) => a + words(t), 0);
+const belege = (JSON.stringify(K) + JSON.stringify(VT)).match(/\[\[.+?\]\]/g)?.length || 0;
+const koN = K.reduce((a, k) => a + k.k.length, 0);
+const STAND = typeof AUSBAU_STAND === "object" ? AUSBAU_STAND : {};
+
+function kpi() {
+  const aus = K.filter(k => STAND[k.id]).length;
+  $("kpi").innerHTML = [[E.length, "Epochen"], [K.length, "Kapitel & Unterkapitel"], [L.length, "Länder"], [P.length, "politische Themen"], [B.length, "Biografien"], [studies, "Fachwerke"], [kapW + vtW, "Wörter Forschungstext"], [belege, "Belege im Text"], [koN, "widerlegte Annahmen"], [`${aus}/${K.length}`, "Kapitel nach neuer Regel"]]
+    .map(([n, t]) => `<li><b>${typeof n === "number" ? fmt(n) : n}</b><span>${t}</span></li>`).join("");
+}
+
+// Zeitstrahl
+let sel = 0;
+function timeline() {
+  const W = 1200, X0 = 10, X1 = 1190, tot = X1 - X0;
+  const dur = E.map(e => Math.max(1, (e.bis ?? 2026) - e.von));
+  const lw = dur.map(d => Math.log10(d + 10)), sum = lw.reduce((a, b) => a + b, 0);
+  let x = X0; const segs = E.map((e, i) => { const w = tot * (0.5 * lw[i] / sum + 0.5 / E.length); const s = {x, w, e, i}; x += w; return s; });
+  $("tl").innerHTML = segs.map(s => `<rect x="${s.x}" y="30" width="${s.w - 2}" height="60" rx="5" fill="${cols[s.i]}" data-i="${s.i}" tabindex="0" role="button" aria-label="${esc(s.e.n)}, ${esc(s.e.d)}"><title>${esc(s.e.n)} – ${esc(s.e.d)}</title></rect>`
+    + `<text x="${s.x + s.w / 2}" y="${s.i % 2 ? 112 : 22}" text-anchor="middle">${esc(s.e.n.replace("Zeitgeschichte seit 1991", "Gegenwart").replace("Zeitalter der ", ""))}</text>`
+    + `<text class="ax" x="${s.x + 2}" y="${s.i % 2 ? 22 : 112}">${esc(String(s.e.von < -10000 ? "2,6 Mio." : s.e.von < 0 ? -s.e.von + " v." : s.e.von))}</text>`).join("");
+  $("tl").querySelectorAll("rect").forEach(r => { const go = () => choose(+r.dataset.i, true); r.addEventListener("click", go); r.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); go(); } }); });
+}
+
+function cards() {
+  $("cards").innerHTML = EP.map(o => `<button type="button" class="card" data-i="${o.i}" aria-pressed="${o.i === sel}" style="--c:${cols[o.i]};--fgc:${fg(o.i)}">
+    <div class="emb">${icon(o.e.id)}</div><h3>${esc(o.e.n)}</h3><span class="d">${esc(o.e.d)}</span>
+    <p>${esc(o.e.ov.length > 210 ? o.e.ov.slice(0, o.e.ov.lastIndexOf(" ", 205)) + " …" : o.e.ov)}</p>
+    <div class="m"><span><b>${o.k}</b> Kapitel</span><span><b>${fmt(o.w)}</b> Wörter</span><span><b>${o.f}</b> Fachwerke</span></div></button>`).join("");
+  $("cards").querySelectorAll(".card").forEach(c => c.addEventListener("click", () => choose(+c.dataset.i, true)));
+}
+
+function detail() {
+  const o = EP[sel], e = o.e;
+  const kapHtml = o.ks.map(k => { const st = STAND[k.id]; const lvl = K.find(x => x.id === k.ue) ? 1 : 0;
+    return `<details class="kap"${lvl ? ' style="margin-left:1.2em"' : ""}><summary><span>${esc(k.n)}${st ? `<span class="st ok" title="Ausgebaut am ${esc(st.datum)}">ausgebaut</span>` : ""}</span><small>${esc(k.d)} · ${fmt(words(k.t))} Wörter</small></summary>
+      ${k.t.map(p => `<p>${mitBeleg(p)}</p>`).join("")}<p><a href="index.html#kap-${esc(k.id)}">Kapitel in der Datenbank öffnen →</a></p></details>`; }).join("");
+  $("dtext").innerHTML = `<div class="dhead" style="--c:${cols[o.i]};--fgc:${fg(o.i)}"><div class="emb">${icon(e.id)}</div><div><h3>${esc(e.n)}</h3><div class="d">${esc(e.d)}</div></div></div>
+    <p>${esc(e.ov)}</p>
+    <h4>Blick auf die Welt</h4><p>${esc(e.w)}</p>
+    ${o.vt.length ? `<h4>Vertiefung aus der Forschung</h4>${o.vt.map(p => `<p>${mitBeleg(p)}</p>`).join("")}` : ""}
+    <h4>Kapitel und Unterkapitel</h4><p class="note" style="margin-top:0">Zum Lesen aufklappen. „Ausgebaut“ heißt: nach der neuen Regel mit 600–1000 Wörtern und zehn neuen Quellen erweitert.</p>${kapHtml || "<p>Noch keine Kapitel.</p>"}`;
+  const ls = L.filter(l => l.e.some(x => x[2] === e.id)), bs = B.filter(b => b.ep === e.id);
+  const kos = o.ks.flatMap(k => k.k.map(x => [x, k]));
+  $("dside").innerHTML = `<div class="box"><h4>Kennzahlen</h4><div class="bars">${[["Kapitel", o.k, Math.max(...EP.map(x => x.k))], ["Wörter Kapiteltext", o.w, Math.max(...EP.map(x => x.w))], ["Fachwerke", o.f, Math.max(...EP.map(x => x.f))], ["Widerlegt", o.ko, Math.max(...EP.map(x => x.ko))]]
+      .map(([t, v, m]) => `<div class="bar" style="--c:${cols[o.i]}"><span class="lab">${t}</span><span class="tr"><span class="fi" style="width:${100 * v / (m || 1)}%;display:block"></span></span><span class="v">${fmt(v)}</span></div>`).join("")}</div></div>
+    <div class="box"><h4>Typische Merkmale</h4><ul>${e.m.map(m => `<li>${esc(m)}</li>`).join("")}</ul></div>
+    <div class="box"><h4>Wichtige Ereignisse</h4><ul>${e.e.slice(0, 10).map(([d, t]) => `<li><b>${esc(d)}</b> – ${esc(t)}</li>`).join("")}</ul></div>
+    ${kos.length ? `<div class="box"><h4>Widerlegt &amp; umstritten</h4><ul>${kos.slice(0, 5).map(([[a, b]]) => `<li><s>${esc(a)}</s><br>${esc(b)}</li>`).join("")}</ul></div>` : ""}
+    ${ls.length || bs.length ? `<div class="box"><h4>Länder und Personen</h4><p style="margin:0">${ls.map(l => `<a href="index.html#land-${esc(l.id)}">${esc(l.n)}</a>`).join(" · ")}${ls.length && bs.length ? "<br>" : ""}${bs.map(b => `<a href="index.html#bio-${esc(b.id)}">${esc(b.n)}</a>`).join(" · ")}</p></div>` : ""}`;
+}
+
+function bars(el, rows, max) {
+  const m = max || Math.max(...rows.map(r => r.v), 1);
+  $(el).innerHTML = rows.map(r => `<div class="bar${r.dim ? " dim" : ""}" style="--c:${r.c || "#8a5a33"}" title="${esc(r.t || r.l)}: ${fmt(r.v)}"><span class="lab">${r.href ? `<a href="${esc(r.href)}">${esc(r.l)}</a>` : esc(r.l)}</span><span class="tr"><span class="fi" style="width:${100 * r.v / m}%;display:block"></span></span><span class="v">${fmt(r.v)}</span></div>`).join("");
+}
+let mEp = "w", sQ = "w", bLP = "l";
+function charts() {
+  bars("cEp", EP.map(o => ({ l: o.e.n, v: o[mEp], c: cols[o.i], dim: o.i !== sel })));
+  const st = Object.keys(STAND).length;
+  $("queueSub").textContent = `${K.length} Kapitel; ${st} davon nach der neuen Regel ausgebaut (grün). Balken = Wörter Kapiteltext.`;
+  const ks = K.map((k, n) => ({ k, n, w: words(k.t), e: epI[kEp(k)] }));
+  if (sQ === "w") ks.sort((a, b) => b.w - a.w); else ks.sort((a, b) => a.e - b.e || a.n - b.n);
+  bars("cQ", ks.map(o => ({ l: o.k.n, v: o.w, c: STAND[o.k.id] ? "#2f7a43" : cols[o.e], dim: o.e !== sel, href: "index.html#kap-" + o.k.id, t: o.k.n + (STAND[o.k.id] ? " (ausgebaut)" : "") })));
+  bars("cLP", (bLP === "l" ? L : P).map(x => ({ l: x.n, v: x.f.length, c: "#8b5629", href: "index.html#" + (bLP === "l" ? "land-" : "pol-") + x.id })).sort((a, b) => b.v - a.v));
+  document.querySelectorAll(".card").forEach(c => c.setAttribute("aria-pressed", +c.dataset.i === sel));
+  $("tl").querySelectorAll("rect").forEach(r => r.classList.toggle("on", +r.dataset.i === sel));
+}
+function staticCharts() {
+  // Erscheinungsjahre (Dubletten über Titel entfernt)
+  const seen = new Set(), yrs = [];
+  allF.forEach(r => { const k = norm(r[0]).replace(/[^a-z0-9]/g, "") + r[2]; if (!seen.has(k)) { seen.add(k); yrs.push(+r[2]); } });
+  const from = 1950, to = 2029, step = 5, bins = [];
+  for (let y = from; y <= to; y += step) bins.push({ y, n: yrs.filter(v => v >= y && v < y + step).length });
+  const old = yrs.filter(v => v < from).length, mx = Math.max(...bins.map(b => b.n));
+  $("histSub").textContent = `${fmt(seen.size)} verschiedene Werke; ${old} erschienen vor ${from}. Je Balken fünf Jahre.`;
+  $("hist").innerHTML = bins.map(b => `<div style="height:${100 * b.n / mx}%" title="${b.y}–${b.y + step - 1}: ${b.n} Werke"></div>`).join("");
+  $("hax").innerHTML = `<span>${from}</span><span>1970</span><span>1990</span><span>2010</span><span>${to}</span>`;
+  // Verlage/Zeitschriften
+  const ven = {}; seen.clear();
+  allF.forEach(r => { const k = norm(r[0]).replace(/[^a-z0-9]/g, "") + r[2]; if (seen.has(k)) return; seen.add(k); const v = String(r[3] || "").replace(/ eBooks$/, "").trim(); if (v && v !== "OpenAlex") ven[v] = (ven[v] || 0) + 1; });
+  bars("cVen", Object.entries(ven).sort((a, b) => b[1] - a[1]).slice(0, 12).map(([l, v]) => ({ l, v, c: "#764826" })));
+  bars("cBio", [...B].sort((a, b) => b.f.length - a.f.length).slice(0, 12).map(b => ({ l: b.n, v: b.f.length, c: cols[epI[b.ep] ?? 5], href: "index.html#bio-" + b.id })));
+  // Lebenslinien
+  const yr = (part, bc) => { const m = part.match(/(\d{1,4})/); if (!m) return null; let y = +m[1]; if (/v\. ?Chr/.test(part) || (bc && !/n\. ?Chr/.test(part))) y = -y; return y; };
+  const span = d => { if (/geb\./.test(d)) return [yr(d), 2026, true]; const [a, b] = d.split(/[–-]/); if (b === undefined) return null; const bcAll = /v\. ?Chr/.test(b) && !/n\. ?Chr/.test(b); return [yr(a, bcAll), yr(b, false), false]; };
+  const pos = y => y < 0 ? 25 * (y + 1400) / 1400 : y < 1500 ? 25 + 25 * y / 1500 : 50 + 50 * (y - 1500) / 526;
+  const rows = B.map(b => ({ b, s: span(b.d) })).filter(o => o.s && o.s[0] !== null && o.s[1] !== null).sort((a, b) => a.s[0] - b.s[0]);
+  $("life").innerHTML = rows.map(o => `<div class="lrow"><a href="index.html#bio-${esc(o.b.id)}">${esc(o.b.n)}</a><div class="tr" title="${esc(o.b.n)}: ${esc(o.b.d)}"><span class="sp" style="left:${pos(o.s[0])}%;width:${Math.max(0.6, pos(o.s[1]) - pos(o.s[0]))}%;--c:${cols[epI[o.b.ep] ?? 5]}"></span></div></div>`).join("")
+    + `<div class="lax"><div></div><div>${[[-1400, "1400 v."], [0, "0"], [750, "750"], [1500, "1500"], [1650, "1650"], [1800, "1800"], [1900, "1900"], [2026, "heute"]].map(([y, t], n, a) => `<span style="left:${pos(y)}%;transform:translateX(${n === 0 ? 0 : n === a.length - 1 ? -100 : -50}%)">${t}</span>`).join("")}</div></div>`;
+}
+
+// Widerlegt & umstritten
+const KO = K.flatMap(k => k.k.map(([a, b]) => ({ a, b, k, e: epI[kEp(k)] })));
+function klist() {
+  const ep = $("kEp").value, t = norm($("kQ").value.trim());
+  const hit = KO.filter(o => (!ep || E[o.e].id === ep) && (!t || norm(o.a + " " + o.b + " " + o.k.n).includes(t)));
+  $("kInfo").textContent = `${hit.length} von ${KO.length} Einträgen`;
+  $("klist").innerHTML = hit.map(o => `<div class="ko" style="--c:${cols[o.e]}"><div class="a">${esc(o.a)}</div><div class="b">${esc(o.b)}</div><div class="w"><a href="index.html#kap-${esc(o.k.id)}">${esc(o.k.n)}</a> · ${esc(E[o.e].n)}</div></div>`).join("") || "<p>Keine Treffer.</p>";
+}
+
+function choose(i, scroll) {
+  sel = i; detail(); charts();
+  if (scroll) $("epoche").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+}
+function seg(id, attr, set) { $(id).addEventListener("click", ev => { const b = ev.target.closest("button"); if (!b) return; $(id).querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b)); set(b.dataset[attr]); charts(); }); }
+seg("segEp", "m", v => mEp = v); seg("segQ", "s", v => sQ = v); seg("segLP", "b", v => bLP = v);
+$("kEp").innerHTML += E.map(e => `<option value="${e.id}">${esc(e.n)}</option>`).join("");
+$("kEp").addEventListener("change", klist); $("kQ").addEventListener("input", klist);
+$("stand").textContent = `${fmt(studies)} Fachwerke · ${fmt(kapW + vtW)} Wörter Forschungstext`;
+
+kpi(); timeline(); cards(); staticCharts(); klist(); choose(0, false);
+</script>
+</body>
+</html>

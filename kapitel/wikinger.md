@@ -21,10 +21,6 @@ Auch die ersten Städte Skandinaviens entstanden durch Kaufleute: Fernhändler f
 - ~~Die Wikinger waren ein einheitliches Volk von Kriegern.~~  
   „Wiking“ bezeichnete eher eine Tätigkeit – die Fahrt auf Raub oder Handel – als ein Volk. Die meisten Skandinavier blieben Bauern, und neuere DNA-Studien zeigen, dass auch Menschen anderer Herkunft zu Wikingergruppen gehörten.
 
-## Belege
-
-[Barrett 2008](https://doi.org/10.1017/s0003598x00097301 "What caused the Viking Age?") · [Baug u. a. 2018](https://doi.org/10.1007/s11457-018-9221-3 "The Beginning of the Viking Age in the West") · [Sindbæk 2007](https://doi.org/10.1017/s0003598x00094886 "Networks and nodal points: the emergence of towns in early Viking Age Scandinavia")
-
 ---
 
 [Zurück zur Epoche](../epochen/04-fruehmittelalter.md)

@@ -17,10 +17,6 @@ Für den Aufstieg der NSDAP nennt die Forschung mehrere Faktoren. Eine Auswertun
 - ~~Hitler wurde demokratisch zum Kanzler gewählt.~~  
   Die NSDAP erhielt in freien Wahlen nie eine Mehrheit. Hitler wurde vom Reichspräsidenten ernannt, nachdem konservative Eliten glaubten, ihn „einrahmen“ zu können.
 
-## Belege
-
-[King 2008](https://consensus.app/papers/details/w:57da5143-e6b0-42dd-96b9-6086575e17f2/ "Ordinary Economic Voting Behavior in the Extraordinary Election of Adolf Hitler") · [Galofré-Vilà 2021](https://consensus.app/papers/details/w:a37c800c-5976-4082-ab3e-b0b93facc825/ "Austerity and the Rise of the Nazi Party") · [Ferguson 1995](https://doi.org/10.1017/cbo9780511523588 "Paper and Iron: Hamburg Business and German Politics in the Era of Inflation, 1897–1927") · [Satyanath 2017](https://doi.org/10.1086/690949 "Bowling for Fascism: Social Capital and the Rise of the Nazi Party")
-
 ---
 
 [Zurück zur Epoche](../epochen/09-weltkriege.md)

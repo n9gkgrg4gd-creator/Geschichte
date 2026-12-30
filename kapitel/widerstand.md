@@ -15,10 +15,6 @@ Zum Widerstand im weiteren Sinn gehört die Rettung Verfolgter. Eine Studie zu d
 - ~~Die Männer des 20. Juli waren von Anfang an Demokraten.~~  
   Viele Verschwörer hatten das Regime anfangs mitgetragen, und manche strebten keine parlamentarische Demokratie an; ihr Handeln unter Einsatz des Lebens bleibt dennoch ein Akt des Widerstands.
 
-## Belege
-
-[Benz 2019](https://doi.org/10.17104/9783406733611 "Im Widerstand: Größe und Scheitern der Opposition gegen Hitler") · [Hill 1981](https://doi.org/10.1017/s0008938900010748 "Towards a New History of German Resistance to Hitler") · [Braun 2016](https://doi.org/10.1017/s0003055415000544 "Religious Minorities and Resistance to Genocide: The Collective Rescue of Jews in the Netherlands during the Holocaust")
-
 ---
 
 [Zurück zur Epoche](../epochen/09-weltkriege.md)

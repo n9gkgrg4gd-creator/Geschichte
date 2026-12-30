@@ -17,10 +17,6 @@ In Wien wurde auch über die Abschaffung des Sklavenhandels verhandelt, verknüp
 - ~~Der Wiener Kongress war ein rückwärtsgewandtes Fürstentreffen voller Bälle („Der Kongress tanzt“).~~  
   Der Historiker Paul W. Schroeder (1994) sah in ihm den Beginn einer neuen Praxis europäischer Diplomatie, die Konflikte durch Konferenzen und Ausgleich einhegte – bei aller Unterdrückung im Innern.
 
-## Belege
-
-[Jarrett 2013](https://doi.org/10.5040/9780755621170 "The Congress of Vienna and its Legacy: War and Great Power Diplomacy after Napoleon") · [Ozavci 2021](https://doi.org/10.1093/ehr/ceab356 "A Priceless Grace? The Congress of Vienna of 1815, the Ottoman Empire and Historicising the Eastern Question") · [Vick 2017](https://doi.org/10.1080/07075332.2017.1344723 "Power, Humanitarianism and the Global Liberal Order: Abolition and the Barbary Corsairs in the Vienna Congress System")
-
 ---
 
 [Zurück zur Epoche](../epochen/08-revolutionen.md)

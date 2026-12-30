@@ -28,19 +28,6 @@ Nach dem Krieg galt er als Verfechter europäischer Einheit, doch seine Regierun
 
 Churchill verdiente seinen Lebensunterhalt weitgehend als Autor; erinnert wird er vor allem für seine Memoiren zu beiden Weltkriegen, mit denen er auch das Bild der eigenen Rolle prägte ([Reynolds 2001](https://doi.org/10.1017/s0080440101000123 "CHURCHILL’S WRITING OF HISTORY: APPEASEMENT, AUTOBIOGRAPHY AND THE GATHERING STORM")).
 
-## Forschung
-
-- [Churchill: The Unexpected Hero](https://ci.nii.ac.jp/ncid/BA70994910) – Addison, 2005, *Oxford University Press*. Untersucht Leben und Laufbahn Churchills sowie den anhaltenden Streit um seinen Ruf.
-- [The Political Beliefs of Winston Churchill](https://doi.org/10.2307/3679001) – Addison, 1980, *Transactions of the Royal Historical Society*. Churchills politisches Urteil war auf manchen Feldern weitsichtig, auf anderen gravierend falsch, was nur aus seinen politischen Grundüberzeugungen zu verstehen ist.
-- [CHURCHILL AND THE TRADE UNIONS](https://doi.org/10.1017/s0080440101000147) – Wrigley, 2001, *Transactions of the Royal Historical Society*. Churchills Gewerkschaftspolitik schwankte je nach Konfliktlage zwischen versöhnlicher Tory-Demokratie und harter Verteidigung der Ordnung.
-- [Churchill's Cognitive and Rhetorical Style: The Debates over Nazi Intentions and Self-Government for India](https://doi.org/10.2307/3791947) – Tetlock & Tyler, 1996, *Political Psychology*. Churchills gleichbleibend einfacher, aber kognitiv reicher Denkstil führte in der Appeasement-Frage zu richtigem, in der Indien-Frage zu falschem Urteil.
-- [Churchill and the Politics of War, 1940–1941](https://doi.org/10.1017/cbo9780511752117) – Lawlor, 1994, *Cambridge University Press*. Churchill war 1940/41 kein einsamer Entscheider, sondern ein geschickter Politiker, dessen Kurs die Unsicherheiten seines Kabinetts widerspiegelte.
-- [The Undoing of Winston Churchill: Mobilization and Conversion in the 1945 Realignment of British Voters](https://doi.org/10.1017/s0007123400007304) – Franklin & Ladner, 1995, *British Journal of Political Science*. Churchills Wahlniederlage 1945 war vor allem das Ergebnis der Mobilisierung einer neuen Wählergeneration, nicht seiner Wahlkampffehler.
-- [Churchill's ‘No’ to Europe: The ‘Rejection’ of European Union by Churchill's Post-War Government, 1951–1952](https://doi.org/10.1017/s0018246x00005136) – Young, 1985, *The Historical Journal*. Die These, Churchills Regierung habe 1951/52 eine echte Chance zur Führung Europas verspielt, hält der Quellenprüfung nicht stand.
-- [Winston Churchill's Last CampaignBritain and the Cold War 1951–1955](https://doi.org/10.1093/acprof:oso/9780198203674.001.0001) – Young, 1996, *Oxford University Press*. Churchills letzte große Kampagne galt nicht der Konfrontation, sondern der Entspannung mit der Sowjetunion, was ihn zum Vordenker der Détente macht.
-- [Churchill and the Islamic World: Orientalism, Empire and Diplomacy in the Middle East](https://doi.org/10.5040/9781788319331) – Dockter, 2015, *I.B.Tauris*. Churchill besaß ein differenziertes Verständnis der islamischen Welt, das dem Bild des ignoranten Imperialisten widerspricht.
-- [CHURCHILL’S WRITING OF HISTORY: APPEASEMENT, AUTOBIOGRAPHY AND THE GATHERING STORM](https://doi.org/10.1017/s0080440101000123) – Reynolds, 2001, *Transactions of the Royal Historical Society*. Churchills Kriegsmemoiren, besonders 'The Gathering Storm', sind als autobiografisch geprägte Geschichtsschreibung zu lesen, die sein Bild der Appeasement-Zeit formte.
-
 ---
 
 [Alle Biografien](../README.md#biografien)

@@ -15,10 +15,6 @@ Die Wirtschaft der Kaiserzeit lässt sich sogar im Grönlandeis ablesen: Die eur
 - ~~Die Römer waren dekadent und verfielen moralisch.~~  
   Diese Deutung stammt aus der antiken Moralkritik und wurde lange übernommen; heute erklärt die Forschung Krisen mit Militär, Finanzen, Seuchen, Klima und Grenzdruck.
 
-## Belege
-
-[McCormick 2012](https://consensus.app/papers/details/w:2a0f093d-224e-4885-8f3f-07978fd06180/ "Climate Change during and after the Roman Empire") · [Zonneveld 2024](https://consensus.app/papers/details/w:a43e631f-a7ac-4fa1-83da-5fb1f9b8eb79/ "Climate change, society, and pandemic disease in Roman Italy between 200 BCE and 600 CE") · [Garnsey & Saller 2014](https://doi.org/10.1525/9780520961302 "The Roman Empire: Economy, Society and Culture") · [Webster 2001](https://doi.org/10.2307/507271 "Creolizing the Roman Provinces") · [McConnell u. a. 2018](https://doi.org/10.1073/pnas.1721818115 "Lead pollution recorded in Greenland ice indicates European emissions tracked plagues, wars, and imperial expansion during antiquity")
-
 ---
 
 [Zurück zur Epoche](../epochen/03-antike.md)

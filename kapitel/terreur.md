@@ -25,10 +25,6 @@ Auch das Naturrecht diente der Rechtfertigung: Mit dem Begriff des „Feindes de
 - ~~Der Terror war nur eine Reaktion auf die äußeren Umstände.~~  
   Diese „Umstände-These“ (etwa bei Albert Soboul) steht der Deutung von François Furet gegenüber, der den Terror aus der Logik der revolutionären Ideologie erklärte; die heutige Forschung verbindet meist beide Faktoren.
 
-## Belege
-
-[Tackett 2015](https://doi.org/10.2307/j.ctt1c84dzt "The Coming of the Terror in the French Revolution") · [Linton 2013](https://doi.org/10.1093/acprof:oso/9780199576302.001.0001 "Choosing Terror: Virtue, Friendship, and Authenticity in the French Revolution") · [Edelstein 2009](https://doi.org/10.7208/chicago/9780226184401.001.0001 "The Terror of Natural Right: Republicanism, the Cult of Nature, and the French Revolution")
-
 ---
 
 [Zurück zur Epoche](../epochen/08-revolutionen.md)

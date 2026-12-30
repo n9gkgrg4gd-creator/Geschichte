@@ -28,19 +28,6 @@ Der Code civil ist nur bedingt Napoleons Werk: Er ist großenteils von den Entw�
 
 Nach 1815 lebte die Napoleonlegende fort, etwa in Gerüchten über seine Rückkehr. Sie war kein unpolitisches, sentimentales Phänomen, sondern Ausdruck von Patriotismus und Freiheitsstreben ([Hazareesingh 2004](https://doi.org/10.1093/fh/18.4.463 "Memory and Political Imagination: The Legend of Napoleon Revisited")). In Deutschland blieb das Gedenken an 1806 dagegen auf Fachkreise beschränkt, überschattet von 1848, 1914 oder 1933 ([Aaslestad 2006](https://doi.org/10.1017/s0008938906000185 "1806 and Its Aftermath: Revisiting the Period of the Napoleonic Wars in German Central European Historiography")).
 
-## Forschung
-
-- [Napoleon: A Political Life](https://libcat.canterbury.ac.nz/Record/886605) – Englund, 2004, *Scribner*. Behandelt Napoleon vorrangig als politische Figur, geprägt von der Französischen Revolution, statt als Feldherrn oder Privatmann.
-- [Wars, Blockade, and Economic Change in Europe, 1792–1815](https://doi.org/10.1017/s0022050700061271) – Crouzet, 1964, *The Journal of Economic History*. Die Revolutions- und napoleonischen Kriege beeinträchtigten die industrielle Entwicklung des Kontinents vor allem durch Inflation, Ressourcenentzug und Abgabenlast.
-- [Napoleon Bonaparte as Hero and Saviour: Image, Rhetoric and Behaviour in the Construction of a Legend](https://doi.org/10.1093/fh/18.4.379) – Dwyer, 2004, *French History*. Napoleons Aufstieg beruhte wesentlich auf einer gezielt konstruierten Propaganda vom Helden und Retter der Nation.
-- [NAPOLEON AND THE FOUNDATION OF THE EMPIRE](https://doi.org/10.1017/s0018246x1000004x) – Dwyer, 2010, *The Historical Journal*. Das napoleonische Kaiserreich war weniger Produkt persönlichen Machtstrebens als Ausdruck breit geteilter politischer Wünsche nach Stabilität.
-- [Napoléon Bonaparte and the Emancipation Issue in Saint-Domingue, 1799–1803](https://doi.org/10.1215/00161071-2009-010) – Girard, 2009, *French Historical Studies*. Napoleons Politik in Saint-Domingue war pragmatischer und weniger von den Pflanzerinteressen bestimmt als meist angenommen.
-- [L'histoire de la fabrication du code le code: Napoléon?](https://doi.org/10.3917/pouv.107.0011) – Halpérin, 2003, *Pouvoirs*. Der „Code Napoléon“ ist mehr ein Erbe der Revolution als ein persönliches Werk Napoleons, auch wenn er propagandistisch mit ihm verbunden wurde.
-- [Explaining the reception of the Code Napoleon in Germany: a fuzzy-set qualitative comparative analysis](https://doi.org/10.1111/j.1748-121x.2009.00150.x) – Arvind & Stirton, 2010, *Legal Studies*. Ob deutsche Staaten den Code Napoléon übernahmen und behielten, hing von einer Kombination politischer, sozialer und kultureller Bedingungen ab.
-- [Napoleon's Conquest of Europe: The War of the Third Coalition](https://openalex.org/W574443429) – Schneid, 2005, *OpenAlex*. Napoleons Triumph von 1805 war ebenso ein Erfolg der Diplomatie und Bündnispolitik wie der Kriegführung.
-- [Memory and Political Imagination: The Legend of Napoleon Revisited](https://doi.org/10.1093/fh/18.4.463) – Hazareesingh, 2004, *French History*. Die Napoleonlegende der Restaurationszeit war ein politisches Phänomen, das patriotische und revolutionäre Freiheitshoffnungen bündelte.
-- [1806 and Its Aftermath: Revisiting the Period of the Napoleonic Wars in German Central European Historiography](https://doi.org/10.1017/s0008938906000185) – Aaslestad & Hagemann, 2006, *Central European History*. Die napoleonische Epoche wird in der deutschen Erinnerung und Forschung trotz ihrer weitreichenden Folgen unterschätzt.
-
 ---
 
 [Alle Biografien](../README.md#biografien)

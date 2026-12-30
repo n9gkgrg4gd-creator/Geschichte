@@ -47,7 +47,7 @@ E.forEach((x, i) => {
     ...(kids(x.id).length ? ["## Teilabschnitte", "", ...baum(x.id).map(l => l.replace("../kapitel/", "../kapitel/")), ""] : []),
     ...(ls.length ? ["## Länder in dieser Epoche", "", ls.map(l => lnk.land(l.id)).join(" · "), ""] : []),
     ...(bs.length ? ["## Biografien", "", bs.map(b => lnk.bio(b.id)).join(" · "), ""] : []),
-    ...vtMd("epochen", x), ...forschung(x.f),
+    ...vtMd("epochen", x),
     "---", "",
     [i > 0 ? `← [${E[i - 1].n}](${epName(E[i - 1], i - 1)})` : "", i < E.length - 1 ? `[${E[i + 1].n}](${epName(E[i + 1], i + 1)}) →` : ""].filter(Boolean).join(" · "), ""
   ]);
@@ -61,7 +61,6 @@ K.forEach(x => {
     ...(b ? [`![${b.u}](../${b.src})`, "", `*${b.u}* – Bild: ${b.autor}, ${b.lizenz}, [Wikimedia Commons](${b.quelle})`, ""] : []),
     ...x.t.flatMap(p => [mitBelegMd(p), ""]),
     ...(x.k.length ? ["## Widerlegt & umstritten", "", ...x.k.flatMap(([a, c]) => [`- ~~${a}~~  `, `  ${c}`]), ""] : []),
-    ...(x.q.length ? ["## Belege", "", x.q.map(beleg).join(" · "), ""] : []),
     ...(kids(x.id).length ? ["## Unterkapitel", "", ...baum(x.id), ""] : []),
     "---", "", `[Zurück zur Epoche](../epochen/${epFile(ep)})`, ""
   ]);
@@ -72,7 +71,7 @@ L.forEach(x => write("laender", x.id + ".md", [
   `# ${x.n}`, "", `**Region:** ${x.r}`, "", x.ov, "",
   ...stationen("Stationen", x.e),
   ...(bioLand(x.id).length ? ["## Personen", "", ...bioLand(x.id).map(b => `- ${lnk.bio(b.id)} (${b.d}): ${b.r}`), ""] : []),
-  ...vtMd("laender", x), ...forschung(x.f),
+  ...vtMd("laender", x),
   "---", "", "[Alle Länder](../README.md#länder)", ""
 ]));
 
@@ -84,7 +83,7 @@ P.forEach(x => {
     "## Kernbegriffe", "", ...x.k.map(([n, t]) => `- **${n}**: ${t}`), "",
     ...stationen("Meilensteine", x.e),
     ...(bs.length ? ["## Personen", "", bs.map(b => lnk.bio(b.id)).join(" · "), ""] : []),
-    ...vtMd("politik", x), ...forschung(x.f),
+    ...vtMd("politik", x),
     "---", "", "[Alle Themen](../README.md#politische-geschichte)", ""
   ]);
 });
@@ -97,7 +96,7 @@ B.forEach(x => write("biografien", x.id + ".md", [
   `- **Epoche:** ${lnk.ep(x.ep)}`,
   ...(x.l.length ? [`- **Länder:** ${x.l.map(lnk.land).join(" · ")}`] : []),
   ...(x.po.length ? [`- **Themen:** ${x.po.map(lnk.pol).join(" · ")}`] : []), "",
-  ...vtMd("biografien", x), ...forschung(x.f),
+  ...vtMd("biografien", x),
   "---", "", "[Alle Biografien](../README.md#biografien)", ""
 ]));
 
@@ -109,7 +108,7 @@ const readme = [
   "# Geschichte", "",
   "Ein wachsendes Gedächtnis der Weltgeschichte: eine Wissensdatenbank, gegliedert nach **Epochen**, **Ländern**, **politischer Geschichte** und **Biografien**. Alle Bereiche sind miteinander verknüpft und mit Fachliteratur belegt.", "",
   `**Stand:** ${E.length} Epochen · ${K.length} Kapitel (${K.reduce((t, k) => t + k.t.join(" ").split(/\s+/).length, 0).toLocaleString("de-DE")} Wörter) · ${L.length} Länder · ${P.length} Themen · ${B.length} Biografien · ${studies} Studien`, "",
-  "- **Webseite:** `index.html` im Browser öffnen – vier Bereiche, gemeinsame Suche und Filter.",
+  "- **Webseite:** `index.html` im Browser öffnen – vier Bereiche, gemeinsame Suche und Filter.", "- **Dashboard:** `dashboard.html` – Zeitstrahl, Epochen-Sinnbilder, Statistiken zur Datenbank und ausführliche Texte je Epoche.",
   "- **Markdown:** je Eintrag eine Seite in [`epochen/`](epochen/), [`kapitel/`](kapitel/), [`laender/`](laender/), [`politik/`](politik/) und [`biografien/`](biografien/).",
   "- **Wiki:** verlinkte Seiten zu Epochen, Personen, Begriffen und Studien unter [`wiki/`](wiki/index.md).",
   "- **Wachstum:** Wie die Datenbank laufend erweitert wird, steht in [`PFLEGE.md`](PFLEGE.md).", "",

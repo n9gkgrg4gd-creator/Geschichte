@@ -28,19 +28,6 @@ Ehrungen waren ein Dialog zwischen Senat und Kaiser. Nach dem Abkommen mit den P
 
 Das faschistische Italien vereinnahmte ihn: Die Mostra Augustea della Romanità von 1937 feierte seinen 2000. Geburtstag und zeigte ihn als Vorläufer Mussolinis ([Arthurs 2012](https://doi.org/10.7591/cornell/9780801449987.003.0005 "The Totalitarian Museum")).
 
-## Forschung
-
-- [Augustus: Introduction to the Life of an Emperor](https://doi.org/10.1017/CBO9781139045575) – Galinsky, 2012, *Cambridge University Press*. Knappe Biografie von der Kindheit bis zur Vergöttlichung, die politische und militärische Entwicklung des ersten Kaisers verständlich darstellt.
-- [Triumvirate and Principate](https://doi.org/10.2307/299165) – Millar, 1973, *The Journal of Roman Studies*. Der Übergang zum Prinzipat ist nur zu verstehen, wenn man das Fortwirken republikanischer Institutionen im Triumvirat und die zeitgenössische Wahrnehmung von 27 v. Chr. ernst nimmt.
-- [The Role of the Senate in the Augustan Regime](https://doi.org/10.1017/s0009838800031050) – Brunt, 1984, *The Classical Quarterly*. Der Senat war ein unverzichtbarer Bestandteil des augusteischen Herrschaftssystems und nicht nur dessen Fassade.
-- [Augustus: power, authority, achievement](https://doi.org/10.1017/chol9780521264303.004) – Crook, 1996, *Cambridge University Press*. Die Gestalt des Römischen Reiches war Augustus’ Werk, gegründet auf die Verbindung von Heereskontrolle und legitimer Autorität.
-- [The expansion of the empire under Augustus](https://doi.org/10.1017/chol9780521264303.005) – Gruen, 1996, *Cambridge University Press*. Augustus verfolgte keinen festen Gesamtplan der Expansion, sondern eine flexible Politik unter einem konsistenten Bild des Eroberers, der die republikanischen Helden übertraf.
-- [Augustus's Parthian honours, the temple of Mars Ultor and the arch in the Forum Romanum](https://doi.org/10.1017/s0068246200004244) – Rich, 1998, *Papers of the British School at Rome*. Die parthischen Ehrungen zeigen, wie Augustus Ehrenbeschlüsse steuerte und umformte, und erhellen die Konzeption von Augustusforum und Mars-Ultor-Tempel.
-- [The Parthians in Augustan Rome](https://doi.org/10.3764/aja.109.1.21) – Rose, 2005, *American Journal of Archaeology*. Die augusteische Monumentalkunst inszenierte die Parther als befriedete Fremde und machte den Osten zum Teil der dynastischen Friedensideologie.
-- [Greece and the Augustan Cultural Revolution](https://doi.org/10.1017/cbo9780511997853) – Spawforth, 2011, *Cambridge University Press*. Die Verwandlung des römischen Griechenland in ein klassizistisches ‚Museum‘ war eine Antwort der griechischen Eliten auf die Kulturpolitik der augusteischen Monarchie.
-- [Res Gestae Divi Augusti: Text, Translation, and Commentary](https://openalex.org/W1589851840) – Augustus & Cooley, 2009, *OpenAlex*. Die Res Gestae sind das zentrale Selbstzeugnis, in dem Augustus seine Herrschaft für die Nachwelt deutete.
-- [The Totalitarian Museum](https://doi.org/10.7591/cornell/9780801449987.003.0005) – Arthurs, 2012, *Cornell University Press*. Die Augustus-Ausstellung von 1937 war ein Schlüsselmoment für die italienische Archäologie und für die faschistische Aneignung des ersten Kaisers.
-
 ---
 
 [Alle Biografien](../README.md#biografien)

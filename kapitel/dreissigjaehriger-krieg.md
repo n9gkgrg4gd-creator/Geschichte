@@ -15,10 +15,6 @@ Geoffrey Parker ordnet den Krieg in eine weltweite „Allgemeine Krise“ des 17
 - ~~Der Westfälische Friede schuf das moderne System souveräner Staaten.~~  
   Diese Deutung ist ein Mythos des 19. und 20. Jahrhunderts. Die Verträge ordneten vor allem das Heilige Römische Reich und bestätigten dessen Verfassung; von „Souveränität“ ist darin kaum die Rede.
 
-## Belege
-
-[Westphal 2020](https://consensus.app/papers/details/w:b8f2c258-5c87-4d74-b946-9663caf66d65/ "Der Westfälische Frieden 1648") · [Osiander 2001](https://consensus.app/papers/details/w:4f187922-cddf-4b0d-9411-5f345086c4f2/ "Sovereignty, International Relations, and the Westphalian Myth") · [Wilson 2009](https://openalex.org/W1970105451 "Europe's tragedy : a history of the Thirty Years War") · [Parker 2008](https://doi.org/10.1086/ahr.113.4.1053 "Crisis and Catastrophe: The Global Crisis of the Seventeenth Century Reconsidered") · [Cerman 1994](https://doi.org/10.1177/036319909401900203 "Bohemia After the Thirty Years' War: Some Theses on Population Structure, Marriage and Family")
-
 ## Unterkapitel
 
 - [Der Westfälische Frieden](../kapitel/westfaelischer-frieden.md) (1643 – 1648)

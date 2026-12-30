@@ -15,10 +15,6 @@ Die Folgen reichen bis heute. Im Kongo-Freistaat König Leopolds II. beuteten pr
 - ~~Kolonien waren für Deutschland ein Randthema.~~  
   Die deutsche Kolonialherrschaft war kurz, aber folgenreich; der Völkermord an Herero und Nama wurde 2021 von der Bundesregierung politisch als solcher anerkannt.
 
-## Belege
-
-[Häußler 2021](https://consensus.app/papers/details/w:ccfbc45a-2d83-46b2-b7c6-fc151f5793e6/ "The Herero Genocide") · [Chamberlain 2014](https://doi.org/10.4324/9781315833668 "The Scramble for Africa") · [Lowes 2021](https://doi.org/10.1093/qje/qjab021 "Concessions, Violence, and Indirect Rule: Evidence from the Congo Free State") · [Kundrus 2005](https://openalex.org/W1595187159 "From the herero to the Holocaust? Some remarks on the current debate")
-
 ---
 
 [Zurück zur Epoche](../epochen/08-revolutionen.md)

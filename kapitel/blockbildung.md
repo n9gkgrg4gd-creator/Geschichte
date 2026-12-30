@@ -23,10 +23,6 @@ Die Supermächte trugen den Kalten Krieg auch in die „Dritte Welt“, von Iran
 - ~~Der Kalte Krieg blieb „kalt“.~~  
   Für Europa und Nordamerika weitgehend zutreffend; in Korea, Vietnam, Afghanistan, Angola und anderen Ländern forderten mit dem Ost-West-Konflikt verbundene Kriege Millionen Tote.
 
-## Belege
-
-[Campos 2024](https://consensus.app/papers/details/w:a9fbbea0-f321-46fb-9f9e-2612a035b105/ "The Economic Consequences of Geopolitical Fragmentation: Evidence from the Cold War") · [Cox & Kennedy-Pipe 2005](https://doi.org/10.1162/1520397053326202 "The Tragedy of American Diplomacy? Rethinking the Marshall Plan") · [Stueck 2002](https://doi.org/10.1515/9781400847617 "Rethinking the Korean War: A New Diplomatic and Strategic History") · [Westad 2005](https://doi.org/10.1017/cbo9780511817991 "The Global Cold War: Third World Interventions and the Making of Our Times")
-
 ---
 
 [Zurück zur Epoche](../epochen/10-kalter-krieg.md)

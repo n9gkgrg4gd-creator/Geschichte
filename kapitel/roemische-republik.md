@@ -17,10 +17,6 @@ Die verbreitete Annahme, die freie Bevölkerung Italiens sei im letzten Jahrhund
 - ~~Die Republik war eine Demokratie.~~  
   Die Forschung streitet darüber. Eine Richtung betont die Macht der Volksversammlungen, die herrschende Lehre sieht eine von der Nobilität, einer kleinen Elite von Familien, dominierte politische Kultur.
 
-## Belege
-
-[Hölkeskamp 2010](https://consensus.app/papers/details/w:6d4ae62c-50bf-4de2-b543-78ac865a1dfc/ "Reconstructing the Roman Republic: An Ancient Political Culture and Modern Research") · [Mouritsen 2017](https://consensus.app/papers/details/w:34a46f9b-e437-43a7-8723-5b03f65f3ad6/ "Politics in the Roman Republic") · [Hölkeskamp 2010](https://consensus.app/papers/details/w:6d4ae62c-50bf-4de2-b543-78ac865a1dfc/ "Reconstructing the Roman Republic: An Ancient Political Culture and Modern Research") · [de Ligt 2012](https://doi.org/10.1017/cbo9781139003834 "Peasants, Citizens and Soldiers: Studies in the Demographic History of Roman Italy 225 BC–AD 100")
-
 ## Unterkapitel
 
 - [Die Punischen Kriege](../kapitel/punische-kriege.md) (264 – 146 v. Chr.)

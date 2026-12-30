@@ -15,10 +15,6 @@ Der Überfall auf die Sowjetunion war der größte und verlustreichste Feldzug d
 - ~~Die Bombardierung deutscher Städte entschied den Krieg.~~  
   Ihre militärische Wirkung ist bis heute umstritten. Entscheidend waren die Kämpfe an der Ostfront, wo der Großteil der deutschen Verluste entstand, sowie die alliierte Überlegenheit an Material.
 
-## Belege
-
-[Buchanan 2022](https://doi.org/10.1093/pastj/gtab042 "Globalizing the Second World War") · [Stahel 2009](https://doi.org/10.1017/cbo9780511732379 "Operation Barbarossa and Germany's Defeat in the East") · [Overy 1994](https://doi.org/10.1093/acprof:oso/9780198202905.001.0001 "War and Economy in the Third Reich")
-
 ---
 
 [Zurück zur Epoche](../epochen/09-weltkriege.md)

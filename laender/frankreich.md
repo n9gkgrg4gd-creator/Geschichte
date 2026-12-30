@@ -41,20 +41,6 @@ Zur Nation wurde Frankreich später, als man meint: Noch über hundert Jahre nac
 
 Die Mitschuld des Vichy-Regimes an der Deportation der Juden wurde lange verdrängt. Michael Marrus und Robert Paxton belegten sie 1981 aus zuvor verschlossenen Archiven und lösten in Frankreich eine heftige Debatte aus; heute ist die Rolle des französischen Staates offiziell anerkannt ([Marrus 1995](https://doi.org/10.1515/9781503618831 "Vichy France and the Jews: Second Edition")). Seit den 1980er-Jahren – mit den Prozessen gegen Touvier und Papon und den Enthüllungen über Mitterrand – wurde Vichy zu einer „Vergangenheit, die nicht vergeht“ ([Conan 1998](https://openalex.org/W581981779 "Vichy : an ever-present past")).
 
-## Forschung
-
-- [A History of Modern France](https://consensus.app/papers/details/w:05186068-4f3e-4f10-b456-e9b2394329e3/) – Popkin, 2016, *Routledge*. Chronologischer Überblick von der Französischen Revolution über die Weltkriege bis zur Gegenwart, mit Blick auf Imperium, Geschlechtergeschichte und Erinnerungskultur.
-- [France Since 1815](https://consensus.app/papers/details/w:e989e31b-988c-427f-94a7-311ac6328773/) – Evans u. a., 2014, *Routledge*. Überblick über fast 200 Jahre französischer Geschichte von der Restauration bis 2012, mit Schwerpunkt auf politischem Gedächtnis, Frauen und (Post-)Kolonialismus.
-- [The cult of Saint Denis and Capetian kingship](https://doi.org/10.1016/0304-4181(75)90031-7) – Spiegel, 1975, *Journal of Medieval History*. Der Kult des heiligen Dionysius verschmolz monastische und königliche Traditionen und trug so wesentlich zur Ausbildung einer an die Krone gebundenen französischen Nationalidentität bei.
-- [The Hinges of History: State-Making and Revolt in Early Modern France](https://doi.org/10.1177/000312240206700606) – Kiser & Linton, 2002, *American Sociological Review*. Der Ausgang großer Revolten wie der Fronde bildete einen Wendepunkt der französischen Staatsbildung, nach dem Steuerdruck keine Aufstände mehr auslöste.
-- [The French Revolution and the Politics of Government Finance, 1770–1815](https://doi.org/10.1017/s0022050700041048) – White, 1995, *The Journal of Economic History*. Die ungelöste Staatsfinanzkrise und der Kampf der Interessengruppen um ihre Lasten trieben die Französische Revolution voran und verlängerten sie.
-- [The Coming of the Terror in the French Revolution](https://doi.org/10.2307/j.ctt1c84dzt) – Tackett, 2015, *Harvard University Press*. Die Schreckensherrschaft erwuchs weniger aus Ideologie als aus einer Dynamik eskalierenden Misstrauens unter den revolutionären Eliten.
-- [Peasants into Frenchmen: The Modernization of Rural France, 1870-1914](https://doi.org/10.1515/9780804766036) – Weber, 1976, *Stanford University Press*. Die französische Nation entstand auf dem Land erst in der Dritten Republik durch Verkehrswege, Markt und Schule.
-- [Vichy France and the Jews: Second Edition](https://doi.org/10.1515/9781503618831) – Marrus u. a., 1995, *Stanford University Press*. Das Vichy-Regime war aktiv und aus eigenem Antrieb an der Verfolgung und Deportation der Juden in Frankreich beteiligt.
-- [Vichy : an ever-present past](https://openalex.org/W581981779) – Conan u. a., 1998, *University Press of New England*. Die französische Vichy-Erinnerung ist zu einer obsessiven Gegenwart geworden, die das Recht auf Vergessen verdrängt.
-- [The myth of absolutism : change and continuity in early modern European monarchy](https://openalex.org/W643782374) – Henshall, 1992, *Longman*. Der französische „Absolutismus“ war kein unbeschränkter Despotismus im Gegensatz zum konstitutionellen England, sondern ein Mythos, hinter dem sich eine viel komplexere und mit England vergleichbare Herrschaftspraxis verbarg.
-- [France since 1945](https://openalex.org/W1562970434) – Gildéa, 1996, *Oxford University Press*. Die französische Geschichte seit 1945 ist geprägt vom Ringen um nationale Größe, politische Stabilität und Identität angesichts von Besatzungserbe, Dekolonisation und europäischer Integration.
-
 ---
 
 [Alle Länder](../README.md#länder)

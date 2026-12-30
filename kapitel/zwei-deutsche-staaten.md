@@ -15,10 +15,6 @@ In den 1950er-Jahren verließ jeder sechste Ostdeutsche die DDR; diese Abwanderu
 - ~~Die Teilung ist ein „natürliches Experiment“ zu den Folgen des Kommunismus.~~  
   Ost und West unterschieden sich schon vor 1945; zudem floh bis 1961 eine Auswahl der Bevölkerung in den Westen. Vergleiche müssen das berücksichtigen.
 
-## Belege
-
-[Becker 2020](https://consensus.app/papers/details/w:ac273ca0-5078-4e4f-b0cc-ae37b08e9d36/ "The Separation and Reunification of Germany: Rethinking a Natural Experiment Interpretation") · [Vonyó 2018](https://doi.org/10.1017/9781316414927 "The Economic Consequences of the War: West Germany's Growth Miracle after 1945") · [Major 2009](https://doi.org/10.1093/acprof:oso/9780199243280.001.0001 "Behind the Berlin Wall: East Germany and the Frontiers of Power") · [Lichter 2020](https://doi.org/10.1093/jeea/jvaa009 "The Long-Term Costs of Government Surveillance: Insights from Stasi Spying in East Germany")
-
 ---
 
 [Zurück zur Epoche](../epochen/10-kalter-krieg.md)

@@ -23,10 +23,6 @@ Die Eurokrise war auch eine Legitimitätskrise: Die Politik, ab 2010 „nach Reg
 - ~~Die europäische Einigung war vor allem ein Friedensprojekt.~~  
   Frieden war ein zentrales Motiv, doch der Historiker Alan Milward betonte, dass die Integration vor allem den wirtschaftlichen Interessen der Nationalstaaten diente und diese eher stärkte als schwächte („The European Rescue of the Nation-State“, 1992).
 
-## Belege
-
-[Genini 2025](https://consensus.app/papers/details/w:e098e49e-cf08-43d6-b93f-48e637ace528/ "How the war in Ukraine has transformed the EU’s Common Foreign and Security Policy") · [Hooghe & Marks 2009](https://doi.org/10.1017/s0007123408000409 "A Postfunctionalist Theory of European Integration: From Permissive Consensus to Constraining Dissensus") · [Bickerton u. a. 2014](https://doi.org/10.1111/jcms.12212 "The New Intergovernmentalism: E uropean Integration in the Post‐Maastricht Era") · [Schmidt 2020](https://doi.org/10.1093/oso/9780198797050.001.0001 "Europe's Crisis of Legitimacy: Governing by Rules and Ruling by Numbers in the Eurozone")
-
 ---
 
 [Zurück zur Epoche](../epochen/11-gegenwart.md)
