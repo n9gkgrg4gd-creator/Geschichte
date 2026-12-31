@@ -2,7 +2,7 @@
 title: "Some Dimensions of the ‘Quality of Life’ During the British Industrial Revolution"
 slug: "crafts-1997-some-dimensions-of-the-quality-of"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Crafts"]
 year: 1997

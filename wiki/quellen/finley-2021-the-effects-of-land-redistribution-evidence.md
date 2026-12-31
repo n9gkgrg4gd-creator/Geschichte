@@ -2,7 +2,7 @@
 title: "The Effects of Land Redistribution: Evidence from the French Revolution"
 slug: "finley-2021-the-effects-of-land-redistribution-evidence"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Finley u. a."]
 year: 2021

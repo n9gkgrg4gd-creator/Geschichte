@@ -2,7 +2,7 @@
 title: "Charlemagne's Summit Canal: An Early Medieval Hydro-Engineering Project for Passing the Central European Watershed"
 slug: "zielhofer-2014-charlemagnes-summit-canal-an-early-medieval"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.fruehmittelalter)"
 authors: ["Zielhofer u. a."]
 year: 2014

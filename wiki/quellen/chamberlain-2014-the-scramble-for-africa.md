@@ -2,7 +2,7 @@
 title: "The Scramble for Africa"
 slug: "chamberlain-2014-the-scramble-for-africa"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Chamberlain"]
 year: 2014

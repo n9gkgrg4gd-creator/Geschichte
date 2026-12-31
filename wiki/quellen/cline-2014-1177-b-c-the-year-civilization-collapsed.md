@@ -2,7 +2,7 @@
 title: "1177 B.C.: The Year Civilization Collapsed"
 slug: "cline-2014-1177-b-c-the-year-civilization-collapsed"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.hochkulturen)"
 authors: ["Cline"]
 year: 2014
@@ -45,6 +45,26 @@ Fachstudie von Cline aus dem Jahr 2014, erschienen in *Princeton University Pres
 - Weitere Studie zur Epoche: [Early State Formation in Southern Mesopotamia: Sea Levels, Shorelines, and Climate Change](./kennett-2006-early-state-formation-in-southern-mesopotamia.md)
 - Weitere Studie zur Epoche: [Writing, Law, and Kingship in Old Babylonian Mesopotamia](./charpin-2010-writing-law-and-kingship-in-old.md)
 - Weitere Studie zur Epoche: [The Laws of Hammurabi: At the Confluence of Royal and Scribal Traditions](./barmash-2020-the-laws-of-hammurabi-at-the.md)
+- Weitere Studie zur Epoche: [The Genesis and Collapse of Third Millennium North Mesopotamian Civilization](./weiss-1993-the-genesis-and-collapse-of-third.md)
+- Weitere Studie zur Epoche: [Climate change and the collapse of the Akkadian empire: Evidence from the deep sea](./cullen-2000-climate-change-and-the-collapse-of.md)
+- Weitere Studie zur Epoche: [Ancient Mesopotamia at the Dawn of Civilization: The Evolution of an Urban Landscape](./algaze-2008-ancient-mesopotamia-at-the-dawn-of.md)
+- Weitere Studie zur Epoche: [The Heavenly Writing: Divination, Horoscopy, and Astronomy in Mesopotamian Culture](./rochberg-2004-the-heavenly-writing-divination-horoscopy-and.md)
+- Weitere Studie zur Epoche: [Textile Extensification, Alienation, and Social Stratification in Ancient Mesopotamia](./mccorriston-1997-textile-extensification-alienation-and-social-stratification.md)
+- Weitere Studie zur Epoche: [Political Economy in Early Mesopotamian States](./yoffee-1995-political-economy-in-early-mesopotamian-states.md)
+- Weitere Studie zur Epoche: [Landscape and Settlement in the Neo-Assyrian Empire](./wilkinson-2005-landscape-and-settlement-in-the-neo-assyrian.md)
+- Weitere Studie zur Epoche: [The Royal libraries of Nineveh: New evidence for king Ashurbanipal's Tablet Collecting](./frame-2005-the-royal-libraries-of-nineveh-new.md)
+- Weitere Studie zur Epoche: [The archaic texts from Uruk](./nissen-1986-the-archaic-texts-from-uruk.md)
+- Weitere Studie zur Epoche: [Alcohol and Social Complexity in Ancient Western Asia](./joffe-1998-alcohol-and-social-complexity-in-ancient.md)
+- Weitere Studie zur Epoche: [Ancient DNA sheds light on the genetic origins of early Iron Age Philistines](./feldman-2019-ancient-dna-sheds-light-on-the.md)
+- Weitere Studie zur Epoche: [Egyptian Imperial Economy in Canaan: Reaction to the Climate Crisis at the End of the Late Bronze Age](./finkelstein-2017-egyptian-imperial-economy-in-canaan-reaction.md)
+- Weitere Studie zur Epoche: [Late Bronze Age climate change and the destruction of the Mycenaean Palace of Nestor at Pylos](./finne-2017-late-bronze-age-climate-change-and.md)
+- Weitere Studie zur Epoche: [Was There a 3.2 ka Crisis in Europe? A Critical Comparison of Climatic, Environmental, and Archaeological Evidence for Radical Change during the Bronze Age–Iron Age Transition](./molloy-2022-was-there-a-3-2-ka-crisis.md)
+- Weitere Studie zur Epoche: [Systemic Risk and Resilience: The Bronze Age Collapse and Recovery](./kemp-2022-systemic-risk-and-resilience-the-bronze.md)
+- Weitere Studie zur Epoche: [The rise and fall of the Hittite state in Central Anatolia: How, when, where, did climate intervene?](./kuzucuoglu-2012-the-rise-and-fall-of-the.md)
+- Weitere Studie zur Epoche: [Resilience and persistence of ancient societies in the face of climate change: a case study from Late Bronze Age Peloponnese](./weiberg-2018-resilience-and-persistence-of-ancient-societies.md)
+- Weitere Studie zur Epoche: [Anatomy of a Destruction: Crisis Architecture, Termination Rituals and the Fall of Canaanite Hazor](./zuckerman-2006-anatomy-of-a-destruction-crisis-architecture.md)
+- Weitere Studie zur Epoche: [Drought and societal collapse 3200 years ago in the Eastern Mediterranean: a review](./kaniewski-2015-drought-and-societal-collapse-3200-years.md)
+- Weitere Studie zur Epoche: [Cyprus at the End of the Late Bronze Age: Crisis and Colonization or Continuity and Hybridization?](./voskos-2008-cyprus-at-the-end-of-the.md)
 
 ## Offene Fragen
 

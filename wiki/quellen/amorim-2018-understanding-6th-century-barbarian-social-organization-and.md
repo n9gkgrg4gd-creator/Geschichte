@@ -2,7 +2,7 @@
 title: "Understanding 6th-century barbarian social organization and migration through paleogenomics"
 slug: "amorim-2018-understanding-6th-century-barbarian-social-organization-and"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.fruehmittelalter)"
 authors: ["Amorim u. a."]
 year: 2018

@@ -2,7 +2,7 @@
 title: "The Economic Consequences of Geopolitical Fragmentation: Evidence from the Cold War"
 slug: "campos-2024-the-economic-consequences-of-geopolitical-fragmentation"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.kalter-krieg)"
 authors: ["Campos u. a."]
 year: 2024
@@ -53,6 +53,16 @@ Fachstudie von Campos u. a. aus dem Jahr 2024, erschienen in *SSRN*. Sie ist in 
 - Weitere Studie zur Epoche: [Europe since 1989: A History](./ther-2016-europe-since-1989-a-history.md)
 - Weitere Studie zur Epoche: [The Tragedy of American Diplomacy? Rethinking the Marshall Plan](./cox-2005-the-tragedy-of-american-diplomacy-rethinking.md)
 - Weitere Studie zur Epoche: [Rethinking the Korean War: A New Diplomatic and Strategic History](./stueck-2002-rethinking-the-korean-war-a-new.md)
+- Weitere Studie zur Epoche: [How the Federal Republic Became an Immigration Country: Norms, Politics and the Failure of West Germany's Guest Worker System](./triadafilopoulos-2006-how-the-federal-republic-became-an.md)
+- Weitere Studie zur Epoche: [Still the Unmasterable Past? The Impact of History and Memory in the Federal Republic of Germany](./langenbacher-2010-still-the-unmasterable-past-the-impact.md)
+- Weitere Studie zur Epoche: [The Limits of Coercive Surveillance: Social and Penal Control in the German Democratic Republic](./pfaff-2001-the-limits-of-coercive-surveillance-social.md)
+- Weitere Studie zur Epoche: [The Politics of Peace in the GDR: The Independent Peace Movement, the Church, and the Origins of the East German Opposition](./pfaff-2001-the-politics-of-peace-in-the.md)
+- Weitere Studie zur Epoche: [Humour as a Guerrilla Tactic: The West German Student Movement's Mockery of the Establishment](./teune-2007-humour-as-a-guerrilla-tactic-the.md)
+- Weitere Studie zur Epoche: [Dissident Guests: Afro-Asian Students and Transnational Activism in the West German Protest Movement](./slobodian-2008-dissident-guests-afro-asian-students-and-transnational.md)
+- Weitere Studie zur Epoche: [Glad to be Gay Behind the Wall: Gay and Lesbian Activism in 1970s East Germany](./mclellan-2012-glad-to-be-gay-behind-the.md)
+- Weitere Studie zur Epoche: [Grievances, Mobilization, and Mass Opposition to Authoritarian Regimes: A Subnational Analysis of East Germany’s 1953 Abbreviated Revolution](./thomson-2018-grievances-mobilization-and-mass-opposition-to.md)
+- Weitere Studie zur Epoche: [The Dynamics of Protest Waves: West Germany, 1965 to 1989](./koopmans-1993-the-dynamics-of-protest-waves-west.md)
+- Weitere Studie zur Epoche: [Society, the State, and Abortion in East Germany, 1950-1972](./harsch-1997-society-the-state-and-abortion-in.md)
 
 ## Offene Fragen
 

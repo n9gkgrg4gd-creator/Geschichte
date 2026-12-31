@@ -2,7 +2,7 @@
 title: "The German Peasants’ War of 1525: A Conflict Powered by Print"
 slug: "kaufmann-2026-the-german-peasants-war-of-1525"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Kaufmann"]
 year: 2026
@@ -69,6 +69,26 @@ Fachstudie von Kaufmann aus dem Jahr 2026, erschienen in *Bloomsbury Publishing 
 - Weitere Studie zur Epoche: [Freedom's Price: Serfdom, Subjection, and Reform in Prussia, 1648-1848](./eddie-2013-freedoms-price-serfdom-subjection-and-reform.md)
 - Weitere Studie zur Epoche: [The Disordered Police State: German Cameralism as Science and Practice](./wakefield-2009-the-disordered-police-state-german-cameralism.md)
 - Weitere Studie zur Epoche: [Jewish Women in Enlightenment Berlin](./naimark-goldberg-2013-jewish-women-in-enlightenment-berlin.md)
+- Weitere Studie zur Epoche: [The ‘Volksreformation’ of Thomas Müntzer in Allstedt and Mühlhausen](./scott-1983-the-volksreformation-of-thomas-muentzer-in.md)
+- Weitere Studie zur Epoche: [From resistance to revolt: The late medieval peasant wars in the context of social crisis](./graus-1975-from-resistance-to-revolt-the-late.md)
+- Weitere Studie zur Epoche: [The Gospel of Social Unrest: 450 years after the So-Called “German Peasant's War” of 1525](./oberman-1976-the-gospel-of-social-unrest-450.md)
+- Weitere Studie zur Epoche: [The Swabian League and Peasant Disobedience before the German Peasants' War of 1525](./sea-1999-the-swabian-league-and-peasant-disobedience.md)
+- Weitere Studie zur Epoche: [Famille et tenure paysanne : aux origines de la Guerre des Paysans en Allemagne (1525)](./sabean-1972-famille-et-tenure-paysanne-aux.md)
+- Weitere Studie zur Epoche: [Gemeiner Mann und Gemeines Recht](./von-2018-gemeiner-mann-und-gemeines-recht.md)
+- Weitere Studie zur Epoche: [Images of the peasant, 1514–1525](./scribner-1975-images-of-the-peasant-1514-1525.md)
+- Weitere Studie zur Epoche: [Die Folgen des Deutschen Bauernkriegs im Hochstift Bamberg](./hasselbeck-2012-die-folgen-des-deutschen-bauernkriegs-im.md)
+- Weitere Studie zur Epoche: [Dues guerres pageses: remences catalans i camperols alemanys](./paul-1994-dues-guerres-pageses-remences-catalans-i.md)
+- Weitere Studie zur Epoche: [Rhythms of Revolt: European Traditions and Memories of Social Conflict in Oral Culture](./guillorel-2017-rhythms-of-revolt-european-traditions-and.md)
+- Weitere Studie zur Epoche: [The Formative Years of the Modern Corporation: The Dutch East India Company VOC, 1602–1623](./gelderblom-2013-the-formative-years-of-the-modern.md)
+- Weitere Studie zur Epoche: [The Columbian Exchange: A History of Disease, Food, and Ideas](./nunn-2010-the-columbian-exchange-a-history-of.md)
+- Weitere Studie zur Epoche: [The Volume of the Atlantic Slave Trade: A Synthesis](./lovejoy-1982-the-volume-of-the-atlantic-slave.md)
+- Weitere Studie zur Epoche: [The Slave Trade and the Origins of Mistrust in Africa](./nunn-2011-the-slave-trade-and-the-origins.md)
+- Weitere Studie zur Epoche: [The early modern great divergence: wages, prices and economic development in Europe and Asia, 1500–1800 1](./broadberry-2005-the-early-modern-great-divergence-wages.md)
+- Weitere Studie zur Epoche: [The New Conquest History](./restall-2012-the-new-conquest-history.md)
+- Weitere Studie zur Epoche: [The VOC as a Company-State: Debating Seventeenth-Century Dutch Colonial Expansion](./weststeijn-2014-the-voc-as-a-company-state-debating.md)
+- Weitere Studie zur Epoche: [To Overcome Oneself: The Jesuit Ethic and Spirit of Global Expansion, 1520-1767](./molina-2013-to-overcome-oneself-the-jesuit-ethic.md)
+- Weitere Studie zur Epoche: [AFRICAN RICE IN THE COLUMBIAN EXCHANGE](./carney-2001-african-rice-in-the-columbian-exchange.md)
+- Weitere Studie zur Epoche: [Decay or Defeat? An Inquiry Into the Portuguese Decline in Asia, 1580-1645](./van-2000-decay-or-defeat-an-inquiry-into.md)
 
 ## Offene Fragen
 

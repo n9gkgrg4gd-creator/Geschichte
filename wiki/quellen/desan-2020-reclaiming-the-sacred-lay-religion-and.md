@@ -2,7 +2,7 @@
 title: "Reclaiming the Sacred: Lay Religion and Popular Politics in Revolutionary France"
 slug: "desan-2020-reclaiming-the-sacred-lay-religion-and"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Desan"]
 year: 2020

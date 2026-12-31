@@ -1,0 +1,79 @@
+---
+title: "Political Economy in Early Mesopotamian States"
+slug: "yoffee-1995-political-economy-in-early-mesopotamian-states"
+type: "source"
+date_ingested: "2026-12-31"
+original_file: "daten.js (FORSCHUNG.hochkulturen)"
+authors: ["Yoffee"]
+year: 1995
+journal: "Annual Review of Anthropology"
+url: "https://doi.org/10.1146/annurev.an.24.100195.001433"
+epoche: "epochen/hochkulturen"
+tags: ["hochkulturen", "forschung", "consensus"]
+related_concepts: []
+related_entities: []
+---
+
+# Political Economy in Early Mesopotamian States
+
+**Studie** · Yoffee (1995) · *Annual Review of Anthropology* · Epoche: [Frühe Hochkulturen](../epochen/hochkulturen.md)
+
+## Zusammenfassung
+
+Fachstudie von Yoffee aus dem Jahr 1995, erschienen in *Annual Review of Anthropology*. Sie ist in der Wissensdatenbank der Epoche [Frühe Hochkulturen](../epochen/hochkulturen.md) zugeordnet und wurde über Consensus gefunden. Die Wissensdatenbank fasst ihre Kernaussage so zusammen: Yoffee zeichnet die frühen mesopotamischen Staaten nicht als monolithische Tempel- oder Palastwirtschaften, sondern als Gefüge konkurrierender lokaler und zentraler Machtträger.
+
+## Kernaussagen
+
+- Yoffee zeichnet die frühen mesopotamischen Staaten nicht als monolithische Tempel- oder Palastwirtschaften, sondern als Gefüge konkurrierender lokaler und zentraler Machtträger.
+
+## Verbindungen zum Wiki
+
+- Epoche: [Frühe Hochkulturen](../epochen/hochkulturen.md)
+- Weitere Studie zur Epoche: [Crisis in Context: The End of the Late Bronze Age in the Eastern Mediterranean](./knapp-2015-crisis-in-context-the-end-of.md)
+- Weitere Studie zur Epoche: [Environmental Roots of the Late Bronze Age Crisis](./kaniewski-2013-environmental-roots-of-the-late-bronze.md)
+- Weitere Studie zur Epoche: [Climate and the Late Bronze Collapse: New Evidence from the Southern Levant](./langgut-2013-climate-and-the-late-bronze-collapse.md)
+- Weitere Studie zur Epoche: [Seals and signs: tracing the origins of writing in ancient South-west Asia](./kelley-2024-seals-and-signs-tracing-the-origins.md)
+- Weitere Studie zur Epoche: [Cultic resilience and inter-city engagement at the dawn of urban history: protohistoric Mesopotamia and the ‘city seals’, 3200–2750 BC](./matthews-2018-cultic-resilience-and-inter-city-engagement-at.md)
+- Weitere Studie zur Epoche: [Pharaonic Egypt: a Singular Pathway to Statehood in the Early Bronze Age](./moreno-2023-pharaonic-egypt-a-singular-pathway-to.md)
+- Weitere Studie zur Epoche: [Myths of the Archaic State: Evolution of the Earliest Cities, States, and Civilizations](./yoffee-2005-myths-of-the-archaic-state-evolution.md)
+- Weitere Studie zur Epoche: [From counting to cuneiform](./schmandt-besserat-1992-from-counting-to-cuneiform.md)
+- Weitere Studie zur Epoche: [Erlitou and the Formation of Chinese Civilization: Toward a New Paradigm](./allan-2007-erlitou-and-the-formation-of-chinese.md)
+- Weitere Studie zur Epoche: [Abrupt weakening of the summer monsoon in northwest India 4100 yr ago](./dixit-2014-abrupt-weakening-of-the-summer-monsoon.md)
+- Weitere Studie zur Epoche: [The Egyptian Predynastic and State Formation](./stevenson-2016-the-egyptian-predynastic-and-state-formation.md)
+- Weitere Studie zur Epoche: [Radiocarbon-Based Chronology for Dynastic Egypt](./bronk-2010-radiocarbon-based-chronology-for-dynastic-egypt.md)
+- Weitere Studie zur Epoche: [The State in Ancient Egypt: Power, Challenges and Dynamics](./moreno-2020-the-state-in-ancient-egypt-power.md)
+- Weitere Studie zur Epoche: [Early State Formation in Southern Mesopotamia: Sea Levels, Shorelines, and Climate Change](./kennett-2006-early-state-formation-in-southern-mesopotamia.md)
+- Weitere Studie zur Epoche: [Writing, Law, and Kingship in Old Babylonian Mesopotamia](./charpin-2010-writing-law-and-kingship-in-old.md)
+- Weitere Studie zur Epoche: [The Laws of Hammurabi: At the Confluence of Royal and Scribal Traditions](./barmash-2020-the-laws-of-hammurabi-at-the.md)
+- Weitere Studie zur Epoche: [1177 B.C.: The Year Civilization Collapsed](./cline-2014-1177-b-c-the-year-civilization-collapsed.md)
+- Weitere Studie zur Epoche: [The Genesis and Collapse of Third Millennium North Mesopotamian Civilization](./weiss-1993-the-genesis-and-collapse-of-third.md)
+- Weitere Studie zur Epoche: [Climate change and the collapse of the Akkadian empire: Evidence from the deep sea](./cullen-2000-climate-change-and-the-collapse-of.md)
+- Weitere Studie zur Epoche: [Ancient Mesopotamia at the Dawn of Civilization: The Evolution of an Urban Landscape](./algaze-2008-ancient-mesopotamia-at-the-dawn-of.md)
+- Weitere Studie zur Epoche: [The Heavenly Writing: Divination, Horoscopy, and Astronomy in Mesopotamian Culture](./rochberg-2004-the-heavenly-writing-divination-horoscopy-and.md)
+- Weitere Studie zur Epoche: [Textile Extensification, Alienation, and Social Stratification in Ancient Mesopotamia](./mccorriston-1997-textile-extensification-alienation-and-social-stratification.md)
+- Weitere Studie zur Epoche: [Landscape and Settlement in the Neo-Assyrian Empire](./wilkinson-2005-landscape-and-settlement-in-the-neo-assyrian.md)
+- Weitere Studie zur Epoche: [The Royal libraries of Nineveh: New evidence for king Ashurbanipal's Tablet Collecting](./frame-2005-the-royal-libraries-of-nineveh-new.md)
+- Weitere Studie zur Epoche: [The archaic texts from Uruk](./nissen-1986-the-archaic-texts-from-uruk.md)
+- Weitere Studie zur Epoche: [Alcohol and Social Complexity in Ancient Western Asia](./joffe-1998-alcohol-and-social-complexity-in-ancient.md)
+- Weitere Studie zur Epoche: [Ancient DNA sheds light on the genetic origins of early Iron Age Philistines](./feldman-2019-ancient-dna-sheds-light-on-the.md)
+- Weitere Studie zur Epoche: [Egyptian Imperial Economy in Canaan: Reaction to the Climate Crisis at the End of the Late Bronze Age](./finkelstein-2017-egyptian-imperial-economy-in-canaan-reaction.md)
+- Weitere Studie zur Epoche: [Late Bronze Age climate change and the destruction of the Mycenaean Palace of Nestor at Pylos](./finne-2017-late-bronze-age-climate-change-and.md)
+- Weitere Studie zur Epoche: [Was There a 3.2 ka Crisis in Europe? A Critical Comparison of Climatic, Environmental, and Archaeological Evidence for Radical Change during the Bronze Age–Iron Age Transition](./molloy-2022-was-there-a-3-2-ka-crisis.md)
+- Weitere Studie zur Epoche: [Systemic Risk and Resilience: The Bronze Age Collapse and Recovery](./kemp-2022-systemic-risk-and-resilience-the-bronze.md)
+- Weitere Studie zur Epoche: [The rise and fall of the Hittite state in Central Anatolia: How, when, where, did climate intervene?](./kuzucuoglu-2012-the-rise-and-fall-of-the.md)
+- Weitere Studie zur Epoche: [Resilience and persistence of ancient societies in the face of climate change: a case study from Late Bronze Age Peloponnese](./weiberg-2018-resilience-and-persistence-of-ancient-societies.md)
+- Weitere Studie zur Epoche: [Anatomy of a Destruction: Crisis Architecture, Termination Rituals and the Fall of Canaanite Hazor](./zuckerman-2006-anatomy-of-a-destruction-crisis-architecture.md)
+- Weitere Studie zur Epoche: [Drought and societal collapse 3200 years ago in the Eastern Mediterranean: a review](./kaniewski-2015-drought-and-societal-collapse-3200-years.md)
+- Weitere Studie zur Epoche: [Cyprus at the End of the Late Bronze Age: Crisis and Colonization or Continuity and Hybridization?](./voskos-2008-cyprus-at-the-end-of-the.md)
+
+## Offene Fragen
+
+- Die Wissensdatenbank enthält nur die Kernaussage. Methode, Datengrundlage und Einschränkungen der Studie sind im Original nachzulesen.
+
+## Original
+
+- [Political Economy in Early Mesopotamian States](https://doi.org/10.1146/annurev.an.24.100195.001433) (Consensus)
+
+---
+
+[Startseite](../index.md) · [Frühe Hochkulturen](../epochen/hochkulturen.md)

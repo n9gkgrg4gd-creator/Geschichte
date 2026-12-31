@@ -2,7 +2,7 @@
 title: "The Carolingian Economy"
 slug: "verhulst-2002-the-carolingian-economy"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.fruehmittelalter)"
 authors: ["Verhulst"]
 year: 2002

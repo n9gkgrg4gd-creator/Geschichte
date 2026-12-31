@@ -2,7 +2,7 @@
 title: "“Let them eat cake”: drought, peasant uprisings, and demand for institutional change in the French Revolution"
 slug: "waldinger-2023-let-them-eat-cake-drought-peasant"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Waldinger"]
 year: 2023

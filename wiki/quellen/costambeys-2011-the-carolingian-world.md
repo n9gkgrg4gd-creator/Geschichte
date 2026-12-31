@@ -2,7 +2,7 @@
 title: "The Carolingian World"
 slug: "costambeys-2011-the-carolingian-world"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.fruehmittelalter)"
 authors: ["Costambeys u. a."]
 year: 2011

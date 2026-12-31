@@ -2,7 +2,7 @@
 title: "Childhood and child labour in the British industrial revolution"
 slug: "humphries-2012-childhood-and-child-labour-in-the"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Humphries"]
 year: 2012

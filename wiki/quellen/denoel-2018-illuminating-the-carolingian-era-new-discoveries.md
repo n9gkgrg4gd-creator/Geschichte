@@ -2,7 +2,7 @@
 title: "Illuminating the Carolingian era: new discoveries as a result of scientific analyses"
 slug: "denoel-2018-illuminating-the-carolingian-era-new-discoveries"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.fruehmittelalter)"
 authors: ["Denoël u. a."]
 year: 2018

@@ -2,7 +2,7 @@
 title: "The Congress of Vienna and its Legacy: War and Great Power Diplomacy after Napoleon"
 slug: "jarrett-2013-the-congress-of-vienna-and-its"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Jarrett"]
 year: 2013

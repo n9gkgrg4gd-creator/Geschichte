@@ -2,7 +2,7 @@
 title: "Ancient Yersinia pestis genomes from across Western Europe reveal early diversification during the First Pandemic (541–750)"
 slug: "keller-2019-ancient-yersinia-pestis-genomes-from-across"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.fruehmittelalter)"
 authors: ["Keller u. a."]
 year: 2019

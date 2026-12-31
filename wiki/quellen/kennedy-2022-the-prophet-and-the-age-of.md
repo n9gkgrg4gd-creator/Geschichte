@@ -2,7 +2,7 @@
 title: "The Prophet and the Age of the Caliphates: The Islamic Near East from the Sixth to the Eleventh Century"
 slug: "kennedy-2022-the-prophet-and-the-age-of"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.fruehmittelalter)"
 authors: ["Kennedy"]
 year: 2022

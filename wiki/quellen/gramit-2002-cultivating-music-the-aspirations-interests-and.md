@@ -2,7 +2,7 @@
 title: "Cultivating Music: The Aspirations, Interests, and Limits of German Musical Culture, 1770-1848"
 slug: "gramit-2002-cultivating-music-the-aspirations-interests-and"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Gramit"]
 year: 2002

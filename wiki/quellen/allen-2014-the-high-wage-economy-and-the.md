@@ -2,7 +2,7 @@
 title: "The high wage economy and the industrial revolution: a restatement"
 slug: "allen-2014-the-high-wage-economy-and-the"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Allen"]
 year: 2014

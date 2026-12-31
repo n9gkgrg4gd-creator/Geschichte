@@ -2,7 +2,7 @@
 title: "Images of the Merovingians and Carolingians"
 slug: "bouchard-2006-images-of-the-merovingians-and-carolingians"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.fruehmittelalter)"
 authors: ["Bouchard"]
 year: 2006

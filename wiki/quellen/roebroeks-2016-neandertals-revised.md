@@ -2,7 +2,7 @@
 title: "Neandertals revised"
 slug: "roebroeks-2016-neandertals-revised"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.urgeschichte)"
 authors: ["Roebroeks & Soressi"]
 year: 2016

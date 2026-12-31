@@ -2,7 +2,7 @@
 title: "Tracing residential mobility during the Merovingian period: An isotopic analysis of human remains from the Upper Rhine Valley, Germany"
 slug: "winter-schuh-2016-tracing-residential-mobility-during-the-merovingian"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.fruehmittelalter)"
 authors: ["Winter-Schuh & Makarewicz"]
 year: 2016

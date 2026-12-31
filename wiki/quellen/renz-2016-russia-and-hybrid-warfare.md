@@ -2,7 +2,7 @@
 title: "Russia and ‘hybrid warfare’"
 slug: "renz-2016-russia-and-hybrid-warfare"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.gegenwart)"
 authors: ["Renz"]
 year: 2016

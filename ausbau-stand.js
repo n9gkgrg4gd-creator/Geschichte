@@ -49,6 +49,56 @@ const AUSBAU_STAND = {
   "datum": "2026-12-30",
   "woerter": 642,
   "quellen": 10
+ },
+ "bauernkrieg": {
+  "datum": "2026-12-31",
+  "woerter": 629,
+  "quellen": 10
+ },
+ "mesopotamien": {
+  "datum": "2026-12-31",
+  "woerter": 628,
+  "quellen": 10
+ },
+ "zwei-deutsche-staaten": {
+  "datum": "2026-12-31",
+  "woerter": 613,
+  "quellen": 10
+ },
+ "entdeckungen": {
+  "datum": "2026-12-31",
+  "woerter": 616,
+  "quellen": 10
+ },
+ "kaiser-papst": {
+  "datum": "2026-12-31",
+  "woerter": 626,
+  "quellen": 10
+ },
+ "zweiter-weltkrieg": {
+  "datum": "2026-12-31",
+  "woerter": 603,
+  "quellen": 10
+ },
+ "bronzezeit-kollaps": {
+  "datum": "2026-12-31",
+  "woerter": 611,
+  "quellen": 10
+ },
+ "schwarzer-tod": {
+  "datum": "2026-12-31",
+  "woerter": 615,
+  "quellen": 10
+ },
+ "roemische-republik": {
+  "datum": "2026-12-31",
+  "woerter": 612,
+  "quellen": 10
+ },
+ "weimarer-republik": {
+  "datum": "2026-12-31",
+  "woerter": 605,
+  "quellen": 10
  }
 };
 if (typeof module !== "undefined") module.exports = AUSBAU_STAND;

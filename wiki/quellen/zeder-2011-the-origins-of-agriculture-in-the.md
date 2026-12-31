@@ -2,7 +2,7 @@
 title: "The Origins of Agriculture in the Near East"
 slug: "zeder-2011-the-origins-of-agriculture-in-the"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.urgeschichte)"
 authors: ["Zeder"]
 year: 2011

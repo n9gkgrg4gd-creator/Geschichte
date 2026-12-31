@@ -2,7 +2,7 @@
 title: "A Postfunctionalist Theory of European Integration: From Permissive Consensus to Constraining Dissensus"
 slug: "hooghe-2009-a-postfunctionalist-theory-of-european-integration"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.gegenwart)"
 authors: ["Hooghe & Marks"]
 year: 2009

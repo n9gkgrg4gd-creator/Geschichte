@@ -2,7 +2,7 @@
 title: "The Beginning of the Viking Age in the West"
 slug: "baug-2018-the-beginning-of-the-viking-age"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.fruehmittelalter)"
 authors: ["Baug u. a."]
 year: 2018

@@ -2,7 +2,7 @@
 title: "'Honorary Males' or Women of Substance? Gender, Status, and Power in Iron-Age Europe"
 slug: "arnold-1995-honorary-males-or-women-of-substance"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.urgeschichte)"
 authors: ["Arnold"]
 year: 1995

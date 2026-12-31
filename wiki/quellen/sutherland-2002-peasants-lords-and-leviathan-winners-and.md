@@ -2,7 +2,7 @@
 title: "PEASANTS, LORDS, AND LEVIATHAN: WINNERS AND LOSERS FROM THE ABOLITION OF FRENCH FEUDALISM, 1780–1820"
 slug: "sutherland-2002-peasants-lords-and-leviathan-winners-and"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Sutherland"]
 year: 2002

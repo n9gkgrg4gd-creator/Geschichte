@@ -2,7 +2,7 @@
 title: "Recent Historiography on the French Revolution and Gender"
 slug: "desan-2018-recent-historiography-on-the-french-revolution"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Desan"]
 year: 2018

@@ -2,7 +2,7 @@
 title: "Imperialism, Race, and Genocide at the Paulskirche: Origins, Meanings, Trajectories"
 slug: "vick-2010-imperialism-race-and-genocide-at-the"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Vick"]
 year: 2010

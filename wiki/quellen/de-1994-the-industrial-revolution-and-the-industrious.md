@@ -2,7 +2,7 @@
 title: "The Industrial Revolution and the Industrious Revolution"
 slug: "de-1994-the-industrial-revolution-and-the-industrious"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["de Vries"]
 year: 1994

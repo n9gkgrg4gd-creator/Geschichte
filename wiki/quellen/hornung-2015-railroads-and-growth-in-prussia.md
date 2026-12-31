@@ -2,7 +2,7 @@
 title: "RAILROADS AND GROWTH IN PRUSSIA"
 slug: "hornung-2015-railroads-and-growth-in-prussia"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Hornung"]
 year: 2015

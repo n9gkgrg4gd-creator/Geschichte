@@ -2,7 +2,7 @@
 title: "Charlemagne’s ›Jihād‹ Revisited: Debating the Islamic Contribution to an Epochal Change in the History of Christianization"
 slug: "koenig-2016-charlemagnes-jihad-revisited-debating-the-islamic"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.fruehmittelalter)"
 authors: ["König"]
 year: 2016

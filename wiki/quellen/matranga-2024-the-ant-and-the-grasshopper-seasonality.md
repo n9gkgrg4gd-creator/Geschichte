@@ -2,7 +2,7 @@
 title: "The Ant and the Grasshopper: Seasonality and the Invention of Agriculture"
 slug: "matranga-2024-the-ant-and-the-grasshopper-seasonality"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.urgeschichte)"
 authors: ["Matranga"]
 year: 2024

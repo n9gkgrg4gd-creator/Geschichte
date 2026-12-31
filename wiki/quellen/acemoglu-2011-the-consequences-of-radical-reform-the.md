@@ -2,7 +2,7 @@
 title: "The Consequences of Radical Reform: The French Revolution"
 slug: "acemoglu-2011-the-consequences-of-radical-reform-the"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Acemoğlu u. a."]
 year: 2011

@@ -2,7 +2,7 @@
 title: "Initial Upper Palaeolithic humans in Europe had recent Neanderthal ancestry"
 slug: "hajdinjak-2021-initial-upper-palaeolithic-humans-in-europe"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.urgeschichte)"
 authors: ["Hajdinjak u. a."]
 year: 2021

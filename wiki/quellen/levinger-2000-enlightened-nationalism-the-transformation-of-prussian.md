@@ -2,7 +2,7 @@
 title: "Enlightened Nationalism: The Transformation of Prussian Political Culture, 1806–1848"
 slug: "levinger-2000-enlightened-nationalism-the-transformation-of-prussian"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Levinger"]
 year: 2000

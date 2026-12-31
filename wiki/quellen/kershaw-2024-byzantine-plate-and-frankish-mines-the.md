@@ -2,7 +2,7 @@
 title: "Byzantine plate and Frankish mines: the provenance of silver in north-west European coinage during the Long Eighth Century (c. 660–820)"
 slug: "kershaw-2024-byzantine-plate-and-frankish-mines-the"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.fruehmittelalter)"
 authors: ["Kershaw u. a."]
 year: 2024

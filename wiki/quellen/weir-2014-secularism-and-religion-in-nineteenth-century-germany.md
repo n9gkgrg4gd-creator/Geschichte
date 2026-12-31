@@ -2,7 +2,7 @@
 title: "Secularism and Religion in Nineteenth-Century Germany: The Rise of the Fourth Confession"
 slug: "weir-2014-secularism-and-religion-in-nineteenth-century-germany"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Weir"]
 year: 2014

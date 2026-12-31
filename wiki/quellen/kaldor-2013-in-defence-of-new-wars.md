@@ -2,7 +2,7 @@
 title: "In Defence of New Wars"
 slug: "kaldor-2013-in-defence-of-new-wars"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.gegenwart)"
 authors: ["Kaldor"]
 year: 2013

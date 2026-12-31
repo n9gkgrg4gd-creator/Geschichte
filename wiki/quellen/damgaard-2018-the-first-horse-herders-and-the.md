@@ -2,7 +2,7 @@
 title: "The first horse herders and the impact of early Bronze Age steppe expansions into Asia"
 slug: "damgaard-2018-the-first-horse-herders-and-the"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.urgeschichte)"
 authors: ["Damgaard u. a."]
 year: 2018

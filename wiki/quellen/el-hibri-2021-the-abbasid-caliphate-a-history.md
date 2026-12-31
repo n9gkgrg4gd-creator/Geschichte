@@ -2,7 +2,7 @@
 title: "The Abbasid Caliphate: A History"
 slug: "el-hibri-2021-the-abbasid-caliphate-a-history"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.fruehmittelalter)"
 authors: ["El-Hibri"]
 year: 2021

@@ -2,7 +2,7 @@
 title: "The French Revolution and the Jews: Assessing the Cultural Impact"
 slug: "berkovitz-1995-the-french-revolution-and-the-jews"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Berkovitz"]
 year: 1995

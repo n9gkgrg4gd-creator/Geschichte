@@ -2,7 +2,7 @@
 title: "The European Revolutions, 1848-1851"
 slug: "sperber-2005-the-european-revolutions-1848-1851"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Sperber"]
 year: 2005

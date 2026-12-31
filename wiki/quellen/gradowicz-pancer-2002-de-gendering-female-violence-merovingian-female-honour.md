@@ -2,7 +2,7 @@
 title: "De–gendering female violence: Merovingian female honour as an ‘exchange of violence’"
 slug: "gradowicz-pancer-2002-de-gendering-female-violence-merovingian-female-honour"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.fruehmittelalter)"
 authors: ["Gradowicz-Pancer"]
 year: 2002

@@ -2,7 +2,7 @@
 title: "The Crusades: Islamic Perspectives"
 slug: "hillenbrand-1999-the-crusades-islamic-perspectives"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.hochmittelalter)"
 authors: ["Hillenbrand"]
 year: 1999
@@ -49,6 +49,16 @@ Fachstudie von Hillenbrand aus dem Jahr 1999, erschienen in *Edinburgh Universit
 - Weitere Studie zur Epoche: [The Commercial Revolution of the Middle Ages, 950–1350](./lopez-1976-the-commercial-revolution-of-the-middle.md)
 - Weitere Studie zur Epoche: [Urban Life in the Middle Ages 1000-1450](./lilley-2002-urban-life-in-the-middle-ages.md)
 - Weitere Studie zur Epoche: [Grainlands. The landscape of open fields in a European perspective](./renes-2010-grainlands-the-landscape-of-open-fields.md)
+- Weitere Studie zur Epoche: [The Clergy in the Medieval World: Secular Clerics, their Families and Careers in North-Western Europe, c.800–c.1200](./barrow-2015-the-clergy-in-the-medieval-world.md)
+- Weitere Studie zur Epoche: [The ‘Imperial Church System’ of the Ottonian and Salian Rulers: a Reconsideration](./reuter-1982-the-imperial-church-system-of-the.md)
+- Weitere Studie zur Epoche: [Canon Law and the Letters of Ivo of Chartres](./rolker-2010-canon-law-and-the-letters-of.md)
+- Weitere Studie zur Epoche: [Masculinity, Reform, and Clerical Culture: Narratives of Episcopal Holiness in the Gregorian Era](./miller-2003-masculinity-reform-and-clerical-culture-narratives.md)
+- Weitere Studie zur Epoche: [Papacy and Law in the Gregorian Revolution: The Canonistic Work of Anselm of Lucca](./cushing-1998-papacy-and-law-in-the-gregorian.md)
+- Weitere Studie zur Epoche: [The Papal Reform of the Eleventh Century](./robinson-2004-the-papal-reform-of-the-eleventh.md)
+- Weitere Studie zur Epoche: [Il mutamento signorile. Assetti di potere e comunicazione politica nelle campagne dell’Italia centro-settentrionale (1080-1130 c.)](./fiore-2017-il-mutamento-signorile-assetti-di-potere.md)
+- Weitere Studie zur Epoche: [Church, Kingship, and Lay Investiture in England, 1089-1135](./cantor-1958-church-kingship-and-lay-investiture-in.md)
+- Weitere Studie zur Epoche: [Symbols as Power: The Papacy following the Investiture Contest](./stroll-1991-symbols-as-power-the-papacy-following.md)
+- Weitere Studie zur Epoche: [Crusading Ideology and the Frescoes of S. Maria in Cosmedin](./derbes-1995-crusading-ideology-and-the-frescoes-of.md)
 
 ## Offene Fragen
 

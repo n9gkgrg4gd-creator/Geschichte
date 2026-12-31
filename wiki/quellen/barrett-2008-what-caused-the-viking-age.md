@@ -2,7 +2,7 @@
 title: "What caused the Viking Age?"
 slug: "barrett-2008-what-caused-the-viking-age"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.fruehmittelalter)"
 authors: ["Barrett"]
 year: 2008

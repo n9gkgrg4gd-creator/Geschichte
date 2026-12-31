@@ -2,7 +2,7 @@
 title: "Peasants Help Destroy an Old Regime and Defy a New One: Some Lessons from (and for) the Study of Social Movements"
 slug: "markoff-1997-peasants-help-destroy-an-old-regime"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Markoff"]
 year: 1997

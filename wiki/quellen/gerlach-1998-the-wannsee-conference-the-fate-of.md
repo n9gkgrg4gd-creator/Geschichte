@@ -2,7 +2,7 @@
 title: "The Wannsee Conference, the Fate of German Jews, and Hitler's Decision in Principle to Exterminate All European Jews"
 slug: "gerlach-1998-the-wannsee-conference-the-fate-of"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Gerlach"]
 year: 1998
@@ -62,6 +62,26 @@ Fachstudie von Gerlach aus dem Jahr 1998, erschienen in *The Journal of Modern H
 - Weitere Studie zur Epoche: [The First World War as a global war](./strachan-2010-the-first-world-war-as-a.md)
 - Weitere Studie zur Epoche: [End of a Paradigm? The Cultural History of the Great War](./horne-2019-end-of-a-paradigm-the-cultural.md)
 - Weitere Studie zur Epoche: [Contested Commemorations: Republican War Veterans and Weimar Political Culture](./ziemann-2012-contested-commemorations-republican-war-veterans-and.md)
+- Weitere Studie zur Epoche: [Radio and the Rise of The Nazis in Prewar Germany](./adena-2015-radio-and-the-rise-of-the.md)
+- Weitere Studie zur Epoche: [The Great Disorder: Politics, Economics, and Society in the German Inflation, 1914–1924](./feldman-1993-the-great-disorder-politics-economics-and.md)
+- Weitere Studie zur Epoche: [Reforming Sex: The German Movement for Birth Control and Abortion Reform, 1920–1950](./grossmann-1995-reforming-sex-the-german-movement-for.md)
+- Weitere Studie zur Epoche: [Shell Shock Cinema: Weimar Culture and the Wounds of War](./kaes-2009-shell-shock-cinema-weimar-culture-and.md)
+- Weitere Studie zur Epoche: [Elite Influence? Religion and the Electoral Success of the Nazis](./spenkuch-2017-elite-influence-religion-and-the-electoral.md)
+- Weitere Studie zur Epoche: [Welfare, Modernity, and the Weimar State](./hong-1998-welfare-modernity-and-the-weimar-state.md)
+- Weitere Studie zur Epoche: [Press and Politics in the Weimar Republic](./fulda-2009-press-and-politics-in-the-weimar.md)
+- Weitere Studie zur Epoche: [Culture and Inflation in Weimar Germany](./widdig-2001-culture-and-inflation-in-weimar-germany.md)
+- Weitere Studie zur Epoche: [The Weimar Century: German Émigrés and the Ideological Foundations of the Cold War](./greenberg-2015-the-weimar-century-german-emigres-and.md)
+- Weitere Studie zur Epoche: [Popular Sovereignty and the Crisis of German Constitutional Law: The Theory and Practice of Weimar Constitutionalism](./caldwell-1997-popular-sovereignty-and-the-crisis-of.md)
+- Weitere Studie zur Epoche: [Forced Laborers in Nazi Germany: Categories, Numbers, and Survivors](./spoerer-2002-forced-laborers-in-nazi-germany-categories.md)
+- Weitere Studie zur Epoche: [Between Dignity and Despair: Jewish Life in Nazi Germany](./kaplan-1999-between-dignity-and-despair-jewish-life.md)
+- Weitere Studie zur Epoche: [A Question of Silence: The Rape of German Women by Occupation Soldiers](./grossmann-1995-a-question-of-silence-the-rape.md)
+- Weitere Studie zur Epoche: [Sexual Violence in Europe in World War II, 1939—1945](./burds-2009-sexual-violence-in-europe-in-world.md)
+- Weitere Studie zur Epoche: [The strategic bombing of German cities during World War II and its impact on city growth](./brakman-2004-the-strategic-bombing-of-german-cities.md)
+- Weitere Studie zur Epoche: [Combat and Genocide on the Eastern Front: The German Infantry's War, 1941–1944](./rutherford-2014-combat-and-genocide-on-the-eastern.md)
+- Weitere Studie zur Epoche: [Memory Unbound: The Holocaust and the Formation of Cosmopolitan Memory](./levy-2002-memory-unbound-the-holocaust-and-the.md)
+- Weitere Studie zur Epoche: [Air Wars, Memory Wars](./nolan-2005-air-wars-memory-wars.md)
+- Weitere Studie zur Epoche: [Jewish Forced Labor Under the Nazis: Economic Needs and Racial Aims, 1938–1944](./gruner-2006-jewish-forced-labor-under-the-nazis.md)
+- Weitere Studie zur Epoche: [Popular Cinema of the Third Reich](./hake-2002-popular-cinema-of-the-third-reich.md)
 
 ## Offene Fragen
 

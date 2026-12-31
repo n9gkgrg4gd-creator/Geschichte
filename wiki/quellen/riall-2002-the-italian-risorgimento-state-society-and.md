@@ -2,7 +2,7 @@
 title: "The Italian Risorgimento: State, Society and National Unification"
 slug: "riall-2002-the-italian-risorgimento-state-society-and"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Riall"]
 year: 2002

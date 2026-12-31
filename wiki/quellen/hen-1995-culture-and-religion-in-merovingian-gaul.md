@@ -2,7 +2,7 @@
 title: "Culture and Religion in Merovingian Gaul, A.D. 481-751"
 slug: "hen-1995-culture-and-religion-in-merovingian-gaul"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.fruehmittelalter)"
 authors: ["Hen"]
 year: 1995

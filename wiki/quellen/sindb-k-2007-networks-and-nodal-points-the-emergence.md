@@ -2,7 +2,7 @@
 title: "Networks and nodal points: the emergence of towns in early Viking Age Scandinavia"
 slug: "sindb-k-2007-networks-and-nodal-points-the-emergence"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.fruehmittelalter)"
 authors: ["Sindbæk"]
 year: 2007

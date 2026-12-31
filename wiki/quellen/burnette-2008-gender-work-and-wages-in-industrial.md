@@ -2,7 +2,7 @@
 title: "Gender, Work and Wages in Industrial Revolution Britain"
 slug: "burnette-2008-gender-work-and-wages-in-industrial"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Burnette"]
 year: 2008

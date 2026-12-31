@@ -2,7 +2,7 @@
 title: "Byzantium in the Seventh Century: The Transformation of a Culture"
 slug: "haldon-1990-byzantium-in-the-seventh-century-the"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.fruehmittelalter)"
 authors: ["Haldon"]
 year: 1990

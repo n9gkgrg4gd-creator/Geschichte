@@ -2,7 +2,7 @@
 title: "Historical Y. pestis Genomes Reveal the European Black Death as the Source of Ancient and Modern Plague Pandemics"
 slug: "spyrou-2016-historical-y-pestis-genomes-reveal-the"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.spaetmittelalter)"
 authors: ["Spyrou u. a."]
 year: 2016
@@ -55,6 +55,16 @@ Fachstudie von Spyrou u. a. aus dem Jahr 2016, erschienen in *Cell Host & Microb
 - Weitere Studie zur Epoche: [Print Culture in Renaissance Italy: The Editor and the Vernacular Text, 1470–1600](./richardson-1994-print-culture-in-renaissance-italy-the.md)
 - Weitere Studie zur Epoche: [The Foundations of Modern Political Thought](./skinner-1978-the-foundations-of-modern-political-thought.md)
 - Weitere Studie zur Epoche: [War against the Idols: The Reformation of Worship from Erasmus to Calvin](./eire-1986-war-against-the-idols-the-reformation.md)
+- Weitere Studie zur Epoche: [The Black Death and the origins of the 'Great Divergence' across Europe, 1300-1600](./pamuk-2007-the-black-death-and-the-origins.md)
+- Weitere Studie zur Epoche: [The Impact of the Black Death on the Golden Horde: Politics, Economy, Society, Civilization](./schamiloglu-2017-the-impact-of-the-black-death.md)
+- Weitere Studie zur Epoche: [Laying the Corpses to Rest: Grain, Embargoes, and Yersinia pestis in the Black Sea, 1346–48](./barker-2020-laying-the-corpses-to-rest-grain.md)
+- Weitere Studie zur Epoche: [Plagues, Wages, and Economic Change in the Islamic Middle East, 700–1500](./pamuk-2014-plagues-wages-and-economic-change-in.md)
+- Weitere Studie zur Epoche: [Palaeoecological data indicates land-use changes across Europe linked to spatial heterogeneity in mortality during the Black Death pandemic](./izdebski-2022-palaeoecological-data-indicates-land-use-changes-across.md)
+- Weitere Studie zur Epoche: [Human ectoparasites and the spread of plague in Europe during the Second Pandemic](./dean-2018-human-ectoparasites-and-the-spread-of.md)
+- Weitere Studie zur Epoche: [Putting Africa on the Black Death map: Narratives from genetics and history](./green-2018-putting-africa-on-the-black-death.md)
+- Weitere Studie zur Epoche: [New Directions in the Study of Religious Responses to the Black Death](./stearns-2009-new-directions-in-the-study-of.md)
+- Weitere Studie zur Epoche: [Urban planning after the Black Death: townscape transformation in later medieval England (1350–1530)](./lilley-2014-urban-planning-after-the-black-death.md)
+- Weitere Studie zur Epoche: [The sex‐selective impact of the Black Death and recurring plagues in the Southern Netherlands, 1349–1450](./curtis-2017-the-sex-selective-impact-of-the-black.md)
 
 ## Offene Fragen
 

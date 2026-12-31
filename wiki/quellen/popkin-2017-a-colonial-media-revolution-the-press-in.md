@@ -2,7 +2,7 @@
 title: "A Colonial Media Revolution:The Press in Saint-Domingue, 1789–1793"
 slug: "popkin-2017-a-colonial-media-revolution-the-press-in"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Popkin"]
 year: 2017

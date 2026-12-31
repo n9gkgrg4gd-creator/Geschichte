@@ -2,7 +2,7 @@
 title: "The development of Roman maritime trade after the Second Punic War"
 slug: "stefanile-2017-the-development-of-roman-maritime-trade"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.antike)"
 authors: ["Stefanile"]
 year: 2017
@@ -72,6 +72,16 @@ Fachstudie von Stefanile aus dem Jahr 2017, erschienen in *Boydell and Brewer*. 
 - Weitere Studie zur Epoche: [The Queen and the City: Royal Female Intervention and Patronage in Hellenistic Civic Communities](./ramsey-2011-the-queen-and-the-city-royal.md)
 - Weitere Studie zur Epoche: [Seleukid Royal Women: Creation, Representation and Distortion of Hellenistic Queenship in the Seleukid Empire](./coskun-2016-seleukid-royal-women-creation-representation-and.md)
 - Weitere Studie zur Epoche: [Ptolemaic Berenike: Resources, Logistics, and Daily Life in a Hellenistic Fortress on the Red Sea Coast of Egypt](./wozniak-2021-ptolemaic-berenike-resources-logistics-and-daily.md)
+- Weitere Studie zur Epoche: [Mass Oratory and Political Power in the Late Roman Republic](./morstein-marx-2004-mass-oratory-and-political-power-in.md)
+- Weitere Studie zur Epoche: [Roman Republics](./flower-2009-roman-republics.md)
+- Weitere Studie zur Epoche: [Empire and Memory: The Representation of the Roman Republic in Imperial Culture](./gowing-2005-empire-and-memory-the-representation-of.md)
+- Weitere Studie zur Epoche: [The Freedman in the Roman World](./mouritsen-2011-the-freedman-in-the-roman-world.md)
+- Weitere Studie zur Epoche: [Mediterranean Anarchy, Interstate War, and the Rise of Rome](./eckstein-2007-mediterranean-anarchy-interstate-war-and-the.md)
+- Weitere Studie zur Epoche: [Slave Theater in the Roman Republic: Plautus and Popular Comedy](./richlin-2017-slave-theater-in-the-roman-republic.md)
+- Weitere Studie zur Epoche: [Foreign Cults in Rome](./orlin-2010-foreign-cults-in-rome.md)
+- Weitere Studie zur Epoche: [Public Order in Ancient Rome](./nippel-1995-public-order-in-ancient-rome.md)
+- Weitere Studie zur Epoche: [The Logistics of the Roman Army at War (264 B.C. - A.D.235)](./roth-1999-the-logistics-of-the-roman-army.md)
+- Weitere Studie zur Epoche: [The Roman Wedding: Ritual and Meaning in Antiquity](./hersch-2010-the-roman-wedding-ritual-and-meaning.md)
 
 ## Offene Fragen
 

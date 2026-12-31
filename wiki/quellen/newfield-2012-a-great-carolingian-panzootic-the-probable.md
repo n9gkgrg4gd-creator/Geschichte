@@ -2,7 +2,7 @@
 title: "A Great Carolingian Panzootic: The Probable Extent, Diagnosis and Impact of an Early Ninth-Century Cattle Pestilence"
 slug: "newfield-2012-a-great-carolingian-panzootic-the-probable"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.fruehmittelalter)"
 authors: ["Newfield"]
 year: 2012

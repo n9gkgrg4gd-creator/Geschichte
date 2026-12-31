@@ -2,7 +2,7 @@
 title: "Christian Martyrs under Islam: Religious Violence and the Making of the Muslim World"
 slug: "sahner-2018-christian-martyrs-under-islam-religious-violence"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.fruehmittelalter)"
 authors: ["Sahner"]
 year: 2018

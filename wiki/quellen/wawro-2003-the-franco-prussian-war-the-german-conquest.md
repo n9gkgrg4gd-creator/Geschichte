@@ -2,7 +2,7 @@
 title: "The Franco-Prussian War: The German Conquest of France in 1870–1871"
 slug: "wawro-2003-the-franco-prussian-war-the-german-conquest"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Wawro"]
 year: 2003

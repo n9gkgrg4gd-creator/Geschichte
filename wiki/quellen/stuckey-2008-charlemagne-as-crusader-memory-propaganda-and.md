@@ -2,7 +2,7 @@
 title: "Charlemagne as Crusader? Memory, Propaganda, and the Many Uses of Charlemagne’s Legendary Expedition to Spain"
 slug: "stuckey-2008-charlemagne-as-crusader-memory-propaganda-and"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.fruehmittelalter)"
 authors: ["Stuckey"]
 year: 2008

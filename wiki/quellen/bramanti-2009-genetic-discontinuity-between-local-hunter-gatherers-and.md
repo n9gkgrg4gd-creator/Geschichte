@@ -2,7 +2,7 @@
 title: "Genetic Discontinuity Between Local Hunter-Gatherers and Central Europe’s First Farmers"
 slug: "bramanti-2009-genetic-discontinuity-between-local-hunter-gatherers-and"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.urgeschichte)"
 authors: ["Bramanti u. a."]
 year: 2009

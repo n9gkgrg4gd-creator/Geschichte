@@ -2,7 +2,7 @@
 title: "Imagining the Arabs: Arab Identity and the Rise of Islam"
 slug: "webb-2016-imagining-the-arabs-arab-identity-and"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.fruehmittelalter)"
 authors: ["Webb"]
 year: 2016

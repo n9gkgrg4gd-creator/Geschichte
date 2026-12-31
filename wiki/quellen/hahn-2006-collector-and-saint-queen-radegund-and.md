@@ -2,7 +2,7 @@
 title: "Collector and saint: Queen Radegund and devotion to the relic of the True Cross"
 slug: "hahn-2006-collector-and-saint-queen-radegund-and"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.fruehmittelalter)"
 authors: ["Hahn"]
 year: 2006

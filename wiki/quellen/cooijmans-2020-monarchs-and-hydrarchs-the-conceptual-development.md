@@ -2,7 +2,7 @@
 title: "Monarchs and Hydrarchs: The Conceptual Development of Viking Activity across the Frankish Realm (c. 750–940)"
 slug: "cooijmans-2020-monarchs-and-hydrarchs-the-conceptual-development"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.fruehmittelalter)"
 authors: ["Cooijmans"]
 year: 2020

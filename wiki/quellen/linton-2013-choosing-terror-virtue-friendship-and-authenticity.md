@@ -2,7 +2,7 @@
 title: "Choosing Terror: Virtue, Friendship, and Authenticity in the French Revolution"
 slug: "linton-2013-choosing-terror-virtue-friendship-and-authenticity"
 type: "source"
-date_ingested: "2026-12-30"
+date_ingested: "2026-12-31"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Linton"]
 year: 2013
