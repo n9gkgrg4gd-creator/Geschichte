@@ -19,6 +19,12 @@ const stand = k => (ST[k.id] || {}).datum || "";
 console.log("\nWarteschlange /ausbauen (je Kapitel 600–1000 Wörter und 10 neue Quellen):");
 [...K].sort((a, b) => stand(a).localeCompare(stand(b)) || w(a) - w(b)).slice(0, n).forEach(k => console.log(" ", String(w(k)).padStart(5), "Wörter ", (stand(k) || "nie").padEnd(10), k.id, "–", k.n, k.k.length ? "" : "(noch keine Kontroversen)"));
 console.log(`  Ausgebaut nach neuer Regel: ${K.filter(stand).length} von ${K.length} Kapiteln.`);
+// Großer Ausbau: 2000 Wörter je Eintrag
+{ const reihe = [["epochen", E], ["kapitel", K], ["laender", bereiche.laender], ["biografien", bereiche.biografien], ["politik", bereiche.politik]];
+  const alle = reihe.flatMap(([b, a]) => a.map(x => b + "/" + x.id));
+  const fertig = alle.filter(x => (ST[x] || {}).gross);
+  console.log(`\nGroßer Ausbau (2000 Wörter, 15 Quellen je Eintrag): ${fertig.length} von ${alle.length} Einträgen.`);
+  console.log("  Nächste:", alle.filter(x => !(ST[x] || {}).gross).slice(0, n).join(", ")); }
 let BN = {}; try { BN = require("./bilder/nachweis.js"); } catch (e) {}
 const ohneBild = K.filter(k => !BN[k.id]).length;
 console.log(`\nBilder: ${Object.keys(BN).length} geladen; ${ohneBild} Kapitel ohne Bild.`);

@@ -46,6 +46,21 @@ Fachstudie von Autor u. a. aus dem Jahr 2013, erschienen in *American Economic R
 - Weitere Studie zur Epoche: [Europe's Crisis of Legitimacy: Governing by Rules and Ruling by Numbers in the Eurozone](./schmidt-2020-europes-crisis-of-legitimacy-governing-by.md)
 - Weitere Studie zur Epoche: [Global Income Distribution: From the Fall of the Berlin Wall to the Great Recession](./lakner-2015-global-income-distribution-from-the-fall.md)
 - Weitere Studie zur Epoche: [The Digital Divide as a Complex and Dynamic Phenomenon](./van-2003-the-digital-divide-as-a-complex.md)
+- Weitere Studie zur Epoche: [Social Media and the Arab Spring: Politics Comes First](./wolfsfeld-2013-social-media-and-the-arab-spring.md)
+- Weitere Studie zur Epoche: [On Democratic Backsliding](./bermeo-2016-on-democratic-backsliding.md)
+- Weitere Studie zur Epoche: [Measuring Democratic Backsliding](./little-2024-measuring-democratic-backsliding.md)
+- Weitere Studie zur Epoche: [Mass Privatization, State Capacity, and Economic Growth in Post-Communist Countries](./hamm-2012-mass-privatization-state-capacity-and-economic.md)
+- Weitere Studie zur Epoche: [Other Transitions: Multiple Economies of Moscow Households in the 1990s](./pavlovskaya-2004-other-transitions-multiple-economies-of-moscow.md)
+- Weitere Studie zur Epoche: [Waking Up the Golden Dawn: Does Exposure to the Refugee Crisis Increase Support for Extreme-Right Parties?](./dinas-2019-waking-up-the-golden-dawn-does.md)
+- Weitere Studie zur Epoche: [Dual‐earner parent couples’ work and care during COVID‐19](./craig-2020-dual-earner-parent-couples-work-and-care.md)
+- Weitere Studie zur Epoche: [The Paris Agreement and the new logic of international climate politics](./falkner-2016-the-paris-agreement-and-the-new.md)
+- Weitere Studie zur Epoche: [What Is the Relationship between Hate Radio and Violence? Rethinking Rwanda's “Radio Machete”](./straus-2007-what-is-the-relationship-between-hate.md)
+- Weitere Studie zur Epoche: [Remembering to Forget: Chosen Amnesia as a Strategy for Local Coexistence in Post-Genocide Rwanda](./buckley-zistel-2006-remembering-to-forget-chosen-amnesia-as.md)
+- Weitere Studie zur Epoche: [Secularization theories in the twenty-first century: Ideas, evidence, and problems. Presidential address](./stolz-2020-secularization-theories-in-the-twenty-first-century.md)
+- Weitere Studie zur Epoche: [Mobile Phones and Economic Development in Africa](./aker-2010-mobile-phones-and-economic-development-in.md)
+- Weitere Studie zur Epoche: [China’s “Asia Dream”: The Belt Road Initiative and the new regional order](./callahan-2016-chinas-asia-dream-the-belt-road.md)
+- Weitere Studie zur Epoche: [The Rise of Latin America's Two Lefts: Insights from Rentier State Theory](./weyland-2009-the-rise-of-latin-americas-two.md)
+- Weitere Studie zur Epoche: [War, Women, and Power: From Violence to Mobilization in Rwanda and Bosnia-Herzegovina](./berry-2018-war-women-and-power-from-violence.md)
 
 ## Offene Fragen
 

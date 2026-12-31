@@ -64,6 +64,20 @@ Fachstudie von Skinner aus dem Jahr 1978, erschienen in *Cambridge University Pr
 - Weitere Studie zur Epoche: [New Directions in the Study of Religious Responses to the Black Death](./stearns-2009-new-directions-in-the-study-of.md)
 - Weitere Studie zur Epoche: [Urban planning after the Black Death: townscape transformation in later medieval England (1350–1530)](./lilley-2014-urban-planning-after-the-black-death.md)
 - Weitere Studie zur Epoche: [The sex‐selective impact of the Black Death and recurring plagues in the Southern Netherlands, 1349–1450](./curtis-2017-the-sex-selective-impact-of-the-black.md)
+- Weitere Studie zur Epoche: [Avignon and Its Papacy, 1309–1417: Popes, Institutions, and Society](./rollo-koster-2015-avignon-and-its-papacy-1309-1417-popes.md)
+- Weitere Studie zur Epoche: [The Stripping of the Altars](./duffy-2005-the-stripping-of-the-altars.md)
+- Weitere Studie zur Epoche: [Between Two Worlds: The Construction of the Ottoman State](./kafadar-1995-between-two-worlds-the-construction-of.md)
+- Weitere Studie zur Epoche: [THE ZHENG HE VOYAGES: A REASSESSMENT 1](./wade-2005-the-zheng-he-voyages-a-reassessment.md)
+- Weitere Studie zur Epoche: [Converting to rice: urbanization, Islamization and crops on Pemba Island, Tanzania, ad700–1500](./walshaw-2010-converting-to-rice-urbanization-islamization-and.md)
+- Weitere Studie zur Epoche: [The Great Transition: Climate, Disease and Society in the Late-Medieval World](./campbell-2016-the-great-transition-climate-disease-and.md)
+- Weitere Studie zur Epoche: [Pervasive Arctic lead pollution suggests substantial growth in medieval silver production modulated by plague, climate, and conflict](./mcconnell-2019-pervasive-arctic-lead-pollution-suggests-substantial.md)
+- Weitere Studie zur Epoche: [Women, Production, and Patriarchy in Late Medieval Cities](./howell-1986-women-production-and-patriarchy-in-late.md)
+- Weitere Studie zur Epoche: [Marriage, Money and Divorce in Medieval Islamic Society](./rapoport-2005-marriage-money-and-divorce-in-medieval.md)
+- Weitere Studie zur Epoche: [Images of the Medieval Peasant](./freedman-1999-images-of-the-medieval-peasant.md)
+- Weitere Studie zur Epoche: [Persecution Perpetuated: The Medieval Origins of Anti-Semitic Violence in Nazi Germany](./voigtlaender-2012-persecution-perpetuated-the-medieval-origins-of.md)
+- Weitere Studie zur Epoche: [An Island for Itself: Economic Development and Social Change in Late Medieval Sicily](./epstein-1992-an-island-for-itself-economic-development.md)
+- Weitere Studie zur Epoche: [The A.D. 1300 Event in the Pacific Basin](./nunn-2007-the-a-d-1300-event-in-the.md)
+- Weitere Studie zur Epoche: [On the Methods of Long-Distance Control: Vessels, Navigation and the Portuguese Route to India](./law-1984-on-the-methods-of-long-distance-control.md)
 
 ## Offene Fragen
 

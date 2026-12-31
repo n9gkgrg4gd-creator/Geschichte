@@ -82,6 +82,21 @@ Fachstudie von Finley u. a. aus dem Jahr 2021, erschienen in *The Journal of Law
 - Weitere Studie zur Epoche: [A Colonial Media Revolution:The Press in Saint-Domingue, 1789–1793](./popkin-2017-a-colonial-media-revolution-the-press-in.md)
 - Weitere Studie zur Epoche: [The French Revolution and the Jews: Assessing the Cultural Impact](./berkovitz-1995-the-french-revolution-and-the-jews.md)
 - Weitere Studie zur Epoche: [Peasants Help Destroy an Old Regime and Defy a New One: Some Lessons from (and for) the Study of Social Movements](./markoff-1997-peasants-help-destroy-an-old-regime.md)
+- Weitere Studie zur Epoche: [The Old Regime and the Haitian Revolution](./ghachem-2012-the-old-regime-and-the-haitian.md)
+- Weitere Studie zur Epoche: [The Independence of Spanish America](./rodriguez-1998-the-independence-of-spanish-america.md)
+- Weitere Studie zur Epoche: [Disentangling the causes of the 1816 European year without a summer](./schurer-2019-disentangling-the-causes-of-the-1816.md)
+- Weitere Studie zur Epoche: [«Menschen grasten nun mit dem Vieh» - Die letzte grosse Hungerkrise der Schweiz 1816/17](./kraemer-2015-menschen-grasten-nun-mit-dem-vieh.md)
+- Weitere Studie zur Epoche: [Cholera as a ‘sanitary test’ of British cities, 1831–1866](./davenport-2018-cholera-as-a-sanitary-test-of.md)
+- Weitere Studie zur Epoche: [A Nation of Immigrants: Assimilation and Economic Outcomes in the Age of Mass Migration](./abramitzky-2014-a-nation-of-immigrants-assimilation-and.md)
+- Weitere Studie zur Epoche: [The Politics of Gender in Victorian Britain: Masculinity, Political Culture and the Struggle for Women's Rights](./griffin-2012-the-politics-of-gender-in-victorian.md)
+- Weitere Studie zur Epoche: [The Indian Mutiny and the British Imagination](./chakravarty-2005-the-indian-mutiny-and-the-british.md)
+- Weitere Studie zur Epoche: [Connecting the Nineteenth-Century World: The Telegraph and Globalization](./wenzlhuemer-2012-connecting-the-nineteenth-century-world-the-telegraph.md)
+- Weitere Studie zur Epoche: [Culture Wars: Secular-Catholic Conflict in Nineteenth-Century Europe](./clark-2003-culture-wars-secular-catholic-conflict-in-nineteenth-century.md)
+- Weitere Studie zur Epoche: [Secularisation in Western Europe, 1848-1914](./mcleod-2000-secularisation-in-western-europe-1848-1914.md)
+- Weitere Studie zur Epoche: [Workers and Nationalism: Czech and German Social Democracy in Habsburg Austria, 1890-1918](./benes-2016-workers-and-nationalism-czech-and-german.md)
+- Weitere Studie zur Epoche: [L'armée de l'an II : la levée en masse et la création d'un mythe républicain](./forrest-2004-larmee-de-lan-ii-la.md)
+- Weitere Studie zur Epoche: [Merchants of War and Peace: British Knowledge of China in the Making of the Opium War](./chen-2017-merchants-of-war-and-peace-british.md)
+- Weitere Studie zur Epoche: [The Central Legislative Councils in the Nineteenth Century Ottoman Reform Movement Before 1876](./shaw-1970-the-central-legislative-councils-in-the.md)
 
 ## Offene Fragen
 

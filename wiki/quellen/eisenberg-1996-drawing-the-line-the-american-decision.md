@@ -62,6 +62,21 @@ Fachstudie von Eisenberg aus dem Jahr 1996, erschienen in *Cambridge University 
 - Weitere Studie zur Epoche: [Grievances, Mobilization, and Mass Opposition to Authoritarian Regimes: A Subnational Analysis of East Germany’s 1953 Abbreviated Revolution](./thomson-2018-grievances-mobilization-and-mass-opposition-to.md)
 - Weitere Studie zur Epoche: [The Dynamics of Protest Waves: West Germany, 1965 to 1989](./koopmans-1993-the-dynamics-of-protest-waves-west.md)
 - Weitere Studie zur Epoche: [Society, the State, and Abortion in East Germany, 1950-1972](./harsch-1997-society-the-state-and-abortion-in.md)
+- Weitere Studie zur Epoche: [Cold War in the Kitchen: Gender and the De-Stalinization of Consumer Taste in the Soviet Union under Khrushchev](./reid-2002-cold-war-in-the-kitchen-gender.md)
+- Weitere Studie zur Epoche: [Political Fallout: Nuclear Weapons Testing and the Making of a Global Environmental Crisis](./higuchi-2020-political-fallout-nuclear-weapons-testing-and.md)
+- Weitere Studie zur Epoche: [Divinely Sanctioned: The Anglo-American Cold War Alliance and the Defence of Western Civilization and Christianity, 1945–48](./kirby-2000-divinely-sanctioned-the-anglo-american-cold-war.md)
+- Weitere Studie zur Epoche: [Music in America's Cold War Diplomacy](./fosler-lussier-2015-music-in-americas-cold-war-diplomacy.md)
+- Weitere Studie zur Epoche: [Science and Technology in the Global Cold War](./oreskes-2014-science-and-technology-in-the-global.md)
+- Weitere Studie zur Epoche: [Social Science in the Cold War](./engerman-2010-social-science-in-the-cold-war.md)
+- Weitere Studie zur Epoche: [Shadow Cold War: The Sino-Soviet Competition for the Third World](./friedman-2015-shadow-cold-war-the-sino-soviet-competition.md)
+- Weitere Studie zur Epoche: [The Last Colonial Massacre: Latin America in the Cold War](./grandin-2004-the-last-colonial-massacre-latin-america.md)
+- Weitere Studie zur Epoche: [Desegregation as a Cold War Imperative](./dudziak-1988-desegregation-as-a-cold-war-imperative.md)
+- Weitere Studie zur Epoche: [Red Globalization: The Political Economy of the Soviet Cold War from Stalin to Khrushchev](./sanchez-sibony-2014-red-globalization-the-political-economy-of.md)
+- Weitere Studie zur Epoche: [Oil and Geopolitics: The Oil Crises of the 1970s and the Cold War](./painter-2014-oil-and-geopolitics-the-oil-crises.md)
+- Weitere Studie zur Epoche: [Cold War scripts: Comparing remembrance of the Malayan Emergency and the 1965 violence in Indonesia](./mcgregor-2016-cold-war-scripts-comparing-remembrance-of.md)
+- Weitere Studie zur Epoche: [The Memory Politics of Becoming European: The East European Subalterns and the Collective Memory of Europe](./maelksoo-2009-the-memory-politics-of-becoming-european.md)
+- Weitere Studie zur Epoche: [The rise and fall of the ‘Soviet Model of Development’ in West Africa, 1957–64](./iandolo-2012-the-rise-and-fall-of-the.md)
+- Weitere Studie zur Epoche: [The Non-Aligned Movement and the Cold War, 1961–1973](./luethi-2016-the-non-aligned-movement-and-the-cold.md)
 
 ## Offene Fragen
 

@@ -82,6 +82,21 @@ Fachstudie von Garnsey & Saller aus dem Jahr 2014, erschienen in *University of 
 - Weitere Studie zur Epoche: [Public Order in Ancient Rome](./nippel-1995-public-order-in-ancient-rome.md)
 - Weitere Studie zur Epoche: [The Logistics of the Roman Army at War (264 B.C. - A.D.235)](./roth-1999-the-logistics-of-the-roman-army.md)
 - Weitere Studie zur Epoche: [The Roman Wedding: Ritual and Meaning in Antiquity](./hersch-2010-the-roman-wedding-ritual-and-meaning.md)
+- Weitere Studie zur Epoche: [The Roman Market Economy](./temin-2012-the-roman-market-economy.md)
+- Weitere Studie zur Epoche: [Quantifying the Sources of Slaves in the Early Roman Empire](./scheidel-1997-quantifying-the-sources-of-slaves-in.md)
+- Weitere Studie zur Epoche: [Slavery in the Late Roman World, AD 275–425](./harper-2011-slavery-in-the-late-roman-world.md)
+- Weitere Studie zur Epoche: [Isotopic and dental evidence for infant and young child feeding practices in an imperial Roman skeletal sample](./prowse-2008-isotopic-and-dental-evidence-for-infant.md)
+- Weitere Studie zur Epoche: [Technological innovation and economic progress in the ancient world: M. I. Finley re‐considered](./greene-2000-technological-innovation-and-economic-progress-in.md)
+- Weitere Studie zur Epoche: [‘Virgins of God’: The Making Of Asceticism In Late Antiquity](./elm-1994-virgins-of-god-the-making-of.md)
+- Weitere Studie zur Epoche: [Women and the Law in the Roman Empire](./evans-2002-women-and-the-law-in-the.md)
+- Weitere Studie zur Epoche: [Holy Bishops in Late Antiquity: The Nature of Christian Leadership in an Age of Transition](./rapp-2005-holy-bishops-in-late-antiquity-the.md)
+- Weitere Studie zur Epoche: [Hellenism in Late Antiquity](./bowersock-1990-hellenism-in-late-antiquity.md)
+- Weitere Studie zur Epoche: [The Invention of Racism in Classical Antiquity](./isaac-2013-the-invention-of-racism-in-classical.md)
+- Weitere Studie zur Epoche: [Pandemics and passages to late antiquity: rethinking the plague of c.249–270 described by Cyprian](./harper-2015-pandemics-and-passages-to-late-antiquity.md)
+- Weitere Studie zur Epoche: [The “Plague of Cyprian”: A revised view of the origin and spread of a 3rd-c. CE pandemic](./huebner-2021-the-plague-of-cyprian-a-revised.md)
+- Weitere Studie zur Epoche: [Rome and China: Comparative Perspectives on Ancient World Empires](./scheidel-2009-rome-and-china-comparative-perspectives-on.md)
+- Weitere Studie zur Epoche: [Archaeology of Trade in the Western Indian Ocean, 300 BC–AD 700](./seland-2014-archaeology-of-trade-in-the-western.md)
+- Weitere Studie zur Epoche: [Excavating Modernity: The Roman Past in Fascist Italy](./arthurs-2012-excavating-modernity-the-roman-past-in.md)
 
 ## Offene Fragen
 

@@ -80,6 +80,21 @@ Fachstudie von Braun aus dem Jahr 2016, erschienen in *American Political Scienc
 - Weitere Studie zur Epoche: [Air Wars, Memory Wars](./nolan-2005-air-wars-memory-wars.md)
 - Weitere Studie zur Epoche: [Jewish Forced Labor Under the Nazis: Economic Needs and Racial Aims, 1938–1944](./gruner-2006-jewish-forced-labor-under-the-nazis.md)
 - Weitere Studie zur Epoche: [Popular Cinema of the Third Reich](./hake-2002-popular-cinema-of-the-third-reich.md)
+- Weitere Studie zur Epoche: [The Wilsonian Moment: Self-Determination and the International Origins of Anticolonial Nationalism](./manela-2007-the-wilsonian-moment-self-determination-and-the.md)
+- Weitere Studie zur Epoche: [Hungry Bengal: War, Famine and the End of Empire](./mukherjee-2015-hungry-bengal-war-famine-and-the.md)
+- Weitere Studie zur Epoche: [The Great Game of Genocide](./bloxham-2005-the-great-game-of-genocide.md)
+- Weitere Studie zur Epoche: [The League of Nations' Rescue of Armenian Genocide Survivors and the Making of Modern Humanitarianism, 1920–1927](./watenpaugh-2010-the-league-of-nations-rescue-of.md)
+- Weitere Studie zur Epoche: [Women, War, and Wages: The Effect of Female Labor Supply on the Wage Structure at Midcentury](./acemoglu-2004-women-war-and-wages-the-effect.md)
+- Weitere Studie zur Epoche: [When Computers Were Women](./light-1999-when-computers-were-women.md)
+- Weitere Studie zur Epoche: [The Political Economy of Famine: The Ukrainian Famine of 1933](./naumenko-2021-the-political-economy-of-famine-the.md)
+- Weitere Studie zur Epoche: [War and Popular Culture: Resistance in Modern China, 1937–1945](./hung-1994-war-and-popular-culture-resistance-in.md)
+- Weitere Studie zur Epoche: [China's “New Remembering” of the Anti-Japanese War of Resistance, 1937–1945](./coble-2007-chinas-new-remembering-of-the-anti-japanese.md)
+- Weitere Studie zur Epoche: [Renarrating Italian Fascism: New Directions in the Historiography of a European Dictatorship](./bernhard-2014-renarrating-italian-fascism-new-directions-in.md)
+- Weitere Studie zur Epoche: [The Defense of Inhumanity: Air Control and the British Idea of Arabia](./satia-2006-the-defense-of-inhumanity-air-control.md)
+- Weitere Studie zur Epoche: [The Gold Standard, Deflation, and Financial Crisis in the Great Depression: An International Comparison](./bernanke-1990-the-gold-standard-deflation-and-financial.md)
+- Weitere Studie zur Epoche: [The Papacy in the Age of Totalitarianism, 1914-1958](./pollard-2014-the-papacy-in-the-age-of.md)
+- Weitere Studie zur Epoche: [In Search of the Amazon - Brazil, the United States and the Nature of a Region](./garfield-2013-in-search-of-the-amazon.md)
+- Weitere Studie zur Epoche: [Japan's Total Empire: Manchuria and the Culture of Wartime Imperialism](./young-2019-japans-total-empire-manchuria-and-the.md)
 
 ## Offene Fragen
 

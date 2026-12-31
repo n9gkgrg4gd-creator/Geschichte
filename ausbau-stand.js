@@ -1,4 +1,4 @@
-// Ausbau-Stand je Kapitel (Regel: 600–1000 Wörter und 10 neue Quellen je Durchgang)
+// Ausbau-Stand je Eintrag. Kapitel-ids: Regel 600–1000 Wörter/10 Quellen. "bereich/id" mit gross:true: großer Ausbau (2000 Wörter, 15 Quellen)
 const AUSBAU_STAND = {
  "nationalstaaten": {
   "datum": "2026-12-30",
@@ -99,6 +99,72 @@ const AUSBAU_STAND = {
   "datum": "2026-12-31",
   "woerter": 605,
   "quellen": 10
+ },
+ "epochen/urgeschichte": {
+  "datum": "2026-12-31",
+  "woerter": 2313,
+  "quellen": 15,
+  "gross": true
+ },
+ "epochen/hochkulturen": {
+  "datum": "2026-12-31",
+  "woerter": 2270,
+  "quellen": 15,
+  "gross": true
+ },
+ "epochen/antike": {
+  "datum": "2026-12-31",
+  "woerter": 2314,
+  "quellen": 15,
+  "gross": true
+ },
+ "epochen/fruehmittelalter": {
+  "datum": "2026-12-31",
+  "woerter": 2304,
+  "quellen": 15,
+  "gross": true
+ },
+ "epochen/hochmittelalter": {
+  "datum": "2026-12-31",
+  "woerter": 2311,
+  "quellen": 15,
+  "gross": true
+ },
+ "epochen/spaetmittelalter": {
+  "datum": "2026-12-31",
+  "woerter": 2319,
+  "quellen": 15,
+  "gross": true
+ },
+ "epochen/fruehe-neuzeit": {
+  "datum": "2026-12-31",
+  "woerter": 2302,
+  "quellen": 15,
+  "gross": true
+ },
+ "epochen/revolutionen": {
+  "datum": "2026-12-31",
+  "woerter": 2335,
+  "quellen": 15,
+  "gross": true
+ },
+ "epochen/weltkriege": {
+  "datum": "2026-12-31",
+  "woerter": 2276,
+  "quellen": 15,
+  "gross": true
+ },
+ "epochen/kalter-krieg": {
+  "datum": "2026-12-31",
+  "woerter": 2240,
+  "quellen": 15,
+  "gross": true
+ },
+ "epochen/gegenwart": {
+  "datum": "2026-12-31",
+  "woerter": 2330,
+  "quellen": 15,
+  "gross": true
  }
 };
 if (typeof module !== "undefined") module.exports = AUSBAU_STAND;

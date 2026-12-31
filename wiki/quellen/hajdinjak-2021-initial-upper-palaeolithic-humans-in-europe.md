@@ -48,6 +48,21 @@ Fachstudie von Hajdinjak u. a. aus dem Jahr 2021, erschienen in *Nature*. Sie is
 - Weitere Studie zur Epoche: [Tainted ores and the rise of tin bronzes in Eurasia,c. 6500 years ago](./radivojevic-2013-tainted-ores-and-the-rise-of.md)
 - Weitere Studie zur Epoche: [The Provenance, Use, and Circulation of Metals in the European Bronze Age: The State of Debate](./radivojevic-2018-the-provenance-use-and-circulation-of.md)
 - Weitere Studie zur Epoche: ['Honorary Males' or Women of Substance? Gender, Status, and Power in Iron-Age Europe](./arnold-1995-honorary-males-or-women-of-substance.md)
+- Weitere Studie zur Epoche: [A weakly structured stem for human origins in Africa](./ragsdale-2023-a-weakly-structured-stem-for-human.md)
+- Weitere Studie zur Epoche: [Rethinking the dispersal of Homo sapiens out of Africa](./groucutt-2015-rethinking-the-dispersal-of-homo-sapiens.md)
+- Weitere Studie zur Epoche: [On the earliest evidence for habitual use of fire in Europe](./roebroeks-2011-on-the-earliest-evidence-for-habitual.md)
+- Weitere Studie zur Epoche: [Oldest cave art found in Sulawesi](./brumm-2021-oldest-cave-art-found-in-sulawesi.md)
+- Weitere Studie zur Epoche: [Independent age estimates resolve the controversy of ancient human footprints at White Sands](./pigati-2023-independent-age-estimates-resolve-the-controversy.md)
+- Weitere Studie zur Epoche: [Female hunters of the early Americas](./haas-2020-female-hunters-of-the-early-americas.md)
+- Weitere Studie zur Epoche: [Radiocarbon dating of charcoal and bone collagen associated with early pottery at Yuchanyan Cave, Hunan Province, China](./boaretto-2009-radiocarbon-dating-of-charcoal-and-bone.md)
+- Weitere Studie zur Epoche: [Climate change, adaptive cycles, and the persistence of foraging economies during the late Pleistocene/Holocene transition in the Levant](./rosen-2012-climate-change-adaptive-cycles-and-the.md)
+- Weitere Studie zur Epoche: [The role of cult and feasting in the emergence of Neolithic communities. New evidence from Göbekli Tepe, south-eastern Turkey](./dietrich-2012-the-role-of-cult-and-feasting.md)
+- Weitere Studie zur Epoche: [Daily Practice and Social Memory at Çatalhöyük](./hodder-2004-daily-practice-and-social-memory-at.md)
+- Weitere Studie zur Epoche: [Ancient proteins from ceramic vessels at Çatalhöyük West reveal the hidden cuisine of early farmers](./hendy-2018-ancient-proteins-from-ceramic-vessels-at.md)
+- Weitere Studie zur Epoche: [Origins of Agriculture at Kuk Swamp in the Highlands of New Guinea](./denham-2003-origins-of-agriculture-at-kuk-swamp.md)
+- Weitere Studie zur Epoche: [Community differentiation and kinship among Europe’s first farmers](./bentley-2012-community-differentiation-and-kinship-among-europes.md)
+- Weitere Studie zur Epoche: [The massacre mass grave of Schöneck-Kilianstädten reveals new insights into collective violence in Early Neolithic Central Europe](./meyer-2015-the-massacre-mass-grave-of-schoeneck-kilianstaedten.md)
+- Weitere Studie zur Epoche: [The Past, Ethnic Purity, and the Foundations of Nazi Ideology: Archaeology at War](./cornell-2025-the-past-ethnic-purity-and-the.md)
 
 ## Offene Fragen
 

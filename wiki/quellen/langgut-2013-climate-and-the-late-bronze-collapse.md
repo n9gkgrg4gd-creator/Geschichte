@@ -66,6 +66,21 @@ Fachstudie von Langgut u. a. aus dem Jahr 2013, erschienen in *Tel Aviv*. Sie is
 - Weitere Studie zur Epoche: [Anatomy of a Destruction: Crisis Architecture, Termination Rituals and the Fall of Canaanite Hazor](./zuckerman-2006-anatomy-of-a-destruction-crisis-architecture.md)
 - Weitere Studie zur Epoche: [Drought and societal collapse 3200 years ago in the Eastern Mediterranean: a review](./kaniewski-2015-drought-and-societal-collapse-3200-years.md)
 - Weitere Studie zur Epoche: [Cyprus at the End of the Late Bronze Age: Crisis and Colonization or Continuity and Hybridization?](./voskos-2008-cyprus-at-the-end-of-the.md)
+- Weitere Studie zur Epoche: [Killing the Priest-King: Addressing Egalitarianism in the Indus Civilization](./green-2020-killing-the-priest-king-addressing-egalitarianism-in.md)
+- Weitere Studie zur Epoche: [Landscapes of Urbanization and De-Urbanization: A Large-Scale Approach to Investigating the Indus Civilization’s Settlement Distributions in Northwest India](./green-2018-landscapes-of-urbanization-and-de-urbanization-a.md)
+- Weitere Studie zur Epoche: [Did the Harappan settlement of Dholavira (India) collapse during the onset of Meghalayan stage drought?](./sengupta-2019-did-the-harappan-settlement-of-dholavira.md)
+- Weitere Studie zur Epoche: [Trade and technology of the Indus Valley: New insights from Harappa, Pakistan](./kenoyer-1997-trade-and-technology-of-the-indus.md)
+- Weitere Studie zur Epoche: [Ancient Kanesh: A Merchant Colony in Bronze Age Anatolia](./larsen-2015-ancient-kanesh-a-merchant-colony-in.md)
+- Weitere Studie zur Epoche: [Women in Mesopotamia](./stol-1995-women-in-mesopotamia.md)
+- Weitere Studie zur Epoche: [Women and power in Neo-Assyrian palaces](./svaerd-2015-women-and-power-in-neo-assyrian-palaces.md)
+- Weitere Studie zur Epoche: [Ancient Babylonian Medicine: Theory and Practice](./geller-2010-ancient-babylonian-medicine-theory-and-practice.md)
+- Weitere Studie zur Epoche: [Divination and Power: A Multiregional View of the Development of Oracle Bone Divination in Early China](./flad-2008-divination-and-power-a-multiregional-view.md)
+- Weitere Studie zur Epoche: [Dating Caral, a Preceramic Site in the Supe Valley on the Central Coast of Peru](./shady-2001-dating-caral-a-preceramic-site-in.md)
+- Weitere Studie zur Epoche: [The Kingdom of Kush: An African Centre on the Periphery of the Bronze Age World System](./hafsaas-2009-the-kingdom-of-kush-an-african.md)
+- Weitere Studie zur Epoche: [Dying to serve: the mass burials at Kerma](./judd-2009-dying-to-serve-the-mass-burials.md)
+- Weitere Studie zur Epoche: [Ancient Egyptian mummy genomes suggest an increase of Sub-Saharan African ancestry in post-Roman periods](./schuenemann-2017-ancient-egyptian-mummy-genomes-suggest-an.md)
+- Weitere Studie zur Epoche: [Conflicted Antiquities: Egyptology, Egyptomania, Egyptian Modernity](./colla-2007-conflicted-antiquities-egyptology-egyptomania-egyptian-modernity.md)
+- Weitere Studie zur Epoche: [Gilgamesh among Us: Modern Encounters with the Ancient Epic](./ziolkowski-2011-gilgamesh-among-us-modern-encounters-with.md)
 
 ## Offene Fragen
 

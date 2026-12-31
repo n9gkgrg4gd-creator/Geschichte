@@ -59,6 +59,21 @@ Fachstudie von Cantor aus dem Jahr 1958, erschienen in *Princeton University Pre
 - Weitere Studie zur Epoche: [Il mutamento signorile. Assetti di potere e comunicazione politica nelle campagne dell’Italia centro-settentrionale (1080-1130 c.)](./fiore-2017-il-mutamento-signorile-assetti-di-potere.md)
 - Weitere Studie zur Epoche: [Symbols as Power: The Papacy following the Investiture Contest](./stroll-1991-symbols-as-power-the-papacy-following.md)
 - Weitere Studie zur Epoche: [Crusading Ideology and the Frescoes of S. Maria in Cosmedin](./derbes-1995-crusading-ideology-and-the-frescoes-of.md)
+- Weitere Studie zur Epoche: [The Formation of a Persecuting Society: Authority and Deviance in Western Europe 950–1250](./moore-2007-the-formation-of-a-persecuting-society.md)
+- Weitere Studie zur Epoche: [Chivalry and Violence in Medieval Europe](./kaeuper-2001-chivalry-and-violence-in-medieval-europe.md)
+- Weitere Studie zur Epoche: [The Gothic Enterprise: A Guide to Understanding the Medieval Cathedral](./scott-2019-the-gothic-enterprise-a-guide-to.md)
+- Weitere Studie zur Epoche: [Cahokia$s Boom and Bust in the Context of Climate Change](./benson-2009-cahokia-s-boom-and-bust-in-the.md)
+- Weitere Studie zur Epoche: [The Donkey and the Boat: Reinterpreting the Mediterranean Economy, 950-1180](./wickham-2023-the-donkey-and-the-boat-reinterpreting.md)
+- Weitere Studie zur Epoche: [Economic Expansion in the Byzantine Empire, 900–1200](./harvey-1990-economic-expansion-in-the-byzantine-empire.md)
+- Weitere Studie zur Epoche: [The Murder of William of Norwich: The Origins of the Blood Libel in Medieval Europe](./rose-2015-the-murder-of-william-of-norwich.md)
+- Weitere Studie zur Epoche: [Was it for walrus? Viking Age settlement and medieval walrus ivory trade in Iceland and Greenland](./frei-2015-was-it-for-walrus-viking-age.md)
+- Weitere Studie zur Epoche: [Reconquest 2.0: the Spanish far right and the mobilization of historical memory during the 2019 elections](./esteve-2022-reconquest-2-0-the-spanish-far-right.md)
+- Weitere Studie zur Epoche: [Internet medievalism and the White Middle Ages](./elliott-2018-internet-medievalism-and-the-white-middle.md)
+- Weitere Studie zur Epoche: [The Rise of Universities](./haskins-2013-the-rise-of-universities.md)
+- Weitere Studie zur Epoche: [A collapse of the Eastern Mediterranean? New results and theories on the interplay between climate and societies in Byzantium and the Near East, ca. 1000–1200 AD. (with seven appendices, including three tables and 33 figures)](./preiser-kapeller-2016-a-collapse-of-the-eastern-mediterranean.md)
+- Weitere Studie zur Epoche: [The making of a fiscal state in SongChina, 960–1279](./liu-2014-the-making-of-a-fiscal-state.md)
+- Weitere Studie zur Epoche: [Countesses in court: elite women, creativity, and power in northern Iberia, 900–1200](./bowman-2014-countesses-in-court-elite-women-creativity.md)
+- Weitere Studie zur Epoche: [The Victors and the Vanquished: Christians and Muslims of Catalonia and Aragon, 1050–1300](./catlos-2004-the-victors-and-the-vanquished-christians.md)
 
 ## Offene Fragen
 

@@ -57,6 +57,33 @@ Querverweise:
    `index.html` im Browser öffnen; es darf keine Skriptfehler geben.
 6. **Festhalten:** im Protokoll unten eine Zeile ergänzen, dann committen und auf `main` pushen.
 
+## Großer Ausbau: 2000 Wörter je Eintrag (seit 31.12.2026)
+
+Jeder der rund 110 Einträge (11 Epochen, 47 Kapitel, 14 Länder, 8 Themen, 30 Biografien) bekommt einmal 2000–2300 neue Wörter und 15 neue Quellen. Das sind etwa 220.000 Wörter und 1.650 Quellen und geht nur in vielen Durchgängen (8–12 Einträge je Durchgang). Reihenfolge: Epochen, Kapitel, Länder, Biografien, Politik. Erledigte Einträge stehen in `ausbau-stand.js` als `"<bereich>/<id>": {"datum", "woerter", "quellen", "gross": true}`.
+
+### Auftrag für den großen Ausbau (ein Agent je Eintrag)
+
+Dem Agenten den Eintrag, seine bisherigen Vertiefungsabsätze und die vorhandenen Werke mitgeben.
+
+```text
+AUFTRAG: Recherche UND Text für eine deutsche Wissensdatenbank zur Weltgeschichte.
+
+1) RECHERCHE: Befolge alle Regeln aus /tmp/claude-0/s/455916276570/scratchpad/prompt-basis.txt (nur OpenAlex, get_work für jedes Werk, Befunde nur aus Abstracts, keine Rezensionen) – mit dieser ZIELZAHL: genau 15 neue Werke für den Eintrag, die NICHT in der Liste der vorhandenen Werke stehen. Decke viele Aspekte ab: Politik, Wirtschaft, Gesellschaft, Alltag, Kultur, Religion, Wissen/Technik, Geschlecht, Umwelt/Klima, Regionen außerhalb Europas, Erinnerung/Rezeption, neuere Revisionen alter Thesen.
+
+2) TEXT: Schreibe daraus auf Deutsch einen NEUEN Vertiefungstext von 2000–2300 Wörtern in 12–16 Absätzen (je ca. 130–190 Wörter). Leserkreis: interessierte Laien; klare, sachliche Sprache, ganze Sätze, keine Aufzählungen, keine Überschriften. Jeder Absatz behandelt einen Aspekt und beginnt gern mit einer Leitfrage oder einer These.
+   - Jedes der 15 Werke wird mindestens einmal zitiert, als [[Schlüssel]] direkt nach der Aussage.
+   - Schlüssel-Format: ein Autor „Nachname Jahr“, zwei Autoren „Nachname & Nachname Jahr“, drei oder mehr „Nachname u. a. Jahr“ (Nachname des Erstautors, so wie in OpenAlex, lateinische Schrift). Haben zwei deiner Werke denselben Schlüssel, oder ist der Schlüssel schon in der Liste vorhanden, hänge ein Titelstichwort an: [[Nachname Jahr (Stichwort)]], Stichwort = ein markantes Wort aus dem Titel.
+   - Inhaltliche Aussagen über Forschungsergebnisse NUR aus den Abstracts. Allgemeines Einordnungswissen (bekannte Daten, Namen) ist erlaubt, aber keine erfundenen Zahlen, Orte oder Zitate. Keine Übertreibungen über das Abstract hinaus.
+   - Wo die Forschung eine verbreitete Annahme widerlegt oder relativiert, sag das ausdrücklich.
+   - Wiederhole nicht, was in den bisherigen Vertiefungsabsätzen steht.
+   - Zähle die Wörter (z. B. mit python) und stelle sicher, dass es mindestens 2000 sind.
+
+AUSGABE: eine JSON-Datei (Pfad unten) mit
+{ "<id>": { "werke": [ {Werk im Format aus prompt-basis.txt, zusätzlich "schluessel": "der im Text verwendete Schlüssel ohne Klammern-Stichwort"} ... ], "absaetze": ["Absatz 1", "Absatz 2", ...] } }
+Schreibe die Datei zwischendurch (erst Werke, dann Text). Prüfe am Ende mit python, dass die Datei gültiges JSON ist und jedes Werk im Text zitiert wird.
+Antworte am Ende nur kurz: Anzahl Werke, Wortzahl, Probleme.
+```
+
 ## Feste Regel für jede Aktualisierung (seit 30.12.2026)
 
 Jedes Kapitel und Unterkapitel, das bearbeitet wird, bekommt **600–1000 Wörter neuen Text** und **10 neue Quellen**, die im Kapitel noch nicht verwendet wurden und im neuen Text zitiert werden. Die Reihenfolge zeigt `node abdeckung.js 20` (Warteschlange); erledigte Kapitel stehen mit Datum in `ausbau-stand.js`. Ein Durchgang schafft etwa 8–12 Kapitel vollständig; nach rund fünf Durchgängen sind alle Kapitel einmal dran, danach beginnt die Runde von vorn.
@@ -175,3 +202,4 @@ Hänge das Repository n9gkgrg4gd-creator/geschichte an (push), lies .claude/comm
 | 2026-12-30 | Neue Regel, erster Durchgang: 10 Kapitel (1848, Renaissance, Französische Revolution, Erster Weltkrieg, Industrialisierung, Punische Kriege, Absolutismus/Aufklärung, Reformation, Hellenismus, Frankenreich) mit je 600–650 neuen Wörtern und je 10 neuen OpenAlex-Quellen (100 Werke), 16 neue Einträge unter „Widerlegt & umstritten“. 37 Kapitel in der Warteschlange. |
 | 2026-12-30 | Literaturlisten („Forschung“, „Belege“) aus den Kapitel- und Eintragsseiten entfernt – Belege bleiben im Text anklickbar. Neues Dashboard `dashboard.html` mit Zeitstrahl, Sinnbildern, Statistiken und Texten je Epoche; Ausbau-Stand jetzt in `ausbau-stand.js`. |
 | 2026-12-31 | Ausbau nach Regel: Bauernkrieg, Mesopotamien, Zwei deutsche Staaten, Entdeckungen, Investiturstreit, Zweiter Weltkrieg, Zusammenbruch um 1200 v. Chr., Schwarzer Tod, Römische Republik, Weimarer Republik – je 603–629 neue Wörter und 10 neue OpenAlex-Quellen (100 Werke), 28 neue Widerlegt-Einträge. |
+| 2026-12-31 | Großer Ausbau, Runde 1: alle 11 Epochen mit je 2.190–2.340 neuen Wörtern und 15 neuen OpenAlex-Quellen (165 Werke) in der „Vertiefung aus der Forschung“. Stand: 11 von 110 Einträgen. Neu: `generiere-dashboard-komplett.js`. |

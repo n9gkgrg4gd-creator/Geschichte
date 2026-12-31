@@ -12,6 +12,16 @@ Führe einen vollständigen Ausbau-Durchgang für diese Datenbank durch. Schwerp
 - `git pull` auf `main`.
 - `node abdeckung.js 10` ausführen und den Ausgangsstand notieren: Kapitel, Wörter, Studien, Bilder.
 
+## 0. Großer Ausbau: 2000 Wörter je Eintrag (seit 31.12.2026)
+
+Jeder Eintrag der Datenbank – Epoche, Kapitel, Unterkapitel, Land, politisches Thema und Biografie (rund 110 Einträge) – bekommt **einmal 2000–2300 Wörter neuen Text** mit **15 neuen Quellen** aus OpenAlex. Bei Epochen, Ländern, Themen und Biografien landet der Text in `vertiefung.js`, bei Kapiteln in `kapitel.js`.
+
+- Reihenfolge: Epochen → Kapitel → Länder → Biografien → Politik.
+- Je Eintrag ein Agent, der recherchiert und schreibt; der Auftrag steht in `PFLEGE.md` („Auftrag für den großen Ausbau“). Ergebnis einfügen, dann `node pruefe-belege.js`; Schlüssel, die doppelt sind, bekommen ein Titelstichwort.
+- Stand: `ausbau-stand.js`, Schlüssel `"<bereich>/<id>"` mit `"gross": true`. `node abdeckung.js` zählt den Fortschritt.
+- Ein Durchgang schafft etwa 8–12 Einträge.
+- Am Ende immer `node generiere-dashboard-komplett.js`, damit die Einzeldatei des Dashboards aktuell ist.
+
 ## 1. Feste Regel je Kapitel und Unterkapitel
 
 Jedes Kapitel und Unterkapitel, das in einem Durchgang bearbeitet wird, bekommt **immer**:

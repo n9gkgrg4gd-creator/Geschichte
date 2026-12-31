@@ -89,6 +89,19 @@ Fachstudie von Laube aus dem Jahr 1975, erschienen in *The Journal of Peasant St
 - Weitere Studie zur Epoche: [To Overcome Oneself: The Jesuit Ethic and Spirit of Global Expansion, 1520-1767](./molina-2013-to-overcome-oneself-the-jesuit-ethic.md)
 - Weitere Studie zur Epoche: [AFRICAN RICE IN THE COLUMBIAN EXCHANGE](./carney-2001-african-rice-in-the-columbian-exchange.md)
 - Weitere Studie zur Epoche: [Decay or Defeat? An Inquiry Into the Portuguese Decline in Asia, 1580-1645](./van-2000-decay-or-defeat-an-inquiry-into.md)
+- Weitere Studie zur Epoche: [Witchcraft, Weather and Economic Growth in Renaissance Europe](./oster-2004-witchcraft-weather-and-economic-growth-in.md)
+- Weitere Studie zur Epoche: [Climatic Extremes, Recurrent Crises and Witch Hunts: Strategies of European Societies in Coping with Exogenous Shocks in the Late Sixteenth and Early Seventeenth Centuries](./pfister-2006-climatic-extremes-recurrent-crises-and-witch.md)
+- Weitere Studie zur Epoche: [The Frigid Golden Age: Climate Change, the Little Ice Age, and the Dutch Republic, 1560–1720](./degroot-2018-the-frigid-golden-age-climate-change.md)
+- Weitere Studie zur Epoche: [Poor consumers as global consumers: the diffusion of tea and coffee drinking in the eighteenth century](./mccants-2008-poor-consumers-as-global-consumers-the.md)
+- Weitere Studie zur Epoche: [Born with a ‘Silver Spoon’: The Origin of World Trade in 1571](./flynn-1997-born-with-a-silver-spoon-the.md)
+- Weitere Studie zur Epoche: [Girl power: the European marriage pattern and labour markets in the North Sea region in the late medieval and early modern period](./de-2009-girl-power-the-european-marriage-pattern.md)
+- Weitere Studie zur Epoche: [The Body of the Artisan: Art and Experience in the Scientific Revolution](./smith-2004-the-body-of-the-artisan-art.md)
+- Weitere Studie zur Epoche: [Invention of science : a new history of the scientific revolution](./wootton-2015-invention-of-science-a-new.md)
+- Weitere Studie zur Epoche: [The Myth of “The Triumph of Fanaticism” in the Seventeenth-Century Ottoman Empire](./el-rouayheb-2008-the-myth-of-the-triumph-of.md)
+- Weitere Studie zur Epoche: [Bandits and Bureaucrats: The Ottoman Route to State Centralization](./barkey-2018-bandits-and-bureaucrats-the-ottoman-route.md)
+- Weitere Studie zur Epoche: [Persia in Crisis: Safavid Decline and the Fall of Isfahan](./matthee-2012-persia-in-crisis-safavid-decline-and.md)
+- Weitere Studie zur Epoche: [The Concept of "Confessionalization": a Historiographical Paradigm in Dispute](./loetz-heumann-2001-the-concept-of-confessionalization-a-historiographical.md)
+- Weitere Studie zur Epoche: [HISTORY, MEMORY, AND THE ENGLISH REFORMATION](./walsham-2012-history-memory-and-the-english-reformation.md)
 
 ## Offene Fragen
 

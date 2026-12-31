@@ -57,6 +57,21 @@ Fachstudie von Newfield aus dem Jahr 2012, erschienen in *Stirling Online Resear
 - Weitere Studie zur Epoche: [Byzantine plate and Frankish mines: the provenance of silver in north-west European coinage during the Long Eighth Century (c. 660–820)](./kershaw-2024-byzantine-plate-and-frankish-mines-the.md)
 - Weitere Studie zur Epoche: [Collector and saint: Queen Radegund and devotion to the relic of the True Cross](./hahn-2006-collector-and-saint-queen-radegund-and.md)
 - Weitere Studie zur Epoche: [Charlemagne as Crusader? Memory, Propaganda, and the Many Uses of Charlemagne’s Legendary Expedition to Spain](./stuckey-2008-charlemagne-as-crusader-memory-propaganda-and.md)
+- Weitere Studie zur Epoche: [Collapse of Classic Maya Civilization Related to Modest Reduction in Precipitation](./medina-elizalde-2012-collapse-of-classic-maya-civilization-related.md)
+- Weitere Studie zur Epoche: [Excavating Essouk-Tadmakka (Mali): new archaeological investigations of early Islamic trans-Saharan trade](./nixon-2009-excavating-essouk-tadmakka-mali-new-archaeological-investigations.md)
+- Weitere Studie zur Epoche: [Early medieval slave‐trading in the archaeological record: comparative methodologies](./fontaine-2017-early-medieval-slave-trading-in-the-archaeological.md)
+- Weitere Studie zur Epoche: [Furnished female burial in seventh‐century England: gender and sacral authority in the Conversion Period](./hamerow-2016-furnished-female-burial-in-seventh-century-england.md)
+- Weitere Studie zur Epoche: [The Anglo-Saxon migration and the formation of the early English gene pool](./gretzinger-2022-the-anglo-saxon-migration-and-the-formation.md)
+- Weitere Studie zur Epoche: [Chemical evidence for the persistence of wine production and trade in Early Medieval Islamic Sicily](./drieu-2021-chemical-evidence-for-the-persistence-of.md)
+- Weitere Studie zur Epoche: [Fragments of a conversion: handling bodies and objects in pagan and Christian Scandinavia ad800–1100](./lund-2013-fragments-of-a-conversion-handling-bodies.md)
+- Weitere Studie zur Epoche: [Alpine ice-core evidence for the transformation of the European monetary system, AD 640–670](./loveluck-2018-alpine-ice-core-evidence-for-the-transformation.md)
+- Weitere Studie zur Epoche: [Early Medieval Muslim Graves in France: First Archaeological, Anthropological and Palaeogenomic Evidence](./gleize-2016-early-medieval-muslim-graves-in-france.md)
+- Weitere Studie zur Epoche: [The rise and fall of viticulture in the Late Antique Negev Highlands reconstructed from archaeobotanical and ceramic data](./fuks-2020-the-rise-and-fall-of-viticulture.md)
+- Weitere Studie zur Epoche: [Barbarians, Historians, and the Construction of National Identities](./wood-2008-barbarians-historians-and-the-construction-of.md)
+- Weitere Studie zur Epoche: [Finding the “Early Medieval” in South Asian Archaeology](./hawkes-2014-finding-the-early-medieval-in-south.md)
+- Weitere Studie zur Epoche: [Sui-Tang China and Its Turko-Mongol Neighbors: Culture, Power, and Connections, 580-800](./skaff-2012-sui-tang-china-and-its-turko-mongol-neighbors.md)
+- Weitere Studie zur Epoche: [Calculating Time and the End of Time in the Carolingian World, c.740-820](./palmer-2011-calculating-time-and-the-end-of.md)
+- Weitere Studie zur Epoche: [How Science Survived: Medieval Manuscripts' "Demography" and Classic Texts' Extinction](./cisne-2005-how-science-survived-medieval-manuscripts-demography.md)
 
 ## Offene Fragen
 
