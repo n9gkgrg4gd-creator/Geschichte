@@ -108,7 +108,7 @@ const readme = [
   "# Geschichte", "",
   "Ein wachsendes Gedächtnis der Weltgeschichte: eine Wissensdatenbank, gegliedert nach **Epochen**, **Ländern**, **politischer Geschichte** und **Biografien**. Alle Bereiche sind miteinander verknüpft und mit Fachliteratur belegt.", "",
   `**Stand:** ${E.length} Epochen · ${K.length} Kapitel (${K.reduce((t, k) => t + k.t.join(" ").split(/\s+/).length, 0).toLocaleString("de-DE")} Wörter) · ${L.length} Länder · ${P.length} Themen · ${B.length} Biografien · ${studies} Studien`, "",
-  "- **Webseite:** `index.html` im Browser öffnen – vier Bereiche, gemeinsame Suche und Filter.", "- **Dashboard:** `dashboard.html` – Zeitstrahl, Epochen-Sinnbilder, Statistiken zur Datenbank und ausführliche Texte je Epoche.",
+  "- **Webseite:** `index.html` im Browser öffnen – vier Bereiche, gemeinsame Suche und Filter.", "- **Dashboard:** `dashboard.html` – Zeitstrahl, Epochen-Sinnbilder, Statistiken zur Datenbank und ausführliche Texte je Epoche. `dashboard-komplett.html` ist dieselbe Seite als einzelne Datei mit allen Daten.",
   "- **Markdown:** je Eintrag eine Seite in [`epochen/`](epochen/), [`kapitel/`](kapitel/), [`laender/`](laender/), [`politik/`](politik/) und [`biografien/`](biografien/).",
   "- **Wiki:** verlinkte Seiten zu Epochen, Personen, Begriffen und Studien unter [`wiki/`](wiki/index.md).",
   "- **Wachstum:** Wie die Datenbank laufend erweitert wird, steht in [`PFLEGE.md`](PFLEGE.md).", "",
