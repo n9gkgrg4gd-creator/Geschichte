@@ -2,7 +2,7 @@
 title: "Mass Privatization, State Capacity, and Economic Growth in Post-Communist Countries"
 slug: "hamm-2012-mass-privatization-state-capacity-and-economic"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.gegenwart)"
 authors: ["Hamm u. a."]
 year: 2012

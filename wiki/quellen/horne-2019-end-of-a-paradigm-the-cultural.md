@@ -2,7 +2,7 @@
 title: "End of a Paradigm? The Cultural History of the Great War"
 slug: "horne-2019-end-of-a-paradigm-the-cultural"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Horne"]
 year: 2019

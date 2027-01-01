@@ -2,7 +2,7 @@
 title: "The First World War as a global war"
 slug: "strachan-2010-the-first-world-war-as-a"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Strachan"]
 year: 2010

@@ -2,7 +2,7 @@
 title: "Pervasive Arctic lead pollution suggests substantial growth in medieval silver production modulated by plague, climate, and conflict"
 slug: "mcconnell-2019-pervasive-arctic-lead-pollution-suggests-substantial"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.spaetmittelalter)"
 authors: ["McConnell u. a."]
 year: 2019

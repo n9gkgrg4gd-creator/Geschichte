@@ -2,7 +2,7 @@
 title: "Christians and Jews in the Twelfth-Century Renaissance"
 slug: "abulafia-2013-christians-and-jews-in-the-twelfth-century"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.hochmittelalter)"
 authors: ["Abulafia & Abulafia"]
 year: 2013

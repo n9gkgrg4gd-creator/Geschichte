@@ -2,7 +2,7 @@
 title: "Combat and Genocide on the Eastern Front: The German Infantry's War, 1941–1944"
 slug: "rutherford-2014-combat-and-genocide-on-the-eastern"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Rutherford"]
 year: 2014

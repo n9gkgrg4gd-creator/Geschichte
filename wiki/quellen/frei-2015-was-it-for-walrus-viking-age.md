@@ -2,7 +2,7 @@
 title: "Was it for walrus? Viking Age settlement and medieval walrus ivory trade in Iceland and Greenland"
 slug: "frei-2015-was-it-for-walrus-viking-age"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.hochmittelalter)"
 authors: ["Frei u. a."]
 year: 2015

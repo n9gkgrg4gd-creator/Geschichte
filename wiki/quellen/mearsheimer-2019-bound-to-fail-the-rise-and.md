@@ -2,7 +2,7 @@
 title: "Bound to Fail: The Rise and Fall of the Liberal International Order"
 slug: "mearsheimer-2019-bound-to-fail-the-rise-and"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.gegenwart)"
 authors: ["Mearsheimer"]
 year: 2019

@@ -2,7 +2,7 @@
 title: "Macroeconomic Features of the French Revolution"
 slug: "sargent-1995-macroeconomic-features-of-the-french-revolution"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Sargent & Velde"]
 year: 1995

@@ -2,7 +2,7 @@
 title: "The Printing Press as an Agent of Change"
 slug: "eisenstein-1980-the-printing-press-as-an-agent"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.spaetmittelalter)"
 authors: ["Eisenstein"]
 year: 1980

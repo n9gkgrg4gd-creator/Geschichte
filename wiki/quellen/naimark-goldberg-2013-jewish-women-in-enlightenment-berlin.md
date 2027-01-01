@@ -2,7 +2,7 @@
 title: "Jewish Women in Enlightenment Berlin"
 slug: "naimark-goldberg-2013-jewish-women-in-enlightenment-berlin"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Naimark-Goldberg"]
 year: 2013

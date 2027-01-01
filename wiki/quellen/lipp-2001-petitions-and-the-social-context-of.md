@@ -2,7 +2,7 @@
 title: "Petitions and the Social Context of Political Mobilization in the Revolution of 1848/49: A Microhistorical Actor-Centred Network Analysis"
 slug: "lipp-2001-petitions-and-the-social-context-of"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Lipp & Krempel"]
 year: 2001

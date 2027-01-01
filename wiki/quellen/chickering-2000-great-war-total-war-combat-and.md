@@ -2,7 +2,7 @@
 title: "Great War, Total War: Combat and Mobilization on the Western Front, 1914–1918"
 slug: "chickering-2000-great-war-total-war-combat-and"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Chickering & Förster"]
 year: 2000

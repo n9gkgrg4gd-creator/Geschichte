@@ -2,7 +2,7 @@
 title: "A collapse of the Eastern Mediterranean? New results and theories on the interplay between climate and societies in Byzantium and the Near East, ca. 1000–1200 AD. (with seven appendices, including three tables and 33 figures)"
 slug: "preiser-kapeller-2016-a-collapse-of-the-eastern-mediterranean"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.hochmittelalter)"
 authors: ["Preiser-Kapeller"]
 year: 2016

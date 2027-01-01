@@ -2,7 +2,7 @@
 title: "The Cambridge History of the Cold War"
 slug: "leffler-2010-the-cambridge-history-of-the-cold"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.kalter-krieg)"
 authors: ["Leffler & Westad"]
 year: 2010

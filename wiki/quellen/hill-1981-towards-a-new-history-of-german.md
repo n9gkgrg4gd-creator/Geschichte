@@ -2,7 +2,7 @@
 title: "Towards a New History of German Resistance to Hitler"
 slug: "hill-1981-towards-a-new-history-of-german"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Hill"]
 year: 1981

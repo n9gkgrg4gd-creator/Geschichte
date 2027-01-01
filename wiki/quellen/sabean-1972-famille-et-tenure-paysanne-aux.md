@@ -2,7 +2,7 @@
 title: "Famille et tenure paysanne : aux origines de la Guerre des Paysans en Allemagne (1525)"
 slug: "sabean-1972-famille-et-tenure-paysanne-aux"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Sabean"]
 year: 1972

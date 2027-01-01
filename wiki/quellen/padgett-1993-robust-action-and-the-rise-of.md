@@ -2,7 +2,7 @@
 title: "Robust Action and the Rise of the Medici, 1400-1434"
 slug: "padgett-1993-robust-action-and-the-rise-of"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.spaetmittelalter)"
 authors: ["Padgett & Ansell"]
 year: 1993

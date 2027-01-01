@@ -2,7 +2,7 @@
 title: "Girl power: the European marriage pattern and labour markets in the North Sea region in the late medieval and early modern period"
 slug: "de-2009-girl-power-the-european-marriage-pattern"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["De Moor & van Zanden"]
 year: 2009

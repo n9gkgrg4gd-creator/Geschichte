@@ -2,7 +2,7 @@
 title: "Consumption, Social Capital, and the “Industrious Revolution” in Early Modern Germany"
 slug: "ogilvie-2010-consumption-social-capital-and-the-industrious"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Ogilvie"]
 year: 2010

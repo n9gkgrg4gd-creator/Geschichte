@@ -2,7 +2,7 @@
 title: "Collapse: The Fall of the Soviet Union"
 slug: "zubok-2021-collapse-the-fall-of-the-soviet"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.kalter-krieg)"
 authors: ["Zubok"]
 year: 2021

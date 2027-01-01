@@ -2,7 +2,7 @@
 title: "The Rise of Latin America's Two Lefts: Insights from Rentier State Theory"
 slug: "weyland-2009-the-rise-of-latin-americas-two"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.gegenwart)"
 authors: ["Weyland"]
 year: 2009

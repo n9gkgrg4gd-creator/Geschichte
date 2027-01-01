@@ -2,7 +2,7 @@
 title: "The source of the Black Death in fourteenth-century central Eurasia"
 slug: "spyrou-2022-the-source-of-the-black-death"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.spaetmittelalter)"
 authors: ["Spyrou u. a."]
 year: 2022

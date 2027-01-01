@@ -2,7 +2,7 @@
 title: "The Economic Consequences of the War: West Germany's Growth Miracle after 1945"
 slug: "vonyo-2018-the-economic-consequences-of-the-war"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.kalter-krieg)"
 authors: ["Vonyó"]
 year: 2018

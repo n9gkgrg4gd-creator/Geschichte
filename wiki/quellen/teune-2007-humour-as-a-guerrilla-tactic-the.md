@@ -2,7 +2,7 @@
 title: "Humour as a Guerrilla Tactic: The West German Student Movement's Mockery of the Establishment"
 slug: "teune-2007-humour-as-a-guerrilla-tactic-the"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.kalter-krieg)"
 authors: ["Teune"]
 year: 2007

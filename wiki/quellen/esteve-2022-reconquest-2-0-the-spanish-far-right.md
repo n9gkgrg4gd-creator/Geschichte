@@ -2,7 +2,7 @@
 title: "Reconquest 2.0: the Spanish far right and the mobilization of historical memory during the 2019 elections"
 slug: "esteve-2022-reconquest-2-0-the-spanish-far-right"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.hochmittelalter)"
 authors: ["Esteve Del Valle & Costa López"]
 year: 2022

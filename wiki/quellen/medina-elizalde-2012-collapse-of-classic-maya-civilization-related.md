@@ -2,7 +2,7 @@
 title: "Collapse of Classic Maya Civilization Related to Modest Reduction in Precipitation"
 slug: "medina-elizalde-2012-collapse-of-classic-maya-civilization-related"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehmittelalter)"
 authors: ["Medina-Elizalde & Rohling"]
 year: 2012
@@ -72,6 +72,21 @@ Fachstudie von Medina-Elizalde & Rohling aus dem Jahr 2012, erschienen in *Scien
 - Weitere Studie zur Epoche: [Sui-Tang China and Its Turko-Mongol Neighbors: Culture, Power, and Connections, 580-800](./skaff-2012-sui-tang-china-and-its-turko-mongol-neighbors.md)
 - Weitere Studie zur Epoche: [Calculating Time and the End of Time in the Carolingian World, c.740-820](./palmer-2011-calculating-time-and-the-end-of.md)
 - Weitere Studie zur Epoche: [How Science Survived: Medieval Manuscripts' "Demography" and Classic Texts' Extinction](./cisne-2005-how-science-survived-medieval-manuscripts-demography.md)
+- Weitere Studie zur Epoche: [Social Responses to Climate Change and Extreme Weather in the Age of Charlemagne (740-820)](./devroey-2021-social-responses-to-climate-change-and.md)
+- Weitere Studie zur Epoche: [The Emperor and the Elephant: Christians and Muslims in the Age of Charlemagne](./ottewill-soulsby-2023-the-emperor-and-the-elephant-christians.md)
+- Weitere Studie zur Epoche: [Power and Religion in Merovingian Gaul: Columbanian Monasticism and the Frankish Elites](./fox-2014-power-and-religion-in-merovingian-gaul.md)
+- Weitere Studie zur Epoche: [An Empire of Memory](./gabriele-2011-an-empire-of-memory.md)
+- Weitere Studie zur Epoche: [Occultation records in the Royal Frankish Annals for A.D. 807: Knowledge transfer from Arabia to Frankia?](./neuhaeuser-2024-occultation-records-in-the-royal-frankish.md)
+- Weitere Studie zur Epoche: [Overlooked Husbands: The Paradox of Unfree Marriage in the Carolingian World](./stone-2021-overlooked-husbands-the-paradox-of-unfree.md)
+- Weitere Studie zur Epoche: [Trading places: Quentovic and Dorestad reassessed](./coupland-2002-trading-places-quentovic-and-dorestad-reassessed.md)
+- Weitere Studie zur Epoche: [Franks, Romans, and Countrymen: Imperial Interests, Local Identities, and the Carolingian Conquest of Aquitaine](./kramer-2021-franks-romans-and-countrymen-imperial-interests.md)
+- Weitere Studie zur Epoche: [Writing about the Merovingians in the Early United States](./halfond-2023-writing-about-the-merovingians-in-the.md)
+- Weitere Studie zur Epoche: [Capturing the fusion of two ancestries and kinship structures in Merovingian Flanders](./sasso-2024-capturing-the-fusion-of-two-ancestries.md)
+- Weitere Studie zur Epoche: [A time of change: dietary reconstruction of the Merovingian cemetery of Norroy-le-Veneur, France](./vytlacil-2018-a-time-of-change-dietary-reconstruction.md)
+- Weitere Studie zur Epoche: [Religious Women in Early Carolingian Francia: A Study of Manuscript Transmission and Monastic Culture](./lifshitz-2014-religious-women-in-early-carolingian-francia.md)
+- Weitere Studie zur Epoche: [The Journey of Deacon Bodo from the Rhine to the Guadalquivir: Apostasy and Conversion to Judaism in Early Medieval Europe](./riess-2019-the-journey-of-deacon-bodo-from.md)
+- Weitere Studie zur Epoche: [A Carolingian ‘reform of education’? The reception of Alcuin’s pedagogy](./grifoni-2023-a-carolingian-reform-of-education-the.md)
+- Weitere Studie zur Epoche: [Economic incentives for the Frankish conquest of Saxony](./landon-2020-economic-incentives-for-the-frankish-conquest.md)
 
 ## Offene Fragen
 

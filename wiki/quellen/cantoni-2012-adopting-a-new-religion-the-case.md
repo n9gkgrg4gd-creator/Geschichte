@@ -2,7 +2,7 @@
 title: "Adopting a New Religion: The Case of Protestantism in 16th Century Germany"
 slug: "cantoni-2012-adopting-a-new-religion-the-case"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Cantoni"]
 year: 2012

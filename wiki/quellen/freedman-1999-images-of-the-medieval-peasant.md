@@ -2,7 +2,7 @@
 title: "Images of the Medieval Peasant"
 slug: "freedman-1999-images-of-the-medieval-peasant"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.spaetmittelalter)"
 authors: ["Freedman"]
 year: 1999

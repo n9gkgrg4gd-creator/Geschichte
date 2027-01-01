@@ -2,7 +2,7 @@
 title: "The Weimar Century: German Émigrés and the Ideological Foundations of the Cold War"
 slug: "greenberg-2015-the-weimar-century-german-emigres-and"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Greenberg"]
 year: 2015

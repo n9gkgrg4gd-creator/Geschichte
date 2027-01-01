@@ -2,7 +2,7 @@
 title: "Climatic Extremes, Recurrent Crises and Witch Hunts: Strategies of European Societies in Coping with Exogenous Shocks in the Late Sixteenth and Early Seventeenth Centuries"
 slug: "pfister-2006-climatic-extremes-recurrent-crises-and-witch"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Pfister"]
 year: 2006

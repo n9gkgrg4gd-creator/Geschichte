@@ -2,7 +2,7 @@
 title: "The Central Legislative Councils in the Nineteenth Century Ottoman Reform Movement Before 1876"
 slug: "shaw-1970-the-central-legislative-councils-in-the"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Shaw"]
 year: 1970

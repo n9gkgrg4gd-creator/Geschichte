@@ -2,7 +2,7 @@
 title: "Workers and Nationalism: Czech and German Social Democracy in Habsburg Austria, 1890-1918"
 slug: "benes-2016-workers-and-nationalism-czech-and-german"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Beneš"]
 year: 2016

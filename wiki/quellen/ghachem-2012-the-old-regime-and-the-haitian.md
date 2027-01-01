@@ -2,7 +2,7 @@
 title: "The Old Regime and the Haitian Revolution"
 slug: "ghachem-2012-the-old-regime-and-the-haitian"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Ghachem"]
 year: 2012

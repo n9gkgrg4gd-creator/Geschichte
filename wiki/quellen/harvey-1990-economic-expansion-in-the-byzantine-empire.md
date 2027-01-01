@@ -2,7 +2,7 @@
 title: "Economic Expansion in the Byzantine Empire, 900–1200"
 slug: "harvey-1990-economic-expansion-in-the-byzantine-empire"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.hochmittelalter)"
 authors: ["Harvey"]
 year: 1990

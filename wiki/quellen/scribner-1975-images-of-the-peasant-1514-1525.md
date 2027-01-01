@@ -2,7 +2,7 @@
 title: "Images of the peasant, 1514–1525"
 slug: "scribner-1975-images-of-the-peasant-1514-1525"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Scribner"]
 year: 1975

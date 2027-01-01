@@ -2,7 +2,7 @@
 title: "The early modern great divergence: wages, prices and economic development in Europe and Asia, 1500–1800 1"
 slug: "broadberry-2005-the-early-modern-great-divergence-wages"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Broadberry & Gupta"]
 year: 2005

@@ -2,7 +2,7 @@
 title: "Bowling for Fascism: Social Capital and the Rise of the Nazi Party"
 slug: "satyanath-2017-bowling-for-fascism-social-capital-and"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Satyanath u. a."]
 year: 2017

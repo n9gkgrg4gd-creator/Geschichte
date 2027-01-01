@@ -2,7 +2,7 @@
 title: "‘The common man’, ‘the common good’, ‘common women’: Gender and meaning in the German Reformation commune∗"
 slug: "roper-1987-the-common-man-the-common-good"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Roper"]
 year: 1987

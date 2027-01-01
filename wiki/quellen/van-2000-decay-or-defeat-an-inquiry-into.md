@@ -2,7 +2,7 @@
 title: "Decay or Defeat? An Inquiry Into the Portuguese Decline in Asia, 1580-1645"
 slug: "van-2000-decay-or-defeat-an-inquiry-into"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["van Veen"]
 year: 2000

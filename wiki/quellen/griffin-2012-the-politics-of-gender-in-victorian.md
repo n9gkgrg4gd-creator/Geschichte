@@ -2,7 +2,7 @@
 title: "The Politics of Gender in Victorian Britain: Masculinity, Political Culture and the Struggle for Women's Rights"
 slug: "griffin-2012-the-politics-of-gender-in-victorian"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Griffin"]
 year: 2012

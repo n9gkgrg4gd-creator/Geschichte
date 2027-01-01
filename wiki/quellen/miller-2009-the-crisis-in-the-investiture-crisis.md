@@ -2,7 +2,7 @@
 title: "The Crisis in the Investiture Crisis Narrative"
 slug: "miller-2009-the-crisis-in-the-investiture-crisis"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.hochmittelalter)"
 authors: ["Miller"]
 year: 2009

@@ -2,7 +2,7 @@
 title: "Society, the State, and Abortion in East Germany, 1950-1972"
 slug: "harsch-1997-society-the-state-and-abortion-in"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.kalter-krieg)"
 authors: ["Harsch"]
 year: 1997

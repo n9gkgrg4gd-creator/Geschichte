@@ -2,7 +2,7 @@
 title: "Popular Cinema of the Third Reich"
 slug: "hake-2002-popular-cinema-of-the-third-reich"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Hake"]
 year: 2002

@@ -2,7 +2,7 @@
 title: "Dues guerres pageses: remences catalans i camperols alemanys"
 slug: "paul-1994-dues-guerres-pageses-remences-catalans-i"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Paul"]
 year: 1994

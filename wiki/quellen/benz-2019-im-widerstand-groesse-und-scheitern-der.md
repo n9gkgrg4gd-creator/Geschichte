@@ -2,7 +2,7 @@
 title: "Im Widerstand: Größe und Scheitern der Opposition gegen Hitler"
 slug: "benz-2019-im-widerstand-groesse-und-scheitern-der"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Benz"]
 year: 2019

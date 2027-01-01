@@ -2,7 +2,7 @@
 title: "The Origins of Fossil Capital: From Water to Steam in the British Cotton Industry"
 slug: "malm-2013-the-origins-of-fossil-capital-from"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Malm"]
 year: 2013

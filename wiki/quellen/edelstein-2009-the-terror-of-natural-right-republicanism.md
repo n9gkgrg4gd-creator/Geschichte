@@ -2,7 +2,7 @@
 title: "The Terror of Natural Right: Republicanism, the Cult of Nature, and the French Revolution"
 slug: "edelstein-2009-the-terror-of-natural-right-republicanism"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Edelstein"]
 year: 2009

@@ -2,7 +2,7 @@
 title: "Bandits and Bureaucrats: The Ottoman Route to State Centralization"
 slug: "barkey-2018-bandits-and-bureaucrats-the-ottoman-route"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Barkey"]
 year: 2018

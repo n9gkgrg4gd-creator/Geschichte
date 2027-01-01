@@ -2,7 +2,7 @@
 title: "Palaeoecological data indicates land-use changes across Europe linked to spatial heterogeneity in mortality during the Black Death pandemic"
 slug: "izdebski-2022-palaeoecological-data-indicates-land-use-changes-across"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.spaetmittelalter)"
 authors: ["Izdebski u. a."]
 year: 2022

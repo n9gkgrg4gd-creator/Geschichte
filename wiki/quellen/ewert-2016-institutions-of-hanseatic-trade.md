@@ -2,7 +2,7 @@
 title: "Institutions of Hanseatic Trade"
 slug: "ewert-2016-institutions-of-hanseatic-trade"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.hochmittelalter)"
 authors: ["Ewert & Selzer"]
 year: 2016

@@ -2,7 +2,7 @@
 title: "Japan's Total Empire: Manchuria and the Culture of Wartime Imperialism"
 slug: "young-2019-japans-total-empire-manchuria-and-the"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Young"]
 year: 2019

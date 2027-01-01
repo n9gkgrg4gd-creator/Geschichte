@@ -2,7 +2,7 @@
 title: "The Clergy in the Medieval World: Secular Clerics, their Families and Careers in North-Western Europe, c.800–c.1200"
 slug: "barrow-2015-the-clergy-in-the-medieval-world"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.hochmittelalter)"
 authors: ["Barrow"]
 year: 2015

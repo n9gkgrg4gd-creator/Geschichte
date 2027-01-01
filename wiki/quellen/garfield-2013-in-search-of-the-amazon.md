@@ -2,7 +2,7 @@
 title: "In Search of the Amazon - Brazil, the United States and the Nature of a Region"
 slug: "garfield-2013-in-search-of-the-amazon"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Garfield"]
 year: 2013

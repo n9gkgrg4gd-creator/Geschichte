@@ -2,7 +2,7 @@
 title: "The French revolution and German industrialization: dubious models and doubtful causality"
 slug: "kopsidis-2015-the-french-revolution-and-german-industrialization"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Kopsidis & Bromley"]
 year: 2015

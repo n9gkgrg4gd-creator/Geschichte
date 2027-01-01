@@ -2,7 +2,7 @@
 title: "The Great Game of Genocide"
 slug: "bloxham-2005-the-great-game-of-genocide"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Bloxham"]
 year: 2005

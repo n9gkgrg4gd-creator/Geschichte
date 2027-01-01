@@ -2,7 +2,7 @@
 title: "Forbidden Friendships: Homosexuality and Male Culture in Renaissance Florence"
 slug: "rocke-1996-forbidden-friendships-homosexuality-and-male-culture"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.spaetmittelalter)"
 authors: ["Rocke"]
 year: 1996

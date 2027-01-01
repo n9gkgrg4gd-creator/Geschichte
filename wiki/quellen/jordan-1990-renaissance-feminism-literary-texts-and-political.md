@@ -2,7 +2,7 @@
 title: "Renaissance Feminism: Literary Texts and Political Models"
 slug: "jordan-1990-renaissance-feminism-literary-texts-and-political"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.spaetmittelalter)"
 authors: ["Jordan"]
 year: 1990

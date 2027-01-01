@@ -2,7 +2,7 @@
 title: "Mobile Phones and Economic Development in Africa"
 slug: "aker-2010-mobile-phones-and-economic-development-in"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.gegenwart)"
 authors: ["Aker & Mbiti"]
 year: 2010

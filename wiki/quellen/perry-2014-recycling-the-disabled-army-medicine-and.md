@@ -2,7 +2,7 @@
 title: "Recycling the disabled: Army, Medicine, and Modernity in WWI Germany"
 slug: "perry-2014-recycling-the-disabled-army-medicine-and"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Perry"]
 year: 2014

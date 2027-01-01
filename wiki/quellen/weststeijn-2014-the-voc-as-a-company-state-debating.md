@@ -2,7 +2,7 @@
 title: "The VOC as a Company-State: Debating Seventeenth-Century Dutch Colonial Expansion"
 slug: "weststeijn-2014-the-voc-as-a-company-state-debating"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Weststeijn"]
 year: 2014

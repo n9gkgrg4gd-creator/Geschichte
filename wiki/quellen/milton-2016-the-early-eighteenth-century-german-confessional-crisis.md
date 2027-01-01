@@ -2,7 +2,7 @@
 title: "The Early Eighteenth-Century German Confessional Crisis: The Juridification of Religious Conflict in the Reconfessionalized Politics of the Holy Roman Empire"
 slug: "milton-2016-the-early-eighteenth-century-german-confessional-crisis"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Milton"]
 year: 2016

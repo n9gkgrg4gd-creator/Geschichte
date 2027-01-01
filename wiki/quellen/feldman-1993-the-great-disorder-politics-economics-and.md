@@ -2,7 +2,7 @@
 title: "The Great Disorder: Politics, Economics, and Society in the German Inflation, 1914–1924"
 slug: "feldman-1993-the-great-disorder-politics-economics-and"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Feldman"]
 year: 1993

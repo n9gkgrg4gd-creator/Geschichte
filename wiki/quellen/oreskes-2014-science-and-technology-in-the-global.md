@@ -2,7 +2,7 @@
 title: "Science and Technology in the Global Cold War"
 slug: "oreskes-2014-science-and-technology-in-the-global"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.kalter-krieg)"
 authors: ["Oreskes & Krige"]
 year: 2014

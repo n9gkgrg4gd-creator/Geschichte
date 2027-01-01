@@ -2,7 +2,7 @@
 title: "Persecution Perpetuated: The Medieval Origins of Anti-Semitic Violence in Nazi Germany"
 slug: "voigtlaender-2012-persecution-perpetuated-the-medieval-origins-of"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.spaetmittelalter)"
 authors: ["Voigtländer & Voth"]
 year: 2012

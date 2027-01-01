@@ -2,7 +2,7 @@
 title: "The Dynamics of Protest Waves: West Germany, 1965 to 1989"
 slug: "koopmans-1993-the-dynamics-of-protest-waves-west"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.kalter-krieg)"
 authors: ["Koopmans"]
 year: 1993

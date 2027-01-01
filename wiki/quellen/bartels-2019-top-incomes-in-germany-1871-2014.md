@@ -2,7 +2,7 @@
 title: "Top Incomes in Germany, 1871–2014"
 slug: "bartels-2019-top-incomes-in-germany-1871-2014"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Bartels"]
 year: 2019

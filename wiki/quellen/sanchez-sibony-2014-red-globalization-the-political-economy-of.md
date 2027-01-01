@@ -2,7 +2,7 @@
 title: "Red Globalization: The Political Economy of the Soviet Cold War from Stalin to Khrushchev"
 slug: "sanchez-sibony-2014-red-globalization-the-political-economy-of"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.kalter-krieg)"
 authors: ["Sanchez-Sibony"]
 year: 2014

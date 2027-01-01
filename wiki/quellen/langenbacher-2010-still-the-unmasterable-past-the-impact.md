@@ -2,7 +2,7 @@
 title: "Still the Unmasterable Past? The Impact of History and Memory in the Federal Republic of Germany"
 slug: "langenbacher-2010-still-the-unmasterable-past-the-impact"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.kalter-krieg)"
 authors: ["Langenbacher"]
 year: 2010

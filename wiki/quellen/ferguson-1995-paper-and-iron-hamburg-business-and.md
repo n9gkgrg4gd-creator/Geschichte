@@ -2,7 +2,7 @@
 title: "Paper and Iron: Hamburg Business and German Politics in the Era of Inflation, 1897–1927"
 slug: "ferguson-1995-paper-and-iron-hamburg-business-and"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Ferguson"]
 year: 1995

@@ -2,7 +2,7 @@
 title: "How the Federal Republic Became an Immigration Country: Norms, Politics and the Failure of West Germany's Guest Worker System"
 slug: "triadafilopoulos-2006-how-the-federal-republic-became-an"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.kalter-krieg)"
 authors: ["Triadafilopoulos & Schönwälder"]
 year: 2006

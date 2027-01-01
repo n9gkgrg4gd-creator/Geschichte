@@ -2,7 +2,7 @@
 title: "Climate and society in European history"
 slug: "ljungqvist-2020-climate-and-society-in-european-history"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.hochmittelalter)"
 authors: ["Ljungqvist u. a."]
 year: 2020

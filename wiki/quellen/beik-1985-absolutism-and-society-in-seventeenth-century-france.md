@@ -2,7 +2,7 @@
 title: "Absolutism and Society in Seventeenth-Century France: State Power and Provincial Aristocracy in Languedoc"
 slug: "beik-1985-absolutism-and-society-in-seventeenth-century-france"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Beik"]
 year: 1985

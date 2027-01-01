@@ -2,7 +2,7 @@
 title: "Culture Wars: Secular-Catholic Conflict in Nineteenth-Century Europe"
 slug: "clark-2003-culture-wars-secular-catholic-conflict-in-nineteenth-century"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Clark & Kaiser"]
 year: 2003

@@ -2,7 +2,7 @@
 title: "Popular Sovereignty and the Crisis of German Constitutional Law: The Theory and Practice of Weimar Constitutionalism"
 slug: "caldwell-1997-popular-sovereignty-and-the-crisis-of"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Caldwell"]
 year: 1997

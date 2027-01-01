@@ -2,7 +2,7 @@
 title: "From Priest's Whore to Pastor's Wife: Clerical Marriage and the Process of Reform in the Early German Reformation"
 slug: "plummer-2012-from-priests-whore-to-pastors-wife"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Plummer"]
 year: 2012

@@ -2,7 +2,7 @@
 title: "Concessions, Violence, and Indirect Rule: Evidence from the Congo Free State"
 slug: "lowes-2021-concessions-violence-and-indirect-rule-evidence"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Lowes & Montero"]
 year: 2021

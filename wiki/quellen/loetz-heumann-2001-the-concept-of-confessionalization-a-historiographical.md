@@ -2,7 +2,7 @@
 title: "The Concept of \"Confessionalization\": a Historiographical Paradigm in Dispute"
 slug: "loetz-heumann-2001-the-concept-of-confessionalization-a-historiographical"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Lötz-Heumann"]
 year: 2001

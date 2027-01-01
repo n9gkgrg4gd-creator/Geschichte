@@ -2,7 +2,7 @@
 title: "Was There a “Reformation Doctrine of Justification”?"
 slug: "fink-2010-was-there-a-reformation-doctrine-of"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Fink"]
 year: 2010

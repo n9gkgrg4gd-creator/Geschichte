@@ -2,7 +2,7 @@
 title: "Symbols as Power: The Papacy following the Investiture Contest"
 slug: "stroll-1991-symbols-as-power-the-papacy-following"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.hochmittelalter)"
 authors: ["Stroll"]
 year: 1991

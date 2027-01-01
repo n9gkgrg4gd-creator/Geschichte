@@ -2,7 +2,7 @@
 title: "Press and Politics in the Weimar Republic"
 slug: "fulda-2009-press-and-politics-in-the-weimar"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Fulda"]
 year: 2009

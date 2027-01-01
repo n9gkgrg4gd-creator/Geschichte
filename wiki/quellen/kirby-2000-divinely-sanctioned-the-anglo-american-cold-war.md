@@ -2,7 +2,7 @@
 title: "Divinely Sanctioned: The Anglo-American Cold War Alliance and the Defence of Western Civilization and Christianity, 1945–48"
 slug: "kirby-2000-divinely-sanctioned-the-anglo-american-cold-war"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.kalter-krieg)"
 authors: ["Kirby"]
 year: 2000

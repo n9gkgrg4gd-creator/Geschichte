@@ -2,7 +2,7 @@
 title: "Borders and Freedom of Movement in the Holy Roman Empire"
 slug: "scholz-2020-borders-and-freedom-of-movement-in"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Scholz"]
 year: 2020

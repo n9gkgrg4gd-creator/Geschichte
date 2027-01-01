@@ -2,7 +2,7 @@
 title: "Enlightenment Salons: The Convergence of Female and Philosophic Ambitions"
 slug: "goodman-1989-enlightenment-salons-the-convergence-of-female"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Goodman"]
 year: 1989

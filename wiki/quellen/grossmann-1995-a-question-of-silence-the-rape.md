@@ -2,7 +2,7 @@
 title: "A Question of Silence: The Rape of German Women by Occupation Soldiers"
 slug: "grossmann-1995-a-question-of-silence-the-rape"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Grossmann"]
 year: 1995

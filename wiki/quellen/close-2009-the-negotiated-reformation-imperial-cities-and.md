@@ -2,7 +2,7 @@
 title: "The Negotiated Reformation: Imperial Cities and the Politics of Urban Reform, 1525–1550"
 slug: "close-2009-the-negotiated-reformation-imperial-cities-and"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Close"]
 year: 2009

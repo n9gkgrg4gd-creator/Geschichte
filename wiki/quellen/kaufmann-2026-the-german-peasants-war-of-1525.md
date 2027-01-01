@@ -2,7 +2,7 @@
 title: "The German Peasants’ War of 1525: A Conflict Powered by Print"
 slug: "kaufmann-2026-the-german-peasants-war-of-1525"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Kaufmann"]
 year: 2026

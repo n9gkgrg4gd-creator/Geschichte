@@ -2,7 +2,7 @@
 title: "The Disordered Police State: German Cameralism as Science and Practice"
 slug: "wakefield-2009-the-disordered-police-state-german-cameralism"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Wakefield"]
 year: 2009

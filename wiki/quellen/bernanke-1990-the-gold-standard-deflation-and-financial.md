@@ -2,7 +2,7 @@
 title: "The Gold Standard, Deflation, and Financial Crisis in the Great Depression: An International Comparison"
 slug: "bernanke-1990-the-gold-standard-deflation-and-financial"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Bernanke & James"]
 year: 1990

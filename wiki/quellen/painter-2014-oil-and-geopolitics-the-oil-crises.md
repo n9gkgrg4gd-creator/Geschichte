@@ -2,7 +2,7 @@
 title: "Oil and Geopolitics: The Oil Crises of the 1970s and the Cold War"
 slug: "painter-2014-oil-and-geopolitics-the-oil-crises"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.kalter-krieg)"
 authors: ["Painter"]
 year: 2014

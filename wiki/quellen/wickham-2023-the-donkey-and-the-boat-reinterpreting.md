@@ -2,7 +2,7 @@
 title: "The Donkey and the Boat: Reinterpreting the Mediterranean Economy, 950-1180"
 slug: "wickham-2023-the-donkey-and-the-boat-reinterpreting"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.hochmittelalter)"
 authors: ["Wickham"]
 year: 2023

@@ -2,7 +2,7 @@
 title: "Ordinary Economic Voting Behavior in the Extraordinary Election of Adolf Hitler"
 slug: "king-2008-ordinary-economic-voting-behavior-in-the"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["King u. a."]
 year: 2008

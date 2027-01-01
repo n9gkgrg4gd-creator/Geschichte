@@ -2,7 +2,7 @@
 title: "Shell Shock Cinema: Weimar Culture and the Wounds of War"
 slug: "kaes-2009-shell-shock-cinema-weimar-culture-and"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Kaes"]
 year: 2009

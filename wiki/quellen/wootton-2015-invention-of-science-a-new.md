@@ -2,7 +2,7 @@
 title: "Invention of science : a new history of the scientific revolution"
 slug: "wootton-2015-invention-of-science-a-new"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Wootton"]
 year: 2015

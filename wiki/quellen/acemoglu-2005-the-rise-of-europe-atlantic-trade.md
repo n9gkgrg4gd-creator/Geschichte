@@ -2,7 +2,7 @@
 title: "The Rise of Europe: Atlantic Trade, Institutional Change, and Economic Growth"
 slug: "acemoglu-2005-the-rise-of-europe-atlantic-trade"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Acemoğlu u. a."]
 year: 2005

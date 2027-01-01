@@ -2,7 +2,7 @@
 title: "Cholera as a ‘sanitary test’ of British cities, 1831–1866"
 slug: "davenport-2018-cholera-as-a-sanitary-test-of"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Davenport u. a."]
 year: 2018

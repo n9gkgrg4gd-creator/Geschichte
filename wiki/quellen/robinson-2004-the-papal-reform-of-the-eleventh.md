@@ -2,7 +2,7 @@
 title: "The Papal Reform of the Eleventh Century"
 slug: "robinson-2004-the-papal-reform-of-the-eleventh"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.hochmittelalter)"
 authors: ["Robinson"]
 year: 2004

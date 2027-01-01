@@ -2,7 +2,7 @@
 title: "Masculinity, Reform, and Clerical Culture: Narratives of Episcopal Holiness in the Gregorian Era"
 slug: "miller-2003-masculinity-reform-and-clerical-culture-narratives"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.hochmittelalter)"
 authors: ["Miller"]
 year: 2003

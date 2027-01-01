@@ -2,7 +2,7 @@
 title: "The Long-Term Effects of Africa's Slave Trades"
 slug: "nunn-2008-the-long-term-effects-of-africas-slave"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Nunn"]
 year: 2008

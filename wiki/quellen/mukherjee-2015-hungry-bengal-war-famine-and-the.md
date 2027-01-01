@@ -2,7 +2,7 @@
 title: "Hungry Bengal: War, Famine and the End of Empire"
 slug: "mukherjee-2015-hungry-bengal-war-famine-and-the"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Mukherjee"]
 year: 2015

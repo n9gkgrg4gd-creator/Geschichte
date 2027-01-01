@@ -2,7 +2,7 @@
 title: "The Peace of Westphalia as a Secular Constitution"
 slug: "straumann-2008-the-peace-of-westphalia-as-a"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Straumann"]
 year: 2008

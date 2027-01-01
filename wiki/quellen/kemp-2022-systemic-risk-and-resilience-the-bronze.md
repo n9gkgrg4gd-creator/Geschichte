@@ -2,7 +2,7 @@
 title: "Systemic Risk and Resilience: The Bronze Age Collapse and Recovery"
 slug: "kemp-2022-systemic-risk-and-resilience-the-bronze"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.hochkulturen)"
 authors: ["Kemp & Cline"]
 year: 2022
@@ -80,6 +80,51 @@ Fachstudie von Kemp & Cline aus dem Jahr 2022, erschienen in *Risk, Systems and 
 - Weitere Studie zur Epoche: [Ancient Egyptian mummy genomes suggest an increase of Sub-Saharan African ancestry in post-Roman periods](./schuenemann-2017-ancient-egyptian-mummy-genomes-suggest-an.md)
 - Weitere Studie zur Epoche: [Conflicted Antiquities: Egyptology, Egyptomania, Egyptian Modernity](./colla-2007-conflicted-antiquities-egyptology-egyptomania-egyptian-modernity.md)
 - Weitere Studie zur Epoche: [Gilgamesh among Us: Modern Encounters with the Ancient Epic](./ziolkowski-2011-gilgamesh-among-us-modern-encounters-with.md)
+- Weitere Studie zur Epoche: [Severe multi-year drought coincident with Hittite collapse around 1198–1196 bc](./manning-2023-severe-multi-year-drought-coincident-with-hittite.md)
+- Weitere Studie zur Epoche: [Mortality Crisis at Akhetaten? Amarna and the Bioarchaeology of the Late Bronze Age Mediterranean Epidemic](./dabbs-2025-mortality-crisis-at-akhetaten-amarna-and.md)
+- Weitere Studie zur Epoche: [After the End: Animal Economies, Collapse, and Continuity in Hittite and Post-Hittite Anatolia](./adcock-2020-after-the-end-animal-economies-collapse.md)
+- Weitere Studie zur Epoche: [Tin from Uluburun shipwreck shows small-scale commodity exchange fueled continental tin supply across Late Bronze Age Eurasia](./powell-2022-tin-from-uluburun-shipwreck-shows-small-scale.md)
+- Weitere Studie zur Epoche: [The Late Bronze–Early Iron Age transition in Canaan: new insights from Bayesian modelling of radiocarbon dates](./gil-2024-the-late-bronze-early-iron-age-transition.md)
+- Weitere Studie zur Epoche: [ONE PHILISTINE'S TRASH IS AN ARCHAEOLOGIST'S TREASURE: Feasting at Iron Age I, Tell es-Safi/Gath](./hitchcock-2015-one-philistines-trash-is-an-archaeologists.md)
+- Weitere Studie zur Epoche: [The Collapse of the Mycenaean Economy: Imports, Trade, and Institutions 1300–700 BCE](./murray-2017-the-collapse-of-the-mycenaean-economy.md)
+- Weitere Studie zur Epoche: [Egyptian Control in the Southern Levant and the Late Bronze Age Crisis](./nommik-2022-egyptian-control-in-the-southern-levant.md)
+- Weitere Studie zur Epoche: [Pirates of the Crete-Aegean: Migration, Mobility, and Post-Palatial Realities at the End of the Bronze Age](./hitchcock-2018-pirates-of-the-crete-aegean-migration-mobility.md)
+- Weitere Studie zur Epoche: [TOMORROW NEVER DIES: POST-PALATIAL MEMORIES OF THE AEGEAN LATE BRONZE AGE IN THE MEDITERRANEAN](./hitchcock-2019-tomorrow-never-dies-post-palatial-memories-of.md)
+- Weitere Studie zur Epoche: [Mobile elites at Frattesina: flows of people in a Late Bronze Age ‘port of trade’ in northern Italy](./cavazzuti-2019-mobile-elites-at-frattesina-flows-of.md)
+- Weitere Studie zur Epoche: [EARTHQUAKES AND THE END OF THE MYCENAEAN PALACES](./vanschoonwinkel-2002-earthquakes-and-the-end-of-the.md)
+- Weitere Studie zur Epoche: [Mycenaean Hierarchy and Gender Roles: Diet and Health Inequalities in Late Bronze Age Pylos, Greece](./schepartz-2017-mycenaean-hierarchy-and-gender-roles-diet.md)
+- Weitere Studie zur Epoche: [Grain Tribute in Hittite Syria and the Fall of Ugarit](./cohen-2023-grain-tribute-in-hittite-syria-and.md)
+- Weitere Studie zur Epoche: [Old deities for new menReligious practices and societal transformation during the Late Bronze Age/Early Iron Age transitional period on Crete](./gaignerot-driessen-2020-old-deities-for-new-menreligious-practices.md)
+- Weitere Studie zur Epoche: [Public Transcripts Expressed in Theatres of Cruelty: the Royal Graves at Ur in Mesopotamia](./dickson-2006-public-transcripts-expressed-in-theatres-of.md)
+- Weitere Studie zur Epoche: [Death Rituals, Ideology, and the Development of Early Mesopotamian Kingship: Toward a New Understanding of Iraq's Royal Cemetery of Ur](./cohen-2005-death-rituals-ideology-and-the-development.md)
+- Weitere Studie zur Epoche: [Slavery in Third-Millennium Mesopotamia](./verderame-2018-slavery-in-third-millennium-mesopotamia.md)
+- Weitere Studie zur Epoche: [Slavery and Personhood in the Neo-Assyrian Empire](./baker-2016-slavery-and-personhood-in-the-neo-assyrian.md)
+- Weitere Studie zur Epoche: [Obedient Bellies: Hunger and Food Security in Ancient Mesopotamia](./richardson-2016-obedient-bellies-hunger-and-food-security.md)
+- Weitere Studie zur Epoche: [Phytolith evidence for the pastoral origins of multi-cropping in Mesopotamia (ancient Iraq)](./laugier-2022-phytolith-evidence-for-the-pastoral-origins.md)
+- Weitere Studie zur Epoche: [A review of Holocene avulsions of the Tigris and Euphrates rivers and possible effects on the evolution of civilizations in lower Mesopotamia](./morozova-2005-a-review-of-holocene-avulsions-of.md)
+- Weitere Studie zur Epoche: [Drought and the fall of Assyria: quite another story](./so-tysiak-2016-drought-and-the-fall-of-assyria.md)
+- Weitere Studie zur Epoche: [Mobile Pastoralism and the Formation of Near Eastern Civilizations: Weaving Together Society](./porter-2012-mobile-pastoralism-and-the-formation-of.md)
+- Weitere Studie zur Epoche: [Spindle Whorls, Gender, and Ethnicity at Late Chalcolithic Hacinebi Tepe](./keith-1998-spindle-whorls-gender-and-ethnicity-at.md)
+- Weitere Studie zur Epoche: [Royal Eunuchs and Elite Masculinity in the Neo-Assyrian Empire](./nshea-2016-royal-eunuchs-and-elite-masculinity-in.md)
+- Weitere Studie zur Epoche: [Judeans in Sippar and Susa during the First Century of the Babylonian Exile: Assimilation and Perseverance under Neo-Babylonian and Achaemenid Rule](./bloch-2014-judeans-in-sippar-and-susa-during.md)
+- Weitere Studie zur Epoche: [Types of Gold, Types of Silver: The Composition of Precious Metal Artifacts Found in the Royal Tombs of Ur, Mesopotamia](./hauptmann-2018-types-of-gold-types-of-silver.md)
+- Weitere Studie zur Epoche: [Reclaiming a Plundered Past: Archaeology and Nation Building in Modern Iraq](./bernhardsson-2006-reclaiming-a-plundered-past-archaeology-and.md)
+- Weitere Studie zur Epoche: [Patterns of looting in southern Iraq](./stone-2008-patterns-of-looting-in-southern-iraq.md)
+- Weitere Studie zur Epoche: [Volcanic suppression of Nile summer flooding triggers revolt and constrains interstate conflict in ancient Egypt](./manning-2017-volcanic-suppression-of-nile-summer-flooding.md)
+- Weitere Studie zur Epoche: [Evidence for Prehistoric Origins of Egyptian Mummification in Late Neolithic Burials](./jones-2014-evidence-for-prehistoric-origins-of-egyptian.md)
+- Weitere Studie zur Epoche: [Who were the Hyksos? Challenging traditional narratives using strontium isotope (87Sr/86Sr) analysis of human remains from ancient Egypt](./stantis-2020-who-were-the-hyksos-challenging-traditional.md)
+- Weitere Studie zur Epoche: [Revising Egypto-Nubian Relations in New Kingdom Lower Nubia: From Egyptianization to Cultural Entanglement](./van-2013-revising-egypto-nubian-relations-in-new-kingdom.md)
+- Weitere Studie zur Epoche: [Literacy and Ancient Egyptian Society](./baines-1983-literacy-and-ancient-egyptian-society.md)
+- Weitere Studie zur Epoche: [Archaeology of Ancient Egyptian Beer](./samuel-1996-archaeology-of-ancient-egyptian-beer.md)
+- Weitere Studie zur Epoche: [Whose Pharaohs? Archaeology, Museums, and Egyptian National Identity from Napoleon to World War I](./reid-2002-whose-pharaohs-archaeology-museums-and-egyptian.md)
+- Weitere Studie zur Epoche: [Mathematics in Ancient Egypt: A Contextual History](./imhausen-2016-mathematics-in-ancient-egypt-a-contextual.md)
+- Weitere Studie zur Epoche: [Strontium isotope (87Sr/86Sr) variability in the Nile Valley: Identifying residential mobility during ancient Egyptian and Nubian sociopolitical changes in the New Kingdom and Napatan periods](./buzon-2013-strontium-isotope-87sr-86sr-variability-in-the.md)
+- Weitere Studie zur Epoche: [Land and Power in Ptolemaic Egypt: The Structure of Land Tenure](./manning-2003-land-and-power-in-ptolemaic-egypt.md)
+- Weitere Studie zur Epoche: [The Archaeology of Urbanism in Ancient Egypt: From the Predynastic Period to the End of the Middle Kingdom](./moeller-2015-the-archaeology-of-urbanism-in-ancient.md)
+- Weitere Studie zur Epoche: [Private Religion at Amarna: The material evidence](./stevens-2006-private-religion-at-amarna-the-material.md)
+- Weitere Studie zur Epoche: [Gender Roles in Ancient Egypt](./roth-2020-gender-roles-in-ancient-egypt.md)
+- Weitere Studie zur Epoche: [Nile waterscapes facilitated the construction of the Giza pyramids during the 3rd millennium BCE](./sheisha-2022-nile-waterscapes-facilitated-the-construction-of.md)
+- Weitere Studie zur Epoche: [Floods, droughts, and environmental circumscription in early state development: the case of ancient Egypt](./mayoral-2024-floods-droughts-and-environmental-circumscription-in.md)
 
 ## Offene Fragen
 

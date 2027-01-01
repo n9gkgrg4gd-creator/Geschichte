@@ -2,7 +2,7 @@
 title: "Religious Competition and Reallocation: the Political Economy of Secularization in the Protestant Reformation"
 slug: "cantoni-2018-religious-competition-and-reallocation-the-political"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Cantoni u. a."]
 year: 2018

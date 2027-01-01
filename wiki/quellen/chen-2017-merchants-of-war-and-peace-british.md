@@ -2,7 +2,7 @@
 title: "Merchants of War and Peace: British Knowledge of China in the Making of the Opium War"
 slug: "chen-2017-merchants-of-war-and-peace-british"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Chen"]
 year: 2017

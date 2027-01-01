@@ -2,7 +2,7 @@
 title: "The Diffusion of Revolution: ‘1848’ in Europe and Latin America"
 slug: "weyland-2009-the-diffusion-of-revolution-1848-in"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Weyland"]
 year: 2009

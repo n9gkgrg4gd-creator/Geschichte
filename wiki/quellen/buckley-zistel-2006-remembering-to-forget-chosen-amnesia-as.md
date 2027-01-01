@@ -2,7 +2,7 @@
 title: "Remembering to Forget: Chosen Amnesia as a Strategy for Local Coexistence in Post-Genocide Rwanda"
 slug: "buckley-zistel-2006-remembering-to-forget-chosen-amnesia-as"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.gegenwart)"
 authors: ["Buckley-Zistel"]
 year: 2006

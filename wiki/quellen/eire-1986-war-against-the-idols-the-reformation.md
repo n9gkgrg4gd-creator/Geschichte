@@ -2,7 +2,7 @@
 title: "War against the Idols: The Reformation of Worship from Erasmus to Calvin"
 slug: "eire-1986-war-against-the-idols-the-reformation"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.spaetmittelalter)"
 authors: ["Eire"]
 year: 1986

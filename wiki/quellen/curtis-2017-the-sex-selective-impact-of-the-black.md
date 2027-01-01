@@ -2,7 +2,7 @@
 title: "The sex‐selective impact of the Black Death and recurring plagues in the Southern Netherlands, 1349–1450"
 slug: "curtis-2017-the-sex-selective-impact-of-the-black"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.spaetmittelalter)"
 authors: ["Curtis & Roosen"]
 year: 2017

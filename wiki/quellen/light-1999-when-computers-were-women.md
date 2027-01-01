@@ -2,7 +2,7 @@
 title: "When Computers Were Women"
 slug: "light-1999-when-computers-were-women"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Light"]
 year: 1999

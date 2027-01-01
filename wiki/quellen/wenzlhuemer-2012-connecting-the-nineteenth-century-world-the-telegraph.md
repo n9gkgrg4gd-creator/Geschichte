@@ -2,7 +2,7 @@
 title: "Connecting the Nineteenth-Century World: The Telegraph and Globalization"
 slug: "wenzlhuemer-2012-connecting-the-nineteenth-century-world-the-telegraph"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Wenzlhuemer"]
 year: 2012

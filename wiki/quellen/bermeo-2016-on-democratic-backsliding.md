@@ -2,7 +2,7 @@
 title: "On Democratic Backsliding"
 slug: "bermeo-2016-on-democratic-backsliding"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.gegenwart)"
 authors: ["Bermeo"]
 year: 2016

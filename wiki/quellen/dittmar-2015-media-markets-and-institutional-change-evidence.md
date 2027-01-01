@@ -2,7 +2,7 @@
 title: "Media, markets and institutional change: evidence from the Protestant Reformation"
 slug: "dittmar-2015-media-markets-and-institutional-change-evidence"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Dittmar & Seabold"]
 year: 2015

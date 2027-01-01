@@ -2,7 +2,7 @@
 title: "The League of Nations' Rescue of Armenian Genocide Survivors and the Making of Modern Humanitarianism, 1920–1927"
 slug: "watenpaugh-2010-the-league-of-nations-rescue-of"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Watenpaugh"]
 year: 2010

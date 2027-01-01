@@ -2,7 +2,7 @@
 title: "Grievances, Mobilization, and Mass Opposition to Authoritarian Regimes: A Subnational Analysis of East Germany’s 1953 Abbreviated Revolution"
 slug: "thomson-2018-grievances-mobilization-and-mass-opposition-to"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.kalter-krieg)"
 authors: ["Thomson"]
 year: 2018

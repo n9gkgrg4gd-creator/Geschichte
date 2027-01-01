@@ -2,7 +2,7 @@
 title: "Structure and Dynamics of Religious Insurgency: Students and the Spread of the Reformation"
 slug: "kim-2012-structure-and-dynamics-of-religious-insurgency"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Kim & Pfaff"]
 year: 2012

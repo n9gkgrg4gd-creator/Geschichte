@@ -2,7 +2,7 @@
 title: "The Murder of William of Norwich: The Origins of the Blood Libel in Medieval Europe"
 slug: "rose-2015-the-murder-of-william-of-norwich"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.hochmittelalter)"
 authors: ["Rose"]
 year: 2015

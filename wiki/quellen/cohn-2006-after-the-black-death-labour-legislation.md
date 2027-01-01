@@ -2,7 +2,7 @@
 title: "After the Black Death: labour legislation and attitudes towards labour in late‐medieval western Europe"
 slug: "cohn-2006-after-the-black-death-labour-legislation"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.spaetmittelalter)"
 authors: ["Cohn"]
 year: 2006

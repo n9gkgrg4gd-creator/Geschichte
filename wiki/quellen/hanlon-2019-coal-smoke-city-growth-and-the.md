@@ -2,7 +2,7 @@
 title: "Coal Smoke, City Growth, and the Costs of the Industrial Revolution"
 slug: "hanlon-2019-coal-smoke-city-growth-and-the"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Hanlon"]
 year: 2019

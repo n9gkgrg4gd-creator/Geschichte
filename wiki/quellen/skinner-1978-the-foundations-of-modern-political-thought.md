@@ -2,7 +2,7 @@
 title: "The Foundations of Modern Political Thought"
 slug: "skinner-1978-the-foundations-of-modern-political-thought"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.spaetmittelalter)"
 authors: ["Skinner"]
 year: 1978

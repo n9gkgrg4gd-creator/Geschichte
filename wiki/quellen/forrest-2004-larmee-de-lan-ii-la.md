@@ -2,7 +2,7 @@
 title: "L'armée de l'an II : la levée en masse et la création d'un mythe républicain"
 slug: "forrest-2004-larmee-de-lan-ii-la"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Forrest"]
 year: 2004

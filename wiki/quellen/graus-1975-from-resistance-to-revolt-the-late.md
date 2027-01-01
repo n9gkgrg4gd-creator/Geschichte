@@ -2,7 +2,7 @@
 title: "From resistance to revolt: The late medieval peasant wars in the context of social crisis"
 slug: "graus-1975-from-resistance-to-revolt-the-late"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Graus"]
 year: 1975

@@ -2,7 +2,7 @@
 title: "Putting Africa on the Black Death map: Narratives from genetics and history"
 slug: "green-2018-putting-africa-on-the-black-death"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.spaetmittelalter)"
 authors: ["Green"]
 year: 2018

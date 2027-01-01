@@ -2,7 +2,7 @@
 title: "Charting the “Rise of the West”: Manuscripts and Printed Books in Europe, A Long-Term Perspective from the Sixth through Eighteenth Centuries"
 slug: "buringh-2009-charting-the-rise-of-the-west"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.spaetmittelalter)"
 authors: ["Buringh & van Zanden"]
 year: 2009

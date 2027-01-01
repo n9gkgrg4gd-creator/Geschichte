@@ -2,7 +2,7 @@
 title: "The Last Colonial Massacre: Latin America in the Cold War"
 slug: "grandin-2004-the-last-colonial-massacre-latin-america"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.kalter-krieg)"
 authors: ["Grandin"]
 year: 2004

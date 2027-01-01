@@ -2,7 +2,7 @@
 title: "Born with a ‘Silver Spoon’: The Origin of World Trade in 1571"
 slug: "flynn-1997-born-with-a-silver-spoon-the"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Flynn & Giráldéz"]
 year: 1997

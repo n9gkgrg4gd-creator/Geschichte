@@ -2,7 +2,7 @@
 title: "Operation Barbarossa and Germany's Defeat in the East"
 slug: "stahel-2009-operation-barbarossa-and-germanys-defeat-in"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Stahel"]
 year: 2009

@@ -2,7 +2,7 @@
 title: "War and Economy in the Third Reich"
 slug: "overy-1994-war-and-economy-in-the-third"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Overy"]
 year: 1994

@@ -2,7 +2,7 @@
 title: "Communication strategies in the area of the Hanseatic League: The approach by semi-communication"
 slug: "braunmueller-1997-communication-strategies-in-the-area-of"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.hochmittelalter)"
 authors: ["Braunmüller"]
 year: 1997

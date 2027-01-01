@@ -2,7 +2,7 @@
 title: "Laying the Corpses to Rest: Grain, Embargoes, and Yersinia pestis in the Black Sea, 1346–48"
 slug: "barker-2020-laying-the-corpses-to-rest-grain"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.spaetmittelalter)"
 authors: ["Barker"]
 year: 2020

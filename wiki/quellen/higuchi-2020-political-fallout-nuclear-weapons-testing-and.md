@@ -2,7 +2,7 @@
 title: "Political Fallout: Nuclear Weapons Testing and the Making of a Global Environmental Crisis"
 slug: "higuchi-2020-political-fallout-nuclear-weapons-testing-and"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.kalter-krieg)"
 authors: ["Higuchi"]
 year: 2020

@@ -2,7 +2,7 @@
 title: "Memory Unbound: The Holocaust and the Formation of Cosmopolitan Memory"
 slug: "levy-2002-memory-unbound-the-holocaust-and-the"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Levy & Sznaider"]
 year: 2002

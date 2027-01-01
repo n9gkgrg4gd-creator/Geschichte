@@ -2,7 +2,7 @@
 title: "Catholicism and the Great War: Religion and Everyday Life in Germany and Austria-Hungary, 1914–1922"
 slug: "houlihan-2015-catholicism-and-the-great-war-religion"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Houlihan"]
 year: 2015

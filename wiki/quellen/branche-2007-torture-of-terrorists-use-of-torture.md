@@ -2,7 +2,7 @@
 title: "Torture of terrorists? Use of torture in a “war against terrorism”: justifications, methods and effects: the case of France in Algeria, 1954–1962"
 slug: "branche-2007-torture-of-terrorists-use-of-torture"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.kalter-krieg)"
 authors: ["Branche"]
 year: 2007

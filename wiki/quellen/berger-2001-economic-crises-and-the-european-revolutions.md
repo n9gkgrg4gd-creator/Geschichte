@@ -2,7 +2,7 @@
 title: "ECONOMIC CRISES AND THE EUROPEAN REVOLUTIONS OF 1848"
 slug: "berger-2001-economic-crises-and-the-european-revolutions"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Berger & Spoerer"]
 year: 2001

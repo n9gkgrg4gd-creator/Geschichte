@@ -2,7 +2,7 @@
 title: "Crusading and the Crusader States"
 slug: "jotischky-2017-crusading-and-the-crusader-states"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.hochmittelalter)"
 authors: ["Jotischky"]
 year: 2017

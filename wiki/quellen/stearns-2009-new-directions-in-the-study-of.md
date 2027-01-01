@@ -2,7 +2,7 @@
 title: "New Directions in the Study of Religious Responses to the Black Death"
 slug: "stearns-2009-new-directions-in-the-study-of"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.spaetmittelalter)"
 authors: ["Stearns"]
 year: 2009

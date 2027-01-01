@@ -2,7 +2,7 @@
 title: "A Nation of Immigrants: Assimilation and Economic Outcomes in the Age of Mass Migration"
 slug: "abramitzky-2014-a-nation-of-immigrants-assimilation-and"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Abramitzky u. a."]
 year: 2014

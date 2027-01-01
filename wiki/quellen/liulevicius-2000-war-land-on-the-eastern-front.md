@@ -2,7 +2,7 @@
 title: "War Land on the Eastern Front: Culture, National Identity, and German Occupation in World War I"
 slug: "liulevicius-2000-war-land-on-the-eastern-front"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Liulevicius"]
 year: 2000

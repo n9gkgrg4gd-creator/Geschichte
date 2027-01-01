@@ -2,7 +2,7 @@
 title: "Waking Up the Golden Dawn: Does Exposure to the Refugee Crisis Increase Support for Extreme-Right Parties?"
 slug: "dinas-2019-waking-up-the-golden-dawn-does"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.gegenwart)"
 authors: ["Dinas u. a."]
 year: 2019

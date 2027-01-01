@@ -2,7 +2,7 @@
 title: "Belonging and Genocide: Hitler's Community, 1918-1945"
 slug: "kuehne-2010-belonging-and-genocide-hitlers-community-1918-1945"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Kühne"]
 year: 2010

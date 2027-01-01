@@ -2,7 +2,7 @@
 title: "Disentangling the causes of the 1816 European year without a summer"
 slug: "schurer-2019-disentangling-the-causes-of-the-1816"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Schurer u. a."]
 year: 2019

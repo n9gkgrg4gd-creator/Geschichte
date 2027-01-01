@@ -2,7 +2,7 @@
 title: "On the Methods of Long-Distance Control: Vessels, Navigation and the Portuguese Route to India"
 slug: "law-1984-on-the-methods-of-long-distance-control"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.spaetmittelalter)"
 authors: ["Law"]
 year: 1984

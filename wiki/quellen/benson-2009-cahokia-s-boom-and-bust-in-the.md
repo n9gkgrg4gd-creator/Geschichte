@@ -2,7 +2,7 @@
 title: "Cahokia$s Boom and Bust in the Context of Climate Change"
 slug: "benson-2009-cahokia-s-boom-and-bust-in-the"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.hochmittelalter)"
 authors: ["Benson u. a."]
 year: 2009

@@ -2,7 +2,7 @@
 title: "The Great Transition: Climate, Disease and Society in the Late-Medieval World"
 slug: "campbell-2016-the-great-transition-climate-disease-and"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.spaetmittelalter)"
 authors: ["Campbell"]
 year: 2016

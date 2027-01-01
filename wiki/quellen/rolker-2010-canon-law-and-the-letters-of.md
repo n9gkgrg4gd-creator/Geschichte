@@ -2,7 +2,7 @@
 title: "Canon Law and the Letters of Ivo of Chartres"
 slug: "rolker-2010-canon-law-and-the-letters-of"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.hochmittelalter)"
 authors: ["Rolker"]
 year: 2010

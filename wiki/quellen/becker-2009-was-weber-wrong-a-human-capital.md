@@ -2,7 +2,7 @@
 title: "Was Weber Wrong? A Human Capital Theory of Protestant Economic History"
 slug: "becker-2009-was-weber-wrong-a-human-capital"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Becker & Woessmann"]
 year: 2009

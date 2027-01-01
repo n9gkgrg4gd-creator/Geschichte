@@ -2,7 +2,7 @@
 title: "Measuring Democratic Backsliding"
 slug: "little-2024-measuring-democratic-backsliding"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.gegenwart)"
 authors: ["Little & Meng"]
 year: 2024

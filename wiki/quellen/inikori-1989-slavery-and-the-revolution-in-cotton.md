@@ -2,7 +2,7 @@
 title: "Slavery and the Revolution in Cotton Textile Production in England"
 slug: "inikori-1989-slavery-and-the-revolution-in-cotton"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Inikori"]
 year: 1989

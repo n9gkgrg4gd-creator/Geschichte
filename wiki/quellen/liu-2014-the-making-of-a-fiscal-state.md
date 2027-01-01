@@ -2,7 +2,7 @@
 title: "The making of a fiscal state in SongChina, 960–1279"
 slug: "liu-2014-the-making-of-a-fiscal-state"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.hochmittelalter)"
 authors: ["Liu"]
 year: 2014

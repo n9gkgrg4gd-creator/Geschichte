@@ -2,7 +2,7 @@
 title: "Medieval Universities, Legal Institutions, and the Commercial Revolution"
 slug: "cantoni-2014-medieval-universities-legal-institutions-and-the"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.spaetmittelalter)"
 authors: ["Cantoni & Yuchtman"]
 year: 2014

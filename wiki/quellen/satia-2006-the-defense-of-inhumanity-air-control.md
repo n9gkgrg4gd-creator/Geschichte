@@ -2,7 +2,7 @@
 title: "The Defense of Inhumanity: Air Control and the British Idea of Arabia"
 slug: "satia-2006-the-defense-of-inhumanity-air-control"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Satia"]
 year: 2006

@@ -2,7 +2,7 @@
 title: "From the herero to the Holocaust? Some remarks on the current debate"
 slug: "kundrus-2005-from-the-herero-to-the-holocaust"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Kundrus"]
 year: 2005

@@ -2,7 +2,7 @@
 title: "«Menschen grasten nun mit dem Vieh» - Die letzte grosse Hungerkrise der Schweiz 1816/17"
 slug: "kraemer-2015-menschen-grasten-nun-mit-dem-vieh"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Krämer"]
 year: 2015

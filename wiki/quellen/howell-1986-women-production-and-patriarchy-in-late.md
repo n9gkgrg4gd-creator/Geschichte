@@ -2,7 +2,7 @@
 title: "Women, Production, and Patriarchy in Late Medieval Cities"
 slug: "howell-1986-women-production-and-patriarchy-in-late"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.spaetmittelalter)"
 authors: ["Howell"]
 year: 1986

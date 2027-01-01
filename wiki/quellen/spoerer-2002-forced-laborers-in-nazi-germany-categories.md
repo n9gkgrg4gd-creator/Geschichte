@@ -2,7 +2,7 @@
 title: "Forced Laborers in Nazi Germany: Categories, Numbers, and Survivors"
 slug: "spoerer-2002-forced-laborers-in-nazi-germany-categories"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Spoerer & Fleischhacker"]
 year: 2002

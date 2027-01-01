@@ -2,7 +2,7 @@
 title: "The mortality of Allied prisoners of war and Belgian civilian deportees in German custody during the First World War: A reappraisal of the effects of forced labour"
 slug: "spoerer-2006-the-mortality-of-allied-prisoners-of"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Spoerer"]
 year: 2006

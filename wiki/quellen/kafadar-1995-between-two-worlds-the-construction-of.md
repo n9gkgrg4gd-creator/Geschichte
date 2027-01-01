@@ -2,7 +2,7 @@
 title: "Between Two Worlds: The Construction of the Ottoman State"
 slug: "kafadar-1995-between-two-worlds-the-construction-of"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.spaetmittelalter)"
 authors: ["Kafadar"]
 year: 1995

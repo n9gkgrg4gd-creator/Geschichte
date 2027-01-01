@@ -2,7 +2,7 @@
 title: "Bohemia After the Thirty Years' War: Some Theses on Population Structure, Marriage and Family"
 slug: "cerman-1994-bohemia-after-the-thirty-years-war"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Cerman"]
 year: 1994

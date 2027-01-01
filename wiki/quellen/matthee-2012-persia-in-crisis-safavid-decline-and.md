@@ -2,7 +2,7 @@
 title: "Persia in Crisis: Safavid Decline and the Fall of Isfahan"
 slug: "matthee-2012-persia-in-crisis-safavid-decline-and"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Matthee"]
 year: 2012

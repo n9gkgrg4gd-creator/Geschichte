@@ -2,7 +2,7 @@
 title: "Visions of the Enlightenment: The Edict on Religion of 1788 and the Politics of the Public Sphere in Eighteenth-Century Prussia"
 slug: "sauter-2009-visions-of-the-enlightenment-the-edict"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Sauter"]
 year: 2009

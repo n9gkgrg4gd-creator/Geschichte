@@ -2,7 +2,7 @@
 title: "Avignon and Its Papacy, 1309–1417: Popes, Institutions, and Society"
 slug: "rollo-koster-2015-avignon-and-its-papacy-1309-1417-popes"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.spaetmittelalter)"
 authors: ["Rollo-Koster"]
 year: 2015

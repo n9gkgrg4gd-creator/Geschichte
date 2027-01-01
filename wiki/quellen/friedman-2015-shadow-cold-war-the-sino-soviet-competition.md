@@ -2,7 +2,7 @@
 title: "Shadow Cold War: The Sino-Soviet Competition for the Third World"
 slug: "friedman-2015-shadow-cold-war-the-sino-soviet-competition"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.kalter-krieg)"
 authors: ["Friedman"]
 year: 2015

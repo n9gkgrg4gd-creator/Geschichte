@@ -2,7 +2,7 @@
 title: "Secularization theories in the twenty-first century: Ideas, evidence, and problems. Presidential address"
 slug: "stolz-2020-secularization-theories-in-the-twenty-first-century"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.gegenwart)"
 authors: ["Stolz"]
 year: 2020

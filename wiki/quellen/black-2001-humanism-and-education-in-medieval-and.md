@@ -2,7 +2,7 @@
 title: "Humanism and Education in Medieval and Renaissance Italy: Tradition and Innovation in Latin Schools from the Twelfth to the Fifteenth Century"
 slug: "black-2001-humanism-and-education-in-medieval-and"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.spaetmittelalter)"
 authors: ["Black"]
 year: 2001

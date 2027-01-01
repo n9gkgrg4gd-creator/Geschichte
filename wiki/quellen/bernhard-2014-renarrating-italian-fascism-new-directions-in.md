@@ -2,7 +2,7 @@
 title: "Renarrating Italian Fascism: New Directions in the Historiography of a European Dictatorship"
 slug: "bernhard-2014-renarrating-italian-fascism-new-directions-in"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Bernhard"]
 year: 2014

@@ -2,7 +2,7 @@
 title: "Culture and Inflation in Weimar Germany"
 slug: "widdig-2001-culture-and-inflation-in-weimar-germany"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Widdig"]
 year: 2001

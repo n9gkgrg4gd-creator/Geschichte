@@ -2,7 +2,7 @@
 title: "Religious Minorities and Resistance to Genocide: The Collective Rescue of Jews in the Netherlands during the Holocaust"
 slug: "braun-2016-religious-minorities-and-resistance-to-genocide"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Braun"]
 year: 2016

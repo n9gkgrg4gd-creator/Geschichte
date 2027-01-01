@@ -2,7 +2,7 @@
 title: "The ‘Imperial Church System’ of the Ottonian and Salian Rulers: a Reconsideration"
 slug: "reuter-1982-the-imperial-church-system-of-the"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.hochmittelalter)"
 authors: ["Reuter"]
 year: 1982

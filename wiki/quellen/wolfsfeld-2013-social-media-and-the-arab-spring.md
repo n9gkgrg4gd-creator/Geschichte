@@ -2,7 +2,7 @@
 title: "Social Media and the Arab Spring: Politics Comes First"
 slug: "wolfsfeld-2013-social-media-and-the-arab-spring"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.gegenwart)"
 authors: ["Wolfsfeld u. a."]
 year: 2013

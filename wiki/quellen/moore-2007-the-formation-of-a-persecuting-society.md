@@ -2,7 +2,7 @@
 title: "The Formation of a Persecuting Society: Authority and Deviance in Western Europe 950–1250"
 slug: "moore-2007-the-formation-of-a-persecuting-society"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.hochmittelalter)"
 authors: ["Moore"]
 year: 2007

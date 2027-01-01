@@ -2,7 +2,7 @@
 title: "The Gospel of Social Unrest: 450 years after the So-Called “German Peasant's War” of 1525"
 slug: "oberman-1976-the-gospel-of-social-unrest-450"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Oberman"]
 year: 1976

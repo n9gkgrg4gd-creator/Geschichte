@@ -2,7 +2,7 @@
 title: "Rhythms of Revolt: European Traditions and Memories of Social Conflict in Oral Culture"
 slug: "guillorel-2017-rhythms-of-revolt-european-traditions-and"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Guillorel u. a."]
 year: 2017

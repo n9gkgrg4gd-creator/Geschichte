@@ -2,7 +2,7 @@
 title: "Print Culture in Renaissance Italy: The Editor and the Vernacular Text, 1470–1600"
 slug: "richardson-1994-print-culture-in-renaissance-italy-the"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.spaetmittelalter)"
 authors: ["Richardson"]
 year: 1994

@@ -2,7 +2,7 @@
 title: "Between Dignity and Despair: Jewish Life in Nazi Germany"
 slug: "kaplan-1999-between-dignity-and-despair-jewish-life"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Kaplan"]
 year: 1999

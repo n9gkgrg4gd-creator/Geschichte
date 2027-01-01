@@ -2,7 +2,7 @@
 title: "Glad to be Gay Behind the Wall: Gay and Lesbian Activism in 1970s East Germany"
 slug: "mclellan-2012-glad-to-be-gay-behind-the"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.kalter-krieg)"
 authors: ["McLellan"]
 year: 2012

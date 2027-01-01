@@ -2,7 +2,7 @@
 title: "Earth system impacts of the European arrival and Great Dying in the Americas after 1492"
 slug: "koch-2019-earth-system-impacts-of-the-european"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Koch u. a."]
 year: 2019

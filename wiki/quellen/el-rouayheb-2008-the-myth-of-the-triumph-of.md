@@ -2,7 +2,7 @@
 title: "The Myth of “The Triumph of Fanaticism” in the Seventeenth-Century Ottoman Empire"
 slug: "el-rouayheb-2008-the-myth-of-the-triumph-of"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["El-Rouayheb"]
 year: 2008

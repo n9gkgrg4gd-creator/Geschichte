@@ -2,7 +2,7 @@
 title: "„Ich gehe täglich in die Sitzungen und kann die Politik nicht lassen“: Frauen als Parlamentszuschauerinnen und ihre Wahrnehmung in der politischen Öffentlichkeit der Märzrevolution 1848/49"
 slug: "tuerk-2017-ich-gehe-taeglich-in-die-sitzungen"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Türk"]
 year: 2017

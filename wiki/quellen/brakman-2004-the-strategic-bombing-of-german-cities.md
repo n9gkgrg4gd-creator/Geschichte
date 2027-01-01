@@ -2,7 +2,7 @@
 title: "The strategic bombing of German cities during World War II and its impact on city growth"
 slug: "brakman-2004-the-strategic-bombing-of-german-cities"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Brakman u. a."]
 year: 2004

@@ -2,7 +2,7 @@
 title: "Crusading Ideology and the Frescoes of S. Maria in Cosmedin"
 slug: "derbes-1995-crusading-ideology-and-the-frescoes-of"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.hochmittelalter)"
 authors: ["Derbes"]
 year: 1995

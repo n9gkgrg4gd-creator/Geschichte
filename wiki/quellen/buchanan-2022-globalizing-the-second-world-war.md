@@ -2,7 +2,7 @@
 title: "Globalizing the Second World War"
 slug: "buchanan-2022-globalizing-the-second-world-war"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Buchanan"]
 year: 2022

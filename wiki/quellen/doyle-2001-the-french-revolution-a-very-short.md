@@ -2,7 +2,7 @@
 title: "The French Revolution: A Very Short Introduction"
 slug: "doyle-2001-the-french-revolution-a-very-short"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Doyle"]
 year: 2001

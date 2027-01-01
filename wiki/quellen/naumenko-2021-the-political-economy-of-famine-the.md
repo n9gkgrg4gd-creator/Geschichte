@@ -2,7 +2,7 @@
 title: "The Political Economy of Famine: The Ukrainian Famine of 1933"
 slug: "naumenko-2021-the-political-economy-of-famine-the"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Naumenko"]
 year: 2021

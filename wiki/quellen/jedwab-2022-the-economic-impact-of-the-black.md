@@ -2,7 +2,7 @@
 title: "The Economic Impact of the Black Death"
 slug: "jedwab-2022-the-economic-impact-of-the-black"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.spaetmittelalter)"
 authors: ["Jedwab u. a."]
 year: 2022

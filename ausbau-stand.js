@@ -165,6 +165,78 @@ const AUSBAU_STAND = {
   "woerter": 2330,
   "quellen": 15,
   "gross": true
+ },
+ "kapitel/altsteinzeit": {
+  "datum": "2027-01-01",
+  "woerter": 2287,
+  "quellen": 15,
+  "gross": true
+ },
+ "kapitel/jungsteinzeit": {
+  "datum": "2027-01-01",
+  "woerter": 2271,
+  "quellen": 15,
+  "gross": true
+ },
+ "kapitel/metallzeiten": {
+  "datum": "2027-01-01",
+  "woerter": 2343,
+  "quellen": 15,
+  "gross": true
+ },
+ "kapitel/mesopotamien": {
+  "datum": "2027-01-01",
+  "woerter": 2295,
+  "quellen": 15,
+  "gross": true
+ },
+ "kapitel/altes-aegypten": {
+  "datum": "2027-01-01",
+  "woerter": 2346,
+  "quellen": 15,
+  "gross": true
+ },
+ "kapitel/bronzezeit-kollaps": {
+  "datum": "2027-01-01",
+  "woerter": 2360,
+  "quellen": 15,
+  "gross": true
+ },
+ "kapitel/griechenland-klassik": {
+  "datum": "2027-01-01",
+  "woerter": 2284,
+  "quellen": 15,
+  "gross": true
+ },
+ "kapitel/hellenismus": {
+  "datum": "2027-01-01",
+  "woerter": 2310,
+  "quellen": 15,
+  "gross": true
+ },
+ "kapitel/roemische-republik": {
+  "datum": "2027-01-01",
+  "woerter": 2310,
+  "quellen": 15,
+  "gross": true
+ },
+ "kapitel/kaiserzeit": {
+  "datum": "2027-01-01",
+  "woerter": 2241,
+  "quellen": 15,
+  "gross": true
+ },
+ "kapitel/spaetantike": {
+  "datum": "2027-01-01",
+  "woerter": 2254,
+  "quellen": 15,
+  "gross": true
+ },
+ "kapitel/frankenreich": {
+  "datum": "2027-01-01",
+  "woerter": 2331,
+  "quellen": 15,
+  "gross": true
  }
 };
 if (typeof module !== "undefined") module.exports = AUSBAU_STAND;

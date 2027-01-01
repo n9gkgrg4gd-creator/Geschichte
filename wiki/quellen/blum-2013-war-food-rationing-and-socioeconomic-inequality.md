@@ -2,7 +2,7 @@
 title: "War, food rationing, and socioeconomic inequality in Germany during the First World War"
 slug: "blum-2013-war-food-rationing-and-socioeconomic-inequality"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Blum"]
 year: 2013

@@ -2,7 +2,7 @@
 title: "Cold War in the Kitchen: Gender and the De-Stalinization of Consumer Taste in the Soviet Union under Khrushchev"
 slug: "reid-2002-cold-war-in-the-kitchen-gender"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.kalter-krieg)"
 authors: ["Reid"]
 year: 2002

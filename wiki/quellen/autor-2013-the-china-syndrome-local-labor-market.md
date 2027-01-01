@@ -2,7 +2,7 @@
 title: "The China Syndrome: Local Labor Market Effects of Import Competition in the United States"
 slug: "autor-2013-the-china-syndrome-local-labor-market"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.gegenwart)"
 authors: ["Autor u. a."]
 year: 2013

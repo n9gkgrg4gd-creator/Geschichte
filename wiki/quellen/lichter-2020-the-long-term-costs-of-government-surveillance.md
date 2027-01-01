@@ -2,7 +2,7 @@
 title: "The Long-Term Costs of Government Surveillance: Insights from Stasi Spying in East Germany"
 slug: "lichter-2020-the-long-term-costs-of-government-surveillance"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.kalter-krieg)"
 authors: ["Lichter u. a."]
 year: 2020

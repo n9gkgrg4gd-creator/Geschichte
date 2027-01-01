@@ -2,7 +2,7 @@
 title: "Soldatische Angst im Ersten Weltkrieg: Die Karriere eines Gefühls in der Kriegspsychiatrie Deutschlands, Frankreichs und Russlands"
 slug: "michl-2009-soldatische-angst-im-ersten-weltkrieg-die"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Michl & Plamper"]
 year: 2009

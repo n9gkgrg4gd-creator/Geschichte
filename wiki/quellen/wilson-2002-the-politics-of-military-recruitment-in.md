@@ -2,7 +2,7 @@
 title: "The Politics of Military Recruitment in Eighteenth-Century Germany"
 slug: "wilson-2002-the-politics-of-military-recruitment-in"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Wilson"]
 year: 2002

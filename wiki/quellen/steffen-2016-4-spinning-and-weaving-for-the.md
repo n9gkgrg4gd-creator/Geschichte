@@ -2,7 +2,7 @@
 title: "4 Spinning and Weaving for the Slave Trade: Proto-Industry in Eighteenth-Century Silesia"
 slug: "steffen-2016-4-spinning-and-weaving-for-the"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Steffen & Weber"]
 year: 2016

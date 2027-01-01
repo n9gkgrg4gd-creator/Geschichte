@@ -2,7 +2,7 @@
 title: "The Russian Origins of the First World War"
 slug: "mcmeekin-2011-the-russian-origins-of-the-first"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["McMeekin"]
 year: 2011

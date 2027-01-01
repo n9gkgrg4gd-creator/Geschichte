@@ -2,7 +2,7 @@
 title: "Converting to rice: urbanization, Islamization and crops on Pemba Island, Tanzania, ad700–1500"
 slug: "walshaw-2010-converting-to-rice-urbanization-islamization-and"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.spaetmittelalter)"
 authors: ["Walshaw"]
 year: 2010

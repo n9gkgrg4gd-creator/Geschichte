@@ -2,7 +2,7 @@
 title: "Ein erster „hansischer“ Moment: Lübeck, die „Seestädte“ und die Frühformen der hansischen Konsensbildung im späten 13. Jahrhundert"
 slug: "boestad-2024-ein-erster-hansischer-moment-luebeck-die"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.spaetmittelalter)"
 authors: ["Boestad"]
 year: 2024

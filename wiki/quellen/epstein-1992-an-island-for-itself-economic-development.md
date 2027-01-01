@@ -2,7 +2,7 @@
 title: "An Island for Itself: Economic Development and Social Change in Late Medieval Sicily"
 slug: "epstein-1992-an-island-for-itself-economic-development"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.spaetmittelalter)"
 authors: ["Epstein"]
 year: 1992

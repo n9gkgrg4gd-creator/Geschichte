@@ -2,7 +2,7 @@
 title: "France and the Algerian War: strategy, operations and diplomacy"
 slug: "alexander-2002-france-and-the-algerian-war-strategy"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.kalter-krieg)"
 authors: ["Alexander & Keiger"]
 year: 2002

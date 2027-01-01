@@ -2,7 +2,7 @@
 title: "Desegregation as a Cold War Imperative"
 slug: "dudziak-1988-desegregation-as-a-cold-war-imperative"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.kalter-krieg)"
 authors: ["Dudziak"]
 year: 1988

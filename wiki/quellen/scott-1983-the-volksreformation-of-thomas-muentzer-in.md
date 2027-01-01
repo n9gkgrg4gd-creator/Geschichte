@@ -2,7 +2,7 @@
 title: "The ‘Volksreformation’ of Thomas Müntzer in Allstedt and Mühlhausen"
 slug: "scott-1983-the-volksreformation-of-thomas-muentzer-in"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Scott"]
 year: 1983

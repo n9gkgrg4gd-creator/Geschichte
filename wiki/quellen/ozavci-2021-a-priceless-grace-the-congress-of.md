@@ -2,7 +2,7 @@
 title: "A Priceless Grace? The Congress of Vienna of 1815, the Ottoman Empire and Historicising the Eastern Question"
 slug: "ozavci-2021-a-priceless-grace-the-congress-of"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Ozavci"]
 year: 2021

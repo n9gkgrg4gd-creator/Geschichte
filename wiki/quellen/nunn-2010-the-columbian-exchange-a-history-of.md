@@ -2,7 +2,7 @@
 title: "The Columbian Exchange: A History of Disease, Food, and Ideas"
 slug: "nunn-2010-the-columbian-exchange-a-history-of"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Nunn & Qian"]
 year: 2010

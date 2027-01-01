@@ -2,7 +2,7 @@
 title: "The Non-Aligned Movement and the Cold War, 1961–1973"
 slug: "luethi-2016-the-non-aligned-movement-and-the-cold"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.kalter-krieg)"
 authors: ["Lüthi"]
 year: 2016

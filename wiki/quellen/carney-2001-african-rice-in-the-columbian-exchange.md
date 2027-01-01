@@ -2,7 +2,7 @@
 title: "AFRICAN RICE IN THE COLUMBIAN EXCHANGE"
 slug: "carney-2001-african-rice-in-the-columbian-exchange"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Carney"]
 year: 2001

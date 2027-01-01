@@ -2,7 +2,7 @@
 title: "The Impact of the Black Death on the Golden Horde: Politics, Economy, Society, Civilization"
 slug: "schamiloglu-2017-the-impact-of-the-black-death"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.spaetmittelalter)"
 authors: ["Schamiloglu"]
 year: 2017

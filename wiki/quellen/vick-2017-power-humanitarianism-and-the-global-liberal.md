@@ -2,7 +2,7 @@
 title: "Power, Humanitarianism and the Global Liberal Order: Abolition and the Barbary Corsairs in the Vienna Congress System"
 slug: "vick-2017-power-humanitarianism-and-the-global-liberal"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Vick"]
 year: 2017

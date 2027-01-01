@@ -2,7 +2,7 @@
 title: "Paths of Infection: The First World War and the Origins of the 1918 Influenza Pandemic"
 slug: "humphries-2014-paths-of-infection-the-first-world"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Humphries"]
 year: 2014

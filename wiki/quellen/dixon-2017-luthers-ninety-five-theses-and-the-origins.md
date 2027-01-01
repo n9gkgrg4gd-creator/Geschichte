@@ -2,7 +2,7 @@
 title: "Luther’s Ninety-Five Theses and the Origins of the Reformation Narrative"
 slug: "dixon-2017-luthers-ninety-five-theses-and-the-origins"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Dixon"]
 year: 2017

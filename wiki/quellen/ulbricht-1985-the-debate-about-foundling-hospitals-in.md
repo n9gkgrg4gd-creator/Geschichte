@@ -2,7 +2,7 @@
 title: "The Debate about Foundling Hospitals in Enlightenment Germany: Infanticide, Illegitimacy, and Infant Mortality Rates"
 slug: "ulbricht-1985-the-debate-about-foundling-hospitals-in"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Ulbricht"]
 year: 1985

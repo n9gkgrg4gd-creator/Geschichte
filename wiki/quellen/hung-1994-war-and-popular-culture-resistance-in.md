@@ -2,7 +2,7 @@
 title: "War and Popular Culture: Resistance in Modern China, 1937–1945"
 slug: "hung-1994-war-and-popular-culture-resistance-in"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Hung"]
 year: 1994

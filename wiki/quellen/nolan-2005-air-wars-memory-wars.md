@@ -2,7 +2,7 @@
 title: "Air Wars, Memory Wars"
 slug: "nolan-2005-air-wars-memory-wars"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Nolan"]
 year: 2005

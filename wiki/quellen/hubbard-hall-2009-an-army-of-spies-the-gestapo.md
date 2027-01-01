@@ -2,7 +2,7 @@
 title: "An Army of Spies? The Gestapo Spy Network 1933—45"
 slug: "hubbard-hall-2009-an-army-of-spies-the-gestapo"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Hubbard-Hall"]
 year: 2009

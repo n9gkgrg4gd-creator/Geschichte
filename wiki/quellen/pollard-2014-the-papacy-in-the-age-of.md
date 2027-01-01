@@ -2,7 +2,7 @@
 title: "The Papacy in the Age of Totalitarianism, 1914-1958"
 slug: "pollard-2014-the-papacy-in-the-age-of"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Pollard"]
 year: 2014

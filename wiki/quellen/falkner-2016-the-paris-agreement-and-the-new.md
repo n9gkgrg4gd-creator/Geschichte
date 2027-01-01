@@ -2,7 +2,7 @@
 title: "The Paris Agreement and the new logic of international climate politics"
 slug: "falkner-2016-the-paris-agreement-and-the-new"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.gegenwart)"
 authors: ["Falkner"]
 year: 2016

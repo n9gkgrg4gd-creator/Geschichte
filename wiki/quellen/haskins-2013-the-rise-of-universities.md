@@ -2,7 +2,7 @@
 title: "The Rise of Universities"
 slug: "haskins-2013-the-rise-of-universities"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.hochmittelalter)"
 authors: ["Haskins & Mommsen"]
 year: 2013

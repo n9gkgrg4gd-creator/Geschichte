@@ -2,7 +2,7 @@
 title: "The rise and fall of the ‘Soviet Model of Development’ in West Africa, 1957–64"
 slug: "iandolo-2012-the-rise-and-fall-of-the"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.kalter-krieg)"
 authors: ["Iandolo"]
 year: 2012

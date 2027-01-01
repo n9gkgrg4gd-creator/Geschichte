@@ -2,7 +2,7 @@
 title: "Global Income Distribution: From the Fall of the Berlin Wall to the Great Recession"
 slug: "lakner-2015-global-income-distribution-from-the-fall"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.gegenwart)"
 authors: ["Lakner & Milanovic"]
 year: 2015

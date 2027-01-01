@@ -2,7 +2,7 @@
 title: "Dissident Guests: Afro-Asian Students and Transnational Activism in the West German Protest Movement"
 slug: "slobodian-2008-dissident-guests-afro-asian-students-and-transnational"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.kalter-krieg)"
 authors: ["Slobodian"]
 year: 2008

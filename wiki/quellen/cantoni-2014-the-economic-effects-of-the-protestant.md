@@ -2,7 +2,7 @@
 title: "The Economic Effects of the Protestant Reformation: Testing the Weber Hypothesis in the German Lands"
 slug: "cantoni-2014-the-economic-effects-of-the-protestant"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Cantoni"]
 year: 2014

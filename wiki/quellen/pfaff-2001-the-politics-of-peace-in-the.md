@@ -2,7 +2,7 @@
 title: "The Politics of Peace in the GDR: The Independent Peace Movement, the Church, and the Origins of the East German Opposition"
 slug: "pfaff-2001-the-politics-of-peace-in-the"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.kalter-krieg)"
 authors: ["Pfaff"]
 year: 2001

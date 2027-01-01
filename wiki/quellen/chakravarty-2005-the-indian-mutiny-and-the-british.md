@@ -2,7 +2,7 @@
 title: "The Indian Mutiny and the British Imagination"
 slug: "chakravarty-2005-the-indian-mutiny-and-the-british"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Chakravarty"]
 year: 2005

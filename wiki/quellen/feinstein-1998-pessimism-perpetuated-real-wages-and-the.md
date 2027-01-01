@@ -2,7 +2,7 @@
 title: "Pessimism Perpetuated: Real Wages and the Standard of Living in Britain during and after the Industrial Revolution"
 slug: "feinstein-1998-pessimism-perpetuated-real-wages-and-the"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Feinstein"]
 year: 1998

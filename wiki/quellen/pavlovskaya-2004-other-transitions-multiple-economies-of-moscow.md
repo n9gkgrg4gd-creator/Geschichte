@@ -2,7 +2,7 @@
 title: "Other Transitions: Multiple Economies of Moscow Households in the 1990s"
 slug: "pavlovskaya-2004-other-transitions-multiple-economies-of-moscow"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.gegenwart)"
 authors: ["Pavlovskaya"]
 year: 2004

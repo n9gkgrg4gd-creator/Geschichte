@@ -2,7 +2,7 @@
 title: "The Frigid Golden Age: Climate Change, the Little Ice Age, and the Dutch Republic, 1560–1720"
 slug: "degroot-2018-the-frigid-golden-age-climate-change"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Degroot"]
 year: 2018

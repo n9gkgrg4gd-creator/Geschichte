@@ -2,7 +2,7 @@
 title: "Human ectoparasites and the spread of plague in Europe during the Second Pandemic"
 slug: "dean-2018-human-ectoparasites-and-the-spread-of"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.spaetmittelalter)"
 authors: ["Dean u. a."]
 year: 2018

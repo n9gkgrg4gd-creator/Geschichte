@@ -2,7 +2,7 @@
 title: "Reforming Sex: The German Movement for Birth Control and Abortion Reform, 1920–1950"
 slug: "grossmann-1995-reforming-sex-the-german-movement-for"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Grossmann"]
 year: 1995

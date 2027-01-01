@@ -2,7 +2,7 @@
 title: "Contested Commemorations: Republican War Veterans and Weimar Political Culture"
 slug: "ziemann-2012-contested-commemorations-republican-war-veterans-and"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Ziemann"]
 year: 2012

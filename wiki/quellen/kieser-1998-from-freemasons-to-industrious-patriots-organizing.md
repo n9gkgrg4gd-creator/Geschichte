@@ -2,7 +2,7 @@
 title: "From Freemasons to Industrious Patriots. Organizing and Disciplining in 18th Century Germany"
 slug: "kieser-1998-from-freemasons-to-industrious-patriots-organizing"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Kieser"]
 year: 1998

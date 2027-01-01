@@ -2,7 +2,7 @@
 title: "Marriage, Money and Divorce in Medieval Islamic Society"
 slug: "rapoport-2005-marriage-money-and-divorce-in-medieval"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.spaetmittelalter)"
 authors: ["Rapoport"]
 year: 2005

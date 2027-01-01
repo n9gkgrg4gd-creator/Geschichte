@@ -2,7 +2,7 @@
 title: "Elite Influence? Religion and the Electoral Success of the Nazis"
 slug: "spenkuch-2017-elite-influence-religion-and-the-electoral"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Spenkuch & Tillmann"]
 year: 2017

@@ -2,7 +2,7 @@
 title: "Church, Kingship, and Lay Investiture in England, 1089-1135"
 slug: "cantor-1958-church-kingship-and-lay-investiture-in"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.hochmittelalter)"
 authors: ["Cantor"]
 year: 1958

@@ -2,7 +2,7 @@
 title: "Europe's tragedy : a history of the Thirty Years War"
 slug: "wilson-2009-europes-tragedy-a-history-of"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Wilson"]
 year: 2009

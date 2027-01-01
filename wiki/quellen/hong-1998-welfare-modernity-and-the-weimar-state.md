@@ -2,7 +2,7 @@
 title: "Welfare, Modernity, and the Weimar State"
 slug: "hong-1998-welfare-modernity-and-the-weimar-state"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Hong"]
 year: 1998

@@ -2,7 +2,7 @@
 title: "Gemeiner Mann und Gemeines Recht"
 slug: "von-2018-gemeiner-mann-und-gemeines-recht"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["von Mayenburg"]
 year: 2018

@@ -2,7 +2,7 @@
 title: "China’s “Asia Dream”: The Belt Road Initiative and the new regional order"
 slug: "callahan-2016-chinas-asia-dream-the-belt-road"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.gegenwart)"
 authors: ["Callahan"]
 year: 2016

@@ -2,7 +2,7 @@
 title: "THE ZHENG HE VOYAGES: A REASSESSMENT 1"
 slug: "wade-2005-the-zheng-he-voyages-a-reassessment"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.spaetmittelalter)"
 authors: ["Wade"]
 year: 2005

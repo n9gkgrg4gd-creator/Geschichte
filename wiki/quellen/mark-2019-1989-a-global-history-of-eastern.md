@@ -2,7 +2,7 @@
 title: "1989: A Global History of Eastern Europe"
 slug: "mark-2019-1989-a-global-history-of-eastern"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.kalter-krieg)"
 authors: ["Mark u. a."]
 year: 2019

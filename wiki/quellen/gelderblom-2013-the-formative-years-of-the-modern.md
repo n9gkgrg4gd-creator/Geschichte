@@ -2,7 +2,7 @@
 title: "The Formative Years of the Modern Corporation: The Dutch East India Company VOC, 1602–1623"
 slug: "gelderblom-2013-the-formative-years-of-the-modern"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Gelderblom u. a."]
 year: 2013

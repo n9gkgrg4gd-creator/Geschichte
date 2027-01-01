@@ -2,7 +2,7 @@
 title: "Behind the Berlin Wall: East Germany and the Frontiers of Power"
 slug: "major-2009-behind-the-berlin-wall-east-germany"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.kalter-krieg)"
 authors: ["Major"]
 year: 2009

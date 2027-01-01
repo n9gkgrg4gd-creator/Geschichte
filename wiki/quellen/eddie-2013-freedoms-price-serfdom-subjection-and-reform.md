@@ -2,7 +2,7 @@
 title: "Freedom's Price: Serfdom, Subjection, and Reform in Prussia, 1648-1848"
 slug: "eddie-2013-freedoms-price-serfdom-subjection-and-reform"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Eddie"]
 year: 2013

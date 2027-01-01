@@ -2,7 +2,7 @@
 title: "Religious toleration, the Peace of Westphalia and the German territorial estates"
 slug: "asch-2000-religious-toleration-the-peace-of-westphalia"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Asch"]
 year: 2000

@@ -2,7 +2,7 @@
 title: "Cold War scripts: Comparing remembrance of the Malayan Emergency and the 1965 violence in Indonesia"
 slug: "mcgregor-2016-cold-war-scripts-comparing-remembrance-of"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.kalter-krieg)"
 authors: ["McGregor"]
 year: 2016

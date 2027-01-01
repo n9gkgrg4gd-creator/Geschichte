@@ -2,7 +2,7 @@
 title: "The Independence of Spanish America"
 slug: "rodriguez-1998-the-independence-of-spanish-america"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Rodríguez"]
 year: 1998

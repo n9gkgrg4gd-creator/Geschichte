@@ -2,7 +2,7 @@
 title: "Chivalry and Violence in Medieval Europe"
 slug: "kaeuper-2001-chivalry-and-violence-in-medieval-europe"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.hochmittelalter)"
 authors: ["Kaeuper"]
 year: 2001

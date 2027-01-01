@@ -2,7 +2,7 @@
 title: "Education and Catch-up in the Industrial Revolution"
 slug: "becker-2011-education-and-catch-up-in-the-industrial"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Becker u. a."]
 year: 2011

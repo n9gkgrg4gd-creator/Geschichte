@@ -2,7 +2,7 @@
 title: "Die Folgen des Deutschen Bauernkriegs im Hochstift Bamberg"
 slug: "hasselbeck-2012-die-folgen-des-deutschen-bauernkriegs-im"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Hasselbeck"]
 year: 2012

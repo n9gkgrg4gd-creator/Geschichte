@@ -2,7 +2,7 @@
 title: "The Limits of Coercive Surveillance: Social and Penal Control in the German Democratic Republic"
 slug: "pfaff-2001-the-limits-of-coercive-surveillance-social"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.kalter-krieg)"
 authors: ["Pfaff"]
 year: 2001

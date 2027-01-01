@@ -2,7 +2,7 @@
 title: "HISTORY, MEMORY, AND THE ENGLISH REFORMATION"
 slug: "walsham-2012-history-memory-and-the-english-reformation"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Walsham"]
 year: 2012

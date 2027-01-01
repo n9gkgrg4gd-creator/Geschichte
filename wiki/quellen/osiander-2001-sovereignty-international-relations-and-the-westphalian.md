@@ -2,7 +2,7 @@
 title: "Sovereignty, International Relations, and the Westphalian Myth"
 slug: "osiander-2001-sovereignty-international-relations-and-the-westphalian"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Osiander"]
 year: 2001

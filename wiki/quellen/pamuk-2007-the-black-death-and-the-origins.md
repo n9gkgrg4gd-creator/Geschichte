@@ -2,7 +2,7 @@
 title: "The Black Death and the origins of the 'Great Divergence' across Europe, 1300-1600"
 slug: "pamuk-2007-the-black-death-and-the-origins"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.spaetmittelalter)"
 authors: ["Pamuk"]
 year: 2007

@@ -2,7 +2,7 @@
 title: "The Volume of the Atlantic Slave Trade: A Synthesis"
 slug: "lovejoy-1982-the-volume-of-the-atlantic-slave"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Lovejoy"]
 year: 1982

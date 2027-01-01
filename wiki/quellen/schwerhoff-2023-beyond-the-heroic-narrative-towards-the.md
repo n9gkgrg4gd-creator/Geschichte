@@ -2,7 +2,7 @@
 title: "Beyond the Heroic Narrative: Towards the Quincentenary of the German Peasants’ War, 1525"
 slug: "schwerhoff-2023-beyond-the-heroic-narrative-towards-the"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Schwerhoff"]
 year: 2023

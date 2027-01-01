@@ -2,7 +2,7 @@
 title: "To Overcome Oneself: The Jesuit Ethic and Spirit of Global Expansion, 1520-1767"
 slug: "molina-2013-to-overcome-oneself-the-jesuit-ethic"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Molina"]
 year: 2013

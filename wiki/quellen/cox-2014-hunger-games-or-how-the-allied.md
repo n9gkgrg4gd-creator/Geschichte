@@ -2,7 +2,7 @@
 title: "Hunger games: or how the Allied blockade in the First World War deprived German children of nutrition, and Allied food aid subsequently saved them"
 slug: "cox-2014-hunger-games-or-how-the-allied"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Cox"]
 year: 2014

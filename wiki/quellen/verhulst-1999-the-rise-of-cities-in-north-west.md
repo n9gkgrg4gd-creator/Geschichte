@@ -2,7 +2,7 @@
 title: "The Rise of Cities in North-West Europe"
 slug: "verhulst-1999-the-rise-of-cities-in-north-west"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.hochmittelalter)"
 authors: ["Verhulst"]
 year: 1999

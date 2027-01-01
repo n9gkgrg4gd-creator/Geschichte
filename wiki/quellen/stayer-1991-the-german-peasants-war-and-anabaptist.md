@@ -2,7 +2,7 @@
 title: "The German Peasants' War and Anabaptist Community of Goods"
 slug: "stayer-1991-the-german-peasants-war-and-anabaptist"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Stayer"]
 year: 1991

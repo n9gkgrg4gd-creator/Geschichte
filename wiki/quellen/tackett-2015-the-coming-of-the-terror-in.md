@@ -2,7 +2,7 @@
 title: "The Coming of the Terror in the French Revolution"
 slug: "tackett-2015-the-coming-of-the-terror-in"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Tackett"]
 year: 2015

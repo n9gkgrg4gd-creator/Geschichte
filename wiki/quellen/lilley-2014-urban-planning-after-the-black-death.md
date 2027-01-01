@@ -2,7 +2,7 @@
 title: "Urban planning after the Black Death: townscape transformation in later medieval England (1350–1530)"
 slug: "lilley-2014-urban-planning-after-the-black-death"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.spaetmittelalter)"
 authors: ["Lilley"]
 year: 2014

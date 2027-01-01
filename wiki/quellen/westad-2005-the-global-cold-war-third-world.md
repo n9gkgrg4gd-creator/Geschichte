@@ -2,7 +2,7 @@
 title: "The Global Cold War: Third World Interventions and the Making of Our Times"
 slug: "westad-2005-the-global-cold-war-third-world"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.kalter-krieg)"
 authors: ["Westad"]
 year: 2005

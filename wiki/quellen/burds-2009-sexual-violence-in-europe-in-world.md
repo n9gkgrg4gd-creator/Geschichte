@@ -2,7 +2,7 @@
 title: "Sexual Violence in Europe in World War II, 1939—1945"
 slug: "burds-2009-sexual-violence-in-europe-in-world"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Burds"]
 year: 2009

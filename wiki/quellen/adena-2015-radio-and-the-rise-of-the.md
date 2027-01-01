@@ -2,7 +2,7 @@
 title: "Radio and the Rise of The Nazis in Prewar Germany"
 slug: "adena-2015-radio-and-the-rise-of-the"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Adena u. a."]
 year: 2015

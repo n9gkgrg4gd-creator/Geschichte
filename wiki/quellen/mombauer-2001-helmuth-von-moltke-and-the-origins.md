@@ -2,7 +2,7 @@
 title: "Helmuth von Moltke and the Origins of the First World War"
 slug: "mombauer-2001-helmuth-von-moltke-and-the-origins"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Mombauer"]
 year: 2001

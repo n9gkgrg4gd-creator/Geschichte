@@ -2,7 +2,7 @@
 title: "The Crusades: Islamic Perspectives"
 slug: "hillenbrand-1999-the-crusades-islamic-perspectives"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.hochmittelalter)"
 authors: ["Hillenbrand"]
 year: 1999

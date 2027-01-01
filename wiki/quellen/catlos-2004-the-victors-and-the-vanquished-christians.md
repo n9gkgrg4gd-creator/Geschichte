@@ -2,7 +2,7 @@
 title: "The Victors and the Vanquished: Christians and Muslims of Catalonia and Aragon, 1050–1300"
 slug: "catlos-2004-the-victors-and-the-vanquished-christians"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.hochmittelalter)"
 authors: ["Catlos"]
 year: 2004

@@ -2,7 +2,7 @@
 title: "Updating the Accounts: Global Mortality of the 1918-1920 \"Spanish\" Influenza Pandemic"
 slug: "johnson-2002-updating-the-accounts-global-mortality-of"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Johnson & Mueller"]
 year: 2002

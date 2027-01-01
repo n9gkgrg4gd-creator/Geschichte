@@ -2,7 +2,7 @@
 title: "The Wilsonian Moment: Self-Determination and the International Origins of Anticolonial Nationalism"
 slug: "manela-2007-the-wilsonian-moment-self-determination-and-the"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Manela"]
 year: 2007

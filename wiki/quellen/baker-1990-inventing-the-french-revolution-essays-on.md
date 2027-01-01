@@ -2,7 +2,7 @@
 title: "Inventing the French Revolution: Essays on French Political Culture in the Eighteenth Century"
 slug: "baker-1990-inventing-the-french-revolution-essays-on"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Baker"]
 year: 1990

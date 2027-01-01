@@ -2,7 +2,7 @@
 title: "Precursors of the peasant war: ‘Bundschuh’ and ‘Armer Konrad‘—popular movements at the eve of the reformation"
 slug: "laube-1975-precursors-of-the-peasant-war-bundschuh"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Laube"]
 year: 1975

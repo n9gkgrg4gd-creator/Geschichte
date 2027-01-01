@@ -2,7 +2,7 @@
 title: "Plagues, Wages, and Economic Change in the Islamic Middle East, 700–1500"
 slug: "pamuk-2014-plagues-wages-and-economic-change-in"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.spaetmittelalter)"
 authors: ["Pamuk & Shatzmiller"]
 year: 2014

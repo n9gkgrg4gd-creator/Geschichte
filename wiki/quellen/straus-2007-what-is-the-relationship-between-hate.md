@@ -2,7 +2,7 @@
 title: "What Is the Relationship between Hate Radio and Violence? Rethinking Rwanda's “Radio Machete”"
 slug: "straus-2007-what-is-the-relationship-between-hate"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.gegenwart)"
 authors: ["Straus"]
 year: 2007

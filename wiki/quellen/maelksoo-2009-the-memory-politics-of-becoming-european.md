@@ -2,7 +2,7 @@
 title: "The Memory Politics of Becoming European: The East European Subalterns and the Collective Memory of Europe"
 slug: "maelksoo-2009-the-memory-politics-of-becoming-european"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.kalter-krieg)"
 authors: ["Mälksoo"]
 year: 2009

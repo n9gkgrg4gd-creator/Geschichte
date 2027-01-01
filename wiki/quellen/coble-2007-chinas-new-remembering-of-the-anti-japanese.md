@@ -2,7 +2,7 @@
 title: "China's “New Remembering” of the Anti-Japanese War of Resistance, 1937–1945"
 slug: "coble-2007-chinas-new-remembering-of-the-anti-japanese"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Coble"]
 year: 2007

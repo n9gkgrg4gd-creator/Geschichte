@@ -269,7 +269,8 @@ const STAND = typeof AUSBAU_STAND === "object" ? AUSBAU_STAND : {};
 
 function kpi() {
   const aus = K.filter(k => STAND[k.id]).length;
-  $("kpi").innerHTML = [[E.length, "Epochen"], [K.length, "Kapitel & Unterkapitel"], [L.length, "Länder"], [P.length, "politische Themen"], [B.length, "Biografien"], [studies, "Fachwerke"], [kapW + vtW, "Wörter Forschungstext"], [belege, "Belege im Text"], [koN, "widerlegte Annahmen"], [`${aus}/${K.length}`, "Kapitel nach neuer Regel"]]
+  const gross = Object.values(STAND).filter(x => x && x.gross).length, alle = E.length + K.length + L.length + P.length + B.length;
+  $("kpi").innerHTML = [[E.length, "Epochen"], [K.length, "Kapitel & Unterkapitel"], [L.length, "Länder"], [P.length, "politische Themen"], [B.length, "Biografien"], [studies, "Fachwerke"], [kapW + vtW, "Wörter Forschungstext"], [belege, "Belege im Text"], [koN, "widerlegte Annahmen"], [`${aus}/${K.length}`, "Kapitel nach neuer Regel"], [`${gross}/${alle}`, "Einträge mit 2000 neuen Wörtern"]]
     .map(([n, t]) => `<li><b>${typeof n === "number" ? fmt(n) : n}</b><span>${t}</span></li>`).join("");
 }
 

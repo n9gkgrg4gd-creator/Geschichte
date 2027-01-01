@@ -2,7 +2,7 @@
 title: "Drawing the Line: The American Decision to Divide Germany, 1944–1949"
 slug: "eisenberg-1996-drawing-the-line-the-american-decision"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.kalter-krieg)"
 authors: ["Eisenberg"]
 year: 1996

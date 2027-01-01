@@ -2,7 +2,7 @@
 title: "A Meta-Analysis Of Critiques Of Jonathan Israel's Radical Enlightenment"
 slug: "eigenauer-2019-a-meta-analysis-of-critiques-of-jonathan"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Eigenauer"]
 year: 2019

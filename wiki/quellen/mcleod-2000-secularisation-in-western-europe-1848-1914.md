@@ -2,7 +2,7 @@
 title: "Secularisation in Western Europe, 1848-1914"
 slug: "mcleod-2000-secularisation-in-western-europe-1848-1914"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["McLeod"]
 year: 2000

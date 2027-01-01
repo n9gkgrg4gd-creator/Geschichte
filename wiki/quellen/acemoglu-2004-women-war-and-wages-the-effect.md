@@ -2,7 +2,7 @@
 title: "Women, War, and Wages: The Effect of Female Labor Supply on the Wage Structure at Midcentury"
 slug: "acemoglu-2004-women-war-and-wages-the-effect"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Acemoğlu u. a."]
 year: 2004

@@ -2,7 +2,7 @@
 title: "Il mutamento signorile. Assetti di potere e comunicazione politica nelle campagne dell’Italia centro-settentrionale (1080-1130 c.)"
 slug: "fiore-2017-il-mutamento-signorile-assetti-di-potere"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.hochmittelalter)"
 authors: ["Fiore"]
 year: 2017

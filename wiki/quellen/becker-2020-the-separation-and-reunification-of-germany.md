@@ -2,7 +2,7 @@
 title: "The Separation and Reunification of Germany: Rethinking a Natural Experiment Interpretation"
 slug: "becker-2020-the-separation-and-reunification-of-germany"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.kalter-krieg)"
 authors: ["Becker u. a."]
 year: 2020

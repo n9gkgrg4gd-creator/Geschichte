@@ -2,7 +2,7 @@
 title: "Countesses in court: elite women, creativity, and power in northern Iberia, 900–1200"
 slug: "bowman-2014-countesses-in-court-elite-women-creativity"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.hochmittelalter)"
 authors: ["Bowman"]
 year: 2014

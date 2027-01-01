@@ -2,7 +2,7 @@
 title: "The Swabian League and Peasant Disobedience before the German Peasants' War of 1525"
 slug: "sea-1999-the-swabian-league-and-peasant-disobedience"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Sea"]
 year: 1999

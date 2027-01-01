@@ -2,7 +2,7 @@
 title: "Coal and the European Industrial Revolution"
 slug: "fernihough-2020-coal-and-the-european-industrial-revolution"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.revolutionen)"
 authors: ["Fernihough & O’Rourke"]
 year: 2020

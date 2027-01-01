@@ -2,7 +2,7 @@
 title: "Women at Canossa. The role of royal and aristocratic women in the reconciliation between Pope Gregory VII and Henry IV of Germany"
 slug: "creber-2018-women-at-canossa-the-role-of"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.hochmittelalter)"
 authors: ["Creber"]
 year: 2018

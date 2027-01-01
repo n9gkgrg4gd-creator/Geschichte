@@ -2,7 +2,7 @@
 title: "Grainlands. The landscape of open fields in a European perspective"
 slug: "renes-2010-grainlands-the-landscape-of-open-fields"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.hochmittelalter)"
 authors: ["Renes"]
 year: 2010

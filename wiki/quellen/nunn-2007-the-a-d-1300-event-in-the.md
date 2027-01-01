@@ -2,7 +2,7 @@
 title: "The A.D. 1300 Event in the Pacific Basin"
 slug: "nunn-2007-the-a-d-1300-event-in-the"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.spaetmittelalter)"
 authors: ["Nunn"]
 year: 2007

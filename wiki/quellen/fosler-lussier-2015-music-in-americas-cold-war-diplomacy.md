@@ -2,7 +2,7 @@
 title: "Music in America's Cold War Diplomacy"
 slug: "fosler-lussier-2015-music-in-americas-cold-war-diplomacy"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.kalter-krieg)"
 authors: ["Fosler-Lussier"]
 year: 2015

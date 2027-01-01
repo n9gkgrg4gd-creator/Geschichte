@@ -2,7 +2,7 @@
 title: "The Body of the Artisan: Art and Experience in the Scientific Revolution"
 slug: "smith-2004-the-body-of-the-artisan-art"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Smith"]
 year: 2004

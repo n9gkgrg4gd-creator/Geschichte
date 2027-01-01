@@ -2,7 +2,7 @@
 title: "The Rise of the Public in Enlightenment Europe"
 slug: "melton-2001-the-rise-of-the-public-in"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Melton"]
 year: 2001

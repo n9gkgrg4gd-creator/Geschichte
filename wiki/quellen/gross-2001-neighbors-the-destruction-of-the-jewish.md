@@ -2,7 +2,7 @@
 title: "Neighbors: The Destruction of the Jewish Community in Jedwabne, Poland"
 slug: "gross-2001-neighbors-the-destruction-of-the-jewish"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Gross"]
 year: 2001

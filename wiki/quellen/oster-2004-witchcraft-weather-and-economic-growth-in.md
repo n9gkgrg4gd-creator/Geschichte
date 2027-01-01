@@ -2,7 +2,7 @@
 title: "Witchcraft, Weather and Economic Growth in Renaissance Europe"
 slug: "oster-2004-witchcraft-weather-and-economic-growth-in"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Oster"]
 year: 2004

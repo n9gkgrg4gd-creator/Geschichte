@@ -2,7 +2,7 @@
 title: "The New Conquest History"
 slug: "restall-2012-the-new-conquest-history"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.fruehe-neuzeit)"
 authors: ["Restall"]
 year: 2012

@@ -2,7 +2,7 @@
 title: "Jewish Forced Labor Under the Nazis: Economic Needs and Racial Aims, 1938–1944"
 slug: "gruner-2006-jewish-forced-labor-under-the-nazis"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.weltkriege)"
 authors: ["Gruner"]
 year: 2006

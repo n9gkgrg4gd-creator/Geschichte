@@ -2,7 +2,7 @@
 title: "How the war in Ukraine has transformed the EU’s Common Foreign and Security Policy"
 slug: "genini-2025-how-the-war-in-ukraine-has"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.gegenwart)"
 authors: ["Genini"]
 year: 2025

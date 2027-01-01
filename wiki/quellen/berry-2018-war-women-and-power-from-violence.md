@@ -2,7 +2,7 @@
 title: "War, Women, and Power: From Violence to Mobilization in Rwanda and Bosnia-Herzegovina"
 slug: "berry-2018-war-women-and-power-from-violence"
 type: "source"
-date_ingested: "2026-12-31"
+date_ingested: "2027-01-01"
 original_file: "daten.js (FORSCHUNG.gegenwart)"
 authors: ["Berry"]
 year: 2018
